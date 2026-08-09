@@ -41,6 +41,14 @@ public static class FootprintRules
     };
     public static int ReservationPriority(FootprintClass footprint) => (int)footprint;
 
+    public static int CompareReservationPriority(SimulationWorld world, EntityId a, EntityId b)
+    {
+        int pa = ReservationPriority(world.Entities.Navigation.Get(a).Footprint);
+        int pb = ReservationPriority(world.Entities.Navigation.Get(b).Footprint);
+        int c = pb.CompareTo(pa);
+        return c != 0 ? c : a.Value.CompareTo(b.Value);
+    }
+
     public static Fix32 CollisionRadiusBuild(FootprintClass footprint) => footprint switch
     {
         FootprintClass.Tiny => Fix32.FromRatio(35, 100),

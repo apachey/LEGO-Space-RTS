@@ -40,6 +40,7 @@ string? compiledDir = Arg(args, "--compiled-dir");
 bool benchmark = Has(args, "--benchmark");
 bool pathBenchmark = Has(args, "--path-benchmark");
 bool enforceGates = Has(args, "--enforce-performance-gates");
+bool traceStress = Has(args, "--trace-stress");
 if (pathBenchmark) { scenario = "stress60"; benchmark = true; if (Arg(args, "--ticks") is null) ticks = 3000; }
 
 PrototypeContentCatalog builtInContent=PrototypeContentFactory.CreateM2Catalog();
@@ -118,6 +119,28 @@ for (int run = 0; run < repeat; run++)
             transformSamples!.Add(profile.TransformTimestampTicks);spatialSamples!.Add(profile.SpatialTimestampTicks);visionSamples!.Add(profile.VisionTimestampTicks);
         }
         else runner.StepOneTick();
+
+        if (traceStress && scenario == "stress60" && runner.World.Tick.Value % 100 == 0)
+        {
+            int active = 0, nearTarget = 0, stalled = 0;
+            string representative = "none";
+            EntityId[] traceIds = ScenarioFactory.OwnedIds(runner.World, 0);
+            for (int t = 0; t < traceIds.Length; t++)
+            {
+                EntityId id = traceIds[t];
+                NavigationAgent nav = runner.World.Entities.Navigation.Get(id);
+                Movement movement = runner.World.Entities.Movement.Get(id);
+                if (nav.HasTarget) active++;
+                if (!nav.HasTarget || FixVec2.Distance(runner.World.Entities.Transform.Get(id).Position, nav.Target) <= Fix32.One) nearTarget++;
+                if (nav.HasTarget && movement.StuckTicks >= 20) stalled++;
+                if(representative=="none"&&nav.HasTarget&&runner.World.TryGetPassageDiagnostic(id,out PassageDiagnostic passage)
+                    &&(movement.StuckTicks>=20||passage.State==PassageMotionState.Waiting||passage.State==PassageMotionState.Entering))
+                {
+                    representative=$"entity={id.Value} passage={passage.PassageId} owner={passage.OwnerDirection} occupancy={passage.Occupancy} waiting={passage.WaitingNegative}/{passage.WaitingPositive} priority={passage.Priority} entry={passage.EntryPermitted} localReservation={runner.World.HasReservationPermit(id)} state={passage.State} stateTicks={passage.StateTicks} stuckTicks={movement.StuckTicks}";
+                }
+            }
+            Console.WriteLine($"stressTrace tick={runner.World.Tick.Value} active={active} nearTarget={nearTarget}/{traceIds.Length} stalled={stalled} representative=[{representative}]");
+        }
 
         if (motionDelayTicks is not null && initialPositions is not null && runner.World.Tick.Value <= 30)
         {

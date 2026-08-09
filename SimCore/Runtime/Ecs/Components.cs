@@ -1,7 +1,7 @@
 namespace LegoSpaceRTS.SimCore
 {
 public enum FootprintClass : byte { Tiny = 0, Small = 1, Medium = 2, Large = 3, Huge = 4 }
-public enum MovementState : byte { Idle = 0, Moving = 1, Holding = 2, WaitingForPath = 3, StuckRecovery = 4 }
+public enum MovementState : byte { Idle = 0, Moving = 1, Holding = 2, WaitingForPath = 3, StuckRecovery = 4, Yielding = 5, PassageWaiting = 6, PassageEntering = 7, PassageClearing = 8, PassageCommittedWaiting = 9 }
 public enum MovementLayer : byte { Ground = 0, GroundHover = 1, TrueAir = 2 }
 public enum ReversePolicy : byte { None = 0, Reduced = 1, Full = 2 }
 public enum VisibilityState : byte { Unseen = 0, Explored = 1, Visible = 2 }

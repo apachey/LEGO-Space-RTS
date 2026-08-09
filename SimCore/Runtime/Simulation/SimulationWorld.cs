@@ -20,6 +20,11 @@ public sealed class SimulationWorld
     internal readonly Dictionary<uint, UnitCommandQueue> Queues = new();
     internal readonly Dictionary<uint, FixVec2> PendingVelocity = new();
     internal readonly Dictionary<uint, bool> ReservationPermit = new();
+    internal readonly Dictionary<uint, FixVec2> ReservationStep = new();
+    internal readonly Dictionary<uint, bool> ReservationYield = new();
+    internal readonly Dictionary<uint, bool> PassagePermission = new();
+    internal readonly Dictionary<uint, int> PassageApproachDistance = new();
+    internal readonly Dictionary<uint, PassageDiagnostic> PassageDiagnostics = new();
     internal readonly Dictionary<uint, bool> CompressionUsed = new();
     internal readonly List<EntityId> ScratchEntities = new(128);
     internal readonly List<CommandEnvelope> ScratchCommands = new(32);
@@ -56,6 +61,7 @@ public sealed class SimulationWorld
 
     public NavPath? GetPath(EntityId id) => Paths.TryGetValue(id.Value, out NavPath path) ? path : null;
     public bool HasReservationPermit(EntityId id) => ReservationPermit.TryGetValue(id.Value, out bool permit) && permit;
+    public bool TryGetPassageDiagnostic(EntityId id,out PassageDiagnostic diagnostic)=>PassageDiagnostics.TryGetValue(id.Value,out diagnostic);
 
     public void OpenExcavatable(ushort featureId)
     {

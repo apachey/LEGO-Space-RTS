@@ -32,14 +32,31 @@ public static class ScenarioFactory
     {
         SimulationWorld world = new(DevMapFactory.Create(), 2);
         PrototypeContentCatalog content = PrototypeContentFactory.CreateM2Catalog();
-        SpawnGrid(world, content, 0, 60, 20, 58, 10);
+        SpawnGrid(world, content, 0, 12, 52, 100, 3, new[] { FootprintClass.Large, FootprintClass.Huge });
+        SpawnGrid(world, content, 0, 12, 100, 100, 3, new[] { FootprintClass.Large, FootprintClass.Huge });
+        SpawnGrid(world, content, 0, 18, 52, 62, 6, new[] { FootprintClass.Tiny, FootprintClass.Small, FootprintClass.Medium });
+        SpawnGrid(world, content, 0, 18, 88, 62, 6, new[] { FootprintClass.Tiny, FootprintClass.Small, FootprintClass.Medium });
         world.Spatial.Rebuild(world.Entities); new VisionSystem().Step(world);
         EntityId[] ids = OwnedIds(world, 0);
-        world.Commands.Enqueue(new CommandEnvelope(new SimTick(1), 0, 1, SimCommandType.Move, ids, FixVec2.FromInts(138, 80)));
-        world.Commands.Enqueue(new CommandEnvelope(new SimTick(700), 0, 2, SimCommandType.Move, ids, FixVec2.FromInts(20, 112)));
-        world.Commands.Enqueue(new CommandEnvelope(new SimTick(1200), 0, 3, SimCommandType.DebugOpenExcavatable, Array.Empty<EntityId>(), FixVec2.Zero, debugFeatureId: DevMapFactory.ExcavatableFeatureId));
-        world.Commands.Enqueue(new CommandEnvelope(new SimTick(1201), 0, 4, SimCommandType.Move, ids, FixVec2.FromInts(138, 135)));
+        EntityId[] heavyWest = Slice(ids, 0, 12); EntityId[] heavyEast = Slice(ids, 12, 12);
+        EntityId[] lightWest = Slice(ids, 24, 18); EntityId[] lightEast = Slice(ids, 42, 18);
+        world.Commands.Enqueue(new CommandEnvelope(new SimTick(1), 0, 1, SimCommandType.Move, heavyWest, FixVec2.FromInts(90, 106)));
+        world.Commands.Enqueue(new CommandEnvelope(new SimTick(1), 0, 2, SimCommandType.Move, heavyEast, FixVec2.FromInts(70, 106)));
+        world.Commands.Enqueue(new CommandEnvelope(new SimTick(1), 0, 3, SimCommandType.Move, lightWest, FixVec2.FromInts(90, 68)));
+        world.Commands.Enqueue(new CommandEnvelope(new SimTick(1), 0, 4, SimCommandType.Move, lightEast, FixVec2.FromInts(70, 68)));
+        world.Commands.Enqueue(new CommandEnvelope(new SimTick(901), 0, 5, SimCommandType.Move, lightWest, FixVec2.FromInts(96, 100)));
+        world.Commands.Enqueue(new CommandEnvelope(new SimTick(901), 0, 6, SimCommandType.Move, lightEast, FixVec2.FromInts(64, 100)));
+        world.Commands.Enqueue(new CommandEnvelope(new SimTick(1701), 0, 7, SimCommandType.Move, lightWest, FixVec2.FromInts(96, 124)));
+        world.Commands.Enqueue(new CommandEnvelope(new SimTick(1701), 0, 8, SimCommandType.Move, lightEast, FixVec2.FromInts(64, 124)));
+        world.Commands.Enqueue(new CommandEnvelope(new SimTick(1800), 0, 9, SimCommandType.DebugOpenExcavatable, Array.Empty<EntityId>(), FixVec2.Zero, debugFeatureId: DevMapFactory.ExcavatableFeatureId));
+        world.Commands.Enqueue(new CommandEnvelope(new SimTick(2201), 0, 10, SimCommandType.Move, lightWest, FixVec2.FromInts(70, 134)));
+        world.Commands.Enqueue(new CommandEnvelope(new SimTick(2201), 0, 11, SimCommandType.Move, lightEast, FixVec2.FromInts(90, 134)));
         return world;
+    }
+
+    private static EntityId[] Slice(EntityId[] source, int start, int count)
+    {
+        EntityId[] result = new EntityId[count]; Array.Copy(source, start, result, 0, count); return result;
     }
 
     public static ReplayLog CreateGoldenReplay()
@@ -87,12 +104,13 @@ public static class ScenarioFactory
         };
     }
 
-    private static void SpawnGrid(SimulationWorld world, PrototypeContentCatalog content, byte player, int count, int originX, int originY, int columns)
+    private static void SpawnGrid(SimulationWorld world, PrototypeContentCatalog content, byte player, int count, int originX, int originY, int columns, FootprintClass[] footprints)
     {
+        const int SpacingBuildCells = 4;
         for (int i = 0; i < count; i++)
         {
-            int x = originX + (i % columns) * 2; int y = originY + (i / columns) * 2;
-            FootprintClass fp = (FootprintClass)(i % 5); EntityId id = world.Entities.Create(); FixVec2 pos = FixVec2.FromInts(x, y);
+            int x = originX + (i % columns) * SpacingBuildCells; int y = originY + (i / columns) * SpacingBuildCells;
+            FootprintClass fp = footprints[i % footprints.Length]; EntityId id = world.Entities.Create(); FixVec2 pos = FixVec2.FromInts(x, y);
             string contentKey = fp switch
             {
                 FootprintClass.Tiny => "unit.rock_raiders.crew",

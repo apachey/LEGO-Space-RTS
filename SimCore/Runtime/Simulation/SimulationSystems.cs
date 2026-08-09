@@ -77,7 +77,8 @@ public sealed class CommandExecutionSystem : ISimSystem
         ref NavigationAgent nav = ref world.Entities.Navigation.Get(id);
         ref Movement move = ref world.Entities.Movement.Get(id);
         nav.Target = target; nav.HasTarget = true; nav.PathDirty = true; move.PathIndex = 0; nav.RequestAge = 0;
-        move.DesiredMovement = FixVec2.Zero; move.State = MovementState.WaitingForPath;
+        move.DesiredMovement = FixVec2.Zero; move.State = MovementState.WaitingForPath; move.StuckTicks = 0;
+        move.LastPosition = world.Entities.Transform.Get(id).Position;
     }
 }
 
@@ -155,7 +156,7 @@ for (int y = center.Y + 1; y < MapGrid.NavHeight && world.Pathfinder.IsPassable(
         int row = index / columns;
         int col = index % columns;
         int rows = (count + columns - 1) / columns;
-        Fix32 spacing = Fix32.FromRatio(11 + (int)footprint * 4, 10); // 1.1 .. 2.7 build cells.
+        Fix32 spacing = FootprintRules.CollisionRadiusBuild(footprint) * Fix32.FromInt(2) + Fix32.FromRatio(35, 100);
         if (spread) spacing *= Fix32.FromRatio(14,10); // Phase 06 +40% separation foundation.
         Fix32 lateral = Fix32.FromRatio((col * 2 - (columns - 1)), 2) * spacing;
         // First row is the front row; final row is the rear/support row.
@@ -242,6 +243,7 @@ public sealed class NavigationRequestSystem : ISimSystem
             world.PathRequestsProcessed++;
             nav.PathDirty = false; nav.PathTopologyVersion = world.Map.TopologyVersion; nav.RequestAge = 0;
             ref Movement move = ref world.Entities.Movement.Get(id);
+            if(move.State==MovementState.StuckRecovery){move.StuckTicks=0;move.LastPosition=transform.Position;}
             move.PathIndex = path.Cells.Count > 1 ? 1 : 0;
             move.State = path.IsValid ? MovementState.Moving : MovementState.StuckRecovery;
         }
@@ -263,16 +265,17 @@ public sealed class NavigationRequestSystem : ISimSystem
     }
 }
 
-public sealed class ReservationPlanningSystem : ISimSystem
+internal sealed class LegacySpatialReservationPlanningSystem : ISimSystem
 {
     public const int HorizonTicks = 12;
+    private readonly Dictionary<int, uint> _occupied = new Dictionary<int, uint>(2048);
     private readonly Dictionary<int, uint> _reserved = new Dictionary<int, uint>(2048);
     private readonly ReservationComparer _comparer = new ReservationComparer();
     private readonly List<NavCell> _horizonCells = new List<NavCell>(16);
 
     public void Step(SimulationWorld world)
     {
-        _reserved.Clear(); world.ReservationPermit.Clear(); world.ScratchEntities.Clear();
+        _occupied.Clear(); _reserved.Clear(); world.ReservationPermit.Clear(); world.ScratchEntities.Clear();
         IReadOnlyList<EntityId> alive = world.Entities.Alive;
         for (int i = 0; i < alive.Count; i++) if (world.Entities.Navigation.Has(alive[i]) && world.Entities.Transform.Has(alive[i])) world.ScratchEntities.Add(alive[i]);
         _comparer.World = world;
@@ -303,7 +306,7 @@ public sealed class ReservationPlanningSystem : ISimSystem
             int horizonNavCells = Fix32.Max(Fix32.One, movement.MaxSpeed * horizonFactor).CeilToInt();
             CollectHorizonCells(world, id, path, movement.PathIndex, horizonNavCells);
             bool permit = true;
-            for (int p = 0; p < _horizonCells.Count && permit; p++) permit = FootprintAvailable(_horizonCells[p], nav.Footprint, id.Value);
+            for (int p = 0; p < _horizonCells.Count && permit; p++) permit = FootprintAvailable(world, _horizonCells[p], nav.Footprint, id);
             if (permit)
                 for (int p = 0; p < _horizonCells.Count; p++) ReserveFootprint(_horizonCells[p], nav.Footprint, id.Value);
             world.ReservationPermit[id.Value] = permit;
@@ -345,7 +348,7 @@ public sealed class ReservationPlanningSystem : ISimSystem
         return x == goal.X && y == goal.Y;
     }
 
-    private bool FootprintAvailable(NavCell cell, FootprintClass footprint, uint owner)
+    private bool FootprintAvailable(SimulationWorld world, NavCell cell, FootprintClass footprint, EntityId owner)
     {
         int radius = FootprintRules.ClearanceNavCells(footprint), rr = radius * radius;
         for (int y = cell.Y - radius; y <= cell.Y + radius; y++)
@@ -354,7 +357,12 @@ public sealed class ReservationPlanningSystem : ISimSystem
                 int dx=x-cell.X,dy=y-cell.Y;if(dx*dx+dy*dy>rr)continue;
                 if ((uint)x >= MapGrid.NavWidth || (uint)y >= MapGrid.NavHeight) return false;
                 int key=y*MapGrid.NavWidth+x;
-                if(_reserved.TryGetValue(key,out uint existing)&&existing!=owner)return false;
+                if(_reserved.TryGetValue(key,out uint reserved)&&reserved!=owner.Value)return false;
+                if(_occupied.TryGetValue(key,out uint occupied)&&occupied!=owner.Value)
+                {
+                    EntityId other = new EntityId(occupied);
+                    if (!world.Entities.Navigation.Get(other).HasTarget || FootprintRules.CompareReservationPriority(world, owner, other) >= 0) return false;
+                }
             }
         return true;
     }
@@ -368,7 +376,7 @@ public sealed class ReservationPlanningSystem : ISimSystem
                 int dx=x-cell.X,dy=y-cell.Y;if(dx*dx+dy*dy>rr)continue;
                 if ((uint)x >= MapGrid.NavWidth || (uint)y >= MapGrid.NavHeight) continue;
                 int key=y*MapGrid.NavWidth+x;
-                if(!_reserved.ContainsKey(key))_reserved[key]=owner;
+                if(!_occupied.ContainsKey(key))_occupied[key]=owner;
             }
     }
 
@@ -388,12 +396,210 @@ public sealed class ReservationPlanningSystem : ISimSystem
     {
         public SimulationWorld World = null!;
         public int Compare(EntityId a, EntityId b)
+            => FootprintRules.CompareReservationPriority(World, a, b);
+    }
+}
+
+public sealed class TimeIndexedReservationPlanningSystem : ISimSystem
+{
+    public const int HorizonTicks=12;
+    private const int PassageStagingDistanceNav=16;
+    private readonly List<TimeClaim>[] _claims=CreateClaimLists();
+    private readonly ReservationComparer _comparer=new ReservationComparer();
+    private readonly NavCell[] _trajectory=new NavCell[HorizonTicks];
+    private readonly FixVec2[] _trajectoryPositions=new FixVec2[HorizonTicks];
+    private readonly PassageCoordinator _passages=new PassageCoordinator();
+    private static readonly int[] YieldCos={46341,46341,0,0,-46341,-46341};
+    private static readonly int[] YieldSin={46341,-46341,65536,-65536,46341,-46341};
+
+    public void Step(SimulationWorld world)
+    {
+        _passages.Step(world);
+        for(int futureTick=1;futureTick<=HorizonTicks;futureTick++)_claims[futureTick].Clear();
+        world.ReservationPermit.Clear();world.ReservationStep.Clear();world.ReservationYield.Clear();world.ScratchEntities.Clear();
+        IReadOnlyList<EntityId> alive=world.Entities.Alive;
+        for(int i=0;i<alive.Count;i++)if(world.Entities.Navigation.Has(alive[i])&&world.Entities.Transform.Has(alive[i]))world.ScratchEntities.Add(alive[i]);
+        _comparer.World=world;world.ScratchEntities.Sort(_comparer);
+
+        // Non-moving entities own their occupied space throughout the complete rolling horizon.
+        // Active traffic is planned below in canonical priority order so lower-priority movers
+        // receive a deterministic opportunity to vacate an approaching heavy reservation.
+        for(int i=0;i<world.ScratchEntities.Count;i++)
         {
-            int pa = FootprintRules.ReservationPriority(World.Entities.Navigation.Get(a).Footprint);
-            int pb = FootprintRules.ReservationPriority(World.Entities.Navigation.Get(b).Footprint);
-            int c = pb.CompareTo(pa);
-            return c != 0 ? c : a.Value.CompareTo(b.Value);
+            EntityId id=world.ScratchEntities[i];NavigationAgent nav=world.Entities.Navigation.Get(id);
+            if(nav.Layer==MovementLayer.TrueAir)continue;
+            Movement movement=world.Entities.Movement.Get(id);
+            if(nav.HasTarget&&movement.State!=MovementState.Holding)continue;
+            FixVec2 position=world.Entities.Transform.Get(id).Position;
+            for(int futureTick=1;futureTick<=HorizonTicks;futureTick++)ReservePosition(futureTick,position,nav.Footprint,id.Value);
         }
+
+        for(int i=0;i<world.ScratchEntities.Count;i++)
+        {
+            EntityId id=world.ScratchEntities[i];NavigationAgent nav=world.Entities.Navigation.Get(id);Movement movement=world.Entities.Movement.Get(id);
+            if(!nav.HasTarget){world.ReservationPermit[id.Value]=false;continue;}
+            if(nav.Layer==MovementLayer.TrueAir){world.ReservationPermit[id.Value]=true;world.ReservationYield[id.Value]=false;continue;}
+            if(!world.Paths.TryGetValue(id.Value,out NavPath path)){world.ReservationPermit[id.Value]=false;world.ReservationYield[id.Value]=true;continue;}
+
+            bool coordinated=world.PassagePermission.TryGetValue(id.Value,out bool passageEntry);
+            bool selected=false,yielding=false;FixVec2 firstStep=FixVec2.Zero;
+            if(!coordinated||passageEntry)
+            {
+                selected=TryPathTrajectory(world,id,path,Fix32.One,out firstStep);
+                if(!selected){selected=TryPathTrajectory(world,id,path,Fix32.Half,out firstStep);yielding=selected;}
+            }
+            if(!selected&&coordinated&&passageEntry)
+            {
+                int preferred=PreferredYieldSign(id,movement,world.Entities.Transform.Get(id),path);
+                for(int candidate=0;candidate<2&&!selected;candidate++)
+                {
+                    int index=YieldIndex(candidate,preferred);selected=TryYieldTrajectory(world,id,path,YieldCos[index],YieldSin[index],false,out firstStep);yielding=selected;
+                }
+            }
+            if(!selected&&coordinated&&!passageEntry&&(movement.State==MovementState.PassageWaiting||movement.State==MovementState.PassageCommittedWaiting)
+                &&world.PassageApproachDistance.TryGetValue(id.Value,out int approachDistance)&&approachDistance<=PassageStagingDistanceNav)
+            {
+                selected=TryYieldTrajectory(world,id,path,-65536,0,true,out firstStep);yielding=selected;
+                int preferred=PreferredYieldSign(id,movement,world.Entities.Transform.Get(id),path);
+                for(int candidate=0;candidate<YieldCos.Length&&!selected;candidate++)
+                {
+                    int index=YieldIndex(candidate,preferred);
+                    selected=TryYieldTrajectory(world,id,path,YieldCos[index],YieldSin[index],true,out firstStep);yielding=selected;
+                }
+            }
+            // Open movement retains deterministic local sidestep recovery. Passage-controlled
+            // traffic never invents a fresh side every tick: its committed batch either advances
+            // or holds outside the conflict zone.
+            if(!selected&&!coordinated)
+            {
+                int preferred=PreferredYieldSign(id,movement,world.Entities.Transform.Get(id),path);
+                for(int candidate=0;candidate<YieldCos.Length&&!selected;candidate++)
+                {
+                    int index=YieldIndex(candidate,preferred);
+                    selected=TryYieldTrajectory(world,id,path,YieldCos[index],YieldSin[index],false,out firstStep);yielding=selected;
+                }
+            }
+            if(!selected)selected=TryStationaryTrajectory(world,id,out firstStep);
+
+            world.ReservationPermit[id.Value]=selected;world.ReservationStep[id.Value]=selected?firstStep:FixVec2.Zero;world.ReservationYield[id.Value]=yielding||!selected;
+            if(selected)for(int futureTick=1;futureTick<=HorizonTicks;futureTick++)ReservePosition(futureTick,_trajectoryPositions[futureTick-1],nav.Footprint,id.Value);
+        }
+    }
+
+    private bool TryPathTrajectory(SimulationWorld world,EntityId id,NavPath path,Fix32 speedScale,out FixVec2 firstStep)
+    {
+        SimTransform transform=world.Entities.Transform.Get(id);NavigationAgent nav=world.Entities.Navigation.Get(id);Movement movement=world.Entities.Movement.Get(id);
+        FixVec2 position=transform.Position;Fix32 speed=movement.CurrentSpeed;Fix32 speedCap=movement.MaxSpeed*speedScale;int pathIndex=movement.PathIndex;FixVec2 first=position;
+        for(int futureTick=1;futureTick<=HorizonTicks;futureTick++)
+        {
+            speed=Fix32.Min(speedCap,speed+movement.Acceleration*SimClock.TickSeconds);Fix32 remaining=speed*SimClock.TickSeconds;
+            while(remaining.Raw>0)
+            {
+                FixVec2 waypoint=pathIndex<path.Cells.Count?MapGrid.NavCellCenterToBuild(path.Cells[pathIndex]):nav.Target;
+                FixVec2 delta=waypoint-position;Fix32 distance=delta.Length();
+                if(distance<=Fix32.FromRatio(1,100)){if(pathIndex<path.Cells.Count){pathIndex++;continue;}break;}
+                if(distance<=remaining){position=waypoint;remaining-=distance;if(pathIndex<path.Cells.Count){pathIndex++;continue;}break;}
+                position+=delta.NormalizeSafe()*remaining;remaining=Fix32.Zero;
+            }
+            if(futureTick==1)first=position;
+            NavCell cell=MapGrid.BuildToNav(position);_trajectory[futureTick-1]=cell;_trajectoryPositions[futureTick-1]=position;
+            if(!world.Pathfinder.IsPassable(cell,nav.Footprint)||!PositionAvailable(world,futureTick,position,nav.Footprint,id.Value)){firstStep=FixVec2.Zero;return false;}
+        }
+        firstStep=first-transform.Position;
+        if(firstStep.Equals(FixVec2.Zero)&&FixVec2.Distance(transform.Position,nav.Target)>Fix32.FromRatio(2,5))return false;
+        return true;
+    }
+
+    private bool TryYieldTrajectory(SimulationWorld world,EntityId id,NavPath path,int cosRaw,int sinRaw,bool forbidPassage,out FixVec2 firstStep)
+    {
+        SimTransform transform=world.Entities.Transform.Get(id);NavigationAgent nav=world.Entities.Navigation.Get(id);Movement movement=world.Entities.Movement.Get(id);
+        FixVec2 waypoint=movement.PathIndex<path.Cells.Count?MapGrid.NavCellCenterToBuild(path.Cells[movement.PathIndex]):nav.Target;
+        FixVec2 forward=(waypoint-transform.Position).NormalizeSafe();if(forward.Equals(FixVec2.Zero)){firstStep=FixVec2.Zero;return false;}
+        FixVec2 direction=Rotate(forward,cosRaw,sinRaw);FixVec2 position=transform.Position;Fix32 speed=movement.CurrentSpeed;FixVec2 first=position;
+        for(int futureTick=1;futureTick<=HorizonTicks;futureTick++)
+        {
+            speed=Fix32.Min(movement.MaxSpeed,speed+movement.Acceleration*SimClock.TickSeconds);position+=direction*speed*SimClock.TickSeconds;if(futureTick==1)first=position;
+            NavCell cell=MapGrid.BuildToNav(position);_trajectory[futureTick-1]=cell;_trajectoryPositions[futureTick-1]=position;
+            if((forbidPassage&&_passages.IsConflictCell(cell))||!world.Pathfinder.IsPassable(cell,nav.Footprint)||!PositionAvailable(world,futureTick,position,nav.Footprint,id.Value)){firstStep=FixVec2.Zero;return false;}
+        }
+        firstStep=first-transform.Position;return true;
+    }
+
+    private bool TryStationaryTrajectory(SimulationWorld world,EntityId id,out FixVec2 firstStep)
+    {
+        NavigationAgent nav=world.Entities.Navigation.Get(id);FixVec2 position=world.Entities.Transform.Get(id).Position;NavCell cell=MapGrid.BuildToNav(position);
+        for(int futureTick=1;futureTick<=HorizonTicks;futureTick++)
+        {
+            _trajectory[futureTick-1]=cell;_trajectoryPositions[futureTick-1]=position;if(!PositionAvailable(world,futureTick,position,nav.Footprint,id.Value)){firstStep=FixVec2.Zero;return false;}
+        }
+        firstStep=FixVec2.Zero;return true;
+    }
+
+    private bool PositionAvailable(SimulationWorld world,int futureTick,FixVec2 position,FootprintClass footprint,uint owner)
+    {
+        List<TimeClaim> claims=_claims[futureTick];Fix32 radius=FootprintRules.CollisionRadiusBuild(footprint);
+        for(int i=0;i<claims.Count;i++)
+        {
+            TimeClaim claim=claims[i];if(claim.Owner==owner)continue;Fix32 minimum=radius+FootprintRules.CollisionRadiusBuild(claim.Footprint);
+            Fix32 candidateDistance=FixVec2.Distance(position,claim.Position);
+            if(candidateDistance>=minimum)continue;
+            EntityId ownerId=new EntityId(owner),claimId=new EntityId(claim.Owner);
+            Fix32 currentDistance=FixVec2.Distance(world.Entities.Transform.Get(ownerId).Position,world.Entities.Transform.Get(claimId).Position);
+            Fix32 compressionMinimum=minimum*Fix32.FromRatio(85,100);
+            if(currentDistance<compressionMinimum||candidateDistance<currentDistance)return false;
+        }
+        return true;
+    }
+
+    private void ReservePosition(int futureTick,FixVec2 position,FootprintClass footprint,uint owner)
+    {
+        _claims[futureTick].Add(new TimeClaim(owner,position,footprint));
+    }
+
+    private static List<TimeClaim>[] CreateClaimLists()
+    {
+        List<TimeClaim>[] result=new List<TimeClaim>[HorizonTicks+1];for(int i=0;i<result.Length;i++)result[i]=new List<TimeClaim>(64);return result;
+    }
+
+    private readonly struct TimeClaim
+    {
+        public readonly uint Owner;public readonly FixVec2 Position;public readonly FootprintClass Footprint;
+        public TimeClaim(uint owner,FixVec2 position,FootprintClass footprint){Owner=owner;Position=position;Footprint=footprint;}
+    }
+
+    private static int PreferredYieldSign(EntityId id,Movement movement,SimTransform transform,NavPath path)
+    {
+        if((movement.State==MovementState.Yielding||movement.State==MovementState.PassageWaiting||movement.State==MovementState.PassageEntering||movement.State==MovementState.PassageClearing)&&!movement.CurrentVelocity.Equals(FixVec2.Zero)&&movement.PathIndex<path.Cells.Count)
+        {
+            FixVec2 forward=(MapGrid.NavCellCenterToBuild(path.Cells[movement.PathIndex])-transform.Position).NormalizeSafe();
+            long cross=(long)forward.X.Raw*movement.CurrentVelocity.Y.Raw-(long)forward.Y.Raw*movement.CurrentVelocity.X.Raw;if(cross!=0)return cross>0?1:-1;
+        }
+        return(id.Value&1)==0?1:-1;
+    }
+
+    private static int YieldIndex(int candidate,int preferred)
+    {
+        int pair=candidate/2,within=candidate&1;bool positiveFirst=preferred>0;return pair*2+((within==0)==positiveFirst?0:1);
+    }
+
+    private static FixVec2 Rotate(FixVec2 v,int cosRaw,int sinRaw)
+    {
+        long x=((long)v.X.Raw*cosRaw-(long)v.Y.Raw*sinRaw)>>Fix32.FractionalBits;long y=((long)v.X.Raw*sinRaw+(long)v.Y.Raw*cosRaw)>>Fix32.FractionalBits;
+        return new FixVec2(Fix32.FromRaw(checked((int)x)),Fix32.FromRaw(checked((int)y)));
+    }
+
+    private sealed class ReservationComparer:IComparer<EntityId>
+    {
+        public SimulationWorld World=null!;
+        public int Compare(EntityId a,EntityId b)
+        {
+            int ar=StateRank(World.Entities.Movement.Get(a).State),br=StateRank(World.Entities.Movement.Get(b).State);int c=ar.CompareTo(br);
+            return c!=0?c:FootprintRules.CompareReservationPriority(World,a,b);
+        }
+        private static int StateRank(MovementState state)=>state switch
+        {
+            MovementState.PassageClearing=>0,MovementState.PassageEntering=>1,MovementState.PassageCommittedWaiting=>2,MovementState.PassageWaiting=>4,_=>3
+        };
     }
 }
 
@@ -410,8 +616,20 @@ public sealed class MovementIntentSystem : ISimSystem
             if (!world.Entities.Navigation.TryGet(id, out NavigationAgent nav) || !world.Entities.Movement.Has(id) || !world.Entities.Transform.TryGet(id, out SimTransform transform)) continue;
             ref Movement move = ref world.Entities.Movement.Get(id);
             move.DesiredMovement = FixVec2.Zero;
-            if (!nav.HasTarget || move.State == MovementState.Holding || !world.Paths.TryGetValue(id.Value, out NavPath path) || move.PathIndex >= path.Cells.Count)
+            if (!nav.HasTarget || move.State == MovementState.Holding)
             { world.PendingVelocity[id.Value] = FixVec2.Zero; continue; }
+
+            if(nav.Layer!=MovementLayer.TrueAir&&world.ReservationStep.TryGetValue(id.Value,out FixVec2 reservedStep))
+            {
+                world.PendingVelocity[id.Value]=reservedStep;
+                move.DesiredMovement=reservedStep.Equals(FixVec2.Zero)?FixVec2.Zero:reservedStep/SimClock.TickSeconds;
+                bool passageState=move.State==MovementState.PassageWaiting||move.State==MovementState.PassageEntering||move.State==MovementState.PassageClearing||move.State==MovementState.PassageCommittedWaiting;
+                if(!passageState)move.State=world.ReservationYield.TryGetValue(id.Value,out bool yielding)&&yielding?MovementState.Yielding:MovementState.Moving;
+                continue;
+            }
+
+            if(!world.Paths.TryGetValue(id.Value,out NavPath path)||move.PathIndex>=path.Cells.Count)
+            {world.PendingVelocity[id.Value]=FixVec2.Zero;continue;}
 
             bool permit = world.ReservationPermit.TryGetValue(id.Value, out bool reservationPermit) && reservationPermit;
             FixVec2 waypoint = MapGrid.NavCellCenterToBuild(path.Cells[move.PathIndex]);
@@ -422,11 +640,13 @@ public sealed class MovementIntentSystem : ISimSystem
             // 0.5-cell A* node, producing visibly jerky movement and queue delays.
             bool finalWaypoint = move.PathIndex >= path.Cells.Count - 1 && world.GetQueue(id).Count == 0;
             Fix32 brakingSpeed = finalWaypoint ? Fix32.Sqrt(Two * move.Deceleration * FixVec2.Distance(transform.Position, nav.Target)) : move.MaxSpeed;
-            // A denied reservation means yield, not freeze. Local avoidance still owns the final collision-safe step.
-            Fix32 reservationSpeedCap = permit ? move.MaxSpeed : move.MaxSpeed * Fix32.FromRatio(35, 100);
+            Fix32 reservationSpeedCap = permit ? move.MaxSpeed : Fix32.Zero;
             Fix32 desiredSpeed = Fix32.Min(reservationSpeedCap, brakingSpeed);
             move.DesiredMovement = delta.NormalizeSafe() * desiredSpeed;
-            world.PendingVelocity[id.Value] = move.DesiredMovement * SimClock.TickSeconds;
+            Fix32 achievableSpeed = desiredSpeed > move.CurrentSpeed
+                ? Fix32.Min(desiredSpeed, move.CurrentSpeed + move.Acceleration * SimClock.TickSeconds)
+                : Fix32.Max(desiredSpeed, move.CurrentSpeed - move.Deceleration * SimClock.TickSeconds);
+            world.PendingVelocity[id.Value] = delta.NormalizeSafe() * achievableSpeed * SimClock.TickSeconds;
         }
     }
 }
@@ -436,6 +656,7 @@ public sealed class LocalAvoidanceSystem : ISimSystem
     public const int NeighborCap = 24;
     private readonly List<EntityId> _neighbors = new List<EntityId>(64);
     private readonly NeighborDistanceComparer _neighborComparer = new NeighborDistanceComparer();
+    private readonly AvoidanceOrderComparer _avoidanceOrderComparer = new AvoidanceOrderComparer();
     // Q16.16 checked-in deterministic rotation constants.
     private static readonly int[] Cos = { 65536, 63303, 63303, 56756, 56756, 46341, 46341, 32768, 32768, 0, 0, 32768, 0 };
     private static readonly int[] Sin = { 0, 16962, -16962, 32768, -32768, 46341, -46341, 56756, -56756, 65536, -65536, 0, 0 };
@@ -444,9 +665,13 @@ public sealed class LocalAvoidanceSystem : ISimSystem
     {
         world.CompressionUsed.Clear();
         IReadOnlyList<EntityId> alive = world.Entities.Alive;
+        world.ScratchEntities.Clear();
         for (int i = 0; i < alive.Count; i++)
+            if (world.PendingVelocity.TryGetValue(alive[i].Value, out FixVec2 pending) && !pending.Equals(FixVec2.Zero)) world.ScratchEntities.Add(alive[i]);
+        _avoidanceOrderComparer.World = world; world.ScratchEntities.Sort(_avoidanceOrderComparer);
+        for (int i = 0; i < world.ScratchEntities.Count; i++)
         {
-            EntityId id = alive[i];
+            EntityId id = world.ScratchEntities[i];
             if (!world.PendingVelocity.TryGetValue(id.Value, out FixVec2 desired) || desired.Equals(FixVec2.Zero)) continue;
             SimTransform self = world.Entities.Transform.Get(id); NavigationAgent selfNav = world.Entities.Navigation.Get(id); Movement selfMove=world.Entities.Movement.Get(id);
             if(selfNav.Layer==MovementLayer.TrueAir)continue;
@@ -463,6 +688,7 @@ public sealed class LocalAvoidanceSystem : ISimSystem
                 long score = ScoreCandidate(world,id,self,selfNav,selfMove,candidate,desired,candidateIndex);
                 if(score<bestScore){bestScore=score;best=candidate;}
             }
+            if(bestScore>=long.MaxValue/8)best=FixVec2.Zero;
             world.PendingVelocity[id.Value]=best;
             world.CompressionUsed[id.Value]=UsesFriendlyCompression(world,id,self,selfNav,selfMove,best);
         }
@@ -479,7 +705,7 @@ public sealed class LocalAvoidanceSystem : ISimSystem
         score += (long)candidateIndex*headingWeight*Fix32.OneRaw;
         if(candidate.Equals(FixVec2.Zero))score += selfMove.StuckTicks>=20?Fix32.OneRaw:Fix32.OneRaw*20L;
 
-        FixVec2 selfFuture=self.Position+candidate*Fix32.FromInt(ReservationPlanningSystem.HorizonTicks);
+        FixVec2 selfFuture=self.Position+candidate*Fix32.FromInt(TimeIndexedReservationPlanningSystem.HorizonTicks);
         int neighborCount=Math.Min(_neighbors.Count,NeighborCap);
         for(int n=0;n<neighborCount;n++)
         {
@@ -488,13 +714,16 @@ public sealed class LocalAvoidanceSystem : ISimSystem
             FixVec2 otherStep=world.PendingVelocity.TryGetValue(otherId.Value,out FixVec2 ov)?ov:FixVec2.Zero;
             Fix32 min=FootprintRules.CollisionRadiusBuild(selfNav.Footprint)+FootprintRules.CollisionRadiusBuild(otherNav.Footprint);
             bool friendly=world.Entities.Ownership.TryGet(selfId,out Ownership a)&&world.Entities.Ownership.TryGet(otherId,out Ownership b)&&a.PlayerSlot==b.PlayerSlot;
-            Fix32 allowed=friendly && selfMove.CompressionTicks < 30 ? min*Fix32.FromRatio(85,100) : min;
+            Movement otherMove=world.Entities.Movement.TryGet(otherId,out Movement foundOtherMove)?foundOtherMove:default;
+            bool compressionExpired=selfMove.CompressionTicks>=30||otherMove.CompressionTicks>=30;
+            Fix32 allowed=friendly&&!compressionExpired?min*Fix32.FromRatio(85,100):min;
 
             // Immediate one-tick collision safety. v0.3 only evaluated the 12-tick horizon,
             // which allowed two units to overlap before the future penalty became useful.
             Fix32 currentDistance=FixVec2.Distance(self.Position,other.Position);
             Fix32 nextDistance=FixVec2.Distance(immediate,other.Position+otherStep);
             if(currentDistance>=allowed && nextDistance<allowed) return long.MaxValue/8 + candidateIndex;
+            if(friendly&&currentDistance<min&&nextDistance<=currentDistance)return long.MaxValue/8+candidateIndex;
             if(currentDistance<allowed)
             {
                 Fix32 overlap=allowed-nextDistance;
@@ -503,7 +732,7 @@ public sealed class LocalAvoidanceSystem : ISimSystem
                 if(nextDistance<=currentDistance && !candidate.Equals(FixVec2.Zero)) score += Fix32.OneRaw*200L;
             }
 
-            FixVec2 otherFuture=other.Position+otherStep*Fix32.FromInt(ReservationPlanningSystem.HorizonTicks);
+            FixVec2 otherFuture=other.Position+otherStep*Fix32.FromInt(TimeIndexedReservationPlanningSystem.HorizonTicks);
             Fix32 futureDistance=FixVec2.Distance(selfFuture,otherFuture);
             if(futureDistance<allowed)
             {
@@ -545,6 +774,12 @@ public sealed class LocalAvoidanceSystem : ISimSystem
         }
     }
 
+    private sealed class AvoidanceOrderComparer : IComparer<EntityId>
+    {
+        public SimulationWorld World = null!;
+        public int Compare(EntityId a, EntityId b) => FootprintRules.CompareReservationPriority(World, a, b);
+    }
+
     private static FixVec2 Rotate(FixVec2 v,int cosRaw,int sinRaw)
     {
         long x=((long)v.X.Raw*cosRaw-(long)v.Y.Raw*sinRaw)>>Fix32.FractionalBits;
@@ -557,7 +792,7 @@ public sealed class LocalAvoidanceSystem : ISimSystem
 public sealed class TransformMovementSystem : ISimSystem
 {
     private static readonly Fix32 ArriveDistance = Fix32.FromRatio(3, 10);
-    private static readonly Fix32 ProgressEpsilonSquared = Fix32.FromRatio(1, 1000) * Fix32.FromRatio(1, 1000);
+    private static readonly Fix32 MeaningfulProgress = Fix32.FromRatio(1, 20);
 
     public void Step(SimulationWorld world)
     {
@@ -608,16 +843,33 @@ public sealed class TransformMovementSystem : ISimSystem
             bool compressed = world.CompressionUsed.TryGetValue(id.Value, out bool used) && used;
             move.CompressionTicks = compressed ? Math.Min(30, move.CompressionTicks + 1) : 0;
 
-            if (FixVec2.DistanceSquared(before, transform.Position) <= ProgressEpsilonSquared && nav.HasTarget) move.StuckTicks++;
-            else move.StuckTicks = 0;
-            move.LastPosition = transform.Position;
+            if (nav.HasTarget && world.Paths.TryGetValue(id.Value, out NavPath progressPath) && move.PathIndex < progressPath.Cells.Count)
+            {
+                bool legalYieldProgress=move.State==MovementState.Yielding&&FixVec2.Distance(move.LastPosition,transform.Position)>=MeaningfulProgress;
+                FixVec2 progressWaypoint = MapGrid.NavCellCenterToBuild(progressPath.Cells[move.PathIndex]);
+                Fix32 priorDistance = FixVec2.Distance(move.LastPosition, progressWaypoint);
+                Fix32 currentDistance = FixVec2.Distance(transform.Position, progressWaypoint);
+                if (legalYieldProgress||priorDistance-currentDistance>=MeaningfulProgress) { move.StuckTicks = 0; move.LastPosition = transform.Position; }
+                else move.StuckTicks++;
+            }
+            else { move.StuckTicks = 0; move.LastPosition = transform.Position; }
 
             if (world.Paths.TryGetValue(id.Value, out NavPath path) && move.PathIndex < path.Cells.Count)
             {
                 FixVec2 waypoint = MapGrid.NavCellCenterToBuild(path.Cells[move.PathIndex]);
-                if (FixVec2.Distance(transform.Position, waypoint) <= ArriveDistance) move.PathIndex++;
+                if (FixVec2.Distance(transform.Position, waypoint) <= ArriveDistance) { move.PathIndex++; move.StuckTicks = 0; move.LastPosition = transform.Position; }
             }
             if (nav.HasTarget && FixVec2.Distance(transform.Position, nav.Target) <= Fix32.FromRatio(2, 5)) CompleteOrder(world, id, ref nav, ref move);
+            else if (move.State == MovementState.PassageWaiting || move.State == MovementState.PassageCommittedWaiting)
+            {
+                // Valid passage waiting is arbitration state, not a broken route. StuckTicks is
+                // retained as deterministic fairness age and is surfaced by passage diagnostics.
+            }
+            else if (move.State == MovementState.PassageEntering && move.StuckTicks < 100)
+            {
+                // A committed entrant retains its batch ownership while local traffic clears.
+                // Five seconds without progress still falls through to canonical recovery below.
+            }
             else if (move.StuckTicks == 20)
             {
                 move.State = MovementState.StuckRecovery; world.StuckRecoveryDiagnostics++;
