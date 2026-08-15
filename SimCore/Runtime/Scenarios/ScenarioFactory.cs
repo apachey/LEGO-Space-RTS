@@ -175,9 +175,13 @@ public static class ScenarioFactory
 
     private static void SpawnGrid(SimulationWorld world, PrototypeContentCatalog content, byte player, int count, int originX, int originY, int columns)
     {
+        const int StressGridSpacing = 4;
         for (int i = 0; i < count; i++)
         {
-            int x = originX + (i % columns) * 2; int y = originY + (i / columns) * 2;
+            // Huge movers have a 3.2-build-cell combined collision diameter. The
+            // stress fixture must not begin in a state normal movement cannot create.
+            int x = originX + (i % columns) * StressGridSpacing;
+            int y = originY + (i / columns) * StressGridSpacing;
             SpawnPrototypeMover(world,content,player,(FootprintClass)(i%5),FixVec2.FromInts(x,y));
         }
     }

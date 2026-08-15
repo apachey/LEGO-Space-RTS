@@ -26,7 +26,7 @@ public sealed class HierarchicalPathfinder
     private readonly int[] _clusterSeen = new int[ClusterWidth * ClusterHeight];
     private readonly int[] _clusterClosed = new int[ClusterWidth * ClusterHeight];
     private int _clusterStamp;
-    private readonly List<int> _clusterOpen = new List<int>(128);
+    private readonly DeterministicMinHeap<ClusterOpenPriority> _clusterOpen = new DeterministicMinHeap<ClusterOpenPriority>(128);
     private readonly List<ClusterCoord> _clusterRoute = new List<ClusterCoord>(64);
 
     private readonly int[] _navG = new int[MapGrid.NavWidth * MapGrid.NavHeight];
@@ -36,7 +36,7 @@ public sealed class HierarchicalPathfinder
     private readonly int[] _allowedStamp = new int[MapGrid.NavWidth * MapGrid.NavHeight];
     private int _navStamp;
     private int _allowedGeneration;
-    private readonly List<int> _navOpen = new List<int>(4096);
+    private readonly DeterministicMinHeap<NavOpenPriority> _navOpen = new DeterministicMinHeap<NavOpenPriority>(4096);
     private readonly List<NavCell> _reverseCells = new List<NavCell>(1024);
     private readonly List<NavCell> _smoothedCells = new List<NavCell>(256);
 
@@ -189,12 +189,10 @@ public sealed class HierarchicalPathfinder
         int stamp = NextStamp(ref _clusterStamp, _clusterSeen, _clusterClosed);
         _clusterOpen.Clear();
         int startIndex = start.Y * ClusterWidth + start.X, goalIndex = goal.Y * ClusterWidth + goal.X;
-        SetClusterNode(startIndex, 0, -1, stamp); _clusterOpen.Add(startIndex);
+        SetClusterNode(startIndex, 0, -1, stamp); _clusterOpen.Enqueue(startIndex, ClusterPriority(startIndex, goal, stamp));
         while (_clusterOpen.Count > 0)
         {
-            int bestPos = 0;
-            for (int i = 1; i < _clusterOpen.Count; i++) if (ClusterNodeLess(_clusterOpen[i], _clusterOpen[bestPos], goal, stamp)) bestPos = i;
-            int current = _clusterOpen[bestPos]; _clusterOpen.RemoveAt(bestPos);
+            int current = _clusterOpen.Dequeue();
             if (_clusterClosed[current] == stamp) continue;
             _clusterClosed[current] = stamp;
             if (current == goalIndex)
@@ -216,7 +214,11 @@ public sealed class HierarchicalPathfinder
                 int nx = cx + Dx[dir], ny = cy + Dy[dir], ni = ny * ClusterWidth + nx;
                 int ng = currentG + 10;
                 int oldG = _clusterSeen[ni] == stamp ? _clusterG[ni] : int.MaxValue;
-                if (ng < oldG) { SetClusterNode(ni, ng, current, stamp); _clusterOpen.Add(ni); }
+                if (ng < oldG)
+                {
+                    SetClusterNode(ni, ng, current, stamp);
+                    _clusterOpen.Enqueue(ni, ClusterPriority(ni, goal, stamp));
+                }
             }
         }
         return false;
@@ -251,13 +253,12 @@ public sealed class HierarchicalPathfinder
     private void SetClusterNode(int index, int g, int parent, int stamp)
     { _clusterSeen[index] = stamp; _clusterG[index] = g; _clusterParent[index] = parent; }
 
-    private bool ClusterNodeLess(int a, int b, ClusterCoord goal, int stamp)
+    private ClusterOpenPriority ClusterPriority(int index, ClusterCoord goal, int stamp)
     {
-        int ax = a % ClusterWidth, ay = a / ClusterWidth, bx = b % ClusterWidth, by = b / ClusterWidth;
-        int ah = Math.Abs(goal.X - ax) + Math.Abs(goal.Y - ay), bh = Math.Abs(goal.X - bx) + Math.Abs(goal.Y - by);
-        int af = (_clusterSeen[a] == stamp ? _clusterG[a] : int.MaxValue) + ah * 10;
-        int bf = (_clusterSeen[b] == stamp ? _clusterG[b] : int.MaxValue) + bh * 10;
-        if (af != bf) return af < bf; if (ah != bh) return ah < bh; if (ay != by) return ay < by; return ax < bx;
+        int x = index % ClusterWidth, y = index / ClusterWidth;
+        int h = Math.Abs(goal.X - x) + Math.Abs(goal.Y - y);
+        int f = (_clusterSeen[index] == stamp ? _clusterG[index] : int.MaxValue) + h * 10;
+        return new ClusterOpenPriority(f, h, y, x);
     }
 
     private void MarkAllowedCorridor()
@@ -288,12 +289,10 @@ public sealed class HierarchicalPathfinder
     {
         int stamp = NextStamp(ref _navStamp, _navSeen, _navClosed);
         _navOpen.Clear();
-        int si = Index(start), gi = Index(goal); SetNavNode(si, 0, -1, stamp); _navOpen.Add(si);
+        int si = Index(start), gi = Index(goal); SetNavNode(si, 0, -1, stamp); _navOpen.Enqueue(si, NavPriority(si, goal, stamp));
         while (_navOpen.Count > 0)
         {
-            int bestPos = 0;
-            for (int i = 1; i < _navOpen.Count; i++) if (NavNodeLess(_navOpen[i], _navOpen[bestPos], goal, stamp)) bestPos = i;
-            int current = _navOpen[bestPos]; _navOpen.RemoveAt(bestPos);
+            int current = _navOpen.Dequeue();
             if (_navClosed[current] == stamp) continue;
             _navClosed[current] = stamp;
             if (current == gi) { ReconstructCells(current, output); return; }
@@ -313,7 +312,11 @@ public sealed class HierarchicalPathfinder
                 }
                 int step = d < 4 ? 10 : 14; if (layer == MovementLayer.Ground && (_map.GetFlags(nx, ny) & MapCellFlags.Rough) != 0) step += 4;
                 int ng = currentG + step, oldG = _navSeen[ni] == stamp ? _navG[ni] : int.MaxValue;
-                if (ng < oldG) { SetNavNode(ni, ng, current, stamp); _navOpen.Add(ni); }
+                if (ng < oldG)
+                {
+                    SetNavNode(ni, ng, current, stamp);
+                    _navOpen.Enqueue(ni, NavPriority(ni, goal, stamp));
+                }
             }
         }
     }
@@ -383,13 +386,13 @@ public sealed class HierarchicalPathfinder
     private void SetNavNode(int index, int g, int parent, int stamp)
     { _navSeen[index] = stamp; _navG[index] = g; _navParent[index] = parent; }
 
-    private bool NavNodeLess(int a, int b, NavCell goal, int stamp)
+    private NavOpenPriority NavPriority(int index, NavCell goal, int stamp)
     {
-        int ax = a % MapGrid.NavWidth, ay = a / MapGrid.NavWidth, bx = b % MapGrid.NavWidth, by = b / MapGrid.NavWidth;
-        int adx = Math.Abs(goal.X - ax), ady = Math.Abs(goal.Y - ay), bdx = Math.Abs(goal.X - bx), bdy = Math.Abs(goal.Y - by);
-        int ah = 10 * (adx + ady) - 6 * Math.Min(adx, ady), bh = 10 * (bdx + bdy) - 6 * Math.Min(bdx, bdy);
-        int af = (_navSeen[a] == stamp ? _navG[a] : int.MaxValue) + ah, bf = (_navSeen[b] == stamp ? _navG[b] : int.MaxValue) + bh;
-        if (af != bf) return af < bf; if (ah != bh) return ah < bh; if (ay != by) return ay < by; return ax < bx;
+        int x = index % MapGrid.NavWidth, y = index / MapGrid.NavWidth;
+        int dx = Math.Abs(goal.X - x), dy = Math.Abs(goal.Y - y);
+        int h = 10 * (dx + dy) - 6 * Math.Min(dx, dy);
+        int f = (_navSeen[index] == stamp ? _navG[index] : int.MaxValue) + h;
+        return new NavOpenPriority(f, h, y, x);
     }
 
     private void ReconstructCells(int current, RouteCorridor output)
@@ -420,5 +423,82 @@ public sealed class HierarchicalPathfinder
 
     private static ClusterCoord ToCluster(NavCell cell) => new ClusterCoord((short)(cell.X / ClusterSize), (short)(cell.Y / ClusterSize));
     private static int Index(NavCell cell) => cell.Y * MapGrid.NavWidth + cell.X;
+
+    private readonly struct ClusterOpenPriority : IComparable<ClusterOpenPriority>
+    {
+        private readonly int _f, _h, _y, _x;
+        public ClusterOpenPriority(int f, int h, int y, int x) { _f = f; _h = h; _y = y; _x = x; }
+        public int CompareTo(ClusterOpenPriority other)
+        {
+            int c = _f.CompareTo(other._f); if (c != 0) return c;
+            c = _h.CompareTo(other._h); if (c != 0) return c;
+            c = _y.CompareTo(other._y); return c != 0 ? c : _x.CompareTo(other._x);
+        }
+    }
+
+    private readonly struct NavOpenPriority : IComparable<NavOpenPriority>
+    {
+        private readonly int _f, _h, _y, _x;
+        public NavOpenPriority(int f, int h, int y, int x) { _f = f; _h = h; _y = y; _x = x; }
+        public int CompareTo(NavOpenPriority other)
+        {
+            int c = _f.CompareTo(other._f); if (c != 0) return c;
+            c = _h.CompareTo(other._h); if (c != 0) return c;
+            c = _y.CompareTo(other._y); return c != 0 ? c : _x.CompareTo(other._x);
+        }
+    }
+
+    private sealed class DeterministicMinHeap<TPriority> where TPriority : struct, IComparable<TPriority>
+    {
+        private readonly List<HeapItem> _items;
+        public int Count => _items.Count;
+        public DeterministicMinHeap(int capacity) => _items = new List<HeapItem>(capacity);
+        public void Clear() => _items.Clear();
+
+        public void Enqueue(int node, TPriority priority)
+        {
+            HeapItem item = new HeapItem(node, priority);
+            int index = _items.Count;
+            _items.Add(item);
+            while (index > 0)
+            {
+                int parent = (index - 1) >> 1;
+                if (_items[parent].Priority.CompareTo(item.Priority) <= 0) break;
+                _items[index] = _items[parent];
+                index = parent;
+            }
+            _items[index] = item;
+        }
+
+        public int Dequeue()
+        {
+            HeapItem root = _items[0];
+            int lastIndex = _items.Count - 1;
+            HeapItem tail = _items[lastIndex];
+            _items.RemoveAt(lastIndex);
+            if (lastIndex == 0) return root.Node;
+
+            int index = 0;
+            while (true)
+            {
+                int left = index * 2 + 1;
+                if (left >= lastIndex) break;
+                int right = left + 1;
+                int child = right < lastIndex && _items[right].Priority.CompareTo(_items[left].Priority) < 0 ? right : left;
+                if (_items[child].Priority.CompareTo(tail.Priority) >= 0) break;
+                _items[index] = _items[child];
+                index = child;
+            }
+            _items[index] = tail;
+            return root.Node;
+        }
+
+        private readonly struct HeapItem
+        {
+            public readonly int Node;
+            public readonly TPriority Priority;
+            public HeapItem(int node, TPriority priority) { Node = node; Priority = priority; }
+        }
+    }
 }
 }

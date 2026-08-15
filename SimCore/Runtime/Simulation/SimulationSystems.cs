@@ -811,9 +811,8 @@ public sealed class MovementIntentSystem : ISimSystem
             EntityId id = alive[i];
             if (!world.Entities.Navigation.TryGet(id, out NavigationAgent nav) || !world.Entities.Movement.Has(id) || !world.Entities.Transform.TryGet(id, out SimTransform transform)) continue;
             ref Movement move = ref world.Entities.Movement.Get(id);
-            move.DesiredMovement = FixVec2.Zero;
             if (!nav.HasTarget || move.State == MovementState.Holding || !world.Corridors.TryGetValue(id.Value, out RouteCorridor path) || move.PathIndex >= path.Cells.Count)
-            { world.PendingVelocity[id.Value] = FixVec2.Zero; continue; }
+            { move.DesiredMovement=FixVec2.Zero;world.PendingVelocity[id.Value] = FixVec2.Zero; continue; }
 
             FixVec2 waypoint = MapGrid.NavCellCenterToBuild(path.Cells[move.PathIndex]);
             FixVec2 delta = waypoint - transform.Position;
@@ -829,8 +828,8 @@ public sealed class MovementIntentSystem : ISimSystem
                 world.Entities.Weapon.TryGet(id, out WeaponState weaponState) && world.Content.TryGetWeapon(weaponState.WeaponProfile, out WeaponDefinition weapon) &&
                 weapon.DeliveryKind == WeaponDeliveryKind.Contact && CombatGeometry.ContactGap(world, id, targeting.CurrentTarget) <= weapon.Range)
                 desiredSpeed = Fix32.Min(desiredSpeed, move.MaxSpeed * Fix32.FromRatio(weapon.MaximumMovingFireSpeedBasisPoints, 10_000));
-            move.DesiredMovement = delta.NormalizeSafe() * desiredSpeed;
-            world.PendingVelocity[id.Value] = move.DesiredMovement * SimClock.TickSeconds;
+            FixVec2 routeDesiredMovement=delta.NormalizeSafe()*desiredSpeed;
+            world.PendingVelocity[id.Value]=routeDesiredMovement*SimClock.TickSeconds;
         }
     }
 }
@@ -880,6 +879,7 @@ public sealed class LocalSeparationSystem : ISimSystem
             world.PendingVelocity[id.Value]=best;
         }
         EnforceFinalSafety(world);
+        PreserveSelectedSteering(world);
         UpdateFriendlyCompression(world);
     }
 
@@ -912,7 +912,11 @@ public sealed class LocalSeparationSystem : ISimSystem
                     FixVec2 firstStep=MovementKinematics.ExecutableStep(firstMove,firstDesired);
                     FixVec2 secondStep=MovementKinematics.ExecutableStep(secondMove,secondDesired);
                     Fix32 projectedDistance=FixVec2.Distance(first.Position+firstStep,second.Position+secondStep);
-                    bool unsafeStep=currentDistance>=allowed?projectedDistance<allowed:projectedDistance<currentDistance;
+                    // Once the compression allowance expires, merely preserving an
+                    // overlap is not enough: the yielding mover must keep separating.
+                    // Briefly hold the right-of-way mover when that lets the yielding
+                    // mover's already-selected escape step restore nominal spacing.
+                    bool unsafeStep=currentDistance>=allowed?projectedDistance<allowed:projectedDistance<=currentDistance;
                     if(!unsafeStep)continue;
 
                     int priority=CompareMovementPriority(firstId,firstNav,secondId,secondNav);
@@ -946,17 +950,33 @@ public sealed class LocalSeparationSystem : ISimSystem
 
     private long ScoreCandidate(SimulationWorld world,EntityId selfId,SimTransform self,NavigationAgent selfNav,Movement selfMove,FixVec2 candidate,FixVec2 desired,int candidateIndex)
     {
-        // Prefer route progress and small heading changes; stuck units progressively care less about heading change.
+        bool recoveryChoice=IsRecoveryChoiceTick(selfMove.StuckTicks);
+        if(candidateIndex==13&&(!recoveryChoice||selfMove.CompressionTicks<30))return long.MaxValue;
+        // Balance route progress with continuity from the already-authoritative
+        // current velocity. This makes a mover keep a viable passing side instead
+        // of alternating between mirrored escape candidates on successive ticks.
         FixVec2 executableCandidate=MovementKinematics.ExecutableStep(selfMove,candidate);
         FixVec2 immediate=self.Position+executableCandidate;
         NavCell immediateCell=MapGrid.BuildToNav(immediate);
         if(selfNav.Layer!=MovementLayer.TrueAir&&!world.Pathfinder.IsPassable(immediateCell,selfNav.Footprint))return long.MaxValue;
         if(world.Corridors.TryGetValue(selfId.Value,out RouteCorridor corridor)&&!corridor.Contains(immediateCell,selfMove.PathIndex))return long.MaxValue;
-        long dotRaw = ((long)candidate.X.Raw*desired.X.Raw + (long)candidate.Y.Raw*desired.Y.Raw) >> Fix32.FractionalBits;
-        long score = -dotRaw * 8L;
-        int headingWeight=selfMove.StuckTicks>=20?2:12;
-        score += (long)candidateIndex*headingWeight*Fix32.OneRaw;
-        if(candidate.Equals(FixVec2.Zero))score += selfMove.StuckTicks>=20?Fix32.OneRaw:Fix32.OneRaw*20L;
+        long score=(long)FixVec2.DistanceSquared(candidate,desired).Raw*256L;
+        FixVec2 continuityStep=selfMove.DesiredMovement*SimClock.TickSeconds;
+        if(continuityStep.Equals(FixVec2.Zero))continuityStep=selfMove.CurrentVelocity*SimClock.TickSeconds;
+        if(!continuityStep.Equals(FixVec2.Zero))
+        {
+            long currentDot=(long)candidate.X.Raw*continuityStep.X.Raw+(long)candidate.Y.Raw*continuityStep.Y.Raw;
+            if(currentDot<0&&candidateIndex!=13&&!recoveryChoice)return long.MaxValue;
+            int continuityWeight=selfMove.StuckTicks>=20?96:128;
+            score+=(long)FixVec2.DistanceSquared(candidate,continuityStep).Raw*continuityWeight;
+            long currentSide=CrossRaw(desired,continuityStep),candidateSide=CrossRaw(desired,candidate);
+            if(currentSide!=0&&candidateSide!=0&&(currentSide<0)!=(candidateSide<0))
+                score+=(long)Fix32.OneRaw*8;
+        }
+        // Candidate order is now only the final deterministic tie-break. Slowing
+        // or sidestepping should beat reversing when both remain collision-safe.
+        score+=candidateIndex;
+        if(candidate.Equals(FixVec2.Zero))score+=(long)Fix32.OneRaw*(selfMove.StuckTicks>=20?6:20);
 
         FixVec2 selfFuture=self.Position+executableCandidate*Fix32.FromInt(LookaheadTicks);
         int neighborCount=Math.Min(_neighbors.Count,NeighborCap);
@@ -1007,6 +1027,23 @@ public sealed class LocalSeparationSystem : ISimSystem
             }
         }
         return score;
+    }
+
+    private static long CrossRaw(FixVec2 a,FixVec2 b)
+        =>(long)a.X.Raw*b.Y.Raw-(long)a.Y.Raw*b.X.Raw;
+
+    private static bool IsRecoveryChoiceTick(int stuckTicks)
+        =>stuckTicks==20||stuckTicks==40||(stuckTicks>=60&&stuckTicks%(SimClock.TicksPerSecond*3)==0);
+
+    private static void PreserveSelectedSteering(SimulationWorld world)
+    {
+        IReadOnlyList<EntityId> alive=world.Entities.Alive;
+        for(int i=0;i<alive.Count;i++)
+        {
+            EntityId id=alive[i];
+            if(!world.Entities.Movement.Has(id)||!world.PendingVelocity.TryGetValue(id.Value,out FixVec2 selectedStep)||selectedStep.Equals(FixVec2.Zero))continue;
+            world.Entities.Movement.Get(id).DesiredMovement=selectedStep/SimClock.TickSeconds;
+        }
     }
 
     private void UpdateFriendlyCompression(SimulationWorld world)
