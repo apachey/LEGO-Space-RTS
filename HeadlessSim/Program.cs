@@ -40,7 +40,7 @@ string? compiledDir = Arg(args, "--compiled-dir");
 bool benchmark = Has(args, "--benchmark");
 bool pathBenchmark = Has(args, "--path-benchmark");
 bool enforceGates = Has(args, "--enforce-performance-gates");
-if (pathBenchmark) { scenario = "stress60"; benchmark = true; if (Arg(args, "--ticks") is null) ticks = 3000; }
+if (pathBenchmark) { scenario = "stress60"; benchmark = true; if (Arg(args, "--ticks") is null) ticks = 22000; }
 
 PrototypeContentCatalog builtInContent=PrototypeContentFactory.CreateM2Catalog();
 PrototypeContentCatalog runtimeContent=builtInContent;

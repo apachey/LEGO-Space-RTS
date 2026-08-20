@@ -163,7 +163,7 @@ if [[ "${MODE}" == "full" ]]; then
   run_stage "[BLOCKING_NOW] 100-repeat deterministic golden run" "golden100" dotnet "$(headless_dll)" --scenario golden --ticks 3200 --repeat 100
   run_stage "[BLOCKING_NOW] Replay record/final-hash verification" "replay" verify_replay_hash
   run_stage "[BLOCKING_NOW] Snapshot restore/continuation verification" "snapshot" verify_snapshot_continuation
-  run_diagnostic_stage "[DIAGNOSTIC M2-M5; BLOCKING_LATER PRE-M6] 60-mover navigation/performance stress" "stress60" dotnet "$(headless_dll)" --scenario stress60 --ticks 3000 --benchmark --path-benchmark --enforce-performance-gates
+  run_diagnostic_stage "[DIAGNOSTIC M2-M5; BLOCKING_LATER PRE-M6] 60-mover navigation/performance stress" "stress60" dotnet "$(headless_dll)" --scenario stress60 --ticks 22000 --benchmark --path-benchmark --enforce-performance-gates
   run_stage "[BLOCKING_NOW] Compiled-content regeneration" "content-regenerate" regenerate_tracked_content
   run_stage "[BLOCKING_NOW] macOS debug export smoke" "macos-export" "${ROOT}/tools/build-mac.sh" --verify
 fi

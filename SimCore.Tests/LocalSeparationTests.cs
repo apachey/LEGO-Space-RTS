@@ -138,6 +138,27 @@ public class LocalSeparationTests
         Assert.That(current.Raw, Is.GreaterThan(previous.Raw), "Expired friendly compression persisted instead of applying deterministic soft push.");
     }
 
+    [Test]
+    public void SoftPushUnwedgesHeavyBetweenTwoExpiredFriendlyContacts()
+    {
+        SimulationWorld world=new(new MapGrid("map.test.local-separation.three-body"),2);
+        EntityId left=SpawnMover(world,0,FootprintClass.Small,FixVec2.FromInts(40,40));
+        EntityId heavy=SpawnMover(world,0,FootprintClass.Huge,new FixVec2(Fix32.FromRatio(4195,100),Fix32.FromInt(40)));
+        EntityId right=SpawnMover(world,0,FootprintClass.Small,new FixVec2(Fix32.FromRatio(4390,100),Fix32.FromInt(40)));
+        world.Entities.Movement.Get(left).CompressionTicks=30;world.Entities.Movement.Get(left).StuckTicks=60;
+        world.Entities.Movement.Get(heavy).CompressionTicks=30;world.Entities.Movement.Get(heavy).StuckTicks=60;
+        world.Entities.Movement.Get(right).CompressionTicks=30;world.Entities.Movement.Get(right).StuckTicks=60;
+        world.Spatial.Rebuild(world.Entities);
+        Fix32 beforeLeft=FixVec2.Distance(world.Entities.Transform.Get(left).Position,world.Entities.Transform.Get(heavy).Position);
+        Fix32 beforeRight=FixVec2.Distance(world.Entities.Transform.Get(right).Position,world.Entities.Transform.Get(heavy).Position);
+
+        new FriendlySoftPushSystem().Step(world);
+
+        Assert.That(FixVec2.Distance(world.Entities.Transform.Get(left).Position,world.Entities.Transform.Get(heavy).Position).Raw,Is.GreaterThan(beforeLeft.Raw));
+        Assert.That(FixVec2.Distance(world.Entities.Transform.Get(right).Position,world.Entities.Transform.Get(heavy).Position).Raw,Is.GreaterThan(beforeRight.Raw));
+        Assert.That(world.Entities.Transform.Get(heavy).Position,Is.EqualTo(new FixVec2(Fix32.FromRatio(4195,100),Fix32.FromInt(40))));
+    }
+
     private static SimulationRunner CreateHeadOnPair(FootprintClass firstFootprint, FootprintClass secondFootprint, byte firstPlayer, byte secondPlayer)
     {
         SimulationWorld world = new(new MapGrid("map.test.local-separation.head-on"), 2);

@@ -241,15 +241,18 @@ public sealed class CommandExecutionSystem : ISimSystem
             _formationComparer.World = world;
             world.ScratchEntities.Sort(_formationComparer);
             int columns = FormationPlanner.EstimateColumns(world, command.TargetPosition, world.ScratchEntities.Count, spacingClass);
+            FixVec2[] slotCloud=FormationPlanner.GetSlotCloud(world,command.TargetPosition,world.ScratchEntities.Count,spacingClass,heading,columns);
+            int[] assignedSlots = FormationPlanner.AssignSlots(world, world.ScratchEntities, command.TargetPosition, spacingClass, heading, columns);
             for (int i = 0; i < world.ScratchEntities.Count; i++)
             {
                 EntityId id = world.ScratchEntities[i];
-                FixVec2 desiredSlot = FormationPlanner.GetSlot(command.TargetPosition, i, world.ScratchEntities.Count, spacingClass, heading, columns);
+                int slotIndex = assignedSlots[i];
+                FixVec2 desiredSlot = slotCloud[slotIndex];
                 NavigationAgent slotNav = world.Entities.Navigation.Get(id);
-                FixVec2 slotTarget = FormationPlanner.ResolvePassableSlot(world, desiredSlot, slotNav.Footprint);
+                FixVec2 slotTarget = desiredSlot;
                 FormationIntent formation = world.ScratchEntities.Count > 1 ? new FormationIntent
                 {
-                    CohortId=command.Sequence,Anchor=command.TargetPosition,Heading=heading,SlotIndex=i,MemberCount=world.ScratchEntities.Count,
+                    CohortId=command.Sequence,Anchor=command.TargetPosition,Heading=heading,SlotIndex=slotIndex,MemberCount=world.ScratchEntities.Count,
                     Columns=columns,SpacingFootprint=spacingClass,LastReflowTick=-1
                 } : default;
                 bool queued = (command.Modifiers & CommandModifiers.Queue) != 0;
@@ -612,6 +615,45 @@ public static class FormationPlanner
         return result;
     }
 
+    public static int[] AssignSlots(SimulationWorld world, IReadOnlyList<EntityId> roleOrderedIds, FixVec2 center, FootprintClass spacingFootprint, FixVec2 heading, int columns)
+    {
+        if (world == null) throw new ArgumentNullException(nameof(world));
+        if (roleOrderedIds == null) throw new ArgumentNullException(nameof(roleOrderedIds));
+        int count = roleOrderedIds.Count;
+        FixVec2[] slotCloud=GetSlotCloud(world,center,count,spacingFootprint,heading,columns);
+        int[] assignedSlotByMember = new int[count];
+        if (count <= 1)
+        {
+            if (count == 1) assignedSlotByMember[0] = 0;
+            return assignedSlotByMember;
+        }
+
+        // Canonical role bands remain hard boundaries. Within each role band,
+        // minimize total travel to avoid unnecessary crossings and use stable
+        // EntityId order as the deterministic member order.
+        int bandStart = 0;
+        while (bandStart < count)
+        {
+            int role = RoleRank(world, roleOrderedIds[bandStart]);
+            int bandEnd = bandStart + 1;
+            while (bandEnd < count && RoleRank(world, roleOrderedIds[bandEnd]) == role) bandEnd++;
+            int bandCount = bandEnd - bandStart;
+            long[,] costs=new long[bandCount,bandCount];
+            for(int memberOffset=0;memberOffset<bandCount;memberOffset++)
+            {
+                EntityId id=roleOrderedIds[bandStart+memberOffset];
+                FixVec2 memberPosition=world.Entities.Transform.TryGet(id,out SimTransform transform)?transform.Position:center;
+                for(int slotOffset=0;slotOffset<bandCount;slotOffset++)
+                    costs[memberOffset,slotOffset]=FixVec2.Distance(memberPosition,slotCloud[bandStart+slotOffset]).Raw;
+            }
+            int[] assignment=FormationSlotAssignment.Solve(costs);
+            for(int memberOffset=0;memberOffset<bandCount;memberOffset++)
+                assignedSlotByMember[bandStart+memberOffset]=bandStart+assignment[memberOffset];
+            bandStart = bandEnd;
+        }
+        return assignedSlotByMember;
+    }
+
     public static int EstimateColumns(SimulationWorld world, FixVec2 destination, int count, FootprintClass footprint)
     {
         int preferred = count <= 9 ? 3 : count <= 25 ? 5 : 8;
@@ -627,7 +669,7 @@ for (int y = center.Y + 1; y < MapGrid.NavHeight && world.Pathfinder.IsPassable(
         int usableNav = Math.Max(1, Math.Max(clearX, clearY) - radius * 2);
         int navSpacing = Math.Max(2, radius * 2 + 1);
         int available = Math.Max(1, usableNav / navSpacing);
-        return Math.Max(1, Math.Min(preferred, available));
+        return Math.Max(1, Math.Min(count,Math.Min(preferred, available)));
     }
 
     public static FixVec2 GetSlot(FixVec2 center, int index, int count, FootprintClass footprint, FixVec2 heading, int columns, bool spread = false)
@@ -652,13 +694,109 @@ for (int y = center.Y + 1; y < MapGrid.NavHeight && world.Pathfinder.IsPassable(
         return center + right * lateral + forward * longitudinal;
     }
 
-    public static Fix32 SettlingRadius(int memberCount,FootprintClass footprint)
+    public static FixVec2 GetFinalSlotTarget(SimulationWorld world,NavigationAgent nav)
     {
-        if(memberCount<=1)return FootprintRules.CollisionRadiusBuild(footprint)+Fix32.FromRatio(35,100);
+        FormationIntent intent=nav.Formation;
+        return GetSlotCloud(world,intent.Anchor,intent.MemberCount,intent.SpacingFootprint,intent.Heading,intent.Columns)[intent.SlotIndex];
+    }
+
+    public static bool IsFinalSlotTarget(SimulationWorld world,NavigationAgent nav)
+        =>nav.Formation.IsActive&&nav.Target.Equals(GetFinalSlotTarget(world,nav));
+
+    public static FixVec2 GetArrivalStagingTarget(SimulationWorld world,NavigationAgent nav)
+    {
+        FormationIntent intent=nav.Formation;
+        int columns=Math.Max(1,intent.Columns);
+        int rows=(intent.MemberCount+columns-1)/columns;
+        int row=intent.SlotIndex/columns,col=intent.SlotIndex%columns;
+        Fix32 spacing=GetSlotSpacing(intent.SpacingFootprint);
+        Fix32 halfWidth=Fix32.FromRatio(columns-1,2)*spacing;
+        Fix32 rearExtent=Fix32.FromRatio(rows-1,2)*spacing;
+        int split=columns/2;
+        bool negativeWing=col<split;
+        int wingLane=negativeWing?split-1-col:col-split;
+        Fix32 lateralMagnitude=halfWidth+spacing*Fix32.FromInt(wingLane+1);
+        Fix32 lateral=negativeWing?-lateralMagnitude:lateralMagnitude;
+        Fix32 longitudinal=-(rearExtent+spacing*Fix32.FromInt(row+1));
+        FixVec2 forward=intent.Heading.NormalizeSafe();if(forward.Equals(FixVec2.Zero))forward=new FixVec2(Fix32.One,Fix32.Zero);
+        FixVec2 right=new FixVec2(-forward.Y,forward.X);
+        return ResolvePassableSlot(world,intent.Anchor+right*lateral+forward*longitudinal,nav.Footprint);
+    }
+
+    public static FixVec2 GetSteeringWaypoint(SimulationWorld world,NavigationAgent nav,Movement move,RouteCorridor path,FixVec2 position)
+        =>MapGrid.NavCellCenterToBuild(path.Cells[move.PathIndex]);
+
+    public static Fix32 GetSlotSpacing(FootprintClass footprint)
+    {
         Fix32 legacySpacing=Fix32.FromRatio(11+(int)footprint*4,10);
         Fix32 collisionSpacing=FootprintRules.CollisionRadiusBuild(footprint)*Fix32.FromInt(2)+Fix32.FromRatio(35,100);
-        Fix32 spacing=Fix32.Max(legacySpacing,collisionSpacing);
-        return spacing*Fix32.FromRatio(memberCount-1,2)+FootprintRules.CollisionRadiusBuild(footprint)+Fix32.FromRatio(35,100);
+        return Fix32.Max(legacySpacing,collisionSpacing);
+    }
+
+    public static FixVec2[] GetSlotCloud(SimulationWorld world,FixVec2 center,int count,FootprintClass footprint,FixVec2 heading,int columns)
+    {
+        FormationSlotCloudKey key=new(center,heading,count,columns,footprint);
+        if(world.FormationSlotClouds.TryGetValue(key,out FixVec2[]? cached))return cached;
+        FixVec2[] slots=new FixVec2[count];
+        Fix32 minimumSpacing=GetSlotSpacing(footprint);
+        for(int i=0;i<count;i++)
+        {
+            FixVec2 desired=GetSlot(center,i,count,footprint,heading,columns);
+            slots[i]=FindLegalCloudSlot(world,desired,footprint,minimumSpacing,slots,i);
+        }
+        world.FormationSlotClouds.Add(key,slots);
+        Fix32 radius=Fix32.Zero;
+        for(int i=0;i<slots.Length;i++)radius=Fix32.Max(radius,FixVec2.Distance(center,slots[i]));
+        world.FormationArrivalRadii.Add(key,radius+FootprintRules.CollisionRadiusBuild(footprint)+Fix32.FromInt(4));
+        return slots;
+    }
+
+    private static FixVec2 FindLegalCloudSlot(SimulationWorld world,FixVec2 desired,FootprintClass footprint,Fix32 minimumSpacing,FixVec2[] accepted,int acceptedCount)
+    {
+        NavCell desiredCell=MapGrid.BuildToNav(desired);
+        if(world.Pathfinder.IsPassable(desiredCell,footprint)&&HasCloudClearance(desired,minimumSpacing,accepted,acceptedCount))return desired;
+
+        const int LocalSearchRadiusNav=64;
+        for(int radius=0;radius<=LocalSearchRadiusNav;radius++)
+        {
+            bool found=false;FixVec2 best=default;long bestDistance=long.MaxValue;int bestY=int.MaxValue,bestX=int.MaxValue;
+            int minX=desiredCell.X-radius,maxX=desiredCell.X+radius,minY=desiredCell.Y-radius,maxY=desiredCell.Y+radius;
+            for(int x=minX;x<=maxX;x++)
+            {
+                ConsiderCloudCandidate(world,x,minY,desired,footprint,minimumSpacing,accepted,acceptedCount,ref found,ref best,ref bestDistance,ref bestY,ref bestX);
+                if(maxY!=minY)ConsiderCloudCandidate(world,x,maxY,desired,footprint,minimumSpacing,accepted,acceptedCount,ref found,ref best,ref bestDistance,ref bestY,ref bestX);
+            }
+            for(int y=minY+1;y<maxY;y++)
+            {
+                ConsiderCloudCandidate(world,minX,y,desired,footprint,minimumSpacing,accepted,acceptedCount,ref found,ref best,ref bestDistance,ref bestY,ref bestX);
+                if(maxX!=minX)ConsiderCloudCandidate(world,maxX,y,desired,footprint,minimumSpacing,accepted,acceptedCount,ref found,ref best,ref bestDistance,ref bestY,ref bestX);
+            }
+            if(found)return best;
+        }
+
+        bool fallbackFound=false;FixVec2 fallback=default;long fallbackDistance=long.MaxValue;int fallbackY=int.MaxValue,fallbackX=int.MaxValue;
+        for(int y=0;y<MapGrid.NavHeight;y++)for(int x=0;x<MapGrid.NavWidth;x++)
+            ConsiderCloudCandidate(world,x,y,desired,footprint,minimumSpacing,accepted,acceptedCount,ref fallbackFound,ref fallback,ref fallbackDistance,ref fallbackY,ref fallbackX);
+        if(!fallbackFound)throw new InvalidOperationException("No legal non-overlapping destination exists for the commanded formation.");
+        return fallback;
+    }
+
+    private static void ConsiderCloudCandidate(SimulationWorld world,int x,int y,FixVec2 desired,FootprintClass footprint,Fix32 minimumSpacing,
+        FixVec2[] accepted,int acceptedCount,ref bool found,ref FixVec2 best,ref long bestDistance,ref int bestY,ref int bestX)
+    {
+        if((uint)x>=MapGrid.NavWidth||(uint)y>=MapGrid.NavHeight)return;
+        NavCell cell=new(checked((short)x),checked((short)y));if(!world.Pathfinder.IsPassable(cell,footprint))return;
+        FixVec2 candidate=MapGrid.NavCellCenterToBuild(cell);if(!HasCloudClearance(candidate,minimumSpacing,accepted,acceptedCount))return;
+        long dx=(long)candidate.X.Raw-desired.X.Raw,dy=(long)candidate.Y.Raw-desired.Y.Raw;
+        long distance=dx*dx+dy*dy;
+        if(!found||distance<bestDistance||(distance==bestDistance&&(y<bestY||(y==bestY&&x<bestX))))
+        {found=true;best=candidate;bestDistance=distance;bestY=y;bestX=x;}
+    }
+
+    private static bool HasCloudClearance(FixVec2 candidate,Fix32 minimumSpacing,FixVec2[] accepted,int acceptedCount)
+    {
+        for(int i=0;i<acceptedCount;i++)if(FixVec2.Distance(candidate,accepted[i])<minimumSpacing)return false;
+        return true;
     }
 
     public static FixVec2 ResolvePassableSlot(SimulationWorld world, FixVec2 desired, FootprintClass footprint)
@@ -691,9 +829,10 @@ for (int y = center.Y + 1; y < MapGrid.NavHeight && world.Pathfinder.IsPassable(
     public static bool ReflowCohort(SimulationWorld world, EntityId trigger)
     {
         if(!world.Entities.Navigation.TryGet(trigger,out NavigationAgent triggerNav)||!triggerNav.Formation.IsActive)return false;
-        if(triggerNav.Formation.LastReflowTick>=0&&world.Tick.Value-triggerNav.Formation.LastReflowTick<SimClock.TicksPerSecond*3)return false;
+        if(triggerNav.Formation.LastReflowTick>=0&&world.Tick.Value-triggerNav.Formation.LastReflowTick<SimClock.TicksPerSecond*3)return true;
         if(!world.Entities.Ownership.TryGet(trigger,out Ownership triggerOwner))return false;
         FormationIntent triggerIntent=triggerNav.Formation;
+        if(!world.Entities.Transform.TryGet(trigger,out SimTransform triggerTransform)||!IsInsideArrivalZone(world,triggerTransform.Position,triggerIntent))return false;
         world.ScratchEntities.Clear();
         IReadOnlyList<EntityId> alive=world.Entities.Alive;
         for(int i=0;i<alive.Count;i++)
@@ -703,30 +842,75 @@ for (int y = center.Y + 1; y < MapGrid.NavHeight && world.Pathfinder.IsPassable(
             if(!world.Entities.Navigation.TryGet(id,out NavigationAgent nav)||!nav.HasTarget||!nav.Formation.IsActive||nav.Formation.CohortId!=triggerIntent.CohortId)continue;
             world.ScratchEntities.Add(id);
         }
-        world.ScratchEntities.Sort(EntityIdComparer.Instance);
-        if(world.ScratchEntities.Count==0)return false;
-        int nextColumns=Math.Max(1,triggerIntent.Columns-1);
-        bool release=triggerIntent.Columns<=1;
-        for(int i=0;i<world.ScratchEntities.Count;i++)
+        world.ScratchEntities.Sort((a,b)=>
         {
-            EntityId id=world.ScratchEntities[i];ref NavigationAgent nav=ref world.Entities.Navigation.Get(id);ref Movement move=ref world.Entities.Movement.Get(id);
-            FormationIntent intent=nav.Formation;intent.LastReflowTick=world.Tick.Value;
-            if(release)
-            {
-                nav.Formation=default;
-                SimTransform transform=world.Entities.Transform.Get(id);
-                if(FixVec2.Distance(transform.Position,intent.Anchor)<=SettlingRadius(intent.MemberCount,intent.SpacingFootprint))nav.Target=transform.Position;
-            }
-            else
-            {
-                intent.Columns=nextColumns;
-                FixVec2 desired=GetSlot(intent.Anchor,intent.SlotIndex,intent.MemberCount,intent.SpacingFootprint,intent.Heading,nextColumns);
-                nav.Target=ResolvePassableSlot(world,desired,nav.Footprint);nav.Formation=intent;
-            }
-            nav.PathDirty=true;nav.RequestAge=Math.Max(nav.RequestAge,20);move.PathIndex=0;move.State=MovementState.StuckRecovery;
+            int c=RoleRank(world,a).CompareTo(RoleRank(world,b));
+            return c!=0?c:a.Value.CompareTo(b.Value);
+        });
+        if(world.ScratchEntities.Count==0)return false;
+
+        int bandStart=0;
+        while(bandStart<world.ScratchEntities.Count)
+        {
+            int role=RoleRank(world,world.ScratchEntities[bandStart]);
+            int bandEnd=bandStart+1;
+            while(bandEnd<world.ScratchEntities.Count&&RoleRank(world,world.ScratchEntities[bandEnd])==role)bandEnd++;
+            ReassignArrivalBand(world,trigger,bandStart,bandEnd);
+            bandStart=bandEnd;
         }
         world.FormationReflowDiagnostics++;
         return true;
+    }
+
+    public static bool IsInsideArrivalZone(SimulationWorld world,FixVec2 position,FormationIntent intent)
+    {
+        FormationSlotCloudKey key=new(intent.Anchor,intent.Heading,intent.MemberCount,intent.Columns,intent.SpacingFootprint);
+        if(!world.FormationArrivalRadii.TryGetValue(key,out Fix32 radius))
+        {
+            GetSlotCloud(world,intent.Anchor,intent.MemberCount,intent.SpacingFootprint,intent.Heading,intent.Columns);
+            radius=world.FormationArrivalRadii[key];
+        }
+        return FixVec2.Distance(position,intent.Anchor)<=radius;
+    }
+
+    private static void ReassignArrivalBand(SimulationWorld world,EntityId trigger,int start,int end)
+    {
+        int count=end-start;
+        int[] slots=new int[count];
+        for(int i=0;i<count;i++)slots[i]=world.Entities.Navigation.Get(world.ScratchEntities[start+i]).Formation.SlotIndex;
+        Array.Sort(slots);
+
+        long[,] costs=new long[count,count];
+        for(int memberOffset=0;memberOffset<count;memberOffset++)
+        {
+            EntityId id=world.ScratchEntities[start+memberOffset];
+            SimTransform transform=world.Entities.Transform.Get(id);
+            FormationIntent intent=world.Entities.Navigation.Get(id).Formation;
+            for(int slotOffset=0;slotOffset<count;slotOffset++)
+            {
+                FixVec2 desired=GetSlotCloud(world,intent.Anchor,intent.MemberCount,intent.SpacingFootprint,intent.Heading,intent.Columns)[slots[slotOffset]];
+                costs[memberOffset,slotOffset]=FixVec2.Distance(transform.Position,desired).Raw;
+            }
+        }
+
+        int[] assignment=FormationSlotAssignment.Solve(costs);
+        for(int memberOffset=0;memberOffset<count;memberOffset++)
+        {
+            EntityId id=world.ScratchEntities[start+memberOffset];
+            ref NavigationAgent nav=ref world.Entities.Navigation.Get(id);
+            ref Movement move=ref world.Entities.Movement.Get(id);
+            FormationIntent intent=nav.Formation;
+            int assignedSlot=slots[assignment[memberOffset]];
+            bool changed=intent.SlotIndex!=assignedSlot;
+            intent.SlotIndex=assignedSlot;intent.LastReflowTick=world.Tick.Value;
+            nav.Formation=intent;
+            if(!changed&&id!=trigger)continue;
+
+            FixVec2 desired=GetSlotCloud(world,intent.Anchor,intent.MemberCount,intent.SpacingFootprint,intent.Heading,intent.Columns)[assignedSlot];
+            nav.Target=desired;
+            nav.PathDirty=true;nav.RequestAge=Math.Max(nav.RequestAge,20);move.PathIndex=0;move.State=MovementState.StuckRecovery;
+            if(changed){move.StuckTicks=0;move.LastPosition=world.Entities.Transform.Get(id).Position;}
+        }
     }
 
     private static bool TryPassable(SimulationWorld world, int x, int y, FootprintClass footprint, out FixVec2 buildPosition)
@@ -744,6 +928,60 @@ for (int y = center.Y + 1; y < MapGrid.NavHeight && world.Pathfinder.IsPassable(
         }
         buildPosition = MapGrid.NavCellCenterToBuild(cell);
         return true;
+    }
+}
+
+public sealed class FormationArrivalSystem : ISimSystem
+{
+    private readonly List<ulong> _reflowedCohorts=new();
+
+    public void Step(SimulationWorld world)
+    {
+        _reflowedCohorts.Clear();
+        IReadOnlyList<EntityId> alive=world.Entities.Alive;
+        for(int i=0;i<alive.Count;i++)
+        {
+            EntityId id=alive[i];
+            if(!world.Entities.Navigation.TryGet(id,out NavigationAgent nav)||!nav.HasTarget||!nav.Formation.IsActive||
+                !world.Entities.Ownership.TryGet(id,out Ownership owner)||!world.Entities.Transform.TryGet(id,out SimTransform transform))continue;
+            FixVec2 finalTarget=FormationPlanner.GetFinalSlotTarget(world,nav);
+            bool targetingFinal=nav.Target.Equals(finalTarget);
+            bool earlierRowMoving=HasEarlierRowMoving(world,owner.PlayerSlot,nav.Formation);
+            if(earlierRowMoving)
+            {
+                if(targetingFinal&&FormationPlanner.IsInsideArrivalZone(world,transform.Position,nav.Formation))
+                {
+                    Retarget(world,id,FormationPlanner.GetArrivalStagingTarget(world,nav));
+                    ulong key=SimulationWorld.FormationCohortKey(owner.PlayerSlot,nav.Formation.CohortId);
+                    if(!_reflowedCohorts.Contains(key)){_reflowedCohorts.Add(key);world.FormationReflowDiagnostics++;}
+                }
+            }
+            else if(!targetingFinal)Retarget(world,id,finalTarget);
+        }
+    }
+
+    private static bool HasEarlierRowMoving(SimulationWorld world,byte playerSlot,FormationIntent intent)
+    {
+        int row=intent.SlotIndex/intent.Columns;
+        if(row==0)return false;
+        IReadOnlyList<EntityId> alive=world.Entities.Alive;
+        for(int i=0;i<alive.Count;i++)
+        {
+            EntityId otherId=alive[i];
+            if(!world.Entities.Ownership.TryGet(otherId,out Ownership owner)||owner.PlayerSlot!=playerSlot||
+                !world.Entities.Navigation.TryGet(otherId,out NavigationAgent other)||!other.HasTarget||!other.Formation.IsActive||
+                other.Formation.CohortId!=intent.CohortId)continue;
+            if(other.Formation.SlotIndex/other.Formation.Columns<row)return true;
+        }
+        return false;
+    }
+
+    private static void Retarget(SimulationWorld world,EntityId id,FixVec2 target)
+    {
+        ref NavigationAgent nav=ref world.Entities.Navigation.Get(id);ref Movement move=ref world.Entities.Movement.Get(id);
+        if(nav.Target.Equals(target)&&nav.HasTarget)return;
+        nav.Target=target;nav.HasTarget=true;nav.PathDirty=true;nav.RequestAge=Math.Max(nav.RequestAge,20);
+        move.PathIndex=0;move.StuckTicks=0;move.LastPosition=world.Entities.Transform.Get(id).Position;move.State=MovementState.WaitingForPath;
     }
 }
 
@@ -799,6 +1037,26 @@ public sealed class NavigationRequestSystem : ISimSystem
     }
 }
 
+public sealed class FormationMovementSystem : ISimSystem
+{
+    private static readonly Fix32 CohortSpeedFactor=Fix32.FromRatio(9,10);
+
+    public void Step(SimulationWorld world)
+    {
+        world.FormationSpeedLimits.Clear();
+        IReadOnlyList<EntityId> alive=world.Entities.Alive;
+        for(int i=0;i<alive.Count;i++)
+        {
+            EntityId id=alive[i];
+            if(!world.Entities.Navigation.TryGet(id,out NavigationAgent nav)||!nav.HasTarget||!nav.Formation.IsActive||
+                !world.Entities.Ownership.TryGet(id,out Ownership owner)||!world.Entities.Movement.TryGet(id,out Movement move))continue;
+            ulong key=SimulationWorld.FormationCohortKey(owner.PlayerSlot,nav.Formation.CohortId);
+            Fix32 availableSpeed=move.MaxSpeed*TransportSystem.MovementMultiplier(world,id)*CohortSpeedFactor;
+            if(!world.FormationSpeedLimits.TryGetValue(key,out Fix32 current)||availableSpeed<current)world.FormationSpeedLimits[key]=availableSpeed;
+        }
+    }
+}
+
 public sealed class MovementIntentSystem : ISimSystem
 {
     private static readonly Fix32 Two = Fix32.FromInt(2);
@@ -813,8 +1071,9 @@ public sealed class MovementIntentSystem : ISimSystem
             ref Movement move = ref world.Entities.Movement.Get(id);
             if (!nav.HasTarget || move.State == MovementState.Holding || !world.Corridors.TryGetValue(id.Value, out RouteCorridor path) || move.PathIndex >= path.Cells.Count)
             { move.DesiredMovement=FixVec2.Zero;world.PendingVelocity[id.Value] = FixVec2.Zero; continue; }
-
-            FixVec2 waypoint = MapGrid.NavCellCenterToBuild(path.Cells[move.PathIndex]);
+            if(world.PortalFlowHolds.Contains(id.Value))
+            {move.DesiredMovement=FixVec2.Zero;world.PendingVelocity[id.Value]=FixVec2.Zero;continue;}
+            FixVec2 waypoint = FormationPlanner.GetSteeringWaypoint(world,nav,move,path,transform.Position);
             FixVec2 delta = waypoint - transform.Position;
             Fix32 distance = delta.Length();
             if (distance.Raw == 0) { world.PendingVelocity[id.Value] = FixVec2.Zero; continue; }
@@ -823,6 +1082,9 @@ public sealed class MovementIntentSystem : ISimSystem
             bool finalWaypoint = move.PathIndex >= path.Cells.Count - 1 && world.GetQueue(id).Count == 0;
             Fix32 brakingSpeed = finalWaypoint ? Fix32.Sqrt(Two * move.Deceleration * FixVec2.Distance(transform.Position, nav.Target)) : move.MaxSpeed;
             Fix32 speedLimit = move.MaxSpeed * TransportSystem.MovementMultiplier(world, id);
+            if(nav.Formation.IsActive&&move.StuckTicks<20&&move.CompressionTicks<30&&world.Entities.Ownership.TryGet(id,out Ownership owner)&&
+                world.FormationSpeedLimits.TryGetValue(SimulationWorld.FormationCohortKey(owner.PlayerSlot,nav.Formation.CohortId),out Fix32 cohortSpeed))
+                speedLimit=Fix32.Min(speedLimit,cohortSpeed);
             Fix32 desiredSpeed = Fix32.Min(speedLimit, brakingSpeed);
             if (world.Entities.Targeting.TryGet(id, out Targeting targeting) && targeting.CurrentTarget != EntityId.None &&
                 world.Entities.Weapon.TryGet(id, out WeaponState weaponState) && world.Content.TryGetWeapon(weaponState.WeaponProfile, out WeaponDefinition weapon) &&
@@ -950,7 +1212,8 @@ public sealed class LocalSeparationSystem : ISimSystem
 
     private long ScoreCandidate(SimulationWorld world,EntityId selfId,SimTransform self,NavigationAgent selfNav,Movement selfMove,FixVec2 candidate,FixVec2 desired,int candidateIndex)
     {
-        bool recoveryChoice=IsRecoveryChoiceTick(selfMove.StuckTicks);
+        bool arrivalManeuver=selfNav.Formation.IsActive&&FormationPlanner.IsInsideArrivalZone(world,self.Position,selfNav.Formation);
+        bool recoveryChoice=arrivalManeuver?selfMove.StuckTicks>=20:IsRecoveryChoiceTick(selfMove.StuckTicks);
         if(candidateIndex==13&&(!recoveryChoice||selfMove.CompressionTicks<30))return long.MaxValue;
         // Balance route progress with continuity from the already-authoritative
         // current velocity. This makes a mover keep a viable passing side instead
@@ -959,7 +1222,7 @@ public sealed class LocalSeparationSystem : ISimSystem
         FixVec2 immediate=self.Position+executableCandidate;
         NavCell immediateCell=MapGrid.BuildToNav(immediate);
         if(selfNav.Layer!=MovementLayer.TrueAir&&!world.Pathfinder.IsPassable(immediateCell,selfNav.Footprint))return long.MaxValue;
-        if(world.Corridors.TryGetValue(selfId.Value,out RouteCorridor corridor)&&!corridor.Contains(immediateCell,selfMove.PathIndex))return long.MaxValue;
+        if(!arrivalManeuver&&world.Corridors.TryGetValue(selfId.Value,out RouteCorridor corridor)&&!corridor.Contains(immediateCell,selfMove.PathIndex))return long.MaxValue;
         long score=(long)FixVec2.DistanceSquared(candidate,desired).Raw*256L;
         FixVec2 continuityStep=selfMove.DesiredMovement*SimClock.TickSeconds;
         if(continuityStep.Equals(FixVec2.Zero))continuityStep=selfMove.CurrentVelocity*SimClock.TickSeconds;
@@ -1139,6 +1402,89 @@ public static class MovementKinematics
     }
 }
 
+public sealed class FriendlySoftPushSystem : ISimSystem
+{
+    private static readonly Fix32 MaximumPushPerTick=Fix32.FromRatio(1,4);
+    private readonly List<EntityId> _neighbors=new(32);
+
+    public void Step(SimulationWorld world)
+    {
+        IReadOnlyList<EntityId> alive=world.Entities.Alive;
+        for(int i=0;i<alive.Count;i++)
+        {
+            EntityId firstId=alive[i];
+            if(!world.Entities.Transform.TryGet(firstId,out SimTransform first)||!world.Entities.Navigation.TryGet(firstId,out NavigationAgent firstNav)||
+                firstNav.Layer==MovementLayer.TrueAir||!world.Entities.Movement.TryGet(firstId,out Movement firstMove)||
+                !world.Entities.Ownership.TryGet(firstId,out Ownership firstOwner))continue;
+            world.Spatial.Query(first.Position,4,_neighbors);_neighbors.Sort(EntityIdComparer.Instance);
+            for(int n=0;n<_neighbors.Count;n++)
+            {
+                EntityId secondId=_neighbors[n];if(secondId.Value<=firstId.Value)continue;
+                if(!world.Entities.Transform.TryGet(secondId,out SimTransform second)||!world.Entities.Navigation.TryGet(secondId,out NavigationAgent secondNav)||
+                    secondNav.Layer==MovementLayer.TrueAir||!world.Entities.Movement.TryGet(secondId,out Movement secondMove)||
+                    !world.Entities.Ownership.TryGet(secondId,out Ownership secondOwner)||secondOwner.PlayerSlot!=firstOwner.PlayerSlot)continue;
+                if(firstMove.CompressionTicks<30||secondMove.CompressionTicks<30||Math.Max(firstMove.StuckTicks,secondMove.StuckTicks)<60)continue;
+                Fix32 nominal=FootprintRules.CollisionRadiusBuild(firstNav.Footprint)+FootprintRules.CollisionRadiusBuild(secondNav.Footprint);
+                Fix32 distance=FixVec2.Distance(first.Position,second.Position);if(distance>=nominal)continue;
+
+                bool firstMoving=firstNav.HasTarget,secondMoving=secondNav.HasTarget;
+                EntityId yieldingId;
+                if(firstMoving!=secondMoving)yieldingId=firstMoving?firstId:secondId;
+                else
+                {
+                    int priority=ComparePriority(firstId,firstNav,secondId,secondNav);
+                    yieldingId=priority>0?secondId:firstId;
+                }
+                EntityId blockerId=yieldingId==firstId?secondId:firstId;
+                SimTransform yielding=world.Entities.Transform.Get(yieldingId),blocker=world.Entities.Transform.Get(blockerId);
+                FixVec2 away=(yielding.Position-blocker.Position).NormalizeSafe();
+                if(away.Equals(FixVec2.Zero))away=(yieldingId.Value&1)==0?new FixVec2(Fix32.One,Fix32.Zero):new FixVec2(Fix32.Zero,Fix32.One);
+                Fix32 overlap=nominal-FixVec2.Distance(yielding.Position,blocker.Position);
+                Fix32 push=Fix32.Min(MaximumPushPerTick,overlap);
+                FixVec2 left=new(-away.Y,away.X);
+                _=TryApplySoftPush(world,yieldingId,yielding.Position,away,push)||
+                    TryApplySoftPush(world,yieldingId,yielding.Position,(away+left).NormalizeSafe(),push)||
+                    TryApplySoftPush(world,yieldingId,yielding.Position,(away-left).NormalizeSafe(),push)||
+                    TryApplySoftPush(world,yieldingId,yielding.Position,left,push)||
+                    TryApplySoftPush(world,yieldingId,yielding.Position,new FixVec2(-left.X,-left.Y),push);
+            }
+        }
+    }
+
+    private static bool TryApplySoftPush(SimulationWorld world,EntityId yieldingId,FixVec2 origin,FixVec2 direction,Fix32 distance)
+    {
+        if(direction.Equals(FixVec2.Zero))return false;
+        FixVec2 candidate=origin+direction*distance;NavigationAgent nav=world.Entities.Navigation.Get(yieldingId);
+        if(!world.Pathfinder.IsPassable(MapGrid.BuildToNav(candidate),nav.Footprint)||!ImprovesAllContacts(world,yieldingId,candidate))return false;
+        world.Entities.Transform.Get(yieldingId).Position=candidate;return true;
+    }
+
+    private static bool ImprovesAllContacts(SimulationWorld world,EntityId yieldingId,FixVec2 candidate)
+    {
+        SimTransform current=world.Entities.Transform.Get(yieldingId);NavigationAgent nav=world.Entities.Navigation.Get(yieldingId);
+        Movement move=world.Entities.Movement.Get(yieldingId);IReadOnlyList<EntityId> alive=world.Entities.Alive;
+        for(int i=0;i<alive.Count;i++)
+        {
+            EntityId otherId=alive[i];if(otherId==yieldingId||!world.Entities.Transform.TryGet(otherId,out SimTransform other)||
+                !world.Entities.Navigation.TryGet(otherId,out NavigationAgent otherNav)||otherNav.Layer==MovementLayer.TrueAir||
+                !world.Entities.Movement.TryGet(otherId,out Movement otherMove))continue;
+            Fix32 nominal=FootprintRules.CollisionRadiusBuild(nav.Footprint)+FootprintRules.CollisionRadiusBuild(otherNav.Footprint);
+            bool friendly=world.Entities.Ownership.TryGet(yieldingId,out Ownership owner)&&world.Entities.Ownership.TryGet(otherId,out Ownership otherOwner)&&owner.PlayerSlot==otherOwner.PlayerSlot;
+            Fix32 allowed=friendly&&move.CompressionTicks<30&&otherMove.CompressionTicks<30?nominal*Fix32.FromRatio(85,100):nominal;
+            Fix32 before=FixVec2.Distance(current.Position,other.Position),after=FixVec2.Distance(candidate,other.Position);
+            if(before<allowed){if(after<=before)return false;}
+            else if(after<allowed)return false;
+        }
+        return true;
+    }
+
+    private static int ComparePriority(EntityId firstId,NavigationAgent firstNav,EntityId secondId,NavigationAgent secondNav)
+    {
+        int c=FootprintRules.MovementPriority(firstNav.Footprint).CompareTo(FootprintRules.MovementPriority(secondNav.Footprint));
+        return c!=0?c:secondId.Value.CompareTo(firstId.Value);
+    }
+}
+
 public sealed class TransformMovementSystem : ISimSystem
 {
     private static readonly Fix32 ArriveDistance = Fix32.FromRatio(3, 10);
@@ -1193,19 +1539,25 @@ public sealed class TransformMovementSystem : ISimSystem
 
             if (world.Corridors.TryGetValue(id.Value, out RouteCorridor path) && move.PathIndex < path.Cells.Count)
             {
-                FixVec2 waypoint = MapGrid.NavCellCenterToBuild(path.Cells[move.PathIndex]);
+                FixVec2 waypoint = FormationPlanner.GetSteeringWaypoint(world,nav,move,path,transform.Position);
                 if (FixVec2.Distance(transform.Position, waypoint) <= ArriveDistance) move.PathIndex++;
             }
             Fix32 accumulatedProgress=FixVec2.Distance(move.LastPosition,progressTarget)-FixVec2.Distance(transform.Position,progressTarget);
             bool meaningfulProgress=move.PathIndex>pathIndexBefore||accumulatedProgress>=MeaningfulProgressDistance;
-            if(nav.HasTarget&&!meaningfulProgress)move.StuckTicks++;
+            bool intentionalPortalHold=world.PortalFlowHolds.Contains(id.Value);
+            if(intentionalPortalHold){move.StuckTicks=0;move.LastPosition=transform.Position;}
+            else if(nav.HasTarget&&!meaningfulProgress)move.StuckTicks++;
             else
             {
                 move.StuckTicks=0;
                 move.LastPosition=transform.Position;
             }
 
-            if (nav.HasTarget && FixVec2.Distance(transform.Position, nav.Target) <= Fix32.FromRatio(2, 5)) CompleteOrder(world, id, ref nav, ref move);
+            if (nav.HasTarget && FixVec2.Distance(transform.Position, nav.Target) <= Fix32.FromRatio(2, 5))
+            {
+                if(nav.Formation.IsActive&&!FormationPlanner.IsFinalSlotTarget(world,nav))HoldAtFormationStaging(world,id,ref nav,ref move);
+                else CompleteOrder(world, id, ref nav, ref move);
+            }
             else if (move.StuckTicks == 20)
             {
                 move.State = MovementState.StuckRecovery; world.StuckRecoveryDiagnostics++;
@@ -1216,7 +1568,8 @@ public sealed class TransformMovementSystem : ISimSystem
             }
             else if (move.StuckTicks >= 60 && move.StuckTicks % (SimClock.TicksPerSecond * 3) == 0)
             {
-                if(!FormationPlanner.ReflowCohort(world,id))
+                bool preserveAssignedArrivalSlot=nav.Formation.IsActive&&FormationPlanner.IsInsideArrivalZone(world,transform.Position,nav.Formation);
+                if(preserveAssignedArrivalSlot||!FormationPlanner.ReflowCohort(world,id))
                 {
                     nav.PathDirty = true; nav.RequestAge = Math.Max(nav.RequestAge, 20); move.State = MovementState.StuckRecovery;
                 }
@@ -1241,7 +1594,42 @@ public sealed class TransformMovementSystem : ISimSystem
         }
         else if (!CommandExecutionSystem.TryStartNextOrder(world, id))
         {
-            CommandExecutionSystem.StopMovement(world, id, ref nav, ref move);
+            if(nav.Formation.IsActive)ParkFormationMember(world,id,ref nav,ref move);
+            else CommandExecutionSystem.StopMovement(world, id, ref nav, ref move);
+        }
+    }
+
+    private static void HoldAtFormationStaging(SimulationWorld world,EntityId id,ref NavigationAgent nav,ref Movement move)
+    {
+        nav.PathDirty=false;move.PathIndex=0;move.StuckTicks=0;move.CurrentSpeed=Fix32.Zero;move.CurrentVelocity=FixVec2.Zero;
+        move.DesiredMovement=FixVec2.Zero;move.LastPosition=world.Entities.Transform.Get(id).Position;move.State=MovementState.Holding;
+        world.Corridors.Remove(id.Value);
+    }
+
+    private static void ParkFormationMember(SimulationWorld world,EntityId id,ref NavigationAgent nav,ref Movement move)
+    {
+        FormationIntent parkedIntent=nav.Formation;
+        nav.HasTarget=false;nav.PathDirty=false;move.PathIndex=0;
+        world.Corridors.Remove(id.Value);
+        move.StuckTicks=0;move.CurrentSpeed=Fix32.Zero;move.CurrentVelocity=FixVec2.Zero;move.DesiredMovement=FixVec2.Zero;move.State=MovementState.Idle;
+        if(!world.Entities.Ownership.TryGet(id,out Ownership parkedOwner))return;
+
+        IReadOnlyList<EntityId> alive=world.Entities.Alive;
+        for(int i=0;i<alive.Count;i++)
+        {
+            EntityId otherId=alive[i];
+            if(!world.Entities.Ownership.TryGet(otherId,out Ownership owner)||owner.PlayerSlot!=parkedOwner.PlayerSlot||
+                !world.Entities.Navigation.TryGet(otherId,out NavigationAgent other)||!other.HasTarget||!other.Formation.IsActive||
+                other.Formation.CohortId!=parkedIntent.CohortId)continue;
+            return;
+        }
+        for(int i=0;i<alive.Count;i++)
+        {
+            EntityId otherId=alive[i];
+            if(!world.Entities.Ownership.TryGet(otherId,out Ownership owner)||owner.PlayerSlot!=parkedOwner.PlayerSlot||
+                !world.Entities.Navigation.TryGet(otherId,out NavigationAgent other)||!other.Formation.IsActive||
+                other.Formation.CohortId!=parkedIntent.CohortId)continue;
+            world.Entities.Navigation.Get(otherId).Formation=default;
         }
     }
 }

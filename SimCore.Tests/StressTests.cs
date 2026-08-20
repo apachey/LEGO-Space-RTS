@@ -3,6 +3,33 @@ using NUnit.Framework;
 
 public class StressTests
 {
+    [Test] public void SixtyMoverSharedRouteDetectsBoundedMixedFootprintPortal()
+    {
+        SimulationWorld world=ScenarioFactory.CreateStress60();
+        EntityId[] ids=ScenarioFactory.OwnedIds(world,0);
+        new SimulationRunner(world).StepOneTick();
+        FormationIntent intent=world.Entities.Navigation.Get(ids[0]).Formation;
+
+        Assert.That(CohortPortalPlanner.TryBuildPlan(world,intent,out CohortPortalPlan plan),Is.True);
+        Assert.That(plan.Entry.X.FloorToInt(),Is.InRange(70,90));
+        Assert.That(plan.Exit.X.FloorToInt(),Is.InRange(70,90));
+        Assert.That(plan.LaneCapacity,Is.InRange(1,intent.Columns-1));
+        Assert.That(plan.AdmissionLimit,Is.EqualTo(plan.LaneCapacity*6));
+    }
+
+    [Test] public void PortalFlowHoldsOnlyRearApproachMembersWithoutReportingThemStuck()
+    {
+        SimulationWorld world=ScenarioFactory.CreateStress60();
+        EntityId[] ids=ScenarioFactory.OwnedIds(world,0);
+        SimulationRunner runner=new(world);
+        for(int tick=0;tick<800&&world.PortalFlowHeldCount==0;tick++)runner.StepOneTick();
+
+        Assert.That(world.PortalFlowHeldCount,Is.GreaterThan(0));
+        Assert.That(world.PortalFlowHeldCount,Is.LessThan(ids.Length));
+        for(int i=0;i<ids.Length;i++)if(world.IsPortalFlowHeld(ids[i]))
+            Assert.That(world.Entities.Movement.Get(ids[i]).StuckTicks,Is.Zero,$"Intentional portal wait for {ids[i]} was diagnosed as a movement stall.");
+    }
+
     [Test] public void SixtyMoverScenarioStartsWithoutFriendlyOverlap()
     {
         SimulationWorld world = ScenarioFactory.CreateStress60();

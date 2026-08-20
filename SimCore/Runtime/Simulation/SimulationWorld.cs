@@ -17,6 +17,7 @@ public sealed class SimulationWorld
     public int OscillationDiagnostics { get; internal set; }
     public int PathRequestsProcessed { get; internal set; }
     public int FormationReflowDiagnostics { get; internal set; }
+    public int PortalFlowHeldCount => PortalFlowHolds.Count;
     public IReadOnlyList<ProjectileRecord> Projectiles => ProjectilesInternal;
     public IReadOnlyList<ProjectileImpactRecord> ProjectileImpacts => ProjectileImpactsInternal;
     public uint NextProjectileValue { get; internal set; } = 1;
@@ -28,6 +29,11 @@ public sealed class SimulationWorld
     internal readonly Dictionary<uint, UnitCommandQueue> Queues = new();
     internal readonly Dictionary<uint, FixVec2> PendingVelocity = new();
     internal readonly Dictionary<uint, bool> CompressionUsed = new();
+    internal readonly Dictionary<ulong, Fix32> FormationSpeedLimits = new();
+    internal readonly Dictionary<FormationSlotCloudKey, FixVec2[]> FormationSlotClouds = new();
+    internal readonly Dictionary<FormationSlotCloudKey, Fix32> FormationArrivalRadii = new();
+    internal readonly Dictionary<CohortPortalPlanKey, CohortPortalPlan> CohortPortalPlans = new();
+    internal readonly HashSet<uint> PortalFlowHolds = new();
     internal readonly List<EntityId> ScratchEntities = new(128);
     internal readonly List<CommandEnvelope> ScratchCommands = new(32);
     internal readonly Dictionary<uint, FixVec2> DiagnosticLastDelta = new();
@@ -70,6 +76,8 @@ public sealed class SimulationWorld
     internal bool TryGetQueue(EntityId id, out UnitCommandQueue queue) => Queues.TryGetValue(id.Value, out queue!);
 
     public RouteCorridor? GetCorridor(EntityId id) => Corridors.TryGetValue(id.Value, out RouteCorridor corridor) ? corridor : null;
+
+    public bool IsPortalFlowHeld(EntityId id) => PortalFlowHolds.Contains(id.Value);
 
     public OperationsCapacityState GetOperationsCapacity(byte playerSlot)
     {
@@ -169,12 +177,18 @@ public sealed class SimulationWorld
         Corridors.Remove(id.Value);
         PendingVelocity.Remove(id.Value);
         CompressionUsed.Remove(id.Value);
+        PortalFlowHolds.Remove(id.Value);
         DiagnosticLastDelta.Remove(id.Value);
         DiagnosticLastReversalTick.Remove(id.Value);
     }
 
+    internal static ulong FormationCohortKey(byte playerSlot,uint cohortId)=>(ulong)playerSlot<<32|cohortId;
+
     private void ApplyTopologyChange(IntRect rect)
     {
+        FormationSlotClouds.Clear();
+        FormationArrivalRadii.Clear();
+        CohortPortalPlans.Clear();
         Pathfinder.RebuildAffected(rect);
         IReadOnlyList<EntityId> alive = Entities.Alive;
         for (int i = 0; i < alive.Count; i++)
@@ -197,6 +211,9 @@ public sealed class SimulationWorld
     {
         Map = map;
         Pathfinder = new HierarchicalPathfinder(map);
+        FormationSlotClouds.Clear();
+        FormationArrivalRadii.Clear();
+        CohortPortalPlans.Clear();
     }
 }
 }

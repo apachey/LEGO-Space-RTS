@@ -49,10 +49,13 @@ public sealed class SimulationRunner
             new TransportSystem(),
             new RepairSystem(),
             new ContactApproachSystem(),
+            new FormationMovementSystem(),
+            new CohortPortalFlowSystem(),
             new NavigationRequestSystem(),
             new MovementIntentSystem(),
             new LocalSeparationSystem(),
             new TransformMovementSystem(),
+            new FriendlySoftPushSystem(),
             new ResourceBankingSystem(),
             new HarvestSystem(),
             new ConstructionSystem(),
@@ -92,8 +95,8 @@ public sealed class SimulationRunner
             ISimSystem system=_systems[i];
             if(system is CommandExecutionSystem)c+=elapsed;
             else if(system is ContactApproachSystem||system is NavigationRequestSystem)n+=elapsed;
-            else if(system is MovementIntentSystem)m+=elapsed;
-            else if(system is LocalSeparationSystem)l+=elapsed;
+            else if(system is MovementIntentSystem||system is CohortPortalFlowSystem)m+=elapsed;
+            else if(system is LocalSeparationSystem||system is FriendlySoftPushSystem)l+=elapsed;
             else if(system is TransformMovementSystem)t+=elapsed;
             else if(system is ResourceBankingSystem)b+=elapsed;
             else if(system is HarvestSystem)h+=elapsed;

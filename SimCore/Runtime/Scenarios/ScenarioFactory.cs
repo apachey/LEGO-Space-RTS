@@ -61,9 +61,9 @@ public static class ScenarioFactory
         FinalizeScenario(world);
         EntityId[] ids = OwnedIds(world, 0);
         world.Commands.Enqueue(new CommandEnvelope(new SimTick(1), 0, 1, SimCommandType.Move, ids, FixVec2.FromInts(138, 80)));
-        world.Commands.Enqueue(new CommandEnvelope(new SimTick(700), 0, 2, SimCommandType.Move, ids, FixVec2.FromInts(20, 112)));
-        world.Commands.Enqueue(new CommandEnvelope(new SimTick(1200), 0, 3, SimCommandType.DebugOpenExcavatable, Array.Empty<EntityId>(), FixVec2.Zero, debugFeatureId: DevMapFactory.ExcavatableFeatureId));
-        world.Commands.Enqueue(new CommandEnvelope(new SimTick(1201), 0, 4, SimCommandType.Move, ids, FixVec2.FromInts(138, 135)));
+        world.Commands.Enqueue(new CommandEnvelope(new SimTick(7000), 0, 2, SimCommandType.Move, ids, FixVec2.FromInts(20, 112)));
+        world.Commands.Enqueue(new CommandEnvelope(new SimTick(14000), 0, 3, SimCommandType.DebugOpenExcavatable, Array.Empty<EntityId>(), FixVec2.Zero, debugFeatureId: DevMapFactory.ExcavatableFeatureId));
+        world.Commands.Enqueue(new CommandEnvelope(new SimTick(14001), 0, 4, SimCommandType.Move, ids, FixVec2.FromInts(138, 135)));
         return world;
     }
 
