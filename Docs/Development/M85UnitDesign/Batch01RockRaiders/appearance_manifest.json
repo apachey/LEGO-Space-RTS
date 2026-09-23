@@ -1,0 +1,136 @@
+{
+  "task": "T083",
+  "baseline": "633542a",
+  "directorAccepted": false,
+  "productionAuthorized": false,
+  "generated": [
+    {
+      "file": "ArtSource/M85/T083/LoaderDozerCutterV1/cutter-proposal-v1.png",
+      "sha256": "228484c0d2d61260f0414db8b4055dba1f75e02d0a5e9cd7b385b757ae2153a8",
+      "tool": "built-in image_gen",
+      "date": "2026-09-23",
+      "state": "SUPERSEDED_LOCAL_CORRECTION",
+      "prompt": "ArtSource/M85/T083/LoaderDozerCutterV1/prompt.txt",
+      "sourceEvidence": false,
+      "productionAccepted": false
+    },
+    {
+      "file": "ArtSource/M85/T083/LoaderDozerCutterV1/cutter-proposal-v2.png",
+      "sha256": "a797af76a65f96a0cf3071f6f3736c68e374d30bd26112e1c473e616f6495fd3",
+      "tool": "built-in image_gen",
+      "date": "2026-09-23",
+      "state": "SELECTED_PROPOSAL_NOT_DIRECTOR_ACCEPTED",
+      "prompt": "ArtSource/M85/T083/LoaderDozerCutterV1/edit-prompt.txt",
+      "sourceEvidence": false,
+      "productionAccepted": false
+    },
+    {
+      "file": "ArtSource/M85/T083/RapidRiderPassengerV1/passenger-proposal-v1.png",
+      "sha256": "8afa4a4a204f390a11e49b92e7387e38f7e1095d8599d036087e750f4b317c0d",
+      "tool": "built-in image_gen",
+      "date": "2026-09-23",
+      "state": "SELECTED_PROPOSAL_NOT_DIRECTOR_ACCEPTED",
+      "prompt": "ArtSource/M85/T083/RapidRiderPassengerV1/prompt.txt",
+      "sourceEvidence": false,
+      "productionAccepted": false
+    },
+    {
+      "file": "ArtSource/M85/T083/TunnelTransportLoadedV1/loaded-proposal-v1.png",
+      "sha256": "b6908f5d1b9abf0db3aabf951f106ad0143c19b6cc16bccbae66fdf200f07bec",
+      "tool": "built-in image_gen",
+      "date": "2026-09-23",
+      "state": "SUPERSEDED_LOCAL_CORRECTION",
+      "prompt": "ArtSource/M85/T083/TunnelTransportLoadedV1/prompt.txt",
+      "sourceEvidence": false,
+      "productionAccepted": false
+    },
+    {
+      "file": "ArtSource/M85/T083/TunnelTransportLoadedV1/loaded-proposal-v2.png",
+      "sha256": "7c1a2e90bbab3f0725f7b96207fea069d114f575c97810069270441aef27610f",
+      "tool": "built-in image_gen",
+      "date": "2026-09-23",
+      "state": "SELECTED_PROPOSAL_NOT_DIRECTOR_ACCEPTED",
+      "prompt": "ArtSource/M85/T083/TunnelTransportLoadedV1/edit-prompt.txt",
+      "sourceEvidence": false,
+      "productionAccepted": false
+    }
+  ],
+  "assets": {
+    "unit.rock_raiders.crew": {
+      "primary": "Docs/Development/M85UnitDesign/Batch01RockRaiders/References/4930-outbox.jpg",
+      "caption": "Архівне фото завершеного 4930: п’ять джерельних персонажів. Авторство фотографії / ліцензія не встановлені; лише референс.",
+      "additional": []
+    },
+    "unit.rock_raiders.hover_scout": {
+      "primary": "Docs/Development/M85UnitDesign/Batch01RockRaiders/References/4910-page01.png",
+      "caption": "Офіційний завершений набір LEGO — джерело зовнішності; не новий ігровий рендер.",
+      "additional": [],
+      "crop": [
+        0,
+        0,
+        534,
+        379,
+        1062,
+        1500
+      ]
+    },
+    "unit.rock_raiders.drill_craft": {
+      "primary": "Docs/Development/M85UnitDesign/Batch01RockRaiders/References/1277-page02.png",
+      "caption": "Завершений крок 6 офіційного 1277 в архівному скані: дві видовжені пили. Лише оформлення сторінки кадрує цей фрагмент; повний скан доступний за кліком.",
+      "additional": [],
+      "crop": [
+        185,
+        1080,
+        545,
+        325,
+        1060,
+        1500
+      ]
+    },
+    "unit.rock_raiders.rapid_rider": {
+      "primary": "ArtSource/M85/T083/RapidRiderPassengerV1/passenger-proposal-v1.png",
+      "caption": "НОВА АДАПТАЦІЯ: завершений пасажирський вигляд, чотири Crew у відкритій ніші 2×2. Не доказ фактичних посадкових зазорів; друк/шви растра не є виробничою текстурою.",
+      "additional": [
+        {
+          "file": "Docs/Development/M85UnitDesign/Batch01RockRaiders/References/4920-page01.png",
+          "caption": "Офіційне завершене джерело 4920: базова вантажна форма. Камінь не входить до пасажирської конфігурації."
+        }
+      ]
+    },
+    "unit.rock_raiders.loader_dozer": {
+      "primary": "Docs/Development/M85UnitDesign/Batch01RockRaiders/References/4950-page01.png",
+      "caption": "Офіційний завершений набір LEGO — джерело зовнішності; не новий ігровий рендер.",
+      "additional": [
+        {
+          "file": "ArtSource/M85/T083/LoaderDozerCutterV1/cutter-proposal-v2.png",
+          "caption": "НОВА АДАПТАЦІЯ: Cutter Package, завершений концепт v2. Один компактний вертикальний диск. Не офіційний набір і не прийнята модель."
+        }
+      ]
+    },
+    "unit.rock_raiders.granite_grinder": {
+      "primary": "Docs/Development/M85UnitDesign/Batch01RockRaiders/References/4940-page01.png",
+      "caption": "Офіційний завершений набір LEGO — джерело зовнішності; не новий ігровий рендер.",
+      "additional": []
+    },
+    "unit.rock_raiders.chrome_crusher": {
+      "primary": "Docs/Development/M85UnitDesign/Batch01RockRaiders/References/4970-page01.png",
+      "caption": "Офіційний завершений набір LEGO — джерело зовнішності; не новий ігровий рендер.",
+      "additional": []
+    },
+    "unit.rock_raiders.tunnel_transport": {
+      "primary": "Docs/Development/M85UnitDesign/Batch01RockRaiders/References/4980-page01.png",
+      "caption": "Офіційний завершений набір LEGO — джерело зовнішності; не новий ігровий рендер.",
+      "additional": [
+        {
+          "file": "ArtSource/M85/T083/TunnelTransportLoadedV1/loaded-proposal-v2.png",
+          "caption": "НОВА АДАПТАЦІЯ: зовнішній нижній підвіс Chrome Crusher, концепт v2. Загальний завершений вигляд для рішення; верхня дальня точка кріплення накладається на роторну опору в цьому ракурсі. Текст вимагає кріплення до центральної рами; растр не доводить силовий шлях. Додатковий зображений оператор не встановлює ігровий екіпаж."
+        }
+      ]
+    }
+  },
+  "qaNotes": {
+    "cutter": "v1 loose rocks, oversized blade and roof lettering corrected in v2; final blade approximately tire-sized; hidden drive not proven.",
+    "rapidRider": "Exactly four visible passengers; open tub and separated runners retained; precise figure dimensions/clearance are model gates.",
+    "tunnelTransport": "v1 extra scooter removed in v2 and support brackets improved. v2 retains projection ambiguity at the far upper hanger and additional carrier figure. Review overall lower-suspended-load appearance only; do not build hidden topology or infer crew from raster."
+  }
+}
