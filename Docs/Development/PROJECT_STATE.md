@@ -78,9 +78,16 @@ scales have positive general feedback without per-code scoring. The diagnostic
 sequence is complete. The source/construction gaps are classified and bounded
 by later-phase ownership. On 2026-09-23 the director explicitly accepted the
 reviewed complete corpus as a recognizable, unlabeled reference foundation;
-the six diagnostic boards have no per-code 66/66 score. T083 unit design is
-next and has not begun. Asset-specific design and production models remain
-unapproved. By director-approved sequencing correction, actual gameplay-camera
+the six diagnostic boards have no per-code 66/66 score. T083 unit design has started on `codex/m85-t083` from accepted `633542a`.
+The first substantive batch contains eight Rock Raiders design proposals,
+with source/construction/state/material sheets and a local visual review at
+`Docs/Development/M85UnitDesign/Batch01RockRaiders/review.html`. Three
+appearance gaps have explicit completed concept proposals: Loader Dozer Cutter,
+Rapid Rider with four Crew, and Tunnel Transport carrying Chrome Crusher.
+The carrier concept retains a disclosed upper-hanger projection ambiguity;
+its raster does not prove load-bearing geometry. No T083 design is director
+accepted yet; the other 27 unit packages remain queued, not authored. T084
+has not started. Asset-specific designs and production models remain unapproved. By director-approved sequencing correction, actual gameplay-camera
 and model-LOD review is a T084/T086 production-model gate.
 A post-T069
 quality revision makes outline/halo independent from
@@ -1389,17 +1396,18 @@ blocking only when M9 must prove its stable-large-battle exit.
 
 ## Next approved action
 
-1. Start T083 as a separate task from the unmerged T082 branch
-   `codex/m85-t082`, not the older `main` baseline. Build the 35 unit visual
-   design packages from the accepted 66-asset source/reference foundation and
-   its bounded unknowns. T082 acceptance is not approval of final designs or
-   production models. Preserve the director-selected comparative references,
-   including Alien Jet and Mothership, and source corrections such as MT-101's
-   nested craft/bike and MX-71's four emitters. Do not infer new gameplay from
-   source-model modules. Retain Martian 1195/3750 archival gaps until usable
-   evidence appears. Actual gameplay-camera and model-LOD review belongs to
-   T084/T086 after production geometry exists. Do not begin T083 in the T082
-   closing task.
+1. Continue T083 on `codex/m85-t083`, based on director-accepted T082
+   `633542a`, not the older `main`. Review the eight Rock Raiders proposals
+   as one substantive design batch; no approval is inferred from the T082
+   corpus. The three new visible choices are the single-disc Loader Cutter,
+   open 2×2 Rapid Rider passenger well and lower heavy-cargo suspension.
+   Independent remaining batches are Astronauts (13), Aliens (6), Martians (8).
+   Preserve exact Alien Jet and Mothership director references, MT-101's nested
+   craft/bike and MX-71's four emitters. Do not infer new gameplay from source
+   modules. Keep Martian 1195/3750 gaps explicit. Source/illustration review
+   does not certify hidden geometry; real model fit, gameplay camera and LOD
+   gates remain T084/T086. Do not start T084 without the corresponding T083
+   acceptance. Current package/approval counts: `Docs/Development/M85UnitDesign/README.md`.
 2. Execute the remaining Phase 09C M8.5 T083–T092 work before final M9 Skirmish
    Alpha acceptance.
 3. Use the separate M7 Look/HUD/Palette labs only to investigate a rejected aspect;
