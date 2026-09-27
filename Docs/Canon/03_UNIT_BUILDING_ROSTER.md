@@ -49,9 +49,9 @@ The canonical Phase 03 solution is:
 | Anti-light | Loader Dozer | T3-Trike, Claw-Tank, Switch Fighter | Razor Skimmer | Jet Scooter / Cruiser |
 | Anti-heavy | Granite Grinder / Chrome Crusher | Armored Drilling Unit | Infiltrator combat state | Red Planet Protector |
 | Anti-air | Cutter Mast | Mission Fighter / Sentinel module | Alien Jet / ETX Defense Node | Recon-Mech / Aero Guard Tower |
-| True air | Tunnel Transport only | Mono Jet, fighters, dropship, Operations Aircraft | Alien Jet, ETX Alien Strike, Mothership | Aero Skiff only |
+| True air | Tunnel Transport only | fighters, dropship, Operations Aircraft | Alien Jet, ETX Alien Strike, Mothership | Aero Skiff only |
 | Siege / structure assault | Granite Grinder / Chrome Crusher | Ultra-Drill Walker / Armored Drilling Unit | ETX Alien Strike airborne structure assault | Excavation Searcher |
-| Harassment | Rapid Rider insertions / Loader groups | air, Switch Fighter, mobile combined arms | signature Razor/Jet pressure | Jet Scooter / Tube-assisted raids |
+| Harassment | Rapid Rider insertions / Loader groups | Mono Jet, air, Switch Fighter, mobile combined arms | signature Razor/Jet pressure | Jet Scooter / Tube-assisted raids |
 | Transport | Rapid Rider / Tunnel Transport | Recon Dropship / Solar Explorer | Mothership carrier | Aero Skiff + Aero Tube Network |
 | Repair/support | Crew + Worksite servicing | Solar Explorer / Service Hub | Resonance infrastructure; Infiltrator disruption | Worker Robot / Excavation Searcher / Tubes |
 | Battlefield control | Excavation + Industrial Advance | range/composition/refit | Charge timing and transformation | physical repositioning and network reinforcement |
@@ -481,28 +481,28 @@ Neither lineage is a tier.
 **ORIGIN:** OFFICIAL-DIRECT  
 **SOURCE SETS / MOTIFS:** 7310 Mono Jet.
 
-**GAMEPLAY CLASS:** Light aircraft / aerial scout  
+**GAMEPLAY CLASS:** Light wheeled scout / harassment
 **TECH STAGE:** Early
 
-**PRIMARY ROLE:** Aerial reconnaissance.
+**PRIMARY ROLE:** Surface reconnaissance.
 
 **SECONDARY ROLE:** Light harassment.
 
-**MOVEMENT:** True air.
+**MOVEMENT:** Ground; single large treaded wheel.
 
 **ATTACK / TOOL BEHAVIOR:** Light precision attack useful against exposed workers and scouts.
 
 **SPECIAL MECHANIC:** None; intentionally simple.
 
-**STRENGTHS:** Earliest Astronaut true-air map access.
+**STRENGTHS:** Earliest fast Astronaut ground scout.
 
-**WEAKNESSES:** Fragile; inefficient against structures or proper anti-air.
+**WEAKNESSES:** Fragile; inefficient against structures or durable units.
 
-**COUNTERPLAY:** Basic anti-air coverage.
+**COUNTERPLAY:** Ordinary ground weapons can engage it; avoid direct fights with durable units.
 
-**VISUAL READ:** Tiny unconventional Life on Mars flyer.
+**VISUAL READ:** Tiny Life on Mars monowheel trike with an exposed operator, one dominant treaded wheel and an offset shrouded nozzle.
 
-**SOURCE-FIDELITY NOTES:** Preserves its compact exploratory-aircraft identity.
+**SOURCE-FIDELITY NOTES:** Preserves its compact source silhouette as a one-wheel field trike; the nozzle does not make it an aircraft.
 
 ---
 
@@ -1636,7 +1636,6 @@ True-air units remain airborne unless their own source-derived transformation ex
 Examples:
 
 - Tunnel Transport;
-- Mono Jet;
 - Mission Fighter;
 - Recon Dropship;
 - Operations Aircraft;
@@ -2036,7 +2035,7 @@ Solves:
 - economy;
 - ground scouting;
 - early combat;
-- early air scouting;
+- early surface scouting;
 - fast expansion.
 
 ## MID
@@ -2311,15 +2310,17 @@ Adds:
 
 ---
 
-### 5. AEROSPACE RESPONSE
+### 5. FIELD SCOUT & AIR RESPONSE
 
-**Core:** Mono Jets, Mission Fighters, Operations Aircraft, mobile ground screen.
+**Ground scout / harassment:** Mono Jet.
+
+**Air response:** Mission Fighters, Operations Aircraft and mobile ground screen.
 
 **Purpose:** Information and rapid theater response.
 
 **Strength:** Map reach.
 
-**Vulnerability:** Anti-air and Energy dependence.
+**Vulnerability:** Ground units answer Mono Jet; the dedicated air response remains vulnerable to anti-air.
 
 **Economic commitment:** High Energy.
 
@@ -2497,7 +2498,7 @@ T3-Trike = early escort/frontline with configuration utility.
 
 ### Mono Jet vs Mission Fighter
 
-Mono Jet = early information/harassment.
+Mono Jet = early wheeled information/harassment; it stays on ground routes and is targetable by ground weapons.
 
 Mission Fighter = dedicated air superiority.
 
@@ -2744,7 +2745,7 @@ Every new asset solves a required RTS function or an already-canonical faction s
 | 7303 | Jet Scooter | Martian | Retail | Buildable Jet Scooter | Unit / OFFICIAL-DIRECT | Natural fast light craft | **COVERED** |
 | 7308 | Double Hover | Martian | Reissue | Double Hover | DUPLICATE FAMILY — 7300 principal | No independent design | **COVERED** |
 | 7309 | Rover | Astronaut | Reissue | Rover | DUPLICATE FAMILY — 7301 principal | No independent design | **COVERED** |
-| 7310 | Mono Jet | Astronaut | Retail | Buildable Mono Jet | Unit / OFFICIAL-DIRECT | Direct air-scout role | **COVERED** |
+| 7310 | Mono Jet | Astronaut | Retail | Buildable Mono Jet | Unit / OFFICIAL-DIRECT | Direct surface-scout role | **COVERED** |
 | 7311 | Red Planet Cruiser | Martian | Retail | Buildable Red Planet Cruiser | Unit / OFFICIAL-ADAPTED | Main medium combat machine | **COVERED** |
 | 7312 | T3-Trike | Astronaut | Retail | Buildable T3-Trike | Unit / OFFICIAL-ADAPTED | Modular rough-terrain vehicle anchors Field Systems combat | **COVERED** |
 | 7313 | Red Planet Protector | Martian | Retail | Buildable Red Planet Protector | Unit / OFFICIAL-ADAPTED | Transforming positional defender | **COVERED** |
@@ -2944,7 +2945,7 @@ Those functions are already complete using released material.
 | Expedition Crew | Human character material | Worker | Foot | Early | Economy/building | Dependable | Fragile |
 | Rover | 7301 family | Scout | Wheeled | Early | Recon | Cheap information | Fragile |
 | T3-Trike | 7312 + 7694 variant | Escort | Rough wheeled | Early | Anti-light/survey | Configurable | Weak vs heavy |
-| Mono Jet | 7310 | Light air | True air | Early | Scout/harass | Early air access | Fragile |
+| Mono Jet | 7310 | Light wheeled scout | Ground | Early | Scout/harass | Early information access | Fragile |
 | Solar Explorer | 7315 | Support | Ground | Mid | Forward service | Sustain/refit | Expensive support |
 | Mission Fighter | 5619 + 7695 | Fighter | True air | Mid | Anti-air | Air superiority | Poor ground damage |
 | MX-41 Switch Fighter | 7647 | Transformer | Ground/true air | Mid | Harass/response | Flexible movement | Specialist weakness |

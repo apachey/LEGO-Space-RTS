@@ -1952,7 +1952,7 @@ No routine 5× hard-lock modifier exists.
 | Rover | information | combat | fast light | composition |
 | T3 Escort | Light | Heavy | Breach | screening |
 | T3 Survey | information | fighting | nearly all combat | reconnaissance |
-| Mono Jet | workers/scouts | AA/heavy | dedicated AA | scouting |
+| Mono Jet | workers/scouts | durable units | ordinary ground fire | surface scouting |
 | Solar Explorer | sustain | focus/siege | anti-heavy/focus | mixed army |
 | Mission Fighter | true air | ground | static AA | air control |
 | Switch Fighter | changing attack axes | specialists | dedicated counters | tactical flexibility |
@@ -2026,7 +2026,7 @@ All costs below are inherited from Phase 04.
 | Expedition Crew | Early | 50/0/0 | 1 | 110 | Personnel /0 | Tiny | Foot | 1.40 | Quick/Agile | 8/— |
 | Rover | Early | 70/5/0 | 1 | 130 | Light /0 | Small | Wheeled | 2.15 | Snap/Agile | 13/6 |
 | T3-Trike | Early | 110/15/0 | 2 | 260 | Light /1 Escort; /0 Survey | Medium | Rough wheeled | 1.70 /1.85 | Quick/Quick | 9/—; 13/8 |
-| Mono Jet | Early | 100/35/0 | 1 | 150 | Light /0 | Small | True air | 2.85 | Snap/Agile | 13/— |
+| Mono Jet | Early | 100/35/0 | 1 | 150 | Light /0 | Small | Wheeled ground | 2.85 | Snap/Agile | 13/— |
 | Solar Explorer | Mid | 180/40/1 | 4 | 520 | Heavy /2 | Large | Wheeled | 1.10 | Heavy/Heavy | 11/4 |
 | Mission Fighter | Mid | 140/55/1 | 2 | 240 | Light /1 | Small | True air | 3.15 | Snap/Agile | 11/— |
 | MX-41 Switch Fighter | Mid | 170/60/1 | 3 | 320 | Medium /2 | Medium | Wheeled / Air | 1.75 /2.45 | Quick/Quick | 10/— |
@@ -2045,7 +2045,7 @@ All costs below are inherited from Phase 04.
 | Rover | G | Survey Pulse | 7 General/1.4/5.0 | 3.3 | Pulse12 | Survey passive | Service; Solar/MX71 | Recon; fragile |
 | T3 Escort | G | Escort Projector | 18 Light/1.10/16.36 | 4.5 | Fast12 | Mission Refit | Service; MX71 | Light; weak vs Heavy |
 | T3 Survey | G | Survey Projector | 8 General/1.4/5.71 | 3.5 | Pulse12 | Mission Refit | Service; MX71 | Information |
-| Mono Jet | G | Surface Pulse | 12 Light/1.2/10.0 | 4.0 | Pulse12 | — | Flight service | Workers; AA |
+| Mono Jet | G | Surface Pulse | 12 Light/1.2/10.0 | 4.0 | Pulse12 | — | Command Base vehicle rack | Workers/scouts; fragile |
 | Solar Explorer | G | Defense Pulse | 10 General/1.5/6.67 | 4.0 | Pulse10 | Deploy service 3.0s | Repair14; carries4 | Support target |
 | Mission Fighter | A | Interceptor Lance | 22 AA/0.9/24.44 | 5.5 | Guided12 | — | Flight Pad | Air specialist |
 | Switch — Ground | G | Pursuit Projector | 20 Light/1.05/19.05 | 4.5 | Fast12 | 2.25s transform | Service | Light |
@@ -2208,7 +2208,7 @@ It protects economic territory rather than automatically hunting mobile raiders.
 
 T3 Escort provides the most conventional early screen.
 
-Mono Jet can threaten workers but dies quickly to real AA.
+Mono Jet can threaten workers, but its exposed one-wheel chassis remains vulnerable to ordinary ground fire.
 
 Survey Refit substantially weakens T3 combat output.
 
@@ -2766,7 +2766,7 @@ Examples using diagnostic CRV:
 - ~117.5 CRV;
 - 10 ground DPS;
 - cannot hold ground;
-- gains true-air mobility.
+- uses ground routes and is targetable by ordinary ground weapons.
 
 **Mission Fighter**
 
@@ -3029,7 +3029,7 @@ The source-derived roles established in Phase 03 remain intact.
 
 **T3-Trike:** low-cost Escort or Survey module.
 
-**Mono Jet:** cheapest true-air reconnaissance/harassment.
+**Mono Jet:** inexpensive wheeled reconnaissance/harassment.
 
 **Mission Fighter:** dedicated AA remains superior to Switch Fighter.
 
@@ -3082,7 +3082,7 @@ This is an explicit Phase 06 conclusion, not an omission.
 | Rover |70/5/0|1|130|Light A0|2.15|5|—|3.3|Scout|info|combat|D6 |
 | T3 Escort |110/15/0|2|260|Light A1|1.70|16.36|—|4.5|Light screen|Light|Heavy|Refit |
 | T3 Survey |same|2|260|Light A0|1.85|5.71|—|3.5|Survey|info|combat|Sight13/D8 |
-| Mono Jet |100/35/0|1|150|Light A0|2.85|10|—|4.0|Air harass|workers|AA|— |
+| Mono Jet |100/35/0|1|150|Light A0|2.85|10|—|4.0|Surface harass|workers|ground fire|— |
 | Solar |180/40/1|4|520|Heavy A2|1.10|6.67|—|4.0|Support|—|focus|Service deploy |
 | Mission Fighter |140/55/1|2|240|Light A1|3.15|—|24.44|5.5|Interceptor|Air|ground/AA|— |
 | Switch Fighter |170/60/1|3|320|Med A2|1.75/2.45|19.05/13.91|13.91|4.5|Flexible|Light/mobility|specialists|Transform |
@@ -3164,7 +3164,7 @@ Armor:
 | Rover | Wheeled |2.15|Snap|Agile|Small |
 | T3 Escort | Rough wheeled |1.70|Quick|Quick|Medium |
 | T3 Survey | Rough wheeled |1.85|Quick|Quick|Medium |
-| Mono Jet | True air |2.85|Snap|Agile|Small |
+| Mono Jet | Wheeled ground |2.85|Snap|Agile|Small |
 | Solar Explorer | Wheeled |1.10|Heavy|Heavy|Large |
 | Mission Fighter | True air |3.15|Snap|Agile|Small |
 | Switch Ground | Wheeled |1.75|Quick|Quick|Medium |

@@ -4464,7 +4464,7 @@ Unreleased 7728 and 7729 remain outside the released-canon denominator.
 | Expedition Crew | CA — LoM humans + MM astronauts | minifigure expedition gear | source branch gear | harvest/build/refit | backpack/shoulder tile | equipment scuff | worker / human crew | soldiers |
 | Rover | OD/OA — 7301/1413/7309 + 1195 | compact rugged wheels | Field white/blue/gray | wheel travel/scanner | rear tile | wheel/panel scuff | small rover / scout chassis | Mars Mission recolor |
 | T3-Trike | OA — 7312 + 7694 | unmistakable three-wheel profile | Field source palette | suspension, module swap | module tile | module exposed | 3 wheels / triangular chassis | normal buggy |
-| Mono Jet | OD — 7310 | tiny unconventional flyer | Field white/blue/black | bank/hover-flight | tail band | small wing separation | compact flyer / air scout | modern jet |
+| Mono Jet | OD — 7310 | tiny monowheel field trike with one dominant treaded wheel | Field white/blue/black | wheel roll / ground travel | wheel-side team mark | wheel or nozzle damage | compact wheel scout | modern aircraft |
 | Solar Explorer | OA — 7315 | large modular body + solar panels | Field white/gray/blue | panels, service deployment | module plate | panel damage | solar array / support landmark | obsolete caravan |
 | Mission Fighter | CA — 5619 + 7695 | compact white/orange fighter family | Mission white/orange | fast bank/intercept | wing ID tile | wing panel loss | white/orange fighter / small air | realistic fighter |
 | MX-41 Switch Fighter | OA — 7647 | wheels transforming into flight craft | Mission | full 2.25s transform | top tile | transformation joints exposed | wheel/wing state / state silhouette | magical morph |

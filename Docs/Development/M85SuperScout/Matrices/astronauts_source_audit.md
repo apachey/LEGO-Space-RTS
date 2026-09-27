@@ -44,13 +44,13 @@ This generated review records what the available official instructions or labele
 - Evidence links: [official instruction PDF 1](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4130805.pdf)
 - Construction map:
   - Evidence pages 1-2: Complete eleven-step Mono Jet build with side, top and final operator views.
-- View/mechanism coverage: front=PARTIAL p2 final view; rear=VERIFIED p2 steps 9-11; leftRight=VERIFIED p1-2 construction rotation; top=VERIFIED p1-2; threeQuarter=VERIFIED p1 cover and p2 final; undersideInterior=VERIFIED p1 bare plate and engine pod sequence; mechanism=MISSING static micro-flyer
+- View/mechanism coverage: front=PARTIAL p2 final view; rear=VERIFIED p2 steps 9-11; leftRight=VERIFIED p1-2 construction rotation; top=VERIFIED p1-2; threeQuarter=VERIFIED p1 cover and p2 final; undersideInterior=VERIFIED p1 bare plate and engine pod sequence; mechanism=MISSING ground-motion sequence
 - Verified findings:
   - The Mono Jet is an extremely compact asymmetric one-person craft with no enclosed fuselage.
-  - One dominant treaded cylindrical drum sits directly between a shrouded conical nozzle and the tiny operator platform.
+  - One dominant treaded wheel sits directly between a shrouded conical nozzle and the tiny operator platform.
   - The exposed operator, short wedge deck and small axle-mounted signal dish prevent it from reading as a long or symmetric fighter.
 - Remaining evidence gaps:
-  - The manual does not establish landing gear or control-surface motion; both remain presentation adaptations.
+  - The static manual does not establish terrain response, steering behavior or exact wheel motion; these remain presentation details.
 
 ## 7312 — T3-Trike
 

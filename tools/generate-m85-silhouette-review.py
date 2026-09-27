@@ -71,6 +71,8 @@ def stroke_line(x1: float, y1: float, x2: float, y2: float, width: float, color:
 def base_shapes(core: str, view: str) -> list[str]:
     if core == "person":
         return [circle(0, -24, 12), rect(-11, -13, 22, 31, 4), polygon("-11,14 -2,14 -5,43 -17,43"), polygon("2,14 11,14 17,43 5,43")]
+    if core == "monowheel_trike":
+        return [polygon("-20,0 -8,-15 23,-13 35,-3 28,8 -14,8")]
     if core in {"sled", "pod", "node", "landed_craft"}:
         return [polygon("-36,14 -28,-16 0,-30 31,-14 40,17 17,31 -23,29")]
     if core == "twin_hull":
@@ -107,7 +109,9 @@ def base_shapes(core: str, view: str) -> list[str]:
 
 def mobility_shapes(mobility: str, view: str) -> list[str]:
     shapes: list[str] = []
-    if mobility in {"feet2", "feet2_long", "feet2_large"}:
+    if mobility == "single_treaded_wheel":
+        shapes += [ellipse(0, 24, 22, 25), ellipse(0, 24, 13, 17, "#ffffff")]
+    elif mobility in {"feet2", "feet2_long", "feet2_large"}:
         foot = 15 if mobility == "feet2_large" else 11
         leg = 11 if mobility == "feet2_long" else 8
         shapes += [stroke_line(-17, 8, -24, 38, leg), stroke_line(17, 8, 24, 38, leg), ellipse(-26, 40, foot, 6), ellipse(26, 40, foot, 6)]
@@ -219,7 +223,9 @@ def frame_shapes(frame: str) -> list[str]:
 
 def hero_shapes(hero: str) -> list[str]:
     shapes: list[str] = []
-    if hero in {"hand_tool", "field_pack_tool"}:
+    if hero == "offset_shrouded_nozzle":
+        shapes += [polygon("-34,-13 -47,-17 -50,-7 -35,-2"), rect(-34, -15, 17, 12, 3)]
+    elif hero in {"hand_tool", "field_pack_tool"}:
         shapes += [stroke_line(12, -2, 34, 31, 7), polygon("28,26 45,39 38,45 23,32")]
         if hero == "field_pack_tool":
             shapes += [rect(-19, -10, 9, 27, 3)]

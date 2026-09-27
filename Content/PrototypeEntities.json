@@ -217,7 +217,7 @@
       ],
       "turnRatePerTick": 1638,
       "reversePolicy": "None",
-      "layer": "TrueAir"
+      "layer": "Ground"
     },
     {
       "stableId": "movement.astronauts.solar_explorer",
@@ -2598,7 +2598,7 @@
       "operationsCapacity": 1,
       "combatTarget": {
         "class": "LightMachine",
-        "layer": "TrueAir",
+        "layer": "Ground",
         "flags": [
           "CombatThreat"
         ],

@@ -10,7 +10,7 @@
 
 - Faction: `Astronauts`
 - Kind: `Unit`
-- Gameplay role: Light air scout / harassment
+- Gameplay role: Light wheeled surface scout / harassment
 - Authoritative footprint: `Small`
 - Source classification: `OFFICIAL-DIRECT`
 - Approved source sets/motifs: 7310
@@ -29,7 +29,7 @@ Open question: The faction-internal construction, motion, socket and material dr
 
 | Source | Primary evidence | Inventory / archival check | Confidence | Intended use |
 |---|---|---|---|---|
-| 7310 — Mono Jet | [LEGO instructions](https://www.lego.com/en-us/service/building-instructions/7310)<br>[official PDF 1](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4130805.pdf) | [inventory](https://www.bricklink.com/catalogItemInv.asp?S=7310-1) | PRIMARY_VERIFIED | human field aircraft silhouette |
+| 7310 — Mono Jet | [LEGO instructions](https://www.lego.com/en-us/service/building-instructions/7310)<br>[official PDF 1](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4130805.pdf) | [inventory](https://www.bricklink.com/catalogItemInv.asp?S=7310-1) | PRIMARY_VERIFIED | human field monowheel-trike silhouette |
 
 ### Source audit [Astronauts:7310]
 
@@ -37,13 +37,13 @@ Open question: The faction-internal construction, motion, socket and material dr
 - Evidence links: [official instruction PDF 1](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4130805.pdf)
 - Construction map:
   - Evidence pages 1-2: Complete eleven-step Mono Jet build with side, top and final operator views.
-- View/mechanism coverage: front=PARTIAL p2 final view; rear=VERIFIED p2 steps 9-11; leftRight=VERIFIED p1-2 construction rotation; top=VERIFIED p1-2; threeQuarter=VERIFIED p1 cover and p2 final; undersideInterior=VERIFIED p1 bare plate and engine pod sequence; mechanism=MISSING static micro-flyer
+- View/mechanism coverage: front=PARTIAL p2 final view; rear=VERIFIED p2 steps 9-11; leftRight=VERIFIED p1-2 construction rotation; top=VERIFIED p1-2; threeQuarter=VERIFIED p1 cover and p2 final; undersideInterior=VERIFIED p1 bare plate and engine pod sequence; mechanism=MISSING ground-motion sequence
 - Verified findings:
   - The Mono Jet is an extremely compact asymmetric one-person craft with no enclosed fuselage.
-  - One dominant treaded cylindrical drum sits directly between a shrouded conical nozzle and the tiny operator platform.
+  - One dominant treaded wheel sits directly between a shrouded conical nozzle and the tiny operator platform.
   - The exposed operator, short wedge deck and small axle-mounted signal dish prevent it from reading as a long or symmetric fighter.
 - Remaining evidence gaps:
-  - The manual does not establish landing gear or control-surface motion; both remain presentation adaptations.
+  - The static manual does not establish terrain response, steering behavior or exact wheel motion; these remain presentation details.
 
 Any `PARTIAL` or `MISSING` view remains an explicit gap. One flattering three-quarter image is never sufficient.
 
@@ -51,11 +51,11 @@ Any `PARTIAL` or `MISSING` view remains an explicit gap. One flattering three-qu
 
 ## C. Recognition contract
 
-**Silhouette thesis:** An extremely compact one-person field craft built around one dominant transverse drum between a shrouded nozzle and tiny exposed control deck.
+**Silhouette thesis:** An extremely compact one-person monowheel trike built around one dominant transverse treaded wheel between a shrouded nozzle and tiny exposed operator wedge.
 
 Non-removable identity anchors:
 
-- single dominant cylindrical drum
+- single dominant transverse treaded wheel
 - side shrouded conical nozzle
 - tiny open operator wedge
 
@@ -64,23 +64,23 @@ Non-removable identity anchors:
 - Forbidden genericization: Do not blend the two source lineages into generic white sci-fi or add military forms unsupported by the mapped expedition function.
 - Nearest-confusion baseline:
 
-- `unit.astronauts.mission_fighter` — Both are small true-air Astronaut craft. Mitigations: Mono Jet is an asymmetric drum-and-platform microcraft; Mission Fighter has a crisp swept mission-wing plan. / Mono Jet exposes its operator beside the dominant drum; Mission Fighter uses a compact enclosed blue canopy. / Mono Jet remains Field white/gray/blue; Mission Fighter uses strong white/orange Mission blocks.
+- `unit.astronauts.mission_fighter` — Both are small Astronaut combat scouts; Mono Jet is a wheeled ground unit and Mission Fighter is true air. Mitigations: Mono Jet is a monowheel trike with an open operator wedge; Mission Fighter has a crisp swept mission-wing plan. / Mono Jet exposes its operator beside the treaded wheel; Mission Fighter uses a compact enclosed blue canopy. / Mono Jet remains Field white/gray/blue; Mission Fighter uses strong white/orange Mission blocks.
 
 ## D. Construction contract
 
 - Contract state: `SOURCE_VERIFIED`. This is an internally checked draft, not game-director approval.
 - Semantic part map:
-  - Single dominant transverse drum — defines the tiny asymmetric field craft — SOURCE_VERIFIED.
+  - Single dominant transverse treaded wheel — defines the tiny asymmetric monowheel trike — SOURCE_VERIFIED.
   - Side shrouded conical nozzle — keeps propulsion concentrated on one side — SOURCE_VERIFIED.
   - Tiny open operator wedge and axle-mounted dish — preserve the exposed microcraft scale — SOURCE_VERIFIED.
-- Structural load path: One short transverse axle joins the dominant drum, shrouded nozzle and tiny operator platform without a long fuselage.
-- Repeated modules / connection grammar: Drum/nozzle assembly, exposed control wedge and small axle-mounted dish remain independently readable.
-- Source-faithful versus adapted boundary: True-air behavior and light precision attack are canonical adaptations; silhouette remains the direct compact 7310 craft.
+- Structural load path: One short transverse axle joins the dominant wheel, shrouded nozzle and tiny operator platform without a long fuselage.
+- Repeated modules / connection grammar: Wheel/nozzle assembly, exposed control wedge and small axle-mounted dish remain independently readable.
+- Source-faithful versus adapted boundary: Ground movement and light precision attack are gameplay adaptations; preserve the direct compact 7310 monowheel-trike silhouette.
 
 ## E. Material and texture contract
 
 - Geometry must carry:
-  - single dominant cylindrical drum
+  - single dominant transverse treaded wheel
   - side shrouded conical nozzle
   - tiny open operator wedge
 - Accepted master-material roles: `Body`, `Accent`, `Tool`, `Glass`, `Signal`, `Neutral`.
@@ -92,24 +92,24 @@ Non-removable identity anchors:
 
 ## F. State and animation contract
 
-- Locomotion / operation: True air; agile banking around the compact transverse drum assembly.
-- Planted/contact rule: No ground contact in normal operation; hover datum and shadow communicate altitude.
+- Locomotion / operation: Ground vehicle; the large treaded wheel carries the compact chassis along surface routes.
+- Planted/contact rule: The dominant wheel remains in ground contact during travel; no flight or hover state.
 
 | Pivot | Parent | Axis/path and rest-to-extreme motion | Presentation driver |
 |---|---|---|---|
-| `Pivot_Drum` | Asset_MonoJet | restrained axle rotation if needed for propulsion presentation | flight thrust presentation |
+| `Pivot_Wheel` | Asset_MonoJet | wheel rotation follows ground travel while preserving the single-wheel silhouette | ground travel presentation |
 | `Pivot_SignalDish` | Asset_MonoJet | small bounded signal or aim arc while remaining attached beside the controls | survey or attack presentation |
 
 - Required beats:
-  - Idle air loiter.
-  - Travel banks the compact asymmetric body without helicopter bob.
+  - Idle remains planted on the single wheel.
+  - Travel rolls along ground routes; no aircraft banking or hover bob.
   - Attack aligns the operator wedge before fire.
-  - Damage destabilizes the drum/nozzle assembly; destruction separates it from the operator platform.
+  - Damage can destabilize the wheel/nozzle assembly; destruction separates it from the operator platform.
 - Animation consumes authoritative state and never decides gameplay timing or results.
 
 ## G. Presentation hookups
 
-- Required presentation sockets: `Socket_Selection`, `Socket_Health`, `Socket_Weapon`, `Socket_Muzzle`, `Socket_Engine`, `Socket_AudioFlight`.
+- Required presentation sockets: `Socket_Selection`, `Socket_Health`, `Socket_Weapon`, `Socket_Muzzle`, `Socket_Engine`, `Socket_AudioDrive`.
 - These sockets are presentation references only and never own targeting, collision, movement, transport or production truth.
 - Identification Tile placement, icon silhouette, portrait camera and reduced-presentation fallback remain `HOLD — PRESENTATION AUDIT REQUIRED`.
 
@@ -118,7 +118,7 @@ Non-removable identity anchors:
 - Verified fact: stable identity, source evidence and the source-supported assemblies cited above.
 - Canon-derived interpretation: gameplay function, adaptation boundary, contact behavior and presentation drivers are explicitly labeled in the contract.
 - Remaining source/design decisions:
-  - The source does not prove that the drum rotates in operation; any rotation remains restrained presentation-only adaptation pending blockout review.
+  - The source establishes a treaded wheel and ground-vehicle silhouette. Exact wheel speed and chassis balance motion remain presentation details for T084.
 - Cross-roster silhouette and game-director review remain open; this contract does not authorize production modeling.
 
 ## I. Build handoff
