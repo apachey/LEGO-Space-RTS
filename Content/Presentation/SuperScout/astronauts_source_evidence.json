@@ -29,9 +29,9 @@
       "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
       "instructionPdfs": [{"url":"https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4130805.pdf","pageCount":2,"sha256":"25f9c0f5dc1f097829ff5c7491db0a7b3c192f3d3507c3f6861b86751243e303"}],
       "constructionRanges": [{"pages":"1-2","evidence":"Complete eleven-step Mono Jet build with side, top and final operator views."}],
-      "viewCoverage": {"front":"PARTIAL p2 final view","rear":"VERIFIED p2 steps 9-11","leftRight":"VERIFIED p1-2 construction rotation","top":"VERIFIED p1-2","threeQuarter":"VERIFIED p1 cover and p2 final","undersideInterior":"VERIFIED p1 bare plate and engine pod sequence","mechanism":"MISSING static micro-flyer"},
-      "findings": ["The Mono Jet is an extremely compact asymmetric one-person craft with no enclosed fuselage.","One dominant treaded cylindrical drum sits directly between a shrouded conical nozzle and the tiny operator platform.","The exposed operator, short wedge deck and small axle-mounted signal dish prevent it from reading as a long or symmetric fighter."],
-      "openGaps": ["The manual does not establish landing gear or control-surface motion; both remain presentation adaptations."]
+      "viewCoverage": {"front":"PARTIAL p2 final view","rear":"VERIFIED p2 steps 9-11","leftRight":"VERIFIED p1-2 construction rotation","top":"VERIFIED p1-2","threeQuarter":"VERIFIED p1 cover and p2 final","undersideInterior":"VERIFIED p1 bare plate and engine pod sequence","mechanism":"MISSING ground-motion sequence"},
+      "findings": ["The Mono Jet is an extremely compact asymmetric one-person craft with no enclosed fuselage.","One dominant treaded wheel sits directly between a shrouded conical nozzle and the tiny operator platform.","The exposed operator, short wedge deck and small axle-mounted signal dish prevent it from reading as a long or symmetric fighter."],
+      "openGaps": ["The static manual does not establish terrain response, steering behavior or exact wheel motion; these remain presentation details."]
     },
     {
       "setId": "7312",

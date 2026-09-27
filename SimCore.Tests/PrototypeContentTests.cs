@@ -99,6 +99,20 @@ public sealed class PrototypeContentTests
     }
 
     [Test]
+    public void MonoJetUsesGroundMovementAndGroundTargeting()
+    {
+        PrototypeContentCatalog catalog = PrototypeContentFactory.CreateM2Catalog();
+        Assert.That(catalog.TryGetMovement("movement.astronauts.mono_jet", out PrototypeMovementProfile movement), Is.True);
+        Assert.That(catalog.TryGetEntity("unit.astronauts.mono_jet", out PrototypeEntityDefinition monoJet), Is.True);
+
+        Assert.Multiple(() =>
+        {
+            Assert.That(movement.Layer, Is.EqualTo(MovementLayer.Ground));
+            Assert.That(monoJet.Combat.TargetLayer, Is.EqualTo(CombatTargetLayer.Ground));
+        });
+    }
+
+    [Test]
     public void M8T071CatalogContainsExactlyTheCanonicalThirtyOneInfrastructureRoster()
     {
         PrototypeContentCatalog catalog = PrototypeContentFactory.CreateM2Catalog();

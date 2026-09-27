@@ -67,7 +67,7 @@ Non-removable identity anchors:
 - Nearest-confusion baseline:
 
 - `unit.rock_raiders.rapid_rider` — Both are small low Rock Raider utility craft. Mitigations: Hover Scout has one flat survey deck; Rapid Rider has two parallel hulls. / Hover Scout carries a forward scanner; Rapid Rider carries paired rear propulsion. / Hover Scout reads as single-seat information equipment; Rapid Rider preserves an open passenger/cargo gap.
-- `unit.martians.double_hover` — The draft sheet exposes two tiny open survey sleds with similarly low parallel masses. Mitigations: Hover Scout must read as one continuous deck; Double Hover must preserve two long separated runners. / Hover Scout places one scanner bar at the nose; Double Hover places deliberately unlike equipment masses behind the rider. / Hover Scout uses a compact single-seat centre; Double Hover keeps a long fork gap visible from above.
+- `unit.martians.double_hover` — The draft sheet exposes two tiny open survey sleds with similarly low parallel masses. Mitigations: Hover Scout must read as one continuous deck; Double Hover must preserve two long separated runners. / Hover Scout places one scanner bar at the nose; Double Hover has a centered rider and round rear dish. / Hover Scout uses a compact single-seat centre; Double Hover keeps a long fork gap visible from above.
 
 ## D. Construction contract
 

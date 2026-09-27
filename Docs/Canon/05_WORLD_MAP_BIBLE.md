@@ -2791,9 +2791,9 @@ Large units such as:
 
 use larger avoidance radii.
 
-They cannot visually clip through narrow rock arches or tight station corridors even where a Mono Jet might fit.
+They cannot visually clip through narrow rock arches or tight station corridors even where the Mono Jet's wheel can pass.
 
-Maps with enclosed air routes therefore author sufficient clearance explicitly.
+Maps with enclosed air routes therefore author sufficient clearance for aircraft; the Mono Jet uses the ground route.
 
 ---
 
@@ -2893,7 +2893,6 @@ Phase 05 adds:
 ## TRUE AIR
 
 - Tunnel Transport;
-- Mono Jet;
 - Mission Fighter;
 - Switch Fighter in Flight state;
 - Recon Dropship;

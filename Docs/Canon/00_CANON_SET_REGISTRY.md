@@ -73,7 +73,7 @@ The distinction is physically verifiable. For example, 1195 *Alien Encounter* co
 | 7303 | Jet Scooter | 2001 | Life on Mars | Retail | Martians | Martian Jet Scooter; same model as 1415. | Ch, V |
 | 7308 | Double Hover | 2001 | Life on Mars | Alternate/reissue | Martians | Another release of the Double Hover model rather than a new design. | Ch, V |
 | 7309 | Rover | 2001 | Life on Mars | Alternate/reissue | Astronauts | Another release of the Rover model rather than a new design. | Ch, V |
-| 7310 | Mono Jet | 2001 | Life on Mars | Retail | Astronauts | Compact one-person human jet/aircraft; Assistant. Strong improvised-explorer visual language. | Ch, V |
+| 7310 | Mono Jet | 2001 | Life on Mars | Retail | Astronauts | Compact one-person human monowheel scout with one dominant treaded wheel; Assistant. Strong improvised-explorer visual language. | Ch, V |
 | 7311 | Red Planet Cruiser | 2001 | Life on Mars | Retail | Martians | Compact Martian cruiser/vehicle with characteristic blue/sand-red/trans-neon-green visual language; Altair. | Ch, V |
 | 7312 | T3-Trike | 2001 | Life on Mars | Retail | Astronauts | Large three-wheel human surface explorer with rough-terrain wheels/suspension and modular centre section; Doc. Designed to interact with the theme's modular vehicle system. ([lego.com](https://www.lego.com/en-us/service/building-instructions/7312?utm_source=chatgpt.com)) | Ch, V |
 | 7313 | Red Planet Protector | 2001 | Life on Mars | Retail | Martians | Transforming/modular Martian protector vehicle/mech; Centauri. Recognizable large articulated Martian machinery. | Ch, V |

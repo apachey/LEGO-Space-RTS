@@ -111,6 +111,11 @@ def source_evidence_block(
         )
         findings = "\n".join(f"  - {finding}" for finding in record["findings"])
         gaps = "\n".join(f"  - {gap}" for gap in record["openGaps"])
+        correction = record.get("postAuditCorrection")
+        correction_text = (
+            f"\n\n### {correction['title']}\n\n{correction['text']}"
+            if correction else ""
+        )
         assembly = record.get("sourceAssembly")
         assembly_text = ""
         if assembly:
@@ -131,7 +136,7 @@ def source_evidence_block(
             f"- Construction map:\n{ranges}\n"
             f"- View/mechanism coverage: {coverage}\n"
             f"- Verified findings:\n{findings}{assembly_text}\n"
-            f"- Remaining evidence gaps:\n{gaps}"
+            f"- Remaining evidence gaps:\n{gaps}{correction_text}"
         )
     if not blocks:
         return "`PENDING` — this source family has not yet received its visual PDF/page-range audit."

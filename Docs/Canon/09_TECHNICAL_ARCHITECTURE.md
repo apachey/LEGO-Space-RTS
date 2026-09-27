@@ -5177,7 +5177,7 @@ The following matrix establishes an implementation path for all 35 buildable uni
 | Expedition Crew | Foot / Tiny | weak tool | build/repair/refit labor | two human lineages | service jobs |
 | Rover | Wheeled / Small | light | scout | rugged Field | survey |
 | T3-Trike | Rough wheel / Medium | Escort/Survey | Mission Refit | three-wheel silhouette | config swap |
-| Mono Jet | Air / Small | light harassment | scout | small flyer | air layer |
+| Mono Jet | Wheeled ground / Small | light harassment | scout | single dominant treaded wheel, open operator wedge and offset nozzle | ground layer |
 | Solar Explorer | Ground / Large | defensive pulse | deploy service/transport | solar modules | Forward Service |
 | Mission Fighter | Air / Small | AA specialist | — | Mission fighter | air targeting |
 | MX-41 Switch Fighter | Ground/Air / Medium | mode weapons | transform | physical transformation | identity retention |

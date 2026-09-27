@@ -1907,7 +1907,7 @@ This preserves the Phase 03 industrial-production architecture.
 | Expedition Crew | MB-01 Eagle Command Base | None | 50 | 0 | 0 | 1 | 16s |
 | Rover | Field Systems Garage | None | 70 | 5 | 0 | 1 | 18s |
 | T3-Trike | Field Systems Garage | None | 110 | 15 | 0 | 2 | 30s |
-| Mono Jet | MB-01 Eagle Command Base light flight rack | Solar Energy Array | 100 | 35 | 0 | 1 | 32s |
+| Mono Jet | MB-01 Eagle Command Base light vehicle rack | Solar Energy Array | 100 | 35 | 0 | 1 | 32s |
 | Solar Explorer | Field Systems Garage | Field Sustainment Package | 180 | 40 | 1 | 4 | 50s |
 | Mission Fighter | Flight Operations Pad | Aerospace Coordination | 140 | 55 | 1 | 2 | 40s |
 | MX-41 Switch Fighter | Mission Vehicle Bay | Switchframe Actuation | 170 | 60 | 1 | 3 | 45s |
@@ -1918,7 +1918,7 @@ This preserves the Phase 03 industrial-production architecture.
 | MT-201 Ultra-Drill Walker | Mission Vehicle Bay | Deep Mission Drilling | 320 | 90 | 3 | 6 | 75s |
 | MX-81 Hypersonic Operations Aircraft | Flight Operations Pad | Integrated Expedition Command | 380 | 130 | 4 | 6 | 90s |
 
-Mono Jet's light craft rack is incorporated into the official-derived Eagle Command Base rather than requiring a second invented early air building.
+Mono Jet's light vehicle rack is incorporated into the official-derived Eagle Command Base rather than requiring a second early production building.
 
 ---
 
@@ -2483,7 +2483,7 @@ Immediately buildable:
 - Solar Energy Array;
 - Frontier Extraction Station.
 
-Mono Jet becomes available after a Solar Array from the Command Base light flight rack.
+Mono Jet becomes available after a Solar Array from the Command Base light vehicle rack.
 
 ---
 
@@ -2929,7 +2929,7 @@ MB-01 Eagle Command Base
 
 Command Base  
 → Solar Energy Array  
- → Mono Jet from Command flight rack
+ → Mono Jet from Command vehicle rack
 
 Command Base  
 → Frontier Extraction Station
@@ -4232,7 +4232,7 @@ Phase 04 can establish that:
 
 - Chrome Crusher is economically much heavier than Loader Dozer;
 - Alien Mothership represents a major strategic investment;
-- Mono Jet is a cheaper aerospace asset than MX-81;
+- Mono Jet is an inexpensive ground scout compared with MX-81;
 - Excavation Searcher is an advanced Martian investment.
 
 Whether any of those machines wins a specific numerical combat exchange belongs to Combat & Balance.

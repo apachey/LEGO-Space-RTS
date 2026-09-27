@@ -36,15 +36,19 @@ Open question: The faction-internal construction, motion, socket and material dr
 - Evidence state: `OFFICIAL_PDF_VISUALLY_AUDITED`
 - Evidence links: [official instruction PDF 1](https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4156313.pdf)
 - Construction map:
-  - Evidence pages 1: Complete seven-step Double Hover build with twin long forward runners, open rider deck and two unlike rear equipment masses.
+  - Evidence pages 1: Complete seven-step Double Hover build with twin long forward runners, open rider deck, front control panel and round printed dish behind the rider.
   - Evidence pages 2: Promotional reverse page; no additional construction evidence.
 - View/mechanism coverage: front=PARTIAL p1 cover and final step; rear=PARTIAL p1 steps 5-7; leftRight=PARTIAL p1 construction sequence; top=VERIFIED p1 steps 1-7; threeQuarter=VERIFIED p1 cover and final step; undersideInterior=PARTIAL p1 bare plate sequence; mechanism=MISSING static micro-build only
 - Verified findings:
   - Double Hover is a narrow open sled on two long parallel forward runners, not a platform balanced above two circular hover discs.
-  - The exposed rider sits between asymmetrical rear modules: one large round dish-like hover/engine mass and one compact block.
-  - The blunt parallel fork silhouette is the clearest distinction from the longer, nozzle-led Jet Scooter.
+  - The official three-quarter view shows the round printed dish behind the rider and the separate compact control panel in front; it does not establish lateral asymmetry.
+  - The blunt parallel fork silhouette and compact centered rider deck distinguish it from the longer, nozzle-led Jet Scooter.
 - Remaining evidence gaps:
-  - Clean rear and underside views are still required before fixing lift, propulsion and landing contacts.
+  - The official instructions do not provide a clean underside view or prove the function of the printed dish. Director-supplied front, side and rear/top views resolve the visible symmetry and module order; propulsion and underside lift remain unknown.
+
+### Source correction — multi-angle review 2026-09-26
+
+The original T082 reading mistook the front control panel for a second rear-side module because the low-resolution three-quarter instruction view foreshortens the vehicle. The director supplied a clear completed-model photo and four video-frame screenshots. The front and rear/top frames show matched left/right runners and orange grilles, a centered rider/control line and one round dish centered behind the rider; the control panel is ahead of the rider. These supplied files are supplemental direct visual checks, not official LEGO imagery. Their filenames, dimensions and SHA-256 hashes are recorded in `ArtSource/M85/T083/DoubleHoverV1/source_evidence_manifest.json`; original publisher URLs were not included. This correction supersedes the earlier asymmetry reading while leaving canon, gameplay and acceptance gates unchanged.
 
 Any `PARTIAL` or `MISSING` view remains an explicit gap. One flattering three-quarter image is never sufficient.
 
@@ -52,22 +56,22 @@ Any `PARTIAL` or `MISSING` view remains an explicit gap. One flattering three-qu
 
 ## C. Recognition contract
 
-**Silhouette thesis:** A tiny open scout on two long parallel forward runners, balanced by unlike rear equipment modules around its rider.
+**Silhouette thesis:** A tiny open scout on two long parallel forward runners, with a centered rider and round printed dish aligned along the centerline.
 
 Non-removable identity anchors:
 
-- paired long forward runners
+- paired long forward runners and orange grilles
 - central exposed rider
-- one round rear hover mass beside one block
+- front control panel and centered round rear dish
 
 - Rejected V1 blind-review code: `S64`. Historical failed boards: [24-cell](../Silhouettes/blind_24_cells.svg), [44-cell](../Silhouettes/blind_44_cells.svg), [72-cell](../Silhouettes/blind_72_cells.svg). The game director recognized 0/66 at 24 cells; this primitive concept is not an approved model or accepted evidence.
 - Palette and material hierarchy: Blue and sand-red with translucent-neon-green accents, open platforms and visibly articulated mechanics.
 - Forbidden genericization: Do not make the asset Alien-lite, a smooth energy object or a joke contraption. Pumps, tubes, legs, clamps and platforms carry identity.
 - Nearest-confusion baseline:
 
-- `unit.martians.jet_scooter` — Both are tiny open Martian ground-hover craft. Mitigations: Double Hover has two long forward runners and unlike rear modules; Jet Scooter has one long spine with paired side tubes. / Double Hover ends in blunt parallel forks; Jet Scooter points a cluster of orange nozzles forward. / Double Hover reads short and laterally offset; Jet Scooter reads narrow and aggressively directional.
-- `unit.martians.aero_skiff` — Both are small open Martian utility platforms. Mitigations: Double Hover keeps two long runners close to the ground; Aero Skiff must preserve an elevated airborne deck and visible lift mass. / Double Hover carries one operator between unlike rear modules; Aero Skiff preserves a separate passenger/cargo perch. / Double Hover points two straight forks forward; Aero Skiff retains the composite source family's intentionally asymmetric deck.
-- `unit.rock_raiders.hover_scout` — The draft sheet exposes two tiny open survey sleds with similarly low parallel masses. Mitigations: Hover Scout must read as one continuous deck; Double Hover must preserve two long separated runners. / Hover Scout places one scanner bar at the nose; Double Hover places deliberately unlike equipment masses behind the rider. / Hover Scout uses a compact single-seat centre; Double Hover keeps a long fork gap visible from above.
+- `unit.martians.jet_scooter` — Both are tiny open Martian hover craft. Mitigations: Double Hover has two long forward runners and a compact centered rider deck; Jet Scooter has one long spine with paired side tubes. / Double Hover ends in blunt parallel forks; Jet Scooter points a cluster of orange nozzles forward. / Double Hover reads as a compact forked sled; Jet Scooter reads narrow and aggressively directional.
+- `unit.martians.aero_skiff` — Both are small open Martian utility platforms. Mitigations: Double Hover keeps two long runners close to the ground; Aero Skiff must preserve an elevated airborne deck and visible lift mass. / Double Hover has one centered rider and centered round rear dish; Aero Skiff preserves a separate passenger/cargo perch. / Double Hover points two straight forks forward; Aero Skiff retains the composite source family's intentionally asymmetric deck.
+- `unit.rock_raiders.hover_scout` — The draft sheet exposes two tiny open survey sleds with similarly low parallel masses. Mitigations: Hover Scout must read as one continuous deck; Double Hover must preserve two long separated runners. / Hover Scout places one scanner bar at the nose; Double Hover has a centered rider and round rear dish. / Hover Scout uses a compact single-seat centre; Double Hover keeps a long fork gap visible from above.
 
 ## D. Construction contract
 
@@ -75,17 +79,17 @@ Non-removable identity anchors:
 - Semantic part map:
   - Two long parallel forward runners — create the blunt forked scout silhouette — SOURCE_VERIFIED.
   - Central exposed rider deck — preserves the micro-machine scale — SOURCE_VERIFIED.
-  - Unlike rear masses — one round hover/engine dish beside one compact block — SOURCE_VERIFIED.
-- Structural load path: A narrow central deck joins the paired runners and supports the rider between two deliberately asymmetric rear equipment masses.
-- Repeated modules / connection grammar: Runner pair, open rider deck, round rear hover mass and opposite equipment block remain readable.
-- Source-faithful versus adapted boundary: Hover behavior and network-information signals are adapted; do not replace the runners with circular pads or mirror the rear modules.
+  - Centered round printed dish behind the rider and separate printed control panel ahead — placement SOURCE_VERIFIED; mechanical function UNKNOWN.
+- Structural load path: A narrow central deck joins the paired runners and supports the centered rider; preserve the visible longitudinal arrangement of front control panel and rear dish.
+- Repeated modules / connection grammar: Runner pair and orange grille pair flank the open deck; rider, control panel and round dish stay aligned around the centerline.
+- Source-faithful versus adapted boundary: Hover behavior and network-information signals are adapted; preserve paired runners and do not infer an unseen lift mechanism from the printed dish.
 
 ## E. Material and texture contract
 
 - Geometry must carry:
-  - paired long forward runners
+  - paired long forward runners with lateral symmetry
   - open central rider deck
-  - unlike rear equipment masses
+  - centered rear round dish and separate front control panel
 - Accepted master-material roles: `Body`, `Accent`, `Tool`, `Glass`, `Signal`, `Neutral`.
 - Reusable texture requirements:
   - `mar_open_frame_surface` — Restrained molded variation for blue, sand-red and neutral open frames without faking connections or turning Martians into polished Alien machines. Channels: Tangent-space normal and linear roughness; body colors remain parametric. Resolution: 2048x2048; texel density: 256 px/m at Close; tiling: Shared model-space 3 m repeat across connected structural frames.; LOD fallback: Half strength at Combat; master roughness only at Strategic. Provenance/state: Project-authored procedural source informed by verified Life on Mars machinery; human review required. `SPECIFIED_NOT_AUTHORED`.
@@ -105,7 +109,7 @@ Non-removable identity anchors:
 | `Pivot_RunnerRight` | Asset_DoubleHover | mirrored bounded heave | presentation ground response |
 
 - Required beats:
-  - Idle rider scans while rear masses remain asymmetric.
+  - Idle rider scans while the centered dish and paired runners remain aligned.
   - Travel keeps the fork level and close to terrain.
   - Station-network information uses one bounded signal pulse.
   - Tube loading aligns runners to the route; destruction preserves the paired fork silhouette.
@@ -122,7 +126,7 @@ Non-removable identity anchors:
 - Verified fact: stable identity, source evidence and the source-supported assemblies cited above.
 - Canon-derived interpretation: gameplay function, adaptation boundary, contact behavior and presentation drivers are explicitly labeled in the contract.
 - Remaining source/design decisions:
-  - Rear propulsion and underside lift remain bounded until cleaner source views appear.
+  - The printed dish's function, rear propulsion and underside lift remain unverified; do not invent visible mechanics from the static source.
 - Cross-roster silhouette and game-director review remain open; this contract does not authorize production modeling.
 
 ## I. Build handoff

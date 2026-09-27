@@ -31,7 +31,7 @@
     {"stableId":"unit.astronauts.expedition_crew","ratios":[0.60,1.80,0.55],"core":"person","mobility":"feet2","hero":"field_pack_tool","frame":"sealed","negative":"arm_gap"},
     {"stableId":"unit.astronauts.rover","ratios":[1.25,0.90,1.60],"core":"vehicle","mobility":"wheels2_large","hero":"sensor_bar","frame":"open","negative":"cockpit"},
     {"stableId":"unit.astronauts.t3_trike","ratios":[1.80,1.25,2.35],"core":"vehicle","mobility":"wheels3","hero":"module_bay","frame":"suspension","negative":"module_gap"},
-    {"stableId":"unit.astronauts.mono_jet","ratios":[1.55,0.65,2.40],"core":"aircraft","mobility":"short_wings","hero":"single_jet","frame":"open","negative":"cockpit"},
+    {"stableId":"unit.astronauts.mono_jet","ratios":[1.55,0.65,2.40],"core":"monowheel_trike","mobility":"single_treaded_wheel","hero":"offset_shrouded_nozzle","frame":"open","negative":"cockpit"},
     {"stableId":"unit.astronauts.solar_explorer","ratios":[2.30,1.45,4.60],"core":"convoy","mobility":"wheels_many","hero":"solar_wings","frame":"modules","negative":"module_gaps"},
     {"stableId":"unit.astronauts.mission_fighter","ratios":[2.25,0.75,2.55],"core":"aircraft","mobility":"swept_wings","hero":"compact_canopy","frame":"sealed","negative":"wing_notches"},
     {"stableId":"unit.astronauts.mx41_switch_fighter","ratios":[2.15,1.25,2.75],"core":"transformer","mobility":"wheels6","hero":"folding_wings","frame":"hinged","negative":"hinge_gaps"},
