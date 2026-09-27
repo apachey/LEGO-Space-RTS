@@ -6,10 +6,9 @@ Historical snapshots linked below are not current instructions.
 
 ## Accepted baseline
 
-- Current accepted workflow base: `e414f659` on `origin/codex/m85-t082`,
-  merging cleanup PR #15 over director-accepted T082 `633542a`.
-- Local `codex/m85-t083` is fast-forwarded to that merge; its uncommitted
-  design work is preserved above it. Older `origin/main` is not this task's base.
+- Accepted integration base: `4858c32`, merge PR #16 (T083).
+- T084 uses the existing checkout on `codex/m85-t084-hover-scout`;
+  no old stash or T085 HQ work is applied.
 - Core remains Godot 4.7.1-stable .NET/C#, engine-independent deterministic
   SimCore, fixed 20 Hz and project-owned navigation. No architecture change.
 
@@ -37,8 +36,8 @@ The complete M8 data roster alone is not M9 Skirmish Alpha presentation.
 - M8.5 T083: all 35 unit visual design packages are complete and explicitly
   director-accepted. The acceptance-aware generator preserves accepted package
   artifacts and checks proposal-owned outputs. T083 targeted design-package
-  verification passed on 2026-09-26; the branch is ready for PR review and is
-  not merged. T084 has not started.
+  verification passed on 2026-09-26; PR #16 is merged at `4858c32`.
+  T084 has started for Hover Scout only.
 - T081: Blender → GLB → Godot production pipeline is implemented, verified
   and director-accepted; scale, orientation, LODs, pivots/sockets and materials
   have an accepted reference fixture.
@@ -53,10 +52,13 @@ The complete M8 data roster alone is not M9 Skirmish Alpha presentation.
 
 ## Work in progress
 
-- T083 is complete on `codex/m85-t083`; all 35 unit design packages are
-  director-accepted. The accepted targets and unit-specific T084 authorization
-  states are recorded in `M85UnitDesign/registry.json`. No production model has
-  started. Crew's prior acceptance was reconfirmed on
+- T083 is merged via PR #16; all 35 accepted packages and per-unit T084
+  authorization are in `M85UnitDesign/registry.json`. Hover Scout is the only
+  T084 model implemented here: an unmerged candidate awaiting director visual
+  review. [Production/review](T084_HOVER_SCOUT_PRODUCTION.md) documents the
+  editable Blender source, reproducible GLB, three LODs and ordinary-game binding.
+  No other production model or T085 HQ work is started in this task.
+  Crew's prior acceptance was reconfirmed on
   2026-09-24. T3-Trike was director-accepted on 2026-09-24: 7312 Life on Mars
   is base Escort; after Field Survey Package research it may refit to the 7694
   Mars Mission Survey appearance. T084 is authorized for this unit only and
@@ -183,10 +185,17 @@ The complete M8 data roster alone is not M9 Skirmish Alpha presentation.
 
 ## Blockers and deferred gates
 
+- `BLOCKING_NOW`: Hover Scout visual approval against LEGO 4910 step 7,
+  including LEGO colour read, source fidelity and scale against current Crew.
+- [Independent Claude audit](T084_CLAUDE_AUDIT.md) applies throughout T084;
+  [issue status](T084_ISSUES.md) distinguishes pilot fixes, pending review and
+  deferred roster work. It is technical evidence, not canon.
+
 - T083 director-acceptance gate is complete: all 35 unit packages have explicit
   acceptance records. T084 remains authorized only for units marked in the
-  registry; Double Hover, Jet Scooter and Recon-Mech RP are not authorized.
-  No production model has started.
+  registry; Double Hover, Jet Scooter, Aero Skiff, Recon-Mech RP, Red Planet Protector
+  and Excavation Searcher are not authorized.
+  Only the Hover Scout candidate is implemented; it is not accepted.
 - `BLOCKING_LATER`: actual gameplay-camera/model-LOD review belongs to
   T084/T086 after production geometry exists; final animation belongs to T087.
 - Martian sources 1195/3750 retain bounded archival evidence gaps. Do not invent
@@ -202,10 +211,14 @@ The complete M8 data roster alone is not M9 Skirmish Alpha presentation.
 
 ## Next approved action
 
-T083 is complete and awaiting the user's PR review/merge. Do not begin T084
-until the director issues the next instruction. No production model has started.
-Design-only package work uses the targeted `design-package` profile; no game
-export, M6 networking or M7 exploration stack is required.
+Director visual review of the first Hover Scout candidate is the next action.
+Launch `Builds/macOS/Review Hover Scout.command`; Z/X/C = 24/44/72,
+Q/E = alternate angles, D = detail, P = diagnostic pivots, Space = brief signal,
+Esc = prepared ordinary game. Editable source, byte-reproducible GLB, three LODs,
+ordinary-game binding and macOS export exist; targeted assets/core and pilot
+checks pass. Hover Scout is NOT visually accepted. Stop here; no other model
+is authorized by this handoff. See [production/review](T084_HOVER_SCOUT_PRODUCTION.md),
+[independent audit](T084_CLAUDE_AUDIT.md) and [issue status](T084_ISSUES.md).
 
 ## Detailed records and historical evidence
 

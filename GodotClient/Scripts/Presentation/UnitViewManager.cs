@@ -261,6 +261,11 @@ public partial class UnitViewManager : Node3D
             tickDelta / (float)SimClock.TicksPerSecond, important, distanceCells);
         PresentationAnimationFrame frame = _animationDriver.Update(input, delta, _animationTuning);
         rig.Apply(frame, _animationTuning);
+        if (view.GetNodeOrNull<HoverScoutProductionView>("HoverScoutProduction") is { } production)
+        {
+            float zoom = camera is RtsCameraController rts ? rts.ZoomCells : 44f;
+            production.UpdateFromState(current, delta, zoom);
+        }
     }
 
     private void UpdateWeaponFeedback(MeshInstance3D view, PresentationEntity entity)
@@ -273,6 +278,11 @@ public partial class UnitViewManager : Node3D
         Vector3 forward = -view.GlobalBasis.Z.Normalized();
         Vector3 source = view.GlobalPosition + Vector3.Up * Math.Max(0.45f, view.Scale.Y * 0.42f) +
             forward * Math.Max(0.5f, Math.Max(view.Scale.X, view.Scale.Z) * 0.42f);
+        if (view.GetNodeOrNull<HoverScoutProductionView>("HoverScoutProduction") is { } production)
+        {
+            source = production.SurveySocket.GlobalPosition;
+            production.TriggerSignal();
+        }
         Vector3 target = source + forward * 2f;
         if (entity.WeaponFireTarget != EntityId.None && _views.TryGetValue(entity.WeaponFireTarget.Value, out MeshInstance3D? targetView))
             target = targetView.GlobalPosition + Vector3.Up * Math.Max(0.35f, targetView.Scale.Y * 0.32f);
@@ -342,7 +352,7 @@ public partial class UnitViewManager : Node3D
         float delta)
     {
         if (destructionStarted) _destructionDriver.Begin(entity.EntityId.Value);
-        Vector3 baseScale = BaseVisualScale(entity);
+        Vector3 baseScale = entity.ContentType == HoverScoutProductionView.ContentType ? Vector3.One : BaseVisualScale(entity);
         PresentationDestructionFrame frame = _destructionDriver.Update(entity.EntityId.Value, true,
             baseScale, delta, _destructionTuning);
         view.Scale = baseScale;
@@ -427,6 +437,7 @@ public partial class UnitViewManager : Node3D
         float ringRadiusWorld;
         float labelHeightWorld;
         PrimitiveMesh mesh;
+        bool productionHover = entity.ContentType == HoverScoutProductionView.ContentType;
         if (entity.SelectableKind == SelectableKind.Building && entity.BuildingWidth > 0 && entity.BuildingHeight > 0)
         {
             mesh = new BoxMesh { Size = new Vector3(1f, 1f, 1f) };
@@ -475,10 +486,12 @@ public partial class UnitViewManager : Node3D
                 break;
         }
 
+        if (productionHover) { visualScale = Vector3.One; labelHeightWorld = 1.95f; }
+
         MeshInstance3D view = new()
         {
             Name = $"SimEntity_{entity.EntityId.Value}_{entity.Footprint}",
-            Mesh = mesh,
+            Mesh = productionHover ? null : mesh,
             Scale = visualScale
         };
 
@@ -604,6 +617,9 @@ public partial class UnitViewManager : Node3D
             Billboard = BaseMaterial3D.BillboardModeEnum.Enabled, FixedSize = false, NoDepthTest = true
         };
         view.AddChild(brownoutLabel);
+        // Existing actor anchors are centred at y=.5; the authored asset root
+        // is ground-centred, so translate it down without rescaling it.
+        if (productionHover) view.AddChild(new HoverScoutProductionView { Position = new Vector3(0f, -.5f, 0f) });
         return view;
     }
 
@@ -758,7 +774,9 @@ public partial class UnitViewManager : Node3D
     {
         Node3D? bar = view.GetNodeOrNull<Node3D>("HealthBar");
         if (bar is null) return;
-        bar.GlobalPosition = view.GlobalPosition + Vector3.Up * HealthBarHeightWorld(entity);
+        bar.GlobalPosition = view.GetNodeOrNull<HoverScoutProductionView>("HoverScoutProduction") is { } production
+            ? production.HealthSocket.GlobalPosition
+            : view.GlobalPosition + Vector3.Up * HealthBarHeightWorld(entity);
         bar.GlobalRotation = Vector3.Zero;
         bar.Scale = Vector3.One;
         bar.Visible = entity.HasHealth && visible;

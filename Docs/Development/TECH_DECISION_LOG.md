@@ -1703,3 +1703,36 @@ simulation, public format, dependency or canon. All packets remain `HOLD`.
 
 This is preproduction implementation detail only. It changes no gameplay,
 simulation, public format, dependency or canon. All packets remain `HOLD`.
+
+## 2026-09-27 — T084 Hover Scout production pilot (candidate, unmerged)
+
+Scope: first Hover Scout model only, accepted base `4858c32`; no canon,
+SimCore, viewProfile/hash, dependencies, roster/HQ or movement changes.
+
+- Each authored LOD owns actual scanner mesh children under yaw then pitch.
+  Sidecar maps the same logical API to GLB-unique per-LOD names; the runtime
+  sets all three. Normal gameplay keeps them at rest per T083. Review motion
+  is explicitly diagnostic. Historical T081 fixture is preserved.
+- Nine authored LEGO material slots are bound to source-coloured M7 material
+  instances. Source polymer is nonmetallic; transparent source lenses/visor
+  do not emit. Only the flat tile slot is recoloured by team. A short signal
+  uses an existing presentation event/socket, not new simulation truth.
+- Stable ContentId selects the production GLB in UnitViewManager. The existing
+  actor wrapper, input, UI/health/selection and other-unit primitive fallbacks
+  remain. Ground-origin model receives translation, never footprint rescaling.
+- Model-local stud scale is .32 world units. Existing Crew proxy height is 1.45;
+  pilot proportions are approximately 1.52 tall. This is a candidate for visual
+  judgement, not a universal LEGO-mm/roster rule.
+- Blender 4.4.0 build 05377985c527 is recorded and version-gated. Independent
+  regeneration produces identical GLB bytes. New version needs revalidation.
+- Runtime geometry is joined by assembly/material: 12 mesh/surfaces per LOD;
+  ceilings 16 surfaces and 11000/4000/2000 triangles. These are pilot technical
+  budgets, not new canonical global limits. Zoom LODs preserve the silhouette.
+- Sidecar validator checks transformed bounds, actual descendants, sockets,
+  material slots, counts, import settings and content hash. Runtime asserts
+  pivot motion, team isolation and zoom switching. Original T081 still checked.
+- 45-model rendering is DIAGNOSTIC. Full mixed battle and remaining audit
+  issues are BLOCKING_LATER; director appearance acceptance is BLOCKING_NOW.
+
+Records: [production/review](T084_HOVER_SCOUT_PRODUCTION.md),
+[independent audit](T084_CLAUDE_AUDIT.md), [issue status](T084_ISSUES.md).

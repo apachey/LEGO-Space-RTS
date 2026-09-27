@@ -217,3 +217,10 @@ PASS/FAIL); Regression coverage; Build (actual path or not produced); Manual
 playtest requested; Risks/unresolved issues; Canon impact (normally NONE);
 Branch/worktree and merge status. Put product results first and bookkeeping
 later. Do not fill empty fields with unnecessary technical detail.
+
+## T084 independent technical audit
+
+Read [Claude independent T084 audit](Docs/Development/T084_CLAUDE_AUDIT.md)
+and [T084 issue status](Docs/Development/T084_ISSUES.md) throughout T084 and
+for subsequent production models. The audit is technical evidence, not approved
+canon. Update issue status after each completed model.

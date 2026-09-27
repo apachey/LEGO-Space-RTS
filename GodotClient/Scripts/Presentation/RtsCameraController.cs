@@ -7,6 +7,7 @@ public partial class RtsCameraController : Camera3D
 {
     private Vector3 _focus = new(160f, 0f, 160f);
     private float _zoomCells = 44f;
+    public float ZoomCells => _zoomCells;
     private float _pitch = 58f;
     private float _yaw = 45f;
     private Vector2? _middleDragStart;

@@ -7,6 +7,7 @@ namespace LegoSpaceRTS.Client;
 
 public partial class RtsCompositionRoot : Node3D
 {
+    protected bool T084PreparedGame;
     private static bool _forceM7MaterialLab;
     private static bool _forceM7StyleLab;
     private static bool _forceM7PaletteLab;
@@ -19,6 +20,12 @@ public partial class RtsCompositionRoot : Node3D
     {
         Engine.MaxFps = 60;
         string[] commandLineArgs = OS.GetCmdlineUserArgs();
+        T084PreparedGame |= commandLineArgs.Contains("--t084-game");
+        if (commandLineArgs.Contains("--t084-review") && !T084PreparedGame)
+        {
+            AddChild(new T084HoverScoutReview());
+            return;
+        }
         if (_forceM85AssetPipelineLab || commandLineArgs.Contains("--m85-asset-pipeline"))
         {
             M85AssetPipelineLab lab = new();
@@ -70,7 +77,7 @@ public partial class RtsCompositionRoot : Node3D
         }
 
         InputBindings.ConfigureDefaults();
-        LoadedScenario scenario = RuntimeScenarioLoader.LoadActive();
+        LoadedScenario scenario = T084PreparedGame ? RuntimeScenarioLoader.LoadFirstControllable(2) : RuntimeScenarioLoader.LoadActive();
         SimulationWorld world = scenario.World;
 
         GodotSimBridge bridge = new() { Name = "SimulationBridge" }; AddChild(bridge); bridge.Configure(world, scenario.GameplayContentHash);
@@ -92,6 +99,14 @@ public partial class RtsCompositionRoot : Node3D
         GD.Print($"Prototype content source: {(scenario.LoadedFromCompiledData ? "compiled runtime data" : "built-in deterministic fallback")}, content hash={scenario.GameplayContentHash:X16}");
 
         M7LightingRig.AddNeutralGameplayRig(this);
+        if (T084PreparedGame)
+        {
+            PresentationEntity scout = bridge.Current!.Entities.First(e => e.ContentType == HoverScoutProductionView.ContentType && e.Owner == 0);
+            camera.FrameGroundPointAtViewport(scout.Position.ToWorld(.5f), new Vector2(.5f,.43f), 24);
+            if (commandLineArgs.Contains("--t084-smoke")) camera.SetProcess(false);
+            selection.SetSelection(new[] {scout.EntityId});
+            T084GameSmoke smoke = new(); AddChild(smoke); smoke.Configure(views, scout.EntityId);
+        }
 
         if (commandLineArgs.Contains("--smoke") || commandLineArgs.Contains("--capture-smoke"))
         {

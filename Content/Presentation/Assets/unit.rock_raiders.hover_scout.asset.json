@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "stableId": "unit.rock_raiders.hover_scout",
+  "productionStatus": "CANDIDATE_AWAITING_DIRECTOR",
+  "sourceClassification": "OFFICIAL-DIRECT",
+  "sourceSets": [
+    "4910"
+  ],
+  "sourceTarget": "SOURCE_LOCKED official completed step 7, instruction page 1",
+  "sourceBlend": "ArtSource/M85/unit.rock_raiders.hover_scout/unit.rock_raiders.hover_scout.blend",
+  "runtimeGlb": "GodotClient/Assets/M85/unit.rock_raiders.hover_scout/unit.rock_raiders.hover_scout.glb",
+  "rootNode": "Asset_HoverScout",
+  "generator": "tools/blender/generate_t084_hover_scout.py",
+  "blenderVersion": "4.4.0 (05377985c527)",
+  "coordinateContract": {
+    "blenderUp": "+Z",
+    "blenderForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "worldUnitsPerBlenderMetre": 1,
+    "worldUnitsPerBuildCell": 2,
+    "rootOrigin": "ground-contact-centre"
+  },
+  "footprintClass": "Small",
+  "studWorldUnits": 0.32,
+  "crewScaleReference": "existing 1.45 world unit Crew proxy; pilot standard source proportions, no rescale at import",
+  "lods": [
+    {
+      "name": "Close",
+      "root": "LOD_Close",
+      "minimumTriangles": 9768,
+      "maximumTriangles": 11000,
+      "triangles": 9768,
+      "meshes": 12,
+      "surfaces": 12,
+      "maximumMeshes": 16,
+      "maximumSurfaceDraws": 16
+    },
+    {
+      "name": "Combat",
+      "root": "LOD_Combat",
+      "minimumTriangles": 3306,
+      "maximumTriangles": 4000,
+      "triangles": 3306,
+      "meshes": 12,
+      "surfaces": 12,
+      "maximumMeshes": 16,
+      "maximumSurfaceDraws": 16
+    },
+    {
+      "name": "Strategic",
+      "root": "LOD_Strategic",
+      "minimumTriangles": 1646,
+      "maximumTriangles": 2000,
+      "triangles": 1646,
+      "meshes": 12,
+      "surfaces": 12,
+      "maximumMeshes": 16,
+      "maximumSurfaceDraws": 16
+    }
+  ],
+  "lodBounds": {
+    "Close": {
+      "min": [
+        -0.9599999785423279,
+        0.1119999960064888,
+        -0.9599999785423279
+      ],
+      "max": [
+        0.9599999785423279,
+        1.7983998954296112,
+        0.9599999785423279
+      ]
+    },
+    "Combat": {
+      "min": [
+        -0.9599999785423279,
+        0.1119999960064888,
+        -0.9599999785423279
+      ],
+      "max": [
+        0.9599999785423279,
+        1.7983998954296112,
+        0.9599999785423279
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -0.9599999785423279,
+        0.1119999960064888,
+        -0.9599999785423279
+      ],
+      "max": [
+        0.9599999785423279,
+        1.7983998954296112,
+        0.9599999785423279
+      ]
+    }
+  },
+  "pivotBindings": {
+    "Close": {
+      "Pivot_ScannerYaw": "Pivot_ScannerYaw",
+      "Pivot_ToolPitch": "Pivot_ToolPitch"
+    },
+    "Combat": {
+      "Pivot_ScannerYaw": "Pivot_ScannerYaw_Combat",
+      "Pivot_ToolPitch": "Pivot_ToolPitch_Combat"
+    },
+    "Strategic": {
+      "Pivot_ScannerYaw": "Pivot_ScannerYaw_Strategic",
+      "Pivot_ToolPitch": "Pivot_ToolPitch_Strategic"
+    }
+  },
+  "requiredPivots": [
+    "Pivot_ScannerYaw",
+    "Pivot_ToolPitch"
+  ],
+  "requiredSockets": [
+    "Socket_Selection",
+    "Socket_Health",
+    "Socket_SurveyPulse",
+    "Socket_ScannerVfx",
+    "Socket_Lamp",
+    "Socket_AudioHover"
+  ],
+  "materialRoles": [
+    "Body",
+    "Accent",
+    "Neutral",
+    "Glass"
+  ],
+  "materialBindings": {
+    "Accent_LEGO_TeamTile": {
+      "role": "Accent",
+      "teamOnly": true,
+      "sourceColorLinear": [
+        0.0134117491543293,
+        0.47699978947639465,
+        0.868899405002594,
+        1
+      ]
+    },
+    "Accent_LEGO_Yellow": {
+      "role": "Accent",
+      "teamOnly": false,
+      "sourceColorLinear": [
+        0.911407470703125,
+        0.6038273572921753,
+        0.007194409146904945,
+        1
+      ]
+    },
+    "Body_LEGO_Blue": {
+      "role": "Body",
+      "teamOnly": false,
+      "sourceColorLinear": [
+        0,
+        0.10653922706842422,
+        0.4200332760810852,
+        1
+      ]
+    },
+    "Glass_LEGO_TransLime": {
+      "role": "Glass",
+      "teamOnly": false,
+      "sourceColorLinear": [
+        0.4200332760810852,
+        1,
+        0.0134117491543293,
+        0.5799999833106995
+      ]
+    },
+    "Glass_LEGO_TransOrange": {
+      "role": "Glass",
+      "teamOnly": false,
+      "sourceColorLinear": [
+        1,
+        0.09462962299585342,
+        0.0015479875728487968,
+        0.7200000286102295
+      ]
+    },
+    "Neutral_LEGO_Black": {
+      "role": "Neutral",
+      "teamOnly": false,
+      "sourceColorLinear": [
+        0.005642319563776255,
+        0.006941255647689104,
+        0.007985828444361687,
+        1
+      ]
+    },
+    "Neutral_LEGO_DarkGray": {
+      "role": "Neutral",
+      "teamOnly": false,
+      "sourceColorLinear": [
+        0.04811861738562584,
+        0.059692028909921646,
+        0.06649739295244217,
+        1
+      ]
+    },
+    "Neutral_LEGO_LightGray": {
+      "role": "Neutral",
+      "teamOnly": false,
+      "sourceColorLinear": [
+        0.40242353081703186,
+        0.4338795244693756,
+        0.44514554738998413,
+        1
+      ]
+    },
+    "Body_LEGO_Turquoise": {
+      "role": "Body",
+      "teamOnly": false,
+      "sourceColorLinear": [
+        0.002399380784481764,
+        0.21219463646411896,
+        0.18817411363124847,
+        1
+      ]
+    }
+  },
+  "textures": [],
+  "texturePlan": "T083 reusable atlases deferred; project-authored geometric pilot print interpretation, not source image baking",
+  "requiredStates": [
+    "rest",
+    "low-hover",
+    "short-source-scanner-signal",
+    "diagnostic-pivot-motion"
+  ],
+  "review": {
+    "designReview": "ACCEPTED_2026-09-24",
+    "gameDirectorAcceptance": "PENDING_VISUAL_REVIEW"
+  },
+  "evidence": "Docs/Development/M85UnitDesign/Batch01RockRaiders/References/hover_scout_source_manifest.json",
+  "provenance": "Project-authored geometry from official LEGO instruction; no downloaded geometry. LEGO sources remain research reference, no license inferred.",
+  "unknowns": [
+    "Source underside/interior remains unverified",
+    "Pilot print is source-informed interpretation, not an authenticated decal reproduction"
+  ],
+  "glbSha256": "567f65adf79b3d60b74bf46d6360c5a2fa8bdcb982e1b47c66eeab84edc2b65a",
+  "visualBoundsWorldUnits": {
+    "maximumWidth": 1.92,
+    "maximumHeight": 1.8,
+    "maximumLength": 1.92
+  }
+}
