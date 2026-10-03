@@ -2169,3 +2169,32 @@ An obsolete permanent-partial test was corrected to verify both the historical
 gap and closure only after new p41 evidence; partial-budget protection retained.
 62 evidence tests,13 resolver tests, source audit and targeted assets PASS.
 [Detailed evidence](T084_PART_IDENTITY_CLOSURE.md). No canon/game change.
+
+## 2026-10-03 — Bounded context routing and existing T083 gate coverage
+
+Keep permanent authority, canon, determinism, approval, Git and regression rules
+in AGENTS.md. Route player-facing setup, Godot automation and completion details
+to mandatory named sections of AGENT_WORKFLOW.md, preserving their original text.
+PROJECT_STATE remains the sole current-status source; T084_CONTEXT_MAP only locates
+records. Preserve the exact later local T084 state in a historical archive without
+promoting its diagnostic evidence or copying unrelated implementation.
+
+The unchanged `tools/verify.sh` already schedules `m85-t083-target-gate` for
+`--targeted design-package` and full/milestone/M9, not references or integration.
+A clean baseline `./tools/verify.sh --targeted workflow` failed two routing tests
+because their expected sets predated that gate. Add the existing gate to those
+sets and assert its BLOCKING_NOW label; retain exact-set assertions and all
+other stages/classifications. This repairs stale test expectations, not acceptance
+criteria or runtime routing. Evidence and preservation review:
+[context cleanup](CONTEXT_CLEANUP_REVIEW.md).
+
+## 2026-10-04 — Intermediate T084 checkpoint and content-preserving cleanup integration
+
+Preserve unfinished recovery work in `b3c4a25df682b929f01fc5059eb100237fe199f0`, separately from
+documentation cleanup `1e4827b`. Keep every newer technical entry and original
+research record. Existing exact state archive matches the pre-integration bytes;
+no duplicate snapshot is needed. Context routing now points to checkpointed tools,
+while ignored/private inputs remain outside Git. Missing pinned-library files are
+an explicit reproducibility limitation, not permission to weaken hash validation.
+No modeling, research closure, production promotion or main merge occurs here.
+[Scope and verification](T084_CHECKPOINT_INTEGRATION.md).

@@ -89,12 +89,39 @@ historical; missing evidence prevents a fully green T084 evidence suite.
 
 ## Documentation integration
 
-Pending in a separate commit after the intermediate checkpoint. Preserve newer
-issue and technical-log records; shorten current state without losing its exact
-archive. Context map must point to the checkpointed records, not label them as
-uncommitted. Retain mandatory playtest/headless procedures and unchanged gate
-routing. Next T084 action after this bounded task: restore the exact pinned
-research inputs, then continue installation-bound mixed panels/whole substitutes
-in a separate task; broad ownership research remains deprioritized.
+Intermediate checkpoint: `b3c4a25df682b929f01fc5059eb100237fe199f0`.
+Cleanup source: `1e4827bb549e1f4ddb37409352d4044e0f48cbf6`.
+Its nine-file patch is integrated by content into the working branch, separately
+from the checkpoint: shorter AGENTS and current state, mandatory workflow routes,
+exact historical archive, cleanup review, path map, issue/log additions and the
+existing-gate harness correction. Newer issue rows and all technical-log entries
+are retained; only the obsolete workflow issue status is marked resolved.
+The map now uses full paths to checkpointed tools/records and distinct private
+input locations. No runtime/routing/acceptance criterion changes occur here.
 
-Canon impact: NONE. Main merge, T084 closure and all production gates remain pending.
+The original state exactly matches the cleanup archive SHA-256
+`7b8d503e1dfdea83d60ed6be5a98fb98a37e4d292b42ffc0d01eeaf9dbd65e18`;
+no additional duplicate historical snapshot is necessary. Director override
+SHA-256 remains
+`c06065f764a8bb127412d9a468e99cd1fb698758aaca14bac633bb7a0335c110`.
+The three moved procedures remain verbatim and have mandatory AGENTS routes.
+The old /private/tmp validator and its prior-checkout hashes are historical
+only, not integration verification.
+
+- PASS: `./tools/verify.sh --targeted workflow`, three stages including all
+  five exact profile-routing tests, zero failures. Summary:
+  `Artifacts/Verification/20261003T214442Z-targeted-workflow-summary.txt`.
+- PASS: `python3 Artifacts/T084-Checkpoint/validate_integrated_preservation.py`:
+  exact archive; mandatory verbatim procedures; newer issue/log/recovery records;
+  private/source/override/evidence fingerprints; 66 map paths and owned-document
+  links/anchors; frozen candidate exact coverage/authorization; unchanged runtime,
+  canon, T083 and verify.sh; harness exactly matches the authorized cleanup patch.
+- PASS: `git diff --check` and staged whitespace review.
+
+The workflow mismatch is fixed; missing pinned-library evidence still prevents
+claiming the entire T084 suite green. No exported build or human playtest requested.
+Next T084 action in a separate task: restore exact pinned research inputs, then
+continue installation-bound mixed panels/whole substitutes; broad ownership
+research remains deprioritized. Production modeling and mass export stay paused.
+
+Canon impact: NONE. Main merge, T084 closure and production gates remain pending.

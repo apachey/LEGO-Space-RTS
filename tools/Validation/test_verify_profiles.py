@@ -23,8 +23,12 @@ class VerifyProfiles(unittest.TestCase):
         self.assertEqual(plan('--targeted', 'workflow')[0],
                          {'static', 'shell-syntax', 'profile-routing'})
         for scope in ('design-package', 'references'):
-            self.assertEqual(plan('--targeted', scope)[0],
-                             {'static', 'm85-super-scout', 'm85-review-guards'})
+            expected = {'static', 'm85-super-scout', 'm85-review-guards'}
+            if scope == 'design-package':
+                expected.add('m85-t083-target-gate')
+            self.assertEqual(plan('--targeted', scope)[0], expected)
+        self.assertIn('[BLOCKING_NOW T083] Production Design Target acceptance gate',
+                      plan('--targeted', 'design-package')[1])
 
     def test_default_core_does_not_sweep_historical_fixtures(self):
         expected = {'static', 'restore', 'build', 'godot-build', 'tests',
@@ -56,7 +60,8 @@ class VerifyProfiles(unittest.TestCase):
         self.assertEqual(full, (integration - {'m7-production'}) | {
             'm7-material', 'm7-style', 'm7-palette', 'm7-look', 'm7-acceptance',
             'golden100', 'replay', 'snapshot', 'stress60', 'content-regenerate',
-            'm85-asset-regenerate', 'macos-export', 'shell-syntax', 'profile-routing'})
+            'm85-asset-regenerate', 'macos-export', 'shell-syntax', 'profile-routing',
+            'm85-t083-target-gate'})
         self.assertEqual(plan('--milestone')[0], full)
         m9, m9_text = plan('--m9-acceptance')
         self.assertEqual(m9, full)
