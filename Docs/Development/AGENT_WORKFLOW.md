@@ -59,6 +59,7 @@ Not selected is not the same as PASS; `--list-stages` only prints the plan.
 | Five M6 ENet transport/authority/snapshot/reconnect/replay smokes | `network` | Yes | Yes |
 | T081 pipeline contract + imported asset round trip | `assets` | Yes | Yes |
 | T082 identity/source integrity + review recording guards | `references`, `design-package` | Yes | Yes |
+| Existing T083 Rover Production Design Target acceptance gate | `design-package` | No | Yes |
 | T064 material-master smoke (existing helper now selectable) | `material` | No | Yes |
 | M7 Style exploration, all four styles + independent outline | `style` | No | Yes |
 | M7 Palette exploration, six pages | `palette` | No | Yes |
@@ -135,3 +136,91 @@ This repository guidance does not itself modify user-level or system-wide
 Codex settings. A human may accept a safe prefix in the approval dialog or
 deliberately configure a reviewed rule; agents must not broaden those settings
 without explicit authorization.
+
+
+## Required task-specific procedures
+
+Read the applicable sections below before player-facing work, automated Godot
+launches, or any implementation handoff. These requirements moved verbatim from
+AGENTS.md; routing does not make them optional.
+
+## Human playtest and build handoff
+
+Automate objective checks (builds, tests, hashes, loading, serialization). Ask
+only for human judgement of feel, readability, visuals, audio or strategy.
+A player-facing task is not ready for playtest from engineering checks alone:
+
+1. Start from the exact playable opening and exported build the user will run.
+2. Provide deterministic fixtures for all required units, buildings, targets,
+   resources and visibility; supply setup/resources automatically.
+3. Center the camera/select the primary subject when practical. Name target
+   types precisely, especially Standard/Massive and unit/structure differences.
+4. Verify simultaneous UI states (selection, health, construction, progress),
+   not only overlays in isolation.
+5. Run the prepared path from a fresh launch and capture evidence from it.
+6. Leave only human judgement to the user: no farming, prerequisites, travel,
+   scouting or searching unless that setup itself is under test.
+
+For placeholders, implement minimum readable presentation of authoritative
+state; do not polish speculative animation before fixtures/entities/interaction
+are available. Say “ready for playtest” only after this gate succeeds, naming
+the preparation control and what appears.
+
+When task/environment allow, player-facing work should export a macOS debug
+app under `Builds/macOS/`, launchable without the editor. Claim a build only
+after successful export. Screenshots under `Artifacts/Screenshots/` supplement
+automated correctness and never replace human visual judgement.
+
+
+## Non-intrusive Godot automation
+
+Routine builds/tests must never open a visible editor/game window. On macOS,
+smokes use `--headless --disable-crash-handler` and the project-owned disposable
+immediate-exit path after recording the real result. Preserve actual failure
+codes; never mask in-test failures. Normal player/editor shutdown is unchanged.
+Viewport capture needs a real renderer: reuse valid evidence, start visible
+capture only when materially needed, tell the user first and use crash-safe
+exit after capture. A user-launched playtest is not an automated launch.
+
+
+## Communication and completion
+
+Use Ukrainian unless the user switches language. Code, commands, filenames and
+technical docs may remain English. Lead with visible game results, verification,
+human review needs and limitations. Explain necessary terminology in ordinary
+game-development language; do not require code/log inspection for routine work.
+Ask decisions in terms of visible consequences, not implementation choices.
+For failures: explain what breaks, player impact, whether fixed and what remains.
+Optional details belong under **Технічні деталі — якщо цікаво**.
+
+Work in substantial coherent batches. `+`, `далі` and approval of a property
+normally mean continue already-approved work, not another acknowledgement-only
+handoff. Record routine decisions and continue; one property's acceptance does
+not approve others. Construction blockouts are internal checks, not mandatory
+director gates. After dimensions are accepted, finish the authorized appearance;
+final appearance still needs acceptance before production integration.
+
+Hand off a substantive review result, completed bounded task or genuine blocker.
+Give concrete playtest steps with exact controls/subjects and expected behavior.
+Do not routinely narrate headless execution or repeat communication preferences.
+
+Every implementation completion report includes concise fields: What changed;
+Why; Files changed (grouped); Automated verification (exact commands and real
+PASS/FAIL); Regression coverage; Build (actual path or not produced); Manual
+playtest requested; Risks/unresolved issues; Canon impact (normally NONE);
+Branch/worktree and merge status. Put product results first and bookkeeping
+later. Do not fill empty fields with unnecessary technical detail.
+
+
+## Context and verification output
+
+After a check, read its exit status and saved summary first, then the relevant
+failure log. Retain full logs and all required assertions, PASS markers, failure
+codes, skipped-check reporting and gate classifications. Output limits must not
+replace execution or conceal failures. Do not rerun an unchanged passing check
+without new changes, failures or unresolved concerns.
+
+For T084, use [the context map](T084_CONTEXT_MAP.md) to locate the needed record;
+it is a path index, not another status or approval source. Update affected paths
+when moving files. Archive history rather than adding a task narrative to
+PROJECT_STATE.

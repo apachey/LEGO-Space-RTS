@@ -1736,3 +1736,21 @@ SimCore, viewProfile/hash, dependencies, roster/HQ or movement changes.
 
 Records: [production/review](T084_HOVER_SCOUT_PRODUCTION.md),
 [independent audit](T084_CLAUDE_AUDIT.md), [issue status](T084_ISSUES.md).
+
+## 2026-10-03 — Bounded context routing and existing T083 gate coverage
+
+Keep permanent authority, canon, determinism, approval, Git and regression rules
+in AGENTS.md. Route player-facing setup, Godot automation and completion details
+to mandatory named sections of AGENT_WORKFLOW.md, preserving their original text.
+PROJECT_STATE remains the sole current-status source; T084_CONTEXT_MAP only locates
+records. Preserve the exact later local T084 state in a historical archive without
+promoting its diagnostic evidence or copying unrelated implementation.
+
+The unchanged `tools/verify.sh` already schedules `m85-t083-target-gate` for
+`--targeted design-package` and full/milestone/M9, not references or integration.
+A clean baseline `./tools/verify.sh --targeted workflow` failed two routing tests
+because their expected sets predated that gate. Add the existing gate to those
+sets and assert its BLOCKING_NOW label; retain exact-set assertions and all
+other stages/classifications. This repairs stale test expectations, not acceptance
+criteria or runtime routing. Evidence and preservation review:
+[context cleanup](CONTEXT_CLEANUP_REVIEW.md).

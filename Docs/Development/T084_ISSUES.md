@@ -29,3 +29,12 @@ Last model: Hover Scout candidate, 2026-09-27; **not director-accepted**.
 | External target mirrors and hashes | **відкладено** | BLOCKING_LATER per affected unit. Existing local Hover Scout source manifest is retained. |
 | Shared LEGO/minifigure library | **відкладено** | Pilot generator is contained; do not turn it into a new asset-management subsystem. |
 | Production-specific damage/wreck animation, portraits/audio | **відкладено — T087/T089/T091** | Existing event/destruction paths remain; first model is not full M8.5 closure. No new animation-driven gameplay. |
+
+## Workflow harness — 2026-10-03 documentation branch
+
+The pre-existing profile-routing mismatch is corrected in `codex/context-cleanup`:
+the test now includes the already scheduled T083 target gate for design-package
+and full profiles, and asserts its BLOCKING_NOW label. No gate is removed or
+rerouted. [Cleanup evidence](CONTEXT_CLEANUP_REVIEW.md) records the baseline
+failure and verification. This branch contains no model fix or acceptance;
+retain newer local T084 issue records when integrating the documentation patch.

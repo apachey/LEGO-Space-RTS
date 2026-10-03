@@ -1,237 +1,94 @@
 # LEGO SPACE RTS — CURRENT PROJECT STATE
 
-The sole dynamic project-status handoff. Canon and newer Git evidence prevail;
-this summary distinguishes director acceptance from Git integration.
-Historical snapshots linked below are not current instructions.
+Sole dynamic project-status handoff. Canon and newer Git evidence prevail.
+Separate director acceptance, Git integration and diagnostic evidence. Historical
+snapshots and path indexes are not current instructions or production approval.
 
-## Accepted baseline
+## Accepted baseline and milestone
 
 - Accepted integration base: `4858c32`, merge PR #16 (T083).
-- T084 uses the existing checkout on `codex/m85-t084-hover-scout`;
-  no old stash or T085 HQ work is applied.
-- Core remains Godot 4.7.1-stable .NET/C#, engine-independent deterministic
-  SimCore, fixed 20 Hz and project-owned navigation. No architecture change.
-
-## Current milestone
-
-**M8.5 — Full Content & Presentation Production**, between M8 and M9.
-Phase 09C requires production designs/models for 35 units and 31 infrastructure
-entries, animation/VFX, icons/portraits, frontend/UI, audio and human acceptance.
-The complete M8 data roster alone is not M9 Skirmish Alpha presentation.
+- T084 candidate commit: `5032b28` on `codex/m85-t084-hover-scout`, unmerged.
+  Its later uncommitted work remains in that checkout. This documentation branch
+  preserves its 2026-10-03 status snapshot; it contains no recovery implementation.
+- **M8.5 — Full Content & Presentation Production**, between M8 and M9.
+  Phase 09C requires production designs/models for 35 units and 31 infrastructure
+  entries, animation/VFX, icons/portraits, frontend/UI, audio and human acceptance.
+  The M8 data roster alone is not M9 Skirmish Alpha presentation.
+- Godot 4.7.1-stable .NET/C#, engine-independent SimCore, fixed deterministic
+  20 Hz and project-owned navigation remain locked. No architecture change.
 
 ## Completed and accepted
 
-- M0–M6: simulation foundation, movement/selection/camera/fog, economy,
-  construction/production/capacity/energy, combat/repair/transport/transform,
-  faction systems and dedicated-server command/snapshot/reconnect/replay stack.
-- M7 production visual direction: **M7 Final, outline on**; accepted default
-  opens at 84 cells, with continuous 24–108 zoom and exact 24/44/72 review bands.
-  Current/Hybrid are comparison modes. Prototype geometry is not final art.
-- M7 material, lighting, animation, VFX/destruction, HUD and legal-minimap
-  foundations exist. Style/Palette/Look labs remain investigative tools;
-  historical exploration does not reopen the accepted production direction.
-- M8 T070–T074: 35 unit chassis, 31 infrastructure definitions, 38 research
-  definitions and 35 stable command families with canonical bindings and
-  content-reference validation. Approved T073 values are recorded separately.
-- M8.5 T083: all 35 unit visual design packages are complete and explicitly
-  director-accepted. The acceptance-aware generator preserves accepted package
-  artifacts and checks proposal-owned outputs. T083 targeted design-package
-  verification passed on 2026-09-26; PR #16 is merged at `4858c32`.
-  T084 has started for Hover Scout only.
-- T081: Blender → GLB → Godot production pipeline is implemented, verified
-  and director-accepted; scale, orientation, LODs, pivots/sockets and materials
-  have an accepted reference fixture.
-- T082: the complete 66-asset source/reference corpus is director-accepted.
-  Four faction audits cover 43 source records across 48 official books plus
-  one archival scan, with semantic construction/motion/material planning.
-- Renewed 24/44/72 diagnostic boards received positive general review.
-  There is no per-code 66/66 score; do not manufacture one or repeat that gate.
-- T082 accepts research and recognizable reference identity, not 66 final
-  production designs/models. T083 now provides the accepted design target for
-  each of the 35 units; production models remain a later phase.
+- M0–M6 simulation, movement/selection/camera/fog, economy/construction/production,
+  combat/repair/transport/transform, faction systems and dedicated-server stack.
+- M7 production direction: **M7 Final, outline on**, opening at 84 cells,
+  continuous 24–108 zoom and exact 24/44/72 review bands. Current/Hybrid remain
+  comparisons; Style/Palette/Look labs remain investigative, not new canon.
+- M8 T070–T074: 35 chassis, 31 infrastructure definitions, 38 research definitions,
+  35 stable command families and canonical bindings; approved T073 values retained.
+- T081 production pipeline and reference fixture are director-accepted.
+- T082 complete 66-asset source/reference corpus is director-accepted. Research
+  and recognizable identity are accepted, not 66 final production models.
+  Positive diagnostic-board review is not an invented per-code 66/66 score.
+- T083 all 35 unit design packages are director-accepted; PR #16 is merged.
+  [Registry](M85UnitDesign/registry.json) and individual Design Specs/decisions
+  retain each source target, adaptation and unit-specific T084 authorization.
 
-## Work in progress
+## Active unmerged work
 
-- T083 is merged via PR #16; all 35 accepted packages and per-unit T084
-  authorization are in `M85UnitDesign/registry.json`. Hover Scout is the only
-  T084 model implemented here: an unmerged candidate awaiting director visual
-  review. [Production/review](T084_HOVER_SCOUT_PRODUCTION.md) documents the
-  editable Blender source, reproducible GLB, three LODs and ordinary-game binding.
-  No other production model or T085 HQ work is started in this task.
-  Crew's prior acceptance was reconfirmed on
-  2026-09-24. T3-Trike was director-accepted on 2026-09-24: 7312 Life on Mars
-  is base Escort; after Field Survey Package research it may refit to the 7694
-  Mars Mission Survey appearance. T084 is authorized for this unit only and
-  remains unstarted. Rapid Rider uses the official LEGO 4920 appearance with one
-  driver; the four-passenger adaptation was rejected, and any extra visible
-  passenger/cargo state is deferred.
-- Granite Grinder is director-accepted via the official LEGO 4940 SOURCE_LOCKED
-  target with a restrained short-step movement adaptation; T084 is authorized
-  for this unit only and remains unstarted. Its accepted review records the
-  official source target and keeps the source gait gap explicit.
-- Loader Dozer is director-accepted via the official LEGO 4950 SOURCE_LOCKED
-  target with bucket; T084 is authorized but remains unstarted. The researched
-  Cutter Package remains separate, and its fitted appearance is not approved by
-  this target.
-- Chrome Crusher is director-accepted via the official LEGO 4970 SOURCE_LOCKED
-  target with one small flat team marker on the outer central frame. T084 is
-  authorized for this unit only and remains unstarted.
-- Tunnel Transport is director-accepted via the ADAPTED loaded 4980/Chrome
-  Crusher target; T084 is authorized for this unit only and remains unstarted.
-- Source/construction/state/material sheets and the local visual review are at
-  [Batch 01 review](M85UnitDesign/Batch01RockRaiders/review.html) and
-  [Expedition Crew review](M85UnitDesign/Batch02Astronauts/review.html).
-- Hover Scout's `SOURCE_LOCKED` Production Design Target is the completed LEGO
-  4910 shown at step 7 on official instruction page 1. The target adds no
-  exterior geometry; its approved game deltas are low hover height, one brief
-  signal from the existing forward scanner/tool assembly, and a small flat
-  team marker. The old Batch 01 review card remains preserved; the accepted
-  decision is recorded in its separately named target review.
-- Rover's `SOURCE_LOCKED` Production Design Target is the completed LEGO 7301
-  shown at step 7 on page 1 of official instruction PDF 4156314. Its corrected
-  review/spec separate that source target, official evidence, a restrained
-  accepted survey pulse and a clearly non-authoritative schematic; rear/hidden
-  evidence gaps remain disclosed. Conflicting T082 prose and contracts remain
-  unchanged.
-- Two appearance proposals remain open: Loader Dozer Cutter and Rapid Rider
-  with four Crew. The Tunnel Transport loaded target is accepted. Its Design Spec
-  resolves the upper-hanger ambiguity; the raster itself does not prove hidden
-  load geometry.
-- On 2026-09-24 the director corrected Mono Jet's classification: official
-  LEGO 7310 is a ground monowheel trike, not an aircraft. Its canonical movement
-  and target layers now use Ground. The director accepted its SOURCE_LOCKED T083
-  package on 2026-09-24; T084 remains unstarted.
-- Solar Explorer is director-accepted on 2026-09-24 via the accepted LEGO 7315
-  spacecraft target. Its central solar/lab module deploys as Forward Service;
-  cockpit/nose and rear/engine reconnect axially. T084 is authorized for this
-  unit only and remains unstarted.
-- Mission Fighter is director-accepted on 2026-09-24 via the official LEGO
-  7695 MX-11 Astro Fighter SOURCE_LOCKED target. LEGO 5619 Crystal Hawk is a
-  separate model and is not part of this unit's target. T084 is authorized for
-  Mission Fighter only and remains unstarted.
-- MX-41 Switch Fighter T083 is director-accepted on 2026-09-25 via the official
-  LEGO 7647 SOURCE_LOCKED target, covering its flight and completed ground
-  configurations. T084 is authorized for MX-41 only and remains unstarted.
-- Mobile Mining Platform is director-accepted on 2026-09-25 via its ADAPTED
-  Production Design Target: shared tracked chassis, Crystal Reaper twin-wheel
-  and Ore Drill single-spiral configurations, two independent manipulators and
-  directly docked upper module. T084 is authorized for this unit only and has
-  not started.
-- MX-71 Recon Dropship was director-accepted on 2026-09-25 via its ADAPTED
-  Production Design Target: retain the completed LEGO 7692 carrier, including
-  its amber cockpit and compact landing supports, with one permitted payload
-  below. T084 is authorized for MX-71 only and remains unstarted; final cargo
-  clearance remains a T084 production check.
-- MT-51 Claw-Tank was director-accepted on 2026-09-25 via its ADAPTED T083
-  Production Design Target, using the director-supplied final visual. T084 is
-  authorized for MT-51 only and remains unstarted. MT-101 Armored Drilling
-  Unit was director-accepted on 2026-09-25 via its SOURCE_LOCKED T083 target;
-  the full source-led appearance includes the attached rear aircraft module.
-  The official LEGO 7699 book 2 cover anchors the complete configuration;
-  instructions support construction and the nested mini-bike relationship.
-  No visible game adaptation is proposed. T084 is authorized for MT-101 only
-  and remains unstarted.
-  MT-201 Ultra-Drill Walker was director-accepted on 2026-09-25 via its
-  SOURCE_LOCKED LEGO 7649 target, retaining the detachable observation shuttle
-  as a visual module of this unit. T084 is authorized for MT-201 only and has
-  not started. ETX Servitor was director-accepted on 2026-09-25 via its
-  `ORIGINAL_EXTENDED` T083 target: low black Alien hover worker with paired
-  shell valves, protected support/conduit slot, empty cargo cradle and one
-  integrated utility clamp. T084 is authorized for ETX Servitor only and has
-  not started. Razor Skimmer was director-accepted on 2026-09-26 via its
-  `ORIGINAL_EXTENDED` target: a compact low hover skimmer with two short inward-
-  swept prongs around an open V and an exposed lime core. T084 is authorized for
-  Razor Skimmer only and has not started; exact LEGO elements and connections
-  remain unverified. ETX Alien Strike was director-accepted on 2026-09-26 via its `SOURCE_LOCKED`
-  LEGO 7693 target; T084 is authorized for this unit only and remains unstarted.
-  ETX Alien Infiltrator is director-accepted via the SOURCE_LOCKED LEGO 7646
-  target; T084 is authorized for this unit only and remains unstarted. Alien
-  Mothership T083 is director-accepted on 2026-09-26 via the
-  SOURCE_LOCKED LEGO 7691 target in both source-shown configurations. Worker
-  Robot was accepted as SOURCE_LOCKED to the unchanged LEGO 7302 target. Double
-  Hover was director-accepted on 2026-09-26 as the unchanged
-  SOURCE_LOCKED LEGO 7300 target with symmetric paired runners and grilles,
-  centered rider and rear dish, and controls in front. No visible adaptations.
-  T084 is not authorized for Double Hover and remains unstarted. Jet Scooter was director-accepted on 2026-09-26 via the unchanged SOURCE_LOCKED
-  LEGO 7303 target. T084 is not authorized for it and remains unstarted.
-- Aero Skiff T083 was director-accepted on 2026-09-26 as the symmetric
-  `SOURCE_LOCKED` LEGO 1195 appearance, using the high-quality visualization
-  based on the director-provided completed-set photo and component-layout
-  clarification. Earlier offset/asymmetry and second-seat proposals were
-  withdrawn. T084 is not authorized or started; no production model is started.
-  No production model is started.
-- Red Planet Cruiser T083 was director-accepted on 2026-09-26 via its
-  `SOURCE_LOCKED` LEGO 7311 Production Design Target: open cruiser of medium
-  visual height, two articulated arms with open interpretation of attachments,
-  and director-specified hopping on one leg followed by gliding as visual
-  movement direction. Gameplay movement rules are unchanged. Official
-  instructions and completed-set views correct the older T082 wide-offset,
-  two-stage-pedestal description; the T082 record is preserved. T084 is
-  authorized for this unit only and remains unstarted. The review PNG capture is
-  still missing; the HTML decision screen and source images remain available.
-- Recon-Mech RP T083 was director-accepted on 2026-09-26 via its unchanged
-  `SOURCE_LOCKED` completed LEGO 7314 target. No visible adaptations. T084
-  remains not started and not authorized. The T082 `drill/lance` wording is
-  corrected in this package against the official completed model and secondary
-  views; the older T082 packet remains unchanged.
-- Workflow cleanup is merged and synchronized locally. This synchronization
-  preserves all prior T083 content; it does not continue design or infer approval.
-- Alien Jet T083 is director-accepted via its unchanged `SOURCE_LOCKED` LEGO
-  5617 Production Design Target. T084 is authorized for Alien Jet only and has
-  not started.
-- Red Planet Protector T083 is director-accepted via the `SOURCE_LOCKED` LEGO
-  7313 appearance and official instruction-cover pose; no visible adaptations.
-  T084 remains not started and not authorized.
+- Hover Scout is the only implemented T084 game-model candidate; it awaits
+  director visual acceptance against LEGO 4910 step 7, colours and Crew scale.
+  Review/game bindings, editable source, LODs and exported-launch fixes are
+  documented in the production record; later local fixes are not Git integration.
+- Source recovery, reconciliation, geometry and review tools remain diagnostic.
+  They do not approve production geometry, assembly ownership, source substitutions,
+  pivots/LOD, game integration or additional models. Production modeling and mass
+  export are paused. No T085 HQ work, old stash or other production model is applied.
+- Latest preserved Part Identity closure: all 57 director answers and 18 comments
+  unchanged; 306/493 deferred cases resolved, 138 blockers (94 part + 44 ownership)
+  plus 49 contingent. Routing: 81 research / 57 technical / 0 confirmed human-only.
+  34 candidates retain exact coverage of 12,853 Parts across 41 source models.
+  Eight have complete reconciliation evidence; none is production-ready or
+  authorized by that evidence. These are recorded results, not rerun checks.
+- The source checkout's evolving evidence and all detailed findings are preserved
+  in the [exact pre-cleanup snapshot](Archive/PROJECT_STATE_2026-10-03_pre_context_cleanup.md).
+  [T084 context map](T084_CONTEXT_MAP.md) separates committed anchors from local
+  recovery records. Confirm local records before relying on them in a new checkout.
 
 ## Blockers and deferred gates
 
-- `BLOCKING_NOW`: Hover Scout visual approval against LEGO 4910 step 7,
-  including LEGO colour read, source fidelity and scale against current Crew.
-- [Independent Claude audit](T084_CLAUDE_AUDIT.md) applies throughout T084;
-  [issue status](T084_ISSUES.md) distinguishes pilot fixes, pending review and
-  deferred roster work. It is technical evidence, not canon.
-
-- T083 director-acceptance gate is complete: all 35 unit packages have explicit
-  acceptance records. T084 remains authorized only for units marked in the
-  registry; Double Hover, Jet Scooter, Aero Skiff, Recon-Mech RP, Red Planet Protector
-  and Excavation Searcher are not authorized.
-  Only the Hover Scout candidate is implemented; it is not accepted.
-- `BLOCKING_LATER`: actual gameplay-camera/model-LOD review belongs to
-  T084/T086 after production geometry exists; final animation belongs to T087.
-- Martian sources 1195/3750 retain bounded archival evidence gaps. Do not invent
-  unseen construction. Preserve their documented later-phase ownership.
-- `BLOCKING_LATER — M9 large-battle acceptance`: Stress60 still exposes
-  mid-route corridor traffic/yield deadlock. It remains a visible diagnostic
-  in full verification before M9, not a blocker for bounded production work.
-- Representative 24-mover behavior remains covered by the NUnit suite.
-- Failed portal-flow/local-pressure research (`6105cf0`, `f896b01`) is preserved,
-  not production-ready. Another traffic coordinator/solver attempt requires
-  `ARCHITECTURE REVIEW REQUIRED`; no third movement attempt is authorized.
-- M9 acceptance must wait for the required M8.5 T083–T092 production work.
+- `BLOCKING_NOW`: Hover Scout visual approval. Read the independent Claude audit
+  and living issue status throughout T084; neither authorizes gameplay or models.
+- T084 requires explicit per-unit registry authorization. Double Hover, Jet
+  Scooter, Aero Skiff, Recon-Mech RP, Red Planet Protector and Excavation Searcher
+  remain unauthorized. The Hover Scout candidate is not director-accepted.
+- `BLOCKING_LATER`: geometry/fit/colour/print/pose acceptance, gameplay-camera/LOD
+  review in T084/T086, animation T087, and documented source/variant/scope gaps.
+  Preserve bounded archival gaps for 1195/3750; do not infer unseen construction.
+- Keep 7313/64230, 7699/32199, 7690 endpoint seating, 7317 Aero Tube variants and
+  7316/78c13 conflict open. Preserve proven 7699 wheel orientation and original
+  library-pass/game assets. Two mixed slope/tile families yielded no safe closure;
+  no global alias or allocation is approved. Preserve all 44 open ownership records.
+- `BLOCKING_LATER — M9 large-battle acceptance`: Stress60 corridor traffic/yield
+  deadlock remains diagnostic before M9. Representative 24-mover coverage stays.
+  Failed portal-flow/local-pressure research (`6105cf0`, `f896b01`) is preserved;
+  another traffic coordinator/solver attempt needs `ARCHITECTURE REVIEW REQUIRED`.
+- M9 acceptance waits for required M8.5 T083–T092 production work.
 
 ## Next approved action
 
-Director visual review of the first Hover Scout candidate is the next action.
-Launch `Builds/macOS/Review Hover Scout.command`; Z/X/C = 24/44/72,
-Q/E = alternate angles, D = detail, P = diagnostic pivots, Space = brief signal,
-Esc = prepared ordinary game. Editable source, byte-reproducible GLB, three LODs,
-ordinary-game binding and macOS export exist; targeted assets/core and pilot
-checks pass. Hover Scout is NOT visually accepted. Stop here; no other model
-is authorized by this handoff. See [production/review](T084_HOVER_SCOUT_PRODUCTION.md),
-[independent audit](T084_CLAUDE_AUDIT.md) and [issue status](T084_ISSUES.md).
+Research installation-bound allocation of mixed printed panels and whole digital
+substitutes among the 37 researchable part cases. Broad ownership passes remain
+deprioritized; use new correspondence evidence for a cascade only. No new human
+question is confirmed. Keep production modeling/mass export paused and Hover
+Scout's separate visual acceptance pending. No production model is authorized
+by this research or documentation cleanup.
 
-## Detailed records and historical evidence
+## Read only what the task needs
 
-- [Workflow and verification profiles](AGENT_WORKFLOW.md).
+- [Workflow, verification, playtest and handoff](AGENT_WORKFLOW.md).
+- [T084 paths and evidence routing](T084_CONTEXT_MAP.md).
 - [Technical decisions](TECH_DECISION_LOG.md).
-- [M7 continuity](M7_THREAD_HANDOFF.md) and
-  [accepted visual direction](M7_VISUAL_ACCEPTANCE_CANDIDATE.md).
-- [M8 command bindings](M8_T073_BINDING_REVIEW.md).
-- [T081 asset pipeline](M85_ASSET_PIPELINE.md).
-- [T082 reference foundation](M85_SUPER_SCOUT_REFERENCE_INTELLIGENCE.md),
-  [progress/closure detail](M85_SUPER_SCOUT_PROGRESS.md),
-  [packet index](M85SuperScout/PACKET_INDEX.md) and
-  [renewed blind review](M85_T082_CURRENT_BLIND_REVIEW_V1.md).
-- [Complete pre-cleanup PROJECT_STATE](Archive/PROJECT_STATE_2026-09-23_pre_workflow_cleanup.md)
-  preserves the exact committed 1,409-line narrative, old results and evidence
-  paths from `633542a`. Its older open/hold statements are historical only.
+- [Accepted M7 direction](M7_VISUAL_ACCEPTANCE_CANDIDATE.md) and
+  [M8 command bindings](M8_T073_BINDING_REVIEW.md).
+- Older history: [pre-2026-09-23 cleanup archive](Archive/PROJECT_STATE_2026-09-23_pre_workflow_cleanup.md).
