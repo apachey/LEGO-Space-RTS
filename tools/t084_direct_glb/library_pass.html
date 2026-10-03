@@ -1,0 +1,101 @@
+<!doctype html><meta charset="utf-8"><title>T084 library diagnostic pass</title>
+<style>body{font:16px system-ui;margin:0;background:#e9edf1;color:#192834}header{padding:10px 18px;background:white}canvas{display:block;width:min(100vw,1280px);height:auto}</style>
+<header><b>T084 · DIAGNOSTIC_ONLY</b> <span id="status">Loading manifest…</span></header><canvas id="view" width="1280" height="960"></canvas>
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {LDrawLoader} from 'three/addons/loaders/LDrawLoader.js';
+import {LDrawConditionalLineMaterial} from 'three/addons/materials/LDrawConditionalLineMaterial.js';
+import {GLTFExporter} from 'three/addons/exporters/GLTFExporter.js';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+
+const canvas=document.querySelector('#view'),status=document.querySelector('#status');
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,preserveDrawingBuffer:true});
+renderer.setPixelRatio(1);renderer.setSize(1280,960,false);renderer.outputColorSpace=THREE.SRGBColorSpace;
+renderer.setClearColor(0xe9edf1);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0xe9edf1);
+scene.add(new THREE.HemisphereLight(0xffffff,0x707b85,2));
+const light=new THREE.DirectionalLight(0xffffff,2);light.position.set(1,-2,3);scene.add(light);
+const camera=new THREE.PerspectiveCamera(38,1280/960,1,100000);camera.up.set(0,-1,0);
+const controls=new OrbitControls(camera,canvas);controls.addEventListener('change',()=>renderer.render(scene,camera));
+const angles={'front':new THREE.Vector3(0,-.55,1),'three-quarter':new THREE.Vector3(1.25,-.85,1.4),'side':new THREE.Vector3(1,-.55,0)};
+const wanted=new URL(location.href).searchParams.get('sets')?.split(',').filter(Boolean)||null;
+const outcomes={};window.t084BatchResult=null;window.t084BatchProgress={completed:0,current:null};
+
+async function save(name,body,type){const r=await fetch('/output/'+name,{method:'POST',headers:{'Content-Type':type},body});if(!r.ok)throw Error(`save ${name}: HTTP ${r.status}`)}
+function ownerFlex(node){for(let p=node.parent;p;p=p.parent)if(/_flexible_\d+$/i.test(p.name))return true;return false}
+function nestedPart(node){for(let p=node.parent;p;p=p.parent)if(/\.dat$/i.test(p.name))return true;return false}
+function stripLines(node){for(const child of [...node.children]){if(child.isMesh||child.isGroup)stripLines(child);else node.remove(child)}}
+function triangles(node){let n=0;node.traverse(x=>{if(x.isMesh)n+=(x.geometry.index?.count||x.geometry.attributes.position.count)/3});return n}
+function sourceGroups(loaded){const flex=[],simple=[];loaded.traverse(o=>{
+ if(o.isGroup&&/_flexible_\d+$/i.test(o.name))flex.push(o);
+ if(o.isGroup&&/\.dat$/i.test(o.name)&&!ownerFlex(o)&&!nestedPart(o))simple.push(o);
+});return {flex,simple}}
+function palette(node){const colors={};node.traverse(o=>{if(!o.isMesh)return;
+ for(const m of (Array.isArray(o.material)?o.material:[o.material]))if(m?.color)colors[m.name||'unnamed']={rgb:m.color.getHexString(),opacity:m.opacity};
+});return colors}
+async function capture(sid,label,radius,center){camera.position.copy(angles[label].clone().normalize().multiplyScalar(radius*3.0));camera.lookAt(0,0,0);controls.target.set(0,0,0);controls.update();renderer.render(scene,camera);
+ const annotated=document.createElement('canvas');annotated.width=1280;annotated.height=960;
+ const ctx=annotated.getContext('2d');ctx.drawImage(canvas,0,0);ctx.fillStyle='rgba(255,255,255,.95)';ctx.fillRect(0,0,1280,91);
+ ctx.fillStyle='#743900';ctx.font='bold 27px Arial';ctx.fillText(`${sid} · DIAGNOSTIC_ONLY · ${label}`,22,37);
+ ctx.fillStyle='#263544';ctx.font='19px Arial';ctx.fillText('LDraw source frame · geometry and mold identity remain under review',22,70);
+ const blob=await new Promise(resolve=>annotated.toBlob(resolve,'image/png'));if(!blob)throw Error('PNG capture failed');
+ await save(`${sid}-${label}.png`,blob,'image/png')}
+
+async function processSet(sid,model){const start=performance.now(),missing=[];
+ const manager=new THREE.LoadingManager();manager.onError=url=>missing.push(url);
+ const loader=new LDrawLoader(manager);loader.setConditionalLineMaterial(LDrawConditionalLineMaterial);
+ loader.setPartsLibraryPath(new URL('/overlay/',location.href).href);
+ await loader.preloadMaterials('/overlay/LDConfig.ldr');
+ const loaded=await loader.loadAsync(`/models/${sid}-library-diagnostic.mpd_Packed.mpd`);
+ const loadMs=performance.now()-start;if(missing.length)throw Error('unresolved resources: '+missing.join(','));
+ const nullNodes=[];loaded.traverse(o=>{if(o.isMesh||o.isLineSegments){const mats=Array.isArray(o.material)?o.material:[o.material];if(mats.some(m=>!m))nullNodes.push(o)}});
+ if(nullNodes.some(o=>o.isMesh))throw Error('null surface material');
+ for(const o of nullNodes)o.parent.remove(o); // Only non-surface lines; report count.
+ loaded.updateMatrixWorld(true);scene.add(loaded);
+ const {flex,simple}=sourceGroups(loaded),expected=model.source_parts;
+ if(simple.length+flex.length!==expected)throw Error(`source parents ${simple.length}+${flex.length} != ${expected}`);
+ const box=new THREE.Box3().setFromObject(loaded),center=box.getCenter(new THREE.Vector3()),radius=box.getBoundingSphere(new THREE.Sphere()).radius;
+ loaded.position.sub(center);loaded.updateMatrixWorld(true);
+ const renderStart=performance.now();for(const label of Object.keys(angles))await capture(sid,label,radius,center);
+ const captureMs=performance.now()-renderStart;
+ // Each source Part has one named parent. Flexible Parts keep the entire
+ // materialized submodel, including direct LDraw faces without .dat leaves.
+ const root=new THREE.Group();root.name=`Set_${sid}_DiagnosticOnly`;
+ root.userData={set:sid,diagnosticOnly:true,productionGeometryApproved:false};
+ const frame=new THREE.Group();frame.name='SourceFrame_LDraw_to_Godot';root.add(frame);
+ let sequence=0;for(const item of [...simple,...flex]){const clone=item.clone(true);stripLines(clone);
+ clone.name=`Part_${String(sequence++).padStart(4,'0')}_${flex.includes(item)?'Flexible':item.name.replace(/\.dat$/i,'')}`;
+ clone.userData={sourceNode:item.name,diagnosticOnly:true,flexibleGeometryReviewRequired:flex.includes(item)};
+ item.updateWorldMatrix(true,false);item.matrixWorld.decompose(clone.position,clone.quaternion,clone.scale);frame.add(clone)}
+ frame.updateMatrixWorld(true);const b=new THREE.Box3().setFromObject(frame),c=b.getCenter(new THREE.Vector3());
+ frame.rotation.z=Math.PI;frame.scale.setScalar(.016);frame.position.set(c.x*.016,b.max.y*.016,-c.z*.016);
+ root.updateMatrixWorld(true);const dimension=new THREE.Box3().setFromObject(root).getSize(new THREE.Vector3()).toArray();
+ const triangleCount=triangles(root),materials=palette(root);
+ if(materials.__DEFAULT)throw Error('Unresolved LDraw colour: magenta __DEFAULT material');
+ const exportStart=performance.now(),glb=await new GLTFExporter().parseAsync(root,{binary:true,trs:true,onlyVisible:true});
+ const exportMs=performance.now()-exportStart;if(new TextDecoder().decode(glb.slice(0,4))!=='glTF')throw Error('invalid GLB magic');
+ await save(`${sid}-diagnostic.glb`,glb,'model/gltf-binary');
+ const result={schema:'t084-library-model-diagnostic.v1',set:sid,status:'DIAGNOSTIC_ONLY',
+ sourceParts:expected,partParents:sequence,nonflexParents:simple.length,flexSourceParts:flex.length,
+ sourceComponents:model.source_components,missingResources:missing,omittedNullMaterialEdgeLines:nullNodes.length,
+ triangles:triangleCount,dimensions:dimension,palette:materials,loadMs,captureMs,exportMs,glbBytes:glb.byteLength,
+ productionGeometryApproved:false};
+ await save(`${sid}-report.json`,JSON.stringify(result,null,2),'application/json');
+ scene.remove(loaded);renderer.renderLists.dispose();return result}
+
+async function run(){const manifest=await (await fetch('/manifest.json')).json();
+ const entries=Object.entries(manifest.sets).filter(([id,m])=>m.status==='TECHNICAL_DIAGNOSTIC_READY'&&(!wanted||wanted.includes(id)));
+ for(const [sid,model] of entries){status.textContent=`${sid} · ${Object.keys(outcomes).length}/${entries.length}`;
+  window.t084BatchProgress={completed:Object.keys(outcomes).length,current:sid,total:entries.length};
+  try{outcomes[sid]={status:'PASS',report:await processSet(sid,model)}}
+  catch(e){const reason=e.stack||String(e);console.error(sid,e);outcomes[sid]={status:'BLOCKED',reason};
+   await save(`${sid}-error.json`,JSON.stringify({set:sid,status:'BLOCKED',reason},null,2),'application/json').catch(console.error);
+   for(const o of [...scene.children])if(o.isGroup)scene.remove(o)}
+  window.t084BatchProgress={completed:Object.keys(outcomes).length,current:null,total:entries.length};
+ }
+ status.textContent=`Complete: ${Object.values(outcomes).filter(x=>x.status==='PASS').length}/${entries.length} diagnostic exports`;
+ window.t084BatchResult=outcomes;
+}
+run().catch(e=>{status.textContent='FATAL '+e.message;window.t084BatchResult={fatal:e.stack||String(e)};console.error(e)});
+</script>

@@ -198,3 +198,20 @@ An asset is not production-complete until all applicable items pass:
 T081 adds no package, plugin, asset library or service. Blender 4.4+ is the
 existing DCC used by the project, GLB is the deterministic interchange format,
 and Godot 4.7.1 .NET performs the runtime import.
+
+## Multi-assembly source sets
+
+A downloaded LEGO set or LXF/MPD file may contain multiple independent builds,
+modules, or faction assets. Before creating a game object, enumerate the named
+submodels and inspect disconnected root-placement groups. Keep each confirmed
+build as its own assembly with its own root, bounds, part/color inventory and
+forward-axis evidence. Preserve all within-build part transforms.
+
+Spatial grouping is only a candidate detector: use a threshold validated for
+that source file, not one library-wide distance. If grouping yields an
+unexpected number of components, weak separation, or unclear build ownership,
+write a manual-review manifest listing each candidate group and its root part
+IDs. Do not merge ambiguous groups into one game asset. A human-confirmed group
+map becomes explicit per-source metadata before conversion continues. Set 4910
+is the pilot example: its Hover Scout with pilot and separate station are
+exported independently; the station is retained as a source reference only.

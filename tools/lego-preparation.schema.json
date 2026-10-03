@@ -1,0 +1,355 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Private LEGO preparation overrides v1",
+  "type": "object",
+  "required": [
+    "schema",
+    "part_identity",
+    "assemblies",
+    "poses",
+    "mechanisms",
+    "coordinate"
+  ],
+  "properties": {
+    "schema": {
+      "const": "lego-preparation.v1"
+    },
+    "source_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "part_identity": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "assemblies": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "members",
+          "relationship",
+          "parent",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "members": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "relationship": {
+            "enum": [
+              "independent",
+              "module",
+              "figure",
+              "accessory",
+              "unknown"
+            ]
+          },
+          "parent": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "CONFIRMED",
+              "REVIEW_REQUIRED"
+            ]
+          },
+          "evidence": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "faction": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "containers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "relationship",
+          "parent"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "relationship": {
+            "enum": [
+              "independent",
+              "module",
+              "figure",
+              "accessory",
+              "unknown"
+            ]
+          },
+          "parent": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "poses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "members",
+          "status",
+          "transforms",
+          "evidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "members": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "status": {
+            "enum": [
+              "CONFIRMED",
+              "REVIEW_REQUIRED"
+            ]
+          },
+          "transforms": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "array",
+              "minItems": 4,
+              "maxItems": 4,
+              "items": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": {
+                  "type": "number"
+                }
+              }
+            }
+          },
+          "evidence": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "mechanisms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "members",
+          "fixed_members",
+          "physical_motion",
+          "official_motion",
+          "approved_game_motion",
+          "proposal",
+          "pivot_source",
+          "axis_source",
+          "source_units",
+          "motion_type",
+          "limits",
+          "future_pivot",
+          "future_sockets",
+          "animation_enabled",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "members": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true,
+            "minItems": 1
+          },
+          "fixed_members": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "pivot_source": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 3,
+                "items": {
+                  "type": "number"
+                }
+              }
+            ]
+          },
+          "axis_source": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 3,
+                "items": {
+                  "type": "number"
+                }
+              }
+            ]
+          },
+          "source_units": {
+            "enum": [
+              "LDU",
+              "LDD unit",
+              "Blender world unit"
+            ]
+          },
+          "animation_enabled": {
+            "const": false
+          },
+          "future_pivot": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "future_sockets": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "status": {
+            "enum": [
+              "CONFIRMED",
+              "REVIEW_REQUIRED"
+            ]
+          },
+          "limits": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "physical_motion": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "official_motion": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "approved_game_motion": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "proposal": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "motion_type": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "coordinate": {
+      "type": "object",
+      "required": [
+        "forward_source",
+        "world_units_per_stud_candidate"
+      ],
+      "properties": {
+        "forward_source": {
+          "enum": [
+            "-X",
+            "+X",
+            "-Z",
+            "+Z",
+            null
+          ]
+        },
+        "world_units_per_stud_candidate": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "review_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

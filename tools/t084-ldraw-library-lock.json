@@ -1,0 +1,134 @@
+{
+  "schema": "t084-ldraw-library-lock.v1",
+  "official_release": "2026-08",
+  "official_source": "https://library.ldraw.org/library/updates/complete.zip",
+  "official_archive_sha256": "d2a695868ed2b3957c45b022a6451908edab22cc043179dd61d18dd382b35e11",
+  "base": "installed Studio 2.0 Official first, UnOfficial fallback; read-only",
+  "policy": "Verified overrides pass their documented technical control. Diagnostic official roots stage absent files plus root-specific subparts from the pinned official release and verify the effective dependency closure. Shared Studio dependency revisions remain and are review candidates. Source mold/print identity and production use remain unapproved.",
+  "diagnostic_missing_colours": [
+    {
+      "code": "189",
+      "name": "Reddish_Gold",
+      "official_config_sha256": "0178cd14fba46acb9df049c835e60e223b134d178f7e928ace0be1dfbe78895d",
+      "reason": "Lxf2ldr emits color 189 on 2447b in 5616, 5619, 7649 and 7693; installed Studio LDConfig omits it and LDrawLoader uses magenta __DEFAULT. Append only the official 2026-08 definition to the diagnostic overlay."
+    }
+  ],
+  "verified_overrides": [
+    {
+      "file": "parts/30324.dat",
+      "sha256": "d1333710c2b90aa34b8e4134a02a61f6efb1dae897b6bd028b676e9891d25ce0",
+      "revision": "2024-02",
+      "reason": "BFC certification and closed-gap revision; isolated wheel/GLB/Godot before-after verified",
+      "evidence": "Docs/Development/T084_30324_WHEEL_GEOMETRY.md"
+    },
+    {
+      "file": "parts/s/30324s01.dat",
+      "sha256": "b6b91ada3498417093f8bad5292d3da683a358d2b0cea0dee4f36e516b529945",
+      "revision": "2022-01",
+      "reason": "Required certified subpart of revised 30324; parent-only replacement did not close gaps",
+      "evidence": "Docs/Development/T084_30324_WHEEL_GEOMETRY.md"
+    },
+    {
+      "file": "p/48/4-4con34.dat",
+      "sha256": "8aefb8077e949dc0bd32fe216dfcdae6bcf3a9671dd8e007b1753ce4d7c06d46",
+      "revision": "2022-01",
+      "reason": "Required primitive of revised 30324, absent from installed Studio library",
+      "evidence": "Docs/Development/T084_30324_WHEEL_GEOMETRY.md"
+    },
+    {
+      "file": "parts/2654a.dat",
+      "sha256": "bfc1e914300019b7bf1d8721c82d37315725e0edded205717dc797bae6d859d8",
+      "revision": "2020-03",
+      "reason": "Same direct geometry as installed UnOfficial 2654a; official release includes the required subpart absent from Studio",
+      "evidence": "Docs/Development/T084_LDRAW_LIBRARY_QA.md"
+    },
+    {
+      "file": "parts/s/2654as01.dat",
+      "sha256": "c53f59c9d4cd99dea87b5e11f096ed195045cf38492499cb8dabcbe7afbcd0c3",
+      "revision": "2020-03",
+      "reason": "Installed 2654a.dat references this absent same-name subpart; installed and official parent have identical direct geometry, and isolated 7300 MPD packs with the official subpart",
+      "evidence": "Docs/Development/T084_LDRAW_LIBRARY_QA.md"
+    },
+    {
+      "file": "p/1-8ring35.dat",
+      "sha256": "7c2beb4a5a8c5c80c0248470f3d9892369cabb0742c293ac83487b12a90caffe",
+      "revision": "2020-03",
+      "reason": "Transitive primitive required by the pinned 2654as01 subpart, absent from Studio; complete dependency closure check",
+      "evidence": "Docs/Development/T084_LDRAW_LIBRARY_QA.md"
+    }
+  ],
+  "diagnostic_official_roots": [
+    {
+      "file": "parts/4185a.dat",
+      "sha256": "d5f7ebd121e817a836f91f6c735587604122b5e46803ed3f7eb25de329b4b74a",
+      "reason": "Lxf2ldr-selected file absent from Studio; official dependency closure for diagnostic geometry only",
+      "physical_mold_certified": false
+    },
+    {
+      "file": "parts/63965a.dat",
+      "sha256": "a1759d18432c3a6491cfa2ea6503e9abd52ef729d741a7fff9128de46cec4845",
+      "reason": "Lxf2ldr-selected file absent from Studio; official dependency closure for diagnostic geometry only",
+      "physical_mold_certified": false
+    },
+    {
+      "file": "parts/60481b.dat",
+      "sha256": "708ee316c5cac9cd3cf12422584c54c4d46947a946d539203336ac957f296a06",
+      "reason": "Lxf2ldr-selected file absent from Studio; official dependency closure for diagnostic geometry only",
+      "physical_mold_certified": false
+    },
+    {
+      "file": "parts/30151a.dat",
+      "sha256": "b92a5f348ac80bbe84dccad0b7016c1638d1c2ef356a7849365368b7afb3dcb3",
+      "reason": "Lxf2ldr-selected file absent from Studio; official dependency closure for diagnostic geometry only",
+      "physical_mold_certified": false
+    },
+    {
+      "file": "parts/32531b.dat",
+      "sha256": "2c394f29a728aa1db7cfead534ed4aa4ffb9eadace338efa678c3e16b225aa2c",
+      "reason": "Lxf2ldr-selected file absent from Studio; official dependency closure for diagnostic geometry only",
+      "physical_mold_certified": false
+    },
+    {
+      "file": "parts/3940b.dat",
+      "sha256": "8bb1ad3a1e7895dfe12dbacc9f3b6d00f7deb7115babba31fe788e5a0b41ae15",
+      "reason": "Lxf2ldr-selected file absent from Studio; official dependency closure for diagnostic geometry only",
+      "physical_mold_certified": false
+    },
+    {
+      "file": "parts/57029ac01.dat",
+      "sha256": "4fd3ef3d9777870d17dcc3b7754f9846b8c64f82d4d9d02f598b306685152346",
+      "reason": "Lxf2ldr-selected file absent from Studio; official dependency closure for diagnostic geometry only",
+      "physical_mold_certified": false
+    },
+    {
+      "file": "parts/2959bc01.dat",
+      "sha256": "e7f3fa21a2ad244c806fb0bdd360c12fe60b5e32d7aa02d17dbdefd7ea156875",
+      "reason": "Lxf2ldr-selected file absent from Studio; official dependency closure for diagnostic geometry only",
+      "physical_mold_certified": false
+    },
+    {
+      "file": "parts/32532b.dat",
+      "sha256": "c5463f29529a2808ce3309b5718d7960ffcecb38c4a5b38649c279eda621632e",
+      "reason": "Lxf2ldr-selected file absent from Studio; official dependency closure for diagnostic geometry only",
+      "physical_mold_certified": false
+    },
+    {
+      "file": "parts/57028p01.dat",
+      "sha256": "7916edb7c86f2b08a78c8b5899d761ed4a89fdc1a937b0576389dccb59885554",
+      "reason": "Lxf2ldr-selected file absent from Studio; official dependency closure for diagnostic geometry only",
+      "physical_mold_certified": false
+    },
+    {
+      "file": "parts/30170b.dat",
+      "sha256": "0397c5ad28524b76dcecbccd40295511b39a17d90b4f1a7cb89f16b7bbfc3193",
+      "reason": "Lxf2ldr-selected file absent from Studio; official dependency closure for diagnostic geometry only",
+      "physical_mold_certified": false
+    },
+    {
+      "file": "parts/2566b.dat",
+      "sha256": "4ba44f79065d579fa18cc92971fc76cd032fa06854c197c51f9bba4df63c59d5",
+      "reason": "Lxf2ldr-selected file absent from Studio; official dependency closure for diagnostic geometry only",
+      "physical_mold_certified": false
+    }
+  ]
+}

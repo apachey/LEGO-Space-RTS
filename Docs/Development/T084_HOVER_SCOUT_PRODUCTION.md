@@ -67,7 +67,29 @@ seconds; the review can preview it without adding gameplay commands.
 
 From project root: `./tools/review-t084-hover-scout.sh review`.
 The exported app accepts `--t084-review`; the local exported review launcher is
-`Builds/macOS/Review Hover Scout.command`.
+`Builds/macOS/Review Hover Scout.command`. Double-click it in Finder.
+`tools/build-mac.sh` recreates both launchers after export. Godot needs
+`open --args --log-file <path> -- --t084-review`: only arguments after `--`
+reach `OS.GetCmdlineUserArgs()`. The original launcher omitted that boundary;
+the client already used the correct API, so routing behavior was preserved.
+`Builds/macOS/T084-review.log` records received T084 flags, the mode actually
+initialized, each review key and the Esc scene-change result.
+
+Launch fix verification (2026-09-27): fresh export and its compiled-content,
+M7 and T081 smokes passed. Both exported arm64/x86_64 DLL hashes match the
+current ExportDebug outputs (`assembly-match.txt`); the new startup markers
+also prove the running app includes this code. Actual Finder double-click opened review; native
+Z/X/C, Q/E, D, P (on/off), Space and Esc inputs were received; Esc initialized
+the prepared ordinary game with selected Hover Scout and health UI. These
+are technical launch checks, not director acceptance. Evidence is under
+`Artifacts/Verification/T084Launch/`. Launcher regression:
+`python3 tools/Validation/test_t084_launchers.py` (PASS, both modes, spaces
+in path and unrelated working directory). `./tools/verify.sh --targeted workflow`
+remains FAIL: two unchanged profile-routing assertions omit the existing
+`m85-t083-target-gate`. Reproduced using HEAD versions of verify/common/test
+in `/tmp/t084-baseline`; no launcher/client files participate in that failure.
+This pre-existing harness blocker is recorded, not silently waived or fixed
+outside this task.
 
 - `Z / X / C`: exact 24 / 44 / 72 cell camera bands.
 - `Q / E`: alternate camera angles.

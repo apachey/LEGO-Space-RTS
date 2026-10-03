@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><title>T084 LDraw comparison queue</title>
+<style>body{font:18px system-ui;background:#e7ebef;color:#15232d;margin:16px}iframe{width:1600px;height:1030px;border:0}pre{font:14px monospace;white-space:pre-wrap}</style>
+<h1>T084 LDraw geometry review queue</h1><pre id="progress">Loading ranked suspects…</pre><iframe id="part" title="LDraw comparison"></iframe>
+<script type="module">
+const queue=await(await fetch('/suspects.json')).json();
+const items=queue.parts.map(file=>file.split('/').at(-1));
+const frame=document.querySelector('#part'), progress=document.querySelector('#progress');
+let index=0,watchdog;const failures=[];
+function next(){clearTimeout(watchdog);if(index===items.length){progress.textContent=`Done: ${items.length} compared, ${failures.length} load failures.\n`+JSON.stringify(failures,null,2);return}
+ const part=items[index++];progress.textContent=`Comparing ${index}/${items.length}: ${part}\n`+JSON.stringify(failures,null,2);
+ frame.src='/?part='+encodeURIComponent(part);
+ watchdog=setTimeout(()=>{failures.push({part,error:'Loader/capture timeout after 45 s'});next()},45000);}
+window.addEventListener('message',event=>{if(event.origin!==location.origin||event.source!==frame.contentWindow||event.data?.type!=='t084-library-part-done')return;
+ if(event.data.error.some(Boolean))failures.push({part:event.data.part,error:event.data.error});next()});
+next();
+</script>

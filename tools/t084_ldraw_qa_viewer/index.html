@@ -1,0 +1,46 @@
+<!doctype html><meta charset="utf-8"><title>T084 LDraw revision comparison</title>
+<style>body{font:18px system-ui;background:#e7ebef;color:#15232d;margin:0}header{padding:14px;background:white}canvas{width:100%;height:auto;display:block}pre{font:13px monospace;background:white;padding:10px;white-space:pre-wrap}</style>
+<header><b>T084 diagnostic LDraw revision comparison</b> · Official Three.js 0.186.1 LDrawLoader · single-sided surfaces</header>
+<pre id="status">Loading…</pre><canvas id="view" width="1600" height="900"></canvas>
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.js","three/addons/":"/vendor/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {LDrawLoader} from 'three/addons/loaders/LDrawLoader.js';
+import {LDrawConditionalLineMaterial} from 'three/addons/materials/LDrawConditionalLineMaterial.js';
+const part=new URLSearchParams(location.search).get('part')||'30324.dat';
+const right=new URLSearchParams(location.search).get('right')==='overlay'?'overlay':'official';
+if(!/^[a-z0-9-]+\.dat$/i.test(part))throw Error('part query must be a plain .dat filename');
+const canvas=document.querySelector('#view'), status=document.querySelector('#status');
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,preserveDrawingBuffer:true});
+renderer.setPixelRatio(1);renderer.setSize(1600,900,false);renderer.outputColorSpace=THREE.SRGBColorSpace;
+const scenes=[0,1].map(()=>{const scene=new THREE.Scene();scene.background=new THREE.Color(0xe7ebef);
+ scene.add(new THREE.HemisphereLight(0xffffff,0x748396,2));const sun=new THREE.DirectionalLight(0xffffff,2);sun.position.set(-2,3,4);scene.add(sun);return scene});
+const camera=new THREE.PerspectiveCamera(35,800/900,.1,100000);camera.up.set(0,-1,0);
+const outputs=[];
+for(const [label,folder] of [['Studio installed','old'],[right==='overlay'?'Pinned overlay':'LDraw official',right]]){
+ const errors=[],manager=new THREE.LoadingManager();manager.onError=u=>errors.push(u);
+ const loader=new LDrawLoader(manager);loader.setConditionalLineMaterial(LDrawConditionalLineMaterial);
+ loader.setPartsLibraryPath(new URL('/'+folder+'/',location.href).href);
+ await loader.preloadMaterials('/'+folder+'/LDConfig.ldr');
+ let object=null,error=null;try{object=await loader.loadAsync('/'+folder+'/parts/'+part)}catch(e){error=String(e)}
+ const box=object?new THREE.Box3().setFromObject(object):null;
+ outputs.push({label,folder,object,fetch_fallbacks:errors,error,bounds:box?{min:box.min.toArray(),max:box.max.toArray()}:null});
+}
+const sizes=outputs.map(o=>o.object?new THREE.Box3().setFromObject(o.object).getSize(new THREE.Vector3()).length():0);
+const radius=Math.max(25,...sizes);
+outputs.forEach((o,i)=>{if(!o.object)return;const center=new THREE.Box3().setFromObject(o.object).getCenter(new THREE.Vector3());o.object.position.sub(center);scenes[i].add(o.object)});
+async function capture(angle){
+ const pos={front:[0,-.15,1],oblique:[.65,-.4,1],back:[0,-.15,-1]}[angle];
+ camera.position.set(pos[0]*radius*2.4,pos[1]*radius*2.4,pos[2]*radius*2.4);camera.lookAt(0,0,0);camera.updateProjectionMatrix();
+ renderer.setScissorTest(true);for(let i=0;i<2;i++){renderer.setViewport(i*800,0,800,900);renderer.setScissor(i*800,0,800,900);renderer.render(scenes[i],camera)}renderer.setScissorTest(false);
+ const out=document.createElement('canvas');out.width=1600;out.height=900;const ctx=out.getContext('2d');ctx.drawImage(canvas,0,0);
+ ctx.fillStyle='rgba(255,255,255,.92)';ctx.fillRect(0,0,1600,85);ctx.fillStyle='#15232d';ctx.font='bold 27px system-ui';ctx.fillText(part+' · '+angle+' · installed Studio',20,42);ctx.fillText(right==='overlay'?'pinned overlay':'official 2026-08',830,42);ctx.font='16px system-ui';ctx.fillText('DIAGNOSTIC shape comparison · default library colours may differ · unresolved resources reported separately',20,72);
+ const blob=await new Promise(resolve=>out.toBlob(resolve,'image/png'));
+ const name=part.replace('.dat','')+(right==='overlay'?'-overlay':'')+'-'+angle+'.png';const response=await fetch('/capture/'+name,{method:'POST',body:blob});if(!response.ok)throw Error('capture '+response.status);
+}
+for(const angle of ['front','oblique','back'])await capture(angle);
+const report={part,right,views:['front','oblique','back'],results:outputs.map(({label,folder,fetch_fallbacks,error,bounds})=>({label,folder,fetch_fallbacks,error,bounds})),three:THREE.REVISION};
+status.textContent=JSON.stringify(report,null,2);await fetch('/report/'+part.replace('.dat','')+(right==='overlay'?'-overlay':'')+'.json',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(report,null,2)});
+console.log('T084_LIBRARY_COMPARISON',report);
+if(window.parent!==window)window.parent.postMessage({type:'t084-library-part-done',part,right,error:report.results.map(x=>x.error)},location.origin);
+</script>

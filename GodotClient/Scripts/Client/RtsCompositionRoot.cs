@@ -21,6 +21,7 @@ public partial class RtsCompositionRoot : Node3D
         Engine.MaxFps = 60;
         string[] commandLineArgs = OS.GetCmdlineUserArgs();
         T084PreparedGame |= commandLineArgs.Contains("--t084-game");
+        GD.Print($"T084 LAUNCH: engineReview={OS.GetCmdlineArgs().Contains("--t084-review")} userReview={commandLineArgs.Contains("--t084-review")} userGame={commandLineArgs.Contains("--t084-game")} preparedGame={T084PreparedGame}");
         if (commandLineArgs.Contains("--t084-review") && !T084PreparedGame)
         {
             AddChild(new T084HoverScoutReview());
@@ -76,6 +77,7 @@ public partial class RtsCompositionRoot : Node3D
             return;
         }
 
+        GD.Print($"T084 MODE: {(T084PreparedGame ? "prepared ordinary game" : "ordinary game")}");
         InputBindings.ConfigureDefaults();
         LoadedScenario scenario = T084PreparedGame ? RuntimeScenarioLoader.LoadFirstControllable(2) : RuntimeScenarioLoader.LoadActive();
         SimulationWorld world = scenario.World;

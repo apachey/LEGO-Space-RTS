@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Перевірка LEGO-моделей</title>
+<link rel="stylesheet" href="/review.css">
+<script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.js","three/addons/":"/vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+<header><strong>Перевірка LEGO-моделей</strong><span id="remaining">Завантаження…</span></header>
+<div id="input-check" hidden><span></span><button type="button">Перевірити ці відповіді</button></div>
+<div id="announcement" role="status" aria-live="polite"></div>
+<main id="review"><p>Готуємо питання…</p></main>
+<details id="advanced"><summary>Розширений режим</summary><div class="advanced-controls">
+<label>Питання <select id="session"><option value="short">Коротка сесія</option><option value="check">Неоднозначні відповіді</option><option value="all">Усі доступні питання</option><option value="deferred">Відкладені питання</option></select></label>
+<label>Перейти до питання <select id="jump"></select></label>
+<p>Питання без достатніх зображень залишаються відкритими. Ваші відповіді зберігаються автоматично.</p>
+</div></details>
+<script type="module" src="/review.js"></script>
+</body></html>

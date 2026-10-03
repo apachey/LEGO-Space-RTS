@@ -1736,3 +1736,436 @@ SimCore, viewProfile/hash, dependencies, roster/HQ or movement changes.
 
 Records: [production/review](T084_HOVER_SCOUT_PRODUCTION.md),
 [independent audit](T084_CLAUDE_AUDIT.md), [issue status](T084_ISSUES.md).
+
+## 2026-09-27 — Normalize private LDraw library audit scale
+
+- For private `SourceModelAudit` imports, use one game-relative coefficient:
+  20 LDU per brick pitch maps to 0.32 world units, or 0.016 world units/LDU.
+  LDraw's 0.4 mm/LDU documents source proportions; it is not used as Blender
+  metres or as the game's asset size. The brick (24 LDU) and plate (8 LDU)
+  height ratios remain unchanged.
+- A standard figure about five brick pitches tall is about 1.60 world units at
+  this coefficient, close to the T081 pilot proportions (about 1.52) and the
+  existing Crew proxy (1.45). This is a shared source-audit normalization, not
+  automatic acceptance of every production unit's final dimensions.
+- LDraw's negative-Y up axis maps to Blender +Z. Inspecting the isolated Scout
+  shows its control console (2342.dat) 40 LDU along source -Z from the pilot's
+  hips (3815.dat); this local forward direction maps to Blender +Y. Source +X
+  maps to Blender -X. Other source models need their own forward evidence before
+  conversion; the set-wide MPD origin is not forward-axis evidence.
+- This decision covers only private LEGO source inspection. It changes no
+  game asset, camera, T083 package, canon, simulation, or public format. No
+  library batch conversion is authorized or performed here.
+
+## 2026-09-27 — T084 single-source digital LEGO preparation
+
+Director-authorized scope: reusable source preparation, only 4910/7647/7317
+controls; preserve existing Hover Scout and audit. `tools/lego_prepare.py` is
+a bounded file compiler, not a persistent library coordinator. LXF Rigid/Joint
+connectivity plus authored groups supplies candidates; manual JSON distinguishes
+independent objects/modules/figures/accessories. MPD placement paths are bound
+to source SHA256 to prevent silent reuse after reordered export. Blender keeps
+per-placement IDs, colours, source pose and mechanical ownership; future LOD
+merges must remain within matching assembly/mechanism keys. No automatic
+animation, inferred neutral pose, universal scale acceptance, gameplay change,
+new dependency or T087 implementation. CPU-only optional preview, hard timeout,
+Python exit-code propagation and no automatic retry. Full evidence and limits:
+[T084 digital preparation](T084_DIGITAL_MODEL_PREPARATION.md).
+
+## 2026-09-28 — T084 corrected single-set catalogues
+
+- Pair by original LXF Part order with a measured full Stud.io MPD where
+  available; use the paired 690-Part control for the 7317 central module.
+  Other 7317 components use exact source design geometry, installed Studio
+  axis-angle/local rules and verified identity aliases. Ambiguous or absent
+  local mapping remains a named catalogue exception. A render is not a
+  production-geometry acceptance.
+- Preserve one source Part ID and its Bone pose through grouping; a private
+  SHA-pinned `overrides.json` partitions connected components and may split
+  a small rider from its vehicle by explicit Part IDs. A source Joint records
+  possible physical motion only; no animation is enabled.
+- Treat the large 7317 tubes, stations and hangar as modules of one linked
+  source construction. Connectivity alone cannot create game buildings.
+  Exact 305→2335 alias geometry does not excuse the unresolved `part:903`
+  pose, and the 4150/14769 underside is a real physical variant.
+- One-set rendering uses original LDraw colours, a bounded Blender process,
+  embedded catalogue images and a per-set cache. No dependency, game model,
+  scale, T083, SimCore or canon change. See
+  [catalogue evidence](T084_CORRECTED_CATALOGS.md).
+
+## 2026-09-29 — T084 diagnostic browser path after Loader failure
+
+- Preserve the existing Lxf2ldr conversion rules. A thin Node wrapper records
+  LXF source-ref provenance and checks 48/48 and 39/39 part coverage; its MPDs
+  hash-identically to the earlier uninstrumented converter output.
+- Use the official Three.js LDrawLoader and packLDrawModel.mjs for diagnostic
+  views. The apparent 4910 hang was a rejected missing subobject: four files
+  are present in Studio's `UnOfficial/parts`, outside the prior Official-only
+  path. A read-only symlink overlay exposes exact filenames and contents.
+- Treat every converted view as diagnostic until physical variants, print
+  orientation and world transforms are checked against source evidence.
+  4910 preserves its 29+19 assembly ownership but has measured shape/pose
+  differences; 7310 retains 39 placements but `3942b` and the missing head
+  print block production approval. The browser path does not emit production
+  GLB or change an accepted game model.
+- Blender 4.4 and isolated official 4.5.14 both crash in Metal before Python
+  on this host. Do not make the diagnostic path depend on Blender startup;
+  revisit production export only with a new host-level hypothesis. Detailed
+  commands, logs and machine evidence are in [the recovery journal](T084_PIPELINE_RECOVERY.md).
+
+## 2026-09-29 — T084 direct GLB export control (unmerged)
+
+- For the trusted Stud.io 4910 MPD only, the existing Three.js 0.186.1
+  `LDrawLoader` and official `GLTFExporter` can emit separate 29/19-part GLBs
+  without Blender. Preserve a named node per placement, identity assembly
+  root and an explicit LDraw-to-Godot source frame at the established scale.
+- Isolated Godot 4.7.1 import and source/GLB re-import match part identities,
+  triangles, materials and bounds. GLB re-import splits the internal meshes of
+  two printed station parts; retain the strict structural REVIEW until its
+  acceptance rule is explicit. Do not infer that this validates Lxf2ldr part
+  choices, production pivots/LOD or game integration.
+- Clean staged replay produced byte-identical GLBs. The narrow exporter,
+  comparison and full logs are in [the direct GLB journal](T084_DIRECT_GLB_RECOVERY.md).
+
+## 2026-09-29 — T084 printed-part GLB structure and 7310 diagnostic continuation
+
+- Replace a mesh-node-count equality gate with a stricter representation-neutral
+  rule: one unique named parent per source placement, no orphan meshes, and
+  identical oriented world-space triangle multisets by material name, sRGB
+  color, alpha, transparency and sidedness at 0.00001 Godot-unit precision.
+  The rule passed all 48 trusted 4910 parts, rejected four injected defects,
+  and Godot moved every descendant mesh through its part parent. Internal
+  print mesh partitioning is safe under that rule; the prior structural REVIEW
+  is closed for this MPD only. Godot visual control images were captured in an
+  isolated scene.
+- Permit the same direct transport path for the existing 7310 Lxf2ldr MPD
+  only with `DIAGNOSTIC_ONLY` GLB metadata and named unresolved variants.
+  Independent Godot import/render passed 39 parts, 25,493 triangles and scale.
+  Do not promote its physical part choices, missing print or source pose to
+  production. Evidence and limits: [direct GLB journal](T084_DIRECT_GLB_RECOVERY.md).
+
+## 2026-09-29 — T084 pinned LDraw library QA overlay (unmerged)
+
+- Compare every selected Studio Official/UnOfficial file and recursive dependency
+  against SHA-pinned official LDraw 2026-08, but do not replace a named LEGO
+  mold merely because the official file is newer. Keep source mapping validity
+  separate from technical library geometry status.
+- Keep the installed Studio library read-only. Pin only six files in an isolated
+  overlay for two evidenced dependency repairs: the previously verified 30324
+  wheel parent/subpart/primitive and 2654a's same-name missing subpart/primitive
+  chain. Fingerprint recursive dependencies so an update invalidates all users.
+- Treat the official packer's zero exit as insufficient: source-selected LDraw
+  names must resolve before a packed model may be rendered. 4970 and 7646 are
+  blocked on `63965a.dat`/`ls01.dat`; diagnostic coverage is not production
+  approval. Full evidence: [T084 library QA](T084_LDRAW_LIBRARY_QA.md).
+
+## 2026-09-30 — T084 diagnostic missing-part recovery (unmerged)
+
+- Stage the 12 selected names absent from Studio but present in pinned official
+  LDraw, their absent descendants and any root-specific variant subparts in a
+  shared **diagnostic-only** overlay. Keep shared Studio primitives untouched;
+  record revision mismatches and invalidate only dependent model fingerprints.
+  A resolved file and dependency graph do not certify the LXF mold or print.
+- Treat Lxf2ldr `ls01.dat` as an LSynth control marker. For the evidenced
+  `60169` chain and `57539` hose families, materialize the official LDraw
+  sections against source Bone/provenance data in derived MPDs, leaving the
+  original MPDs/LXF unchanged. Unsupported families remain blocked; no empty
+  placeholder or silent missing-segment success is allowed.
+- Export 4970/7646 only as marked diagnostic GLBs through existing Three.js,
+  then require independent Godot part/triangle/dimension/palette checks. Their
+  flexible poses and source physical variants remain `REVIEW_REQUIRED` for
+  production. [Evidence](T084_MISSING_PART_RECOVERY.md).
+
+## 2026-09-30 — T084 complete diagnostic library pass (unmerged)
+
+- Extend the existing Bone sweep to the whole `TECHNIC_FLEX-SYSTEM_HOSE`
+  family using the pinned official 77/u9053 cross section. Serialize joined
+  LDraw quads to avoid gaps between straight segments. Keep all resulting
+  flexible geometry `REVIEW_REQUIRED` for physical pose and roll. Refuse the
+  8.5L hose and flexible axle families until section spacing and end alignment
+  can be proven; do not implement set-specific substitutions.
+- Refuse a bare `2573b → 2573` rename: the LDraw authors describe an
+  orientation correction and compensating moved-to matrix, but the current
+  pinned official release provides neither `2573b` nor that matrix.
+- Append only the pinned official colour-189 definition to the isolated
+  diagnostic overlay, preserving all other installed Studio definitions.
+  Treat magenta fallback material as a browser-export failure and fingerprint
+  the added colour only in affected model caches.
+- Allow complete packed MPD, three-view GLB and isolated Godot checks for
+  technically unblocked sources only. Keep diagnostic transport separate
+  from mold, print, flex, semantic assembly and production approval. Cache
+  paired old/official geometry comparisons by recursive SHA-256 closure and
+  rank evidence signals; hash differences alone are never defect proof.
+  [Evidence](T084_COMPLETE_FLEX_LIBRARY_PASS.md).
+
+## 2026-10-01 — T084 Human Review Workbench UX (unmerged)
+
+- Follow the director's one-screen/one-question requirement with a Ukrainian
+  presentation layer over the existing review data. Show exact target geometry
+  alone by default; complementary source geometry is optional translucent
+  context. Preserve packed-MPD hash/coverage guards and every original source.
+- Replace mandatory human notes with button-derived provenance in the existing
+  note field plus optional user text. Keep override schema/enum compatibility
+  and the candidate-only rebuild with `production_authorized=false`.
+- Auto-select a unit only when there is one candidate. For ambiguous sets,
+  require a human-name selection before saving an included role; never guess.
+  Missing/identical geometry and unrendered composite clusters remain open.
+- Keep reproducible UI/server templates and installation separate from queue
+  rebuilds. Resolve existing library primitive/subpart URLs read-only and serve
+  their exact bytes; do not repair or substitute source geometry in the UI.
+- After director login, run Claude as an independent read-only reviewer with
+  only Read and no MCP/customizations/write/command tools. Preserve its complete
+  static report and the earlier failed-auth evidence. Critically apply bounded
+  mobile/navigation/missing-image corrections, hide the box in isolated view,
+  and retain all role mappings, override semantics and acceptance requirements.
+  Human UX acceptance remains open. [UX evidence](T084_HUMAN_REVIEW_WORKBENCH_UX.md).
+
+## 2026-10-01 — Workbench comment persistence and input ambiguity (unmerged)
+
+- Save optional comments independently, await their flush before navigation and
+  answers, and retain a browser-local draft across interrupted saves. Preserve
+  the v1 file and old decisions; unanswered comments do not invent a role.
+- Require targeted decision/comment preconditions at the local write boundary;
+  reject stale tabs and preserve different per-case comments during group choices.
+- Fix the left SOURCE_OFFICIAL presentation boundary to record the source design
+  identity. Retain the three old ambiguous groups, mark them for explicit human
+  re-confirmation, and add displayed-label/version provenance for new choices.
+- Serve only additional image files actually referenced by approved review pages;
+  handle embedded/external images and load errors without exposing developer HTML.
+- Treat the director's nine geometry comments as open evidence rather than
+  automatic geometry/canon edits or production approval. Rebuild remains
+  candidate-only with exact source membership and false authorization.
+  [Reproduction, audit and verification](T084_HUMAN_REVIEW_INPUT_FIXES.md).
+
+
+## 2026-10-01 — T084 post-review evidence additions (unmerged)
+
+Director authorization: apply the completed 57-question review unchanged and
+research deferred cases automatically, without production export. Definite human
+choices always win; an UNSURE record can be complemented by separately pinned
+official evidence. `t084_resolve_review.py` produces reversible research records;
+small rebuild/reduction hooks consume them after validating input/reference
+hashes. Source geometry conversion, canonical reconciliation and enrichment
+algorithms are unchanged. Missing evidence remains explicit; no new human queue
+is inferred merely because a substitute renders.
+
+Catalog correspondence closure requires explicit official LDraw catalog labels
+or identity-frame aliases, selected converter mapping, unique set/color inventory
+identity and exact aggregate quantities. This closes a logical correspondence,
+not physical mold/print/pose QA. Shared human decisions require the same complete
+comparison signature and no print or set-scoped policy. Completed/answered cases
+are excluded from unresolved queue counts but their source records remain.
+
+Official component evidence complements four 7699 UNSURE choices and assigns
+four detached 7648 members to the director-selected owner. The authored 2573b
+rotation plus six source axle alignments proves an old-frame official-wheel
+correction in a separate raw diagnostic MPD; no library/game asset is promoted.
+64230 hose mismatch and 32199 flex remain unresolved. All 34 candidates stay
+unauthorized and all original source/override records remain intact. See
+[applied review and exact remainder](T084_APPLIED_HUMAN_REVIEW.md).
+
+## 2026-10-01 — T084 reusable blocker evidence (unmerged)
+
+The director authorized autonomous closure of the frozen 393 reconciliation
+blockers, preserving all 57 answers and pausing production export. Research
+grouping does not authorize cross-colour, cross-print or cross-set extrapolation.
+Seven bounded evidence rules close 56 baseline blockers; 337 remain. All-scope
+additions total 62 records, so the original 493 deferred cases have 105 closures.
+
+Use explicit numeric LEGO aliases from the pinned official palette, not Studio's
+incorrect Earth Orange mapping or RGB resemblance. A uniform inventory colour
+is usable only with a unique selected catalog root and exact full-set aggregate
+quantity; preserve fan colour separately. A real unique catalog-labelled print
+can specify a required correction without approving the current wrong print.
+Same logical modern mold is acceptable, with independent colour/quantity/print
+and physical appearance gates. Incomplete cases remain open and uncounted.
+
+Effective scope mechanically applies existing automatic, human and separately
+pinned research ownership; stale original targets cannot override human
+exclusions. Backpack, magnet and projectile ownership follows official
+instructions and already established owners, without new gameplay or poses.
+1/34 has complete reconciliation evidence; 0/34 is production-ready. Native
+sources, canon, T083, SimCore, scale, game assets and human answers are unchanged.
+Flex families now have additional original/template and LSynth end-profile
+evidence, but neither 7313/64230 nor 7699/32199 is promoted. See
+[conditions, residual gates and executed verification](T084_PRODUCTION_BLOCKER_RESOLUTION.md).
+
+## 2026-10-01 — T084 track/Aero Tube composites (unmerged)
+
+Three bounded family rules close 12/337 reconciliation blockers, covering 208
+source Parts; 325 remain. Canonical quantity belongs to a reversible aggregate,
+not each fan link/pulley/brick. All source Parts remain covered individually.
+Modern molds and genuine composite substitutions stay distinct. Correspondence
+never approves approximate fan geometry, tube length, endpoint seating or pose.
+
+Use exact rigid design/material/relative-position/rotation signatures, native
+ring axes, distinct end ports, official installation steps and inventory counts
+together. 7690's 5 spatial groups are 4 physical runs: one axial seam has no
+joiner; two endpoint seating errors stay explicit appearance corrections.
+7317 has 9 short and 4 long joiner signatures, matching BrickLink's redesign
+note; the pinned inventory's 13-long normalization is not authority to replace
+all short joins. Source/inventory colour difference also remains open. Loose
+7697 tread templates are not silently discarded or counted as extra belts.
+
+A frozen 337-case ledger preserves the previous 393-case report, all prior
+research, human answers/comments, source models and false authorization.
+All34 candidates have exact source coverage; 1 reconciliation-complete and
+0 production-ready. See [family evidence, gates and verification](T084_TRACK_AERO_FAMILY_RESOLUTION.md).
+
+## 2026-10-01 — T084 complete Rock Raiders cab-frame allocation (unmerged)
+
+One evidence rule maps each hash-verified 41-Part Brown lattice in
+4940/4950/4970/4980 to one Brown 30298 aggregate, closing 10/325 blockers.
+315 remain; 1/34 candidates has complete reconciliation evidence, 0 production
+ready. Official installation pages, pinned inventory, shared rear hinge/bridge
+structure and separate full native pose records jointly constrain application.
+Do not treat component clip mold suffixes as cage equivalence. Aggregate quantity
+is one; all source Parts and accepted ownership remain, including 4980's detached
+clips. Both family caches now merge allocations by identity and reject conflicting
+records rather than discarding previous family allocations. Physical cage geometry
+and fitting remain separate gates; production_authorized=false. All 57 answers
+and 18 comments are byte-identical; no human session or production export.
+Next research: complete 72504 ribbed-hose representations versus 78c04/10/13/14.
+See [bounded evidence, regressions and executed verification](T084_COCKPIT_FRAME_RESOLUTION.md).
+
+## 2026-10-01 — T084 complete ribbed-hose run correspondence (unmerged)
+
+Five context-constrained rules allocate 14 whole hoses (28/32 source endpoints)
+to official 78c04/10/14, closing four blockers; 311 remain. A sixth researched
+7316 78c13 context has accepted split ownership and is not allocated. Explicit
+per-set canonical IDs allow a shared source case to map 7694 to 4L and
+4970/4980 to 14L without aliasing 72504. Strict subset progress gives 12
+7699 ends verified 4L identity but leaves the mixed 7316/7699 case blocking.
+Partial progress cannot override human answers or claim full-case closure.
+Silver179 is unbridged, so Pearl Light Gray135 requires later appearance
+correction. Inventory quantities count whole runs; source Parts, native Bones,
+loose templates, accepted choices and all previous evidence stay intact.
+All 34 manifests have exact coverage; 1 evidence-complete, 0 production-ready,
+production_authorized=false. No human queue or production export. Next split
+50746/54200 into exact inventory contexts and genuine proxies before closure.
+See [evidence and executed verification](T084_RIBBED_HOSE_RESOLUTION.md).
+
+## 2026-10-01 — T084 autonomous catalog/appearance-gate separation (unmerged)
+
+18 examined families close 13/311 cases; 298 remain. Seven cases have explicit
+physical identity/exact whole-family quantity with colour assignment kept at
+an independent later appearance gate. Five unique whole-physical-family print
+corrections require actual official patterns; blanks/wrong source prints are
+not approved. One Blue6562/3749->43093 rule is a real friction-variant substitute,
+not mold equivalence. Eight mixed cases gain strict-subset correspondence,
+including 37 normal 50746/54200 placements; three older/source substitutions
+stay open. Partial records cannot override human answers or close mixed cases.
+Full budgets include all selected roots and reject extra accepted substitute
+allocations. Frozen original/pattern caches preserve previous evidence.
+After each wave, rebuild queue and 34 candidates; all source coverage PASS,
+1 evidence-complete, 0 production-ready, production_authorized=false. All 57
+answers/comments unchanged. Last two large substitute families yield no new
+rule; next research is 7691 official construction correspondence, not broader
+aliases. No production export, ownership guesses or new human queue.
+See [full bounded evidence and verification](T084_AUTONOMOUS_RECONCILIATION_CLOSURE.md).
+
+## 2026-10-01 — T084 whole factory constructions and target-scoped cascade (unmerged)
+
+Instruction steps, exact factory inventory and complete native construction
+signatures identify three 30584c01 pumps and four 57796 body/actuator pairs.
+Do not classify 7691 pump bellows as alien 58846 hull corners or spend one
+factory inventory slot per digital contributor. Retain original whole/partial
+research records; append whole correspondence proof and close only when all
+current target contributors are covered. This complements 37 earlier normal
+cheese matches with two pump contributors, without a blanket alias.
+Two native guide paths belong to the existing 52-ring Aero Tube run: append
+contributors through an immutable allocation-extension record, still one tube.
+No source/ownership/geometry mutation; all human choices retain authority.
+46/298 cases close, 252 remain; all 34 exact coverage, 2 reconciliation-complete,
+0 production-ready, production_authorized=false. Final mold/fit/appearance gates
+stay separate. [Evidence, regressions and executed checks](T084_WHOLE_SUBSTITUTION_MAPPING.md).
+
+
+## 2026-10-03 — T084 RR instruction contributor proofs (unmerged)
+
+Whole digital cockpits/chassis, complete laser and drills are identified by
+verified instructions, exact inventory slot, complete native signature and
+existing target ownership. Nine known instances share four construction rules;
+six printed-part subfamilies use 11 exact remaining colour budgets after all
+composite consumption. Never alias individual Green contributors to molded
+elements or infer a print solely from source colour. Every current-target
+contributor must have evidence before its deduplicated case closes.
+
+Keep earlier full/partial/whole proofs immutable; append per-contributor
+instruction proofs when a mixed case maps to several official elements.
+Two additive corner-member extensions consume their original quantity-one slot.
+Two explicit page-locator errata preserve the original record and correct only
+materialized installation metadata after full-resolution verification.
+Validators reject overlapping allocations, duplicate members, ordinary/composite
+double spending, changed proof IDs and human-decision replacement.
+69/252 blockers close; 183 remain (123 researchable, 60 technical, zero human-only).
+Two subsequent mixed tile/pin diagnoses produce no safe closure: stop this
+bounded pass without blanket aliases. All 34 source coverage PASS; two
+reconciliation-complete, zero production-ready, false authorization.
+Geometry/appearance/pose/promotion remain later gates. No source, ownership,
+canon, dependency or game asset change.
+[Executed checks and evidence](T084_ROCK_RAIDERS_RECONCILIATION.md).
+
+
+## 2026-10-03 — T084 functional pins and instruction-derived ownership (unmerged)
+
+Distinguish non-friction 32556a/b from friction 6558. Eight installations have
+instruction, inventory and native attachment evidence; remaining seven pin
+placements cannot inherit correspondence from colour or inventory totals.
+The two mixed pin cases stay open. No blanket mold or functional alias.
+Four contained crystals inherit accepted vehicle ownership; the 4950 helmet
+and held tile inherit the already included operator. Two unattached 7697 belt
+reference copies are explicitly excluded only because previously proven fitted
+runs consume both official inventory slots. Preserve every source Part and
+original record; do not replace a human choice or infer ownership from distance.
+
+Complete two-Part steering/turntable factory constructions consume one official
+inventory slot per pair. Unique printed physical-family inventory budgets may
+close identity correspondence, with actual print, colour, installation pose and
+appearance kept at later gates; no exact print installation step is claimed.
+Mixed and surplus tile families remain open. Last two follow-up passes yielded
+one case and zero, satisfying the bounded low-yield stop condition.
+15/183 blockers close; 168 remain (111 researchable, 57 technical, zero human).
+All 34 coverage PASS; four reconciliation-complete, zero production-ready,
+production_authorized=false. All 57 answers/comments and prior proofs preserved.
+[Full evidence and executed checks](T084_PINS_OWNERSHIP_RESOLUTION.md).
+
+## 2026-10-03 — T084 instruction-derived attachment scope (unmerged)
+
+Use complete instruction sub-build/final-construction chains and exact named
+native attachment contexts to inherit accepted scope, never nearest origins.
+Nineteen of63 questions close with five bounded ownership rules. Eight known
+7316 hose-core remnants inherit the exact accepted core exclusion; docking bay
+and hose endpoints keep their separate existing decisions and split-scope gate.
+Mounted capture payloads are equipment, not automatically free-standing crew.
+Three exact vehicle-carried source30593 sled copies correspond to official
+White58843 inventory using a separate digital-substitute rule; no mold alias,
+no surplus-copy extrapolation, no final geometry approval. Two newly exposed
+part cases close; no additional baseline part case is hidden by target scope.
+149/168 blockers remain; 92 researchable,57 technical,zero human-only.
+Two subsequent loose-hose/band allocation families give zero safe closure;
+retain explicit missing path/copy evidence and stop this bounded pass.
+All34 exact source coverage, four reconciliation-complete,zero production-ready,
+false authorization; human57 and previous records preserved. No canon or game
+change. [Evidence and verification](T084_ASSEMBLY_OWNERSHIP_INSTRUCTIONS.md).
+
+
+### 2026-10-03 — T084 bounded part identity / digital substitutes
+
+T084-only, unmerged: 11/105 part cases closed by 12 constrained rules.
+Unique figure inventory and official assembly insets establish seven heads;
+unique physical-family/print budgets establish 3298/3960 panels. Instruction
+roles distinguish 7313 paired hinge vents from the single cockpit display
+without relying on source colour or raw guessed candidates. Round 75535/62462
+joiner equivalence uses alternate relationship, pinned 2L pin-hole geometry
+and installation; unproved 7644 pair409/417 stays open. Engine step61 proves
+four remaining functional 32556-to-6558 substitutes, distinct from mold policy.
+All geometry, print orientation and fitting stay later gates. No new composite
+proxy or owner reassignment. Two mixed slope/tile families give no safe complete
+case closure; retain them researchable. 138 blockers (81 research/57 technical/
+0 human), eight complete reconciliation candidates, none production-ready.
+57 answers/18 comments, all sources and previous evidence preserved.
+An obsolete permanent-partial test was corrected to verify both the historical
+gap and closure only after new p41 evidence; partial-budget protection retained.
+62 evidence tests,13 resolver tests, source audit and targeted assets PASS.
+[Detailed evidence](T084_PART_IDENTITY_CLOSURE.md). No canon/game change.

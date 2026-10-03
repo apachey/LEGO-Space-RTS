@@ -52,11 +52,104 @@ The complete M8 data roster alone is not M9 Skirmish Alpha presentation.
 
 ## Work in progress
 
+- T084 single-source digital preparation tools are implemented in this unmerged
+  checkout; only private 4910/7647/7317 controls were processed. 4910 retains
+  the 29+19 split and source pose; 7647/7317 boundaries, neutral poses and exact
+  mechanism axes remain pending review. The existing Hover Scout game candidate
+  is preserved. See [preparation guide](T084_DIGITAL_MODEL_PREPARATION.md).
+  No 41-model GLB batch or other production model is started.
+  The first 7647/7317 HTML geometry previews were rejected by the director for
+  visible distortion; their group classifications are not accepted. Direct
+  LXF rigid rendering is blocked. Studio MPD supplies rigid control geometry;
+  source LXF Bone plus verified LDraw profiles now reconstruct all 13 control
+  hoses, including 12 bends lost by the MPD export. Four new paired HTMLs cover
+  4910 minifig, 7647 astronaut, 7317 large module and 13 hoses. Repeatable
+  transforms resolve 4 astronaut discrepancies. The director accepted the
+  4910/7647 minifigure controls with the visor variant open. A final 7317
+  control corrected the Studio mapping's axis-angle interpretation, leaving
+  1/9 large-module transform discrepancy (`part:903`); 21 variant/mapping
+  cases remain documented, of which 11 are print-only by shared base geometry.
+  Five module hoses pass Bone centerline/end/joint checks. The director accepted
+  the matched camera, control-module structure and five hose trajectories for
+  continued grouping, without approving all geometry. New corrected autonomous
+  catalogues for 7647 and 7317 are ready for review; [catalogue status and
+  exceptions](T084_CORRECTED_CATALOGS.md) distinguish supported digital
+  boundaries from candidate semantic groups. `part:903`, the 4150/14769
+  underside difference, missing local maps and other named variants remain
+  open. The new T084 diagnostic recovery uses official Lxf2ldr under Node,
+  a read-only Official+UnOfficial LDraw overlay and official Three.js
+  LDrawLoader. Trusted 4910 renders with 48/48 source parts and the 29+19
+  split; converted 7310 renders with 39/39 and two annotated views. This is
+  reproducible with a warm cache, without Studio GUI or Blender. 4910 still
+  has two physical variant differences, a print-orientation error and world
+  transform outliers. 7310 designID 3942 is not shape-verified, one source
+  head print is missing from its LDraw choice, and 29 Studio-table mappings
+  remain ambiguous. Isolated Blender 4.5.14 repeats the installed 4.4 Metal
+  startup crash before the importer. The diagnostic models are not approved
+  as production geometry or gameplay roles; only a static 41-source library
+  audit has run, not a mass GLB batch. See
+  [recovery journal](T084_PIPELINE_RECOVERY.md) and [issue status](T084_ISSUES.md).
+  A separate unmerged 4910 control now exports the trusted Stud.io MPD directly
+  through Three.js GLTFExporter into 29- and 19-part GLBs; isolated Godot 4.7.1
+  imports both with matching parts, triangles, bounds and colors. Clean replay
+  is byte-identical. The two printed station parts split into more internal
+  mesh nodes, but oriented per-part triangles, print materials, opacity and
+  parent animation all pass a stricter audit with negative controls; the
+  structural REVIEW is closed for this trusted MPD. An isolated Godot scene
+  rendered both assemblies. The same direct path exported 7310 as one
+  `DIAGNOSTIC_ONLY` GLB and Godot imported its 39 named parts; `3942b`, the
+  missing head print and mapping ambiguities still block production. No
+  Lxf2ldr geometry or game model was promoted. See the
+  [direct GLB journal](T084_DIRECT_GLB_RECOVERY.md).
+  A later unmerged source-geometry audit now records all 48+39 source parts
+  individually. Four 4910 placement/print transforms and two 7310
+  inventory-supported part choices were corrected only in separate diagnostic
+  MPDs. Corrected 7310 again rendered and imported into isolated Godot with
+  39 named parts. Its missing/conflicting prints and physical variants, plus
+  residual 4910 differences, still require review; neither corrected MPD is
+  approved for production. See [source geometry audit](T084_SOURCE_GEOMETRY_AUDIT.md).
+  A subsequent isolated audit found that Studio's old `30324.dat` wheel and
+  subpart cause the visible triangular gaps on 7310. The current official LDraw
+  revisions, packed in a diagnostic-only overlay, close the gaps in Three.js
+  and Godot; 39/39 parts import, the other 38 geometries and all transforms/
+  materials are unchanged, and 4910 renders byte-identically. Source `part:35`
+  and the full 7310 remain `REVIEW_REQUIRED` / `DIAGNOSTIC_ONLY` because other
+  mold and print identities are unresolved. [Wheel audit](T084_30324_WHEEL_GEOMETRY.md).
+  A diagnostic library overlay now recovers 12 missing official LDraw names
+  affecting 645 source placements, while retaining mold/print review. A
+  repeatable official-section rule materializes 4970's chain and 7646's three
+  hoses; both full-source diagnostic MPDs/GLBs render and import into isolated
+  Godot as 333/350 named Parts with no omitted dependencies. The static audit
+  still flags 56 `ls01` flexible source Parts and six `2573b` placements in raw
+  conversion. The current unmerged diagnostic layer materializes 49/56 flex
+  Parts by four evidenced families and runs 38/41 sources through complete
+  packed MPD, GLB, three captures and isolated Godot checks. Six 8.5L hoses,
+  one flexible axle and the six `2573b` placements keep 4990/7313/7699
+  blocked. A pinned official colour 189 entry repaired magenta fallbacks in
+  four other models. There are 394 unique used-root geometry review cases,
+  with 69 automatically captured from three angles. No production use or new
+  game model is approved. [Full pass](T084_COMPLETE_FLEX_LIBRARY_PASS.md).
+  A separate static inventory/semantic reconciliation now covers all 41 LXF
+  sources and 12,853 Parts. It records 114 reversible proxy clusters and 314
+  candidate assemblies, with 589 deduplicated identity-review cases; figure,
+  mold and source-component heuristics do not authorize production scope.
+  An unmerged evidence pass confirms 105 factory lever/hinge assemblies, resolves
+  the 4910/4920 semantic boundaries and the major 7646/7647 craft split, and
+  emits 34 candidate source-derived
+  manifests with per-Part provenance. No nonfigure fan proxy or alternate
+  single-Part substitute is approved; 19 multi-build boundaries and 123 direct
+  identity decisions remain, plus research-route catalog mismatches.
+  [Reconciliation](T084_CANONICAL_RECONCILIATION.md),
+  [evidence enrichment](T084_PROXY_ASSEMBLY_ENRICHMENT.md).
+
 - T083 is merged via PR #16; all 35 accepted packages and per-unit T084
   authorization are in `M85UnitDesign/registry.json`. Hover Scout is the only
   T084 model implemented here: an unmerged candidate awaiting director visual
   review. [Production/review](T084_HOVER_SCOUT_PRODUCTION.md) documents the
   editable Blender source, reproducible GLB, three LODs and ordinary-game binding.
+  Exported Finder review launch is corrected and verified with all review keys
+  and Esc to the prepared game; the app is rebuilt. The unrelated pre-existing
+  workflow profile-routing test failure is recorded in the production notes.
   No other production model or T085 HQ work is started in this task.
   Crew's prior acceptance was reconfirmed on
   2026-09-24. T3-Trike was director-accepted on 2026-09-24: 7312 Life on Mars
@@ -211,14 +304,29 @@ The complete M8 data roster alone is not M9 Skirmish Alpha presentation.
 
 ## Next approved action
 
-Director visual review of the first Hover Scout candidate is the next action.
-Launch `Builds/macOS/Review Hover Scout.command`; Z/X/C = 24/44/72,
-Q/E = alternate angles, D = detail, P = diagnostic pivots, Space = brief signal,
-Esc = prepared ordinary game. Editable source, byte-reproducible GLB, three LODs,
-ordinary-game binding and macOS export exist; targeted assets/core and pilot
-checks pass. Hover Scout is NOT visually accepted. Stop here; no other model
-is authorized by this handoff. See [production/review](T084_HOVER_SCOUT_PRODUCTION.md),
-[independent audit](T084_CLAUDE_AUDIT.md) and [issue status](T084_ISSUES.md).
+All 57 director answers and 18 comments remain unchanged. The unmerged
+[Part Identity closure pass](T084_PART_IDENTITY_CLOSURE.md) closes 11/105 part
+cases through 12 bounded rules: printed heads/panels, logical round joiners,
+fixed-engine friction-pin substitutes and instruction-separated disc prints.
+138 production blockers remain (94 part + 44 ownership), plus 49 contingent;
+306/493 original deferred cases resolved. Routing: 81 further-research,
+57 technical-evidence-blocked, zero confirmed human-only. All 34 candidates
+preserve exact coverage of 12,853 Parts across 41 source models. Eight models
+(1195, 1277, 4910, 4920, 7301, 7303, 7691, 7695) have complete reconciliation
+evidence; none is production-ready or authorized. Final geometry, fit, colour,
+print and pose remain separate later gates. Two subsequent mixed slope/tile
+families yield no safe case closure; no global alias or allocation is guessed.
+
+Next high-impact research is installation-bound allocation of mixed printed
+panels and whole digital substitutes among the 37 researchable part cases.
+Broad ownership passes remain deprioritized; use new correspondence evidence
+for a cascade only. Preserve all 44 open ownership records. No new human
+question is confirmed. Keep production modeling and mass export paused.
+7313/64230, 7699/32199, 7690 endpoint seating, 7317 Aero Tube variants and
+7316/78c13 conflict remain explicit open tracks. The proven 7699 wheel
+orientation and original library-pass/game assets are preserved. The Hover
+Scout candidate's separate visual acceptance remains pending; this pass
+authorizes no production model.
 
 ## Detailed records and historical evidence
 

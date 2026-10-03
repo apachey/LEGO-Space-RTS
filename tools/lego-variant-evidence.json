@@ -1,0 +1,15 @@
+{
+  "format": "t084-variant-evidence.v1",
+  "rule": "Rows document observed LXF/Stud.io choices; they do not certify geometry or silently replace an LXF design.",
+  "entries": [
+    {"design_id":"2447","ldraw":"2447.dat","decoration":null,"kind":"obsolete_variant","evidence":"4910 and 7647 control MPDs; Studio mapping instead names 35334.dat, an alias of 2447b. 2447.dat is labelled obsolete in installed LDraw.","status":"REVIEW_REQUIRED"},
+    {"design_id":"3069","ldraw":"3069bpc1.dat","decoration":"60382","kind":"printed_variant","evidence":"7317 large control LXF decoration 60382 and Stud.io MPD filename","status":"REVIEW_REQUIRED"},
+    {"design_id":"3039","ldraw":"3039pc9.dat","decoration":"55132","kind":"printed_variant","evidence":"7317 large control LXF decoration 55132 and Stud.io MPD filename","status":"REVIEW_REQUIRED"},
+    {"design_id":"4150","ldraw":"14769p06.dat","decoration":"55729","kind":"shape_variant_underside","evidence":"7317 large control part:746: LXF 4150.dat has a Cross Underside Stud (s/4150s01.dat); Studio 14769p06.dat has a Round Underside Stud (s/14769s01.dat) plus print. These are different physical underside geometries, not merely different decoration.","status":"REVIEW_REQUIRED"},
+    {"design_id":"3070","ldraw":"3070bp07.dat","decoration":"55071","kind":"printed_variant","evidence":"7317 large control LXF decoration 55071 and Stud.io MPD filename","status":"REVIEW_REQUIRED"},
+    {"design_id":"3007","ldraw":"3007.dat","decoration":null,"kind":"unresolved_mapping_singleton","evidence":"7317 part:631; source-to-Studio local offset (70,24,-10) LDU, one sample; no installed mapping row","status":"REVIEW_REQUIRED"},
+    {"design_id":"61252","ldraw":"61252.dat","decoration":null,"kind":"placement_only_repeated","evidence":"7317 parts 698,721,1004; source-to-Studio local offset (0,8,0) LDU repeats in three orientations, maximal spread <0.0001 LDU; surface not independently certified","status":"REVIEW_REQUIRED"},
+    {"design_id":"30237","ldraw":"30237.dat","decoration":null,"kind":"placement_only_repeated","evidence":"7317 parts 961-964; source-to-Studio local offset (10,24,0) LDU repeats in four orientations, maximal spread <0.0001 LDU; surface not independently certified","status":"REVIEW_REQUIRED"},
+    {"design_id":"4588","ldraw":"4588.dat","decoration":null,"kind":"unresolved_mapping_singleton","evidence":"7317 part:1006; source-to-Studio local offset (0,24,0) LDU, one sample; no installed mapping row","status":"REVIEW_REQUIRED"}
+  ]
+}

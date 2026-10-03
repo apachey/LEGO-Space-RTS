@@ -1,0 +1,62 @@
+<!doctype html><meta charset="utf-8"><title>T084 diagnostic batch</title>
+<style>body{font:16px system-ui;margin:0;background:#e9edf1;color:#192834}header{padding:12px 20px;background:white}canvas{display:block;width:100vw;height:calc(100vh - 60px)}#status{margin-left:20px}</style>
+<header><b id="title">T084 DIAGNOSTIC_ONLY</b><span id="status">Loading…</span></header><canvas id="view"></canvas>
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {LDrawLoader} from 'three/addons/loaders/LDrawLoader.js';
+import {LDrawConditionalLineMaterial} from 'three/addons/materials/LDrawConditionalLineMaterial.js';
+import {GLTFExporter} from 'three/addons/exporters/GLTFExporter.js';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+const set=new URL(location.href).searchParams.get('set');
+if(!['4970','7646'].includes(set))throw Error('set must be 4970 or 7646');
+const expected={'4970':333,'7646':350}[set],status=document.querySelector('#status'),title=document.querySelector('#title');
+title.textContent=`${set} · DIAGNOSTIC_ONLY · unverified source mold/flexible pose`;
+const canvas=document.querySelector('#view'),renderer=new THREE.WebGLRenderer({canvas,antialias:true,preserveDrawingBuffer:true});
+renderer.setPixelRatio(1);renderer.setSize(1600,1100,false);renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.setClearColor(0xe9edf1);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0xe9edf1);
+scene.add(new THREE.HemisphereLight(0xffffff,0x707b85,2));const light=new THREE.DirectionalLight(0xffffff,2);light.position.set(1,-2,3);scene.add(light);
+const camera=new THREE.PerspectiveCamera(38,1600/1100,1,100000);camera.up.set(0,-1,0);const controls=new OrbitControls(camera,canvas);
+function loop(){controls.update();renderer.render(scene,camera);requestAnimationFrame(loop)}loop();
+function strip(node){for(const child of [...node.children]){if(child.isMesh||child.isGroup)strip(child);else node.remove(child)}}
+function countTriangles(node){let n=0;node.traverse(o=>{if(o.isMesh)n+=(o.geometry.index?.count||o.geometry.attributes.position.count)/3});return n}
+function sourceAncestor(node){for(let n=node.parent;n;n=n.parent)if(/_flexible_\d+$/i.test(n.name))return n.name;return null}
+async function save(path,data,type){const response=await fetch(path,{method:'POST',headers:{'Content-Type':type},body:data});if(!response.ok)throw Error(`${path}: HTTP ${response.status}`)}
+async function run(){const started=performance.now(),missing=[];const manager=new THREE.LoadingManager();manager.onError=x=>missing.push(x);
+ const loader=new LDrawLoader(manager);loader.setConditionalLineMaterial(LDrawConditionalLineMaterial);loader.setPartsLibraryPath(new URL('/overlay/',location.href).href);
+ await loader.preloadMaterials('/overlay/LDConfig.ldr');
+ const loaded=await loader.loadAsync(`/models/${set}-diagnostic.mpd_Packed.mpd`);const loadMs=performance.now()-started;
+ if(missing.length)throw Error('missing resources '+missing.join(','));
+ const nullChildren=[],nullMaterials=[],nullLineNodes=[];function scan(node,path){if((node.isMesh||node.isLine||node.isPoints)&&(node.material===null||node.material===undefined||Array.isArray(node.material)&&node.material.some(x=>!x))){nullMaterials.push({path,kind:node.type,userData:node.userData});if(node.isLineSegments)nullLineNodes.push(node)}for(let i=0;i<node.children.length;i++){const child=node.children[i];if(!child)nullChildren.push(`${path}/${i}`);else scan(child,`${path}/${i}:${child.name}`)}}scan(loaded,'root');
+ if(nullChildren.length)throw Error('Loader returned null children at '+nullChildren.slice(0,8).join(', '));
+ if(nullMaterials.length!==nullLineNodes.length)throw Error('Loader returned null surface materials: '+JSON.stringify(nullMaterials.slice(0,8)));
+ // An official flexible section can carry an edge line without a Loader
+ // material. Lines are not triangle surfaces and are stripped for GLB anyway.
+ for(const node of nullLineNodes)node.parent.remove(node);
+ loaded.updateMatrixWorld(true);scene.add(loaded);
+ const box=new THREE.Box3().setFromObject(loaded),center=box.getCenter(new THREE.Vector3()),radius=box.getBoundingSphere(new THREE.Sphere()).radius;
+ loaded.position.sub(center);camera.position.copy(new THREE.Vector3(1.25,-.85,1.4).normalize().multiplyScalar(radius*2.9));camera.lookAt(0,0,0);controls.target.set(0,0,0);controls.update();renderer.render(scene,camera);
+ const annotated=document.createElement('canvas');annotated.width=1600;annotated.height=1100;
+ const ctx=annotated.getContext('2d');ctx.drawImage(canvas,0,0);ctx.fillStyle='rgba(255,255,255,.94)';ctx.fillRect(0,0,1600,105);
+ ctx.fillStyle='#743900';ctx.font='bold 33px system-ui';ctx.fillText(`${set} · DIAGNOSTIC_ONLY · source mold and flexible geometry under review`,30,45);
+ ctx.fillStyle='#28394a';ctx.font='22px system-ui';ctx.fillText(`${expected} source Parts · no production approval · official section geometry on LXF pose`,30,82);
+ const captured=await new Promise(resolve=>annotated.toBlob(resolve,'image/png'));
+ await save(`/output/${set}-diagnostic.png`,captured,'image/png');
+ // A .dat node nested under another .dat node is a library subpart, not a
+ // source placement. One flexible LXF Part owns all its generated sections.
+ const leaves=[];loaded.traverse(o=>{if(o.isGroup&&/\.dat$/i.test(o.name)&&!o.parent?.name?.toLowerCase().endsWith('.dat'))leaves.push(o)});
+ const flexNames=[...new Set(leaves.map(sourceAncestor).filter(Boolean))];const simple=leaves.filter(x=>!sourceAncestor(x));
+ if(simple.length+flexNames.length!==expected)throw Error(`coverage ${simple.length}+${flexNames.length} != ${expected}`);
+ const root=new THREE.Group();root.name=`Set_${set}_DiagnosticOnly`;root.userData={set,diagnosticOnly:true,productionGeometryApproved:false,sourceMoldCertified:false,flexibleGeometryReviewRequired:true};
+ const frame=new THREE.Group();frame.name='SourceFrame_LDraw_to_Godot';root.add(frame);let sequence=0;
+ for(const item of simple){const clone=item.clone(true);clone.name=`Part_${String(sequence++).padStart(3,'0')}_${item.name.replace(/\.dat$/i,'')}`;clone.userData={ldrawPart:item.name,diagnosticOnly:true};strip(clone);item.updateWorldMatrix(true,false);item.matrixWorld.decompose(clone.position,clone.quaternion,clone.scale);frame.add(clone)}
+ for(const name of flexNames){const group=new THREE.Group();group.name=`Part_${String(sequence++).padStart(3,'0')}_Flexible`;group.userData={sourceSubmodel:name,diagnosticOnly:true,flexibleGeometryReviewRequired:true};for(const item of leaves.filter(x=>sourceAncestor(x)===name)){const clone=item.clone(true);strip(clone);item.updateWorldMatrix(true,false);item.matrixWorld.decompose(clone.position,clone.quaternion,clone.scale);group.add(clone)}frame.add(group)}
+ frame.updateMatrixWorld(true);const b=new THREE.Box3().setFromObject(frame),c=b.getCenter(new THREE.Vector3());frame.rotation.z=Math.PI;frame.scale.setScalar(.016);frame.position.set(c.x*.016,b.max.y*.016,-c.z*.016);root.updateMatrixWorld(true);
+ const triangles=countTriangles(root),dimensions=new THREE.Box3().setFromObject(root).getSize(new THREE.Vector3()).toArray();
+ const t=performance.now(),glb=await new GLTFExporter().parseAsync(root,{binary:true,trs:true,onlyVisible:true,includeCustomExtensions:false});const exportMs=performance.now()-t;
+ if(new TextDecoder().decode(glb.slice(0,4))!=='glTF')throw Error('invalid GLB magic');await save(`/output/${set}-diagnostic.glb`,glb,'model/gltf-binary');
+ const report={schema:'t084-batch-diagnostic.v1',set,status:'DIAGNOSTIC_ONLY',sourceParts:expected,partParents:sequence,ldrawLeafPlacements:leaves.length,flexSourceParts:flexNames.length,flexSectionNodes:leaves.length-simple.length,omittedNullMaterialEdgeLines:nullLineNodes.length,triangles,dimensions,loadMs,exportMs,glbBytes:glb.byteLength,missingResources:missing,productionGeometryApproved:false};
+ await save(`/output/${set}-diagnostic.json`,JSON.stringify(report,null,2),'application/json');status.textContent=`${sequence}/${expected} source parts · ${triangles} triangles · GLB and PNG saved`;window.t084Report=report;
+}
+run().catch(e=>{status.textContent='ERROR '+e.message;window.t084Error=e.stack||String(e);console.error(e)});
+</script>

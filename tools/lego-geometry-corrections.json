@@ -1,0 +1,14 @@
+{
+  "format": "t084-local-placement.v1",
+  "method": "First decode Studio mapping rotation as an axis-angle vector. For remaining repeated exceptions, C = R_lxf^T AXIS R_studio AXIS; d = R_lxf^T AXIS (t_studio - 25 AXIS t_lxf). Each row is checked at the original 0.5 LDU / 0.05 matrix tolerance.",
+  "entries": [
+    {"design_id":"3818","ldraw":"3818.dat","C":[[0.9884337,0.1037555,0.1106075],[-0.1503623,0.7654943,0.6256278],[-0.0197573,-0.6350223,0.7722409]],"d":[0,0,0],"evidence":["4910 part:1","7647 part:60"],"confidence":"cross_set"},
+    {"design_id":"3819","ldraw":"3819.dat","C":[[0.988725,-0.1109939,-0.1005153],[0.1495644,0.7647329,0.6267494],[0.0073021,-0.6347162,0.772711]],"d":[0,0,0],"evidence":["4910 part:2","7647 part:61"],"confidence":"cross_set"},
+    {"design_id":"3820","ldraw":"3820.dat","C":[[1,0,0],[0,1,0],[0,0,1]],"d":[0,-1,0.375],"evidence":["4910 part:3","4910 part:4","7647 part:62","7647 part:63"],"confidence":"cross_set"},
+    {"design_id":"3705","ldraw":"3705.dat","C":[[0,0,-1],[0,1,0],[1,0,0]],"d":[0,0,-40],"evidence":["7647 part:156","7317 large part:754"],"confidence":"cross_set"},
+    {"design_id":"6562","ldraw":"3749.dat","C":[[0,1,0],[0,0,1],[1,0,0]],"d":[0,0,-20],"evidence":["7317 large part:899","7317 large part:907"],"confidence":"same_set_repeated"}
+  ],
+  "unresolved_unique_placements": [
+    {"design_id":"2335","ldraw":"305.dat","source":"7317 large part:903","reason":"single sample; 305.dat aliases 2335 but the local origin/rotation relation is unresolved"}
+  ]
+}

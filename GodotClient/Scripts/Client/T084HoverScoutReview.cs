@@ -66,6 +66,7 @@ public partial class T084HoverScoutReview : Node3D
         _status=new Label {Position=new Vector2(20,20)}; _status.AddThemeFontSizeOverride("font_size",18); ui.AddChild(_status);
         UpdateCamera();
         Verify();
+        GD.Print("T084 MODE: Hover Scout review ready; controls=Z/X/C,Q/E,D,P,Space,Esc");
         if(_cohort)
         {
             foreach(var m in _models) m.Visible=false;
@@ -171,9 +172,12 @@ public partial class T084HoverScoutReview : Node3D
             case Key.D:_zoom=6;break;case Key.Q:_yaw-=45;break;case Key.E:_yaw+=45;break;
             case Key.Space:foreach(var m in _models) m.TriggerSignal();break;
             case Key.P:_motion=!_motion; foreach(var m in _models) m.SetDiagnosticPose(0,0);break;
-            case Key.Escape:GetTree().ChangeSceneToFile("res://Scenes/T084HoverScoutGame.tscn");return;
+            case Key.Escape:
+                Error result=GetTree().ChangeSceneToFile("res://Scenes/T084HoverScoutGame.tscn");
+                GD.Print($"T084 REVIEW INPUT: key=Escape target=prepared ordinary game result={result}");return;
             default:return;
         }
         UpdateCamera();GetViewport().SetInputAsHandled();
+        GD.Print($"T084 REVIEW INPUT: key={k.Keycode} zoom={_zoom} yaw={_yaw} diagnosticMotion={_motion} signal={(k.Keycode==Key.Space ? "triggered" : "unchanged")}");
     }
 }

@@ -45,6 +45,7 @@ if [[ ! -d "${OUTPUT_APP}" || -z "${APP_EXECUTABLE}" ]]; then
   exit 1
 fi
 codesign --verify --deep --strict "${OUTPUT_APP}"
+"${SCRIPT_DIR}/write-t084-launchers.sh" "${OUTPUT_DIR}"
 SMOKE_LOG="$(mktemp "${TMPDIR:-/tmp}/lego-space-rts-app-smoke.XXXXXX")"
 SMOKE_ENGINE_LOG="$(mktemp "${TMPDIR:-/tmp}/lego-space-rts-app-smoke-engine.XXXXXX")"
 set +e
