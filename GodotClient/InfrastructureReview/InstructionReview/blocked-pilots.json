@@ -1,0 +1,16 @@
+[
+  {
+    "stableId": "building.rock_raiders.ore_processing_plant",
+    "nameUa": "Рудопереробний завод",
+    "reason": "Missing instructed hopper -> crusher -> sorting-conveyor transfer and supports within 37.5 x37.5 studs. 4990 rail cabin is not a conveyor. Cross-module fit/connectivity unproved.",
+    "ready": false,
+    "acceptAllowed": false
+  },
+  {
+    "stableId": "building.ali.resonance_core",
+    "nameUa": "Резонансне ядро",
+    "reason": "Missing instructed compact faceted crystal containment plus concentric restraint/charge-ring and receiving interface within 25x25 studs; do not turn 8964 drill cage or Crystal King torso into a substitute core.",
+    "ready": false,
+    "acceptAllowed": false
+  }
+]

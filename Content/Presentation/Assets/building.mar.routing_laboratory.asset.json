@@ -1,0 +1,326 @@
+{
+  "stableId": "building.mar.routing_laboratory",
+  "variant": "ground",
+  "fileId": "building.mar.routing_laboratory",
+  "decorations": 8,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Лабораторія маршрутів",
+  "faction": "Martians",
+  "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+  "sourceClassification": "COMPOSITE-ADAPTATION",
+  "sourceSets": [
+    "7317"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7317",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4160159.pdf",
+          "pageCount": 72,
+          "sha256": "a1335dde068f98300c23d84e7a0a3d0e7a84d23146125dfcd5a30d03d8a30e17"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-8",
+          "evidence": "Compact two-leg utility walker with open rider, long probe and claw; supporting station equipment evidence."
+        },
+        {
+          "pages": "9-40",
+          "evidence": "Large open Aero Tube Hangar with elevated frame, central ribbed Tube/ramp, ring coupler, handling crane, work platforms and rock load."
+        },
+        {
+          "pages": "41-48",
+          "evidence": "Two related raised four-leg control/service stations with antenna or dish equipment."
+        },
+        {
+          "pages": "49-62",
+          "evidence": "Separate red and blue Tube docking arches with visible supports, end stops and open approach paths."
+        },
+        {
+          "pages": "63-67",
+          "evidence": "Three hypersleds, route signs, coupler/branch pieces and the stacked three-chamber pressure unit."
+        },
+        {
+          "pages": "68-70",
+          "evidence": "Complete physical network assembly and play routing: long transparent/flexible Tubes connect hangar, endpoints, junction and pressure unit."
+        },
+        {
+          "pages": "71",
+          "evidence": "Cross-set lineup; no additional 7317 construction evidence."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p35-40 and p68-70",
+        "rear": "PARTIAL p28-40 and p68-70",
+        "leftRight": "VERIFIED p9-70",
+        "top": "VERIFIED p9-70",
+        "threeQuarter": "VERIFIED p1, p35-40 and p68-70",
+        "undersideInterior": "VERIFIED p9-67 staged open structures and Tube modules",
+        "mechanism": "VERIFIED p68-70 physical Tube/sled network; PARTIAL crane, routing and pressure action"
+      },
+      "findings": [
+        "The source is a decentralized transport system rather than one sealed headquarters: open hangar, endpoint stations, colored docking arches, sleds, couplers, pressure unit and long Tubes remain separate readable modules.",
+        "The main Hangar is an elevated irregular frame organized around a real central Tube/ramp and circular coupler, with platforms and a crane left visibly open.",
+        "The pressure source is a distinct stacked three-chamber black unit, and the final pages make the Tubes continuous physical travel paths between stations rather than decorative cables."
+      ],
+      "openGaps": [
+        "The game's Hangar, Settlement Station, Pressure Generator, Routing Laboratory and Link must divide the shared source modules explicitly; the manual does not define canonical building boundaries, throughput rules or automatic route selection."
+      ]
+    }
+  ],
+  "designVersion": "82cec8bc4ad5a7ca9a56ea896dcb9d5b237c3f4f44c7ee1f6ac863655d98df0a",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "2bbd1b5fa0f1ac651236806849385f04dedaf4c30707eb1b6b5061b64d3b803d",
+  "sourceBlend": "ArtSource/M85/building.mar.routing_laboratory/building.mar.routing_laboratory.blend",
+  "parts": 323,
+  "moulds": [
+    "2412b",
+    "3001",
+    "3003",
+    "3005",
+    "3020",
+    "3031",
+    "3035",
+    "3039",
+    "3062b",
+    "3068b",
+    "3070b",
+    "3701",
+    "3702",
+    "3957a",
+    "3960",
+    "4070",
+    "4476",
+    "4864b",
+    "4873",
+    "6019",
+    "6059",
+    "6141"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 368460,
+      "drawSurfaces": 16,
+      "parts": 323,
+      "coincidentFacesRemoved": 17046,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 258448,
+      "drawSurfaces": 16,
+      "parts": 323,
+      "coincidentFacesRemoved": 3764,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 101076,
+      "drawSurfaces": 12,
+      "parts": 319,
+      "coincidentFacesRemoved": 2066,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 4
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -5.439999580383301,
+        -5.759999752044678,
+        -0.19200000166893005
+      ],
+      "max": [
+        5.439999580383301,
+        6.144000053405762,
+        5.631999969482422
+      ]
+    },
+    "Combat": {
+      "min": [
+        -5.439999580383301,
+        -5.759999752044678,
+        -0.19200000166893005
+      ],
+      "max": [
+        5.439999580383301,
+        6.144000053405762,
+        5.631679058074951
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -5.439999580383301,
+        -5.759999752044678,
+        -0.19200000166893005
+      ],
+      "max": [
+        5.439999580383301,
+        6.144000053405762,
+        5.629135608673096
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "111111",
+    "111111",
+    "111111",
+    "111111",
+    "111111",
+    "111111"
+  ],
+  "productionExit": null,
+  "root": "Asset_RoutingLaboratory",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_RouteDrum": {
+      "position": [
+        -10,
+        5,
+        3
+      ],
+      "axis": "Z",
+      "mode": "oscillate",
+      "amplitude": 60,
+      "period": 8,
+      "parent": "fixed"
+    }
+  },
+  "sockets": {
+    "Socket_Lamp": [
+      12,
+      -2.25,
+      10.7
+    ],
+    "Socket_Research": [
+      7,
+      -8,
+      10
+    ],
+    "Socket_RouteSwitch": [
+      -10,
+      5,
+      3
+    ],
+    "Socket_Network": [
+      0,
+      14,
+      3.2
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      15.200000000000001
+    ],
+    "Socket_AudioOperations": [
+      -10,
+      5,
+      3
+    ]
+  },
+  "notes": [
+    "Three local demonstration throats; not additional SimCore Station endpoints.",
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ResearchSystem.cs",
+      "fields": "ResearchJob.TotalTicks/RemainingTicks; completed research IDs",
+      "use": "Object-specific research display; no invented unlock.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Один pointer повертається до reference mark і стоїть. При research кольоровий плюс geometry-pointer показує роботу; чужа hidden network не відображається.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Один pointer повертається до reference mark і стоїть. При research кольоровий плюс geometry-pointer показує роботу; чужа hidden network не відображається.",
+    "working": "RouteDrum індексується на видимій осі до позначеної demonstration throat; IndicatorArm показує selected example, SwitchGate відкриває window. Research progress керує послідовністю display stages; machine не обирає маршрут і не створює network nodes.",
+    "disabled": "Research-display зупинено; last pointer position зберігається як декоративна, не останній правильний маршрут. Lamp має pause mark.",
+    "damaged": "Відколюється зовнішній demonstration throat; destruction platform і drum лишають різні readable pieces.",
+    "destroyed": "Відколюється зовнішній demonstration throat; destruction platform і drum лишають різні readable pieces."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.mar.routing_laboratory",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_martians_routing_laboratory.png",
+      "sha256": "478749bdd069b5a6255622d411043e59892b8362884c52448fc179298de104a3",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C62",
+      "name": "Routing Laboratory",
+      "faction": "Martians",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Technology/research і network improvements. Не нова Station або gameplay route solver.",
+  "constraints": "Не будувати persistent route planner/manager. Demo tubes ніколи не поглинають units/resources.",
+  "mechanismDescription": "RouteDrum індексується на видимій осі до позначеної demonstration throat; IndicatorArm показує selected example, SwitchGate відкриває window. Research progress керує послідовністю display stages; machine не обирає маршрут і не створює network nodes.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {},
+  "assetVersion": "6cccfa9479f76bd5ef1ae0dd97b41af3269b6b81258fb192c714aaf5c6fc6c5a",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.mar.routing_laboratory/building.mar.routing_laboratory.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "6cccfa9479f76bd5ef1ae0dd97b41af3269b6b81258fb192c714aaf5c6fc6c5a",
+    "limitations": []
+  }
+}

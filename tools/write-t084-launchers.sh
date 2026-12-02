@@ -13,3 +13,10 @@ LAUNCH
   printf 'exec open -n -a "${T084_BUILD_DIR}/LEGO Space RTS.app" --args --log-file "${T084_BUILD_DIR}/T084-%s.log" -- --t084-%s\n' "$MODE" "$MODE" >> "$LAUNCHER"
   chmod +x "$LAUNCHER"
 done
+cat > "$OUTPUT_DIR/Review T084 Batch.command" <<'LAUNCH'
+#!/bin/bash
+set -euo pipefail
+T084_BUILD_DIR="$(cd "$(dirname "$0")" && pwd -P)"
+exec open -n -a "${T084_BUILD_DIR}/LEGO Space RTS.app" --args --log-file "${T084_BUILD_DIR}/T084-batch-review.log" -- --t084-batch-review
+LAUNCH
+chmod +x "$OUTPUT_DIR/Review T084 Batch.command"

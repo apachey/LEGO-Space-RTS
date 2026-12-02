@@ -1,5 +1,10 @@
 # T084 — Hover Scout first production candidate
 
+Historical2026-09-27 project-authored approximation below is retained. The current
+2026-10-05 verified-part pilot, scope and review live in
+[T084_HOVER_SCOUT_GEOMETRY_PILOT](T084_HOVER_SCOUT_GEOMETRY_PILOT.md). Old geometry
+counts, source limits and regeneration command below describe the earlier asset.
+
 **Candidate for director review, not accepted.** Only Hover Scout is modelled.
 Accepted base: `4858c32`, PR #16; branch `codex/m85-t084-hover-scout`, ordinary
 project checkout. No stash, new branch/worktree, canon, SimCore, content/viewProfile

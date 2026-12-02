@@ -1,0 +1,2626 @@
+{
+  "schema": "t086.research-and-art-replacement-handoff.v1",
+  "dateLocal": "2026-10-18",
+  "purpose": "Development-only research/backlog; not a runtime content schema, licence grant, human acceptance or canon amendment.",
+  "directorDecision": "STOP original procedural architecture and endless polish; investigate complete existing designs, minimally adapt up to two actually qualified donors. Preserve all accepted and experimental history.",
+  "localBaraklavaThomkokStatus": "LOCAL_NOT_FOUND",
+  "localSearchEvidence": [
+    "Artifacts/T086-Donor-Quality-2026-10-18/Evidence/local-search.json",
+    "Artifacts/T086-Donor-Quality-2026-10-18/Evidence/local-search-followup.json",
+    "Artifacts/T086-Donor-Quality-2026-10-18/Evidence/local-repository-archives.json"
+  ],
+  "contentSha256": "205fc9d0e10b6ffa11b805d6b1a87df66d144413ec54c6d724b8a39ed89e890d",
+  "qualifiedNewCandidates": 0,
+  "newImports": 0,
+  "reviewLauncher": null,
+  "qualityConclusion": "INCONCLUSIVE_NO_COMPLETE_NEW_DONOR_PAYLOAD_VERIFIED. This does not establish that good existing designs do not exist. Stop this art experiment and continue gameplay handoff; no weak substitutes.",
+  "statusDefinitions": {
+    "FINAL_ACCEPTED_GEOMETRY": "Exact director-accepted geometry/hash; not automatically animation, commercial rights or game integration.",
+    "PENDING_SOURCE_DERIVED_GEOMETRY": "Only after a complete donor file and review-use rights are verified and a minimally adapted import actually exists; zero current new instances.",
+    "TEMPORARY_GAMEPLAY_ASSET": "Existing normal-game placeholder can support development; not final artwork acceptance.",
+    "ART_REPLACEMENT_REQUIRED": "Final appearance unresolved; preserved experimental files are not promoted."
+  },
+  "sources": [
+    {
+      "id": "rru24",
+      "title": "Complete LRR Model Collection 2.4",
+      "author": "Baraklava; prototype contributions by Brian’s Bricks",
+      "pageUrl": "https://rockraidersunited.com/files/digital_models/ldraw/complete-lrr-model-collection-24-r480/",
+      "advertisedFormat": "ZIP of Studio IO, as advertised; internal files NOT inspected",
+      "payloadVerified": false,
+      "localModelPath": null,
+      "observedDownloadUrl": "https://www.rockraidersunited.com/applications/cms/interface/file/file.php?record=480&database=5&fileKey=[!AES128GCM[6fsjvkEtSJbn00LIvUs5swcELJt5QUK+3+idzsFNlb5sjO9Acm60D1H7OLHjN0Xoh4S5QM0QcL0dNX7+I7x2ucSfzpqiFKBwOC90lR12jpaVrsIkQlZcLMFLSiI=][e522f7245bae68420a15f8c1][1728f01f1569127e8d587ec6901b593c]]&file=459618648_BaraklavasRockRaidersFiles2.4.zip",
+      "rightsStatus": "PERMISSION_REQUIRED",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "NOT_RUN_NO_MODEL_BYTES",
+      "notes": "Public page verified: 459618648_BaraklavasRockRaidersFiles2.4.zip, 30,711.12 kb. Original topic explicitly permits credited non-commercial projects. No commercial/shippable licence established; contributor/custom-part rights unverified. Page fetch with urllib returned 403 before any ZIP bytes. Alternate-client retry rejected by automatic approval review, then prohibited by director. No bypass or mirror acquisition."
+    },
+    {
+      "id": "rru100",
+      "title": "[1.0.0] Complete Rock Raiders ingame models collection",
+      "author": "Thomkok23",
+      "pageUrl": "https://rockraidersunited.com/files/digital_models/ldraw/100-complete-rock-raiders-ingame-models-collection-r479/",
+      "advertisedFormat": "ZIP of Studio files + instruction manuals, advertised",
+      "payloadVerified": false,
+      "localModelPath": null,
+      "observedDownloadUrl": null,
+      "rightsStatus": "PERMISSION_REQUIRED",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "NOT_RUN_NO_MODEL_BYTES",
+      "notes": "Public listing verified: 1.0.0_Complete_Rock_Raiders_Collection.zip, 13,253.78 kb. Lists eleven buildings including Power Station, Ore Refinery, Upgrade Station. No CAD payload, internal geometry, colours, submodels or author reuse grant verified. HTTP page request 403; no further download retry."
+    },
+    {
+      "id": "rru23",
+      "title": "Complete LRR Model Collection 2.3",
+      "author": "Baraklava; Brian’s Bricks prototype contributions",
+      "pageUrl": "https://rockraidersunited.com/files/digital_models/ldraw/complete-lrr-model-collection-23-r338/",
+      "advertisedFormat": "ZIP of Studio files; LDraw export described",
+      "payloadVerified": false,
+      "localModelPath": null,
+      "observedDownloadUrl": null,
+      "rightsStatus": "PERMISSION_REQUIRED",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "NOT_RUN_NO_MODEL_BYTES",
+      "notes": "Verified older listing and related topic, not an independent licensed mirror. No payload downloaded. Do not infer actual MPD from category/title; page says export IO using Studio. Non-commercial credit restriction inherited from the author topic; no commercial permission."
+    },
+    {
+      "id": "jimbob",
+      "title": "Custom Rock Raiders Building Instructions / LDraw instructions pack",
+      "author": "Jimbob",
+      "pageUrl": "https://rockraidersunited.com/topic/4041-custom-rock-raiders-building-instructions/",
+      "advertisedFormat": "LDD-generated PDF and LeoCAD/LPub-generated PDF instructions",
+      "payloadVerified": false,
+      "localModelPath": null,
+      "observedDownloadUrl": "https://rockraidersunited.com/files/digital_models/ldraw/rock-raiders-instructions-pack-ldraw-r104/",
+      "rightsStatus": "REFERENCE_ONLY",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "NOT_RUN_NO_MODEL_BYTES",
+      "notes": "Author describes two PDF instruction variants. Links labelled LDD/LeoCAD do NOT establish downloadable LXF/MPD CAD. Pack page request 403, payload unverified. Separate listing URLs: /files/digital_models/ldraw/power-station-instructions-ldraw-r99/ and ore-refinery-instructions-ldraw-r98/. No redistribution/derivative grant established."
+    },
+    {
+      "id": "galleryPower",
+      "title": "Rock Raiders Power Station",
+      "author": "NOT_EXPOSED_BY_ACCESSIBLE_PAGE",
+      "pageUrl": "https://www.bricklink.com/v3/studio/design.page?idModel=118261",
+      "advertisedFormat": "UNKNOWN",
+      "payloadVerified": false,
+      "localModelPath": null,
+      "observedDownloadUrl": null,
+      "rightsStatus": "PERMISSION_REQUIRED",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "NOT_RUN_NO_MODEL_BYTES",
+      "notes": "Search establishes exact title and gallery page. Opening returns server-time text only. No author, download switch, assembled file or rights verified. A Studio Gallery listing is not proof of IO availability."
+    },
+    {
+      "id": "galleryBeta",
+      "title": "6970 Beta-1 Command Base Mk2",
+      "author": "NOT_EXPOSED_BY_ACCESSIBLE_PAGE",
+      "pageUrl": "https://www.bricklink.com/v3/studio/design.page?idModel=378602",
+      "advertisedFormat": "UNKNOWN",
+      "payloadVerified": false,
+      "localModelPath": null,
+      "observedDownloadUrl": null,
+      "rightsStatus": "PERMISSION_REQUIRED",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "NOT_RUN_NO_MODEL_BYTES",
+      "notes": "Public indexed description describes a modernized Classic Space base with design compromises; no accessible CAD or licence verified. Generic space-base identity does not establish Life on Mars or Mars Mission fit."
+    },
+    {
+      "id": "rbBase",
+      "title": "Space base MOC-204237",
+      "author": "Kraken71abc",
+      "pageUrl": "https://rebrickable.com/mocs/MOC-204237/Kraken71abc/space-base/",
+      "advertisedFormat": "PDF only: base.pdf, 11.9 MB",
+      "payloadVerified": false,
+      "localModelPath": null,
+      "observedDownloadUrl": null,
+      "rightsStatus": "PERMISSION_REQUIRED",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "NOT_RUN_NO_MODEL_BYTES",
+      "notes": "Primary detail page verified: free instructions, 812 inventory parts; no IO/LXF/MPD offered on the page. Author says the left construction has no assigned purpose. No full 3D design inspection; not a validated functional donor. No derivative/redistribution grant found."
+    },
+    {
+      "id": "rbRecycle",
+      "title": "Recycle Center MOC-217545",
+      "author": "Tubi_Rock_V",
+      "pageUrl": "https://rebrickable.com/mocs/MOC-217545/Tubi_Rock_V/recycle-center/",
+      "advertisedFormat": "UNKNOWN",
+      "payloadVerified": false,
+      "localModelPath": null,
+      "observedDownloadUrl": null,
+      "rightsStatus": "PERMISSION_REQUIRED",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "NOT_RUN_NO_MODEL_BYTES",
+      "notes": "First-person author post supplies title and Rebrickable link. Detail fetch 402; actual downloadable format, complete assembly, colour/footprint fit and licence not verified. No paid acquisition."
+    },
+    {
+      "id": "rbWarehouse",
+      "title": "Warehouse MOC-175135",
+      "author": "Ben_Stephenson",
+      "pageUrl": "https://rebrickable.com/mocs/MOC-175135/Ben_Stephenson/warehouse/",
+      "advertisedFormat": "UNKNOWN",
+      "payloadVerified": false,
+      "localModelPath": null,
+      "observedDownloadUrl": null,
+      "rightsStatus": "PERMISSION_REQUIRED",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "NOT_RUN_NO_MODEL_BYTES",
+      "notes": "Primary Rebrickable catalogue lists the author and 1399 parts; detail fetch 402. Inventory count proves no assembly. No model bytes, architecture/scale evaluation, file licence or minimal faction adaptation established."
+    },
+    {
+      "id": "rbCurved",
+      "title": "Curved Roof Warehouse MOC-88894",
+      "author": "Yellow.LXF",
+      "pageUrl": "https://rebrickable.com/mocs/MOC-88894/Yellow.LXF/curved-roof-warehouse/",
+      "advertisedFormat": "UNKNOWN",
+      "payloadVerified": false,
+      "localModelPath": null,
+      "observedDownloadUrl": null,
+      "rightsStatus": "PERMISSION_REQUIRED",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "NOT_RUN_NO_MODEL_BYTES",
+      "notes": "Primary catalogue lists 2227 parts; detail fetch 402. Author name is not evidence of an LXF download. No payload, complete geometry or use rights verified."
+    },
+    {
+      "id": "rbBaxter",
+      "title": "Fantastic 4 Modular Baxter Building / Classic Space Academy MOC-178264",
+      "author": "Dream Build Bricks",
+      "pageUrl": "https://rebrickable.com/mocs/MOC-178264/Dream%20Build%20Bricks/fantastic-4-modular-baxter-building-classic-space-academy/",
+      "advertisedFormat": "PAID PDF instructions",
+      "payloadVerified": false,
+      "localModelPath": null,
+      "observedDownloadUrl": null,
+      "rightsStatus": "REFERENCE_ONLY",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "NOT_RUN_NO_MODEL_BYTES",
+      "notes": "Primary sale terms restrict model/instruction copying and redistribution without written consent and allow personal use. High-rise city/Marvel programme is a poor role match. Rejected before CAD/visual qualification; not purchased. Parts total is not used as a quality score."
+    },
+    {
+      "id": "bhGalactica",
+      "title": "Galactica Launch Bay Diorama",
+      "author": "RustyLego",
+      "pageUrl": "https://brickhub.org/i/1164",
+      "advertisedFormat": "MPD publicly linked",
+      "payloadVerified": false,
+      "localModelPath": null,
+      "observedDownloadUrl": "https://brickhub.org/i/data/1164/Galactica%20Launch%20Bay%20Diorama.mpd",
+      "rightsStatus": "PERMISSION_REQUIRED",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "NOT_RUN_NO_MODEL_BYTES",
+      "notes": "Primary page explicitly permits non-commercial use and identifies a Viper launch diorama. Direct public MPD request returned HTTP455; zero file bytes obtained. Full assembly, colours/submodels and canonical launch-pad fit unverified; moving a licensed TV-franchise diorama into a mission faction would need rights and design review. No retry via alternate transport."
+    },
+    {
+      "id": "bh920",
+      "title": "920 Alpha-1 Rocket Base",
+      "author": "Willy Tschager [Holly-Wood]; uploaded by Leni",
+      "pageUrl": "https://www.brickhub.org/i/86",
+      "advertisedFormat": "LDraw model download advertised",
+      "payloadVerified": false,
+      "localModelPath": null,
+      "observedDownloadUrl": null,
+      "rightsStatus": "PERMISSION_REQUIRED",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "NOT_RUN_NO_MODEL_BYTES",
+      "notes": "Primary indexed page labels the CAD CCAL2.0 and lists 520 parts. No downloaded model or per-file header/dependency licence audit; CAD licence is not a blanket LEGO/design/trademark grant. Classic Space rocket base does not establish the required garage/refit/LoM architecture. Landing fetch was not executed after the separate 1164 request failed; no payload claimed."
+    },
+    {
+      "id": "omr",
+      "title": "LDraw Official Model Repository",
+      "author": "Individual model authors; not LEGO-authored CAD",
+      "pageUrl": "https://library.ldraw.org/omr/sets",
+      "advertisedFormat": "LDraw assemblies by individual listing",
+      "payloadVerified": false,
+      "localModelPath": null,
+      "observedDownloadUrl": null,
+      "rightsStatus": "REFERENCE_ONLY",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "NOT_RUN_NO_MODEL_BYTES",
+      "notes": "Live ordinary browser searches of the public repository for 7317, Rock Raiders and 4990 returned No results. This bounded search is not an assertion that all LDraw models were exhausted. No targeted full-building CAD acquired; official repository name does not mean official LEGO authorship."
+    },
+    {
+      "id": "local4990",
+      "title": "Existing official-design source 4990",
+      "author": "Original private CAD author NOT_ESTABLISHED; official LEGO design",
+      "pageUrl": "https://www.lego.com/en-us/service/building-instructions/4990",
+      "advertisedFormat": "LXF + assembled derived MPD; independently hash-verified",
+      "payloadVerified": true,
+      "localModelPath": "/Users/pavlosidash/Documents/LEGO-Space-RTS-Source-Models/Rock_Raiders/4990 - Rock Raiders HQ/4990.lxf",
+      "observedDownloadUrl": null,
+      "rightsStatus": "PERMISSION_REQUIRED",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "EXISTING_SOURCE_HASH_AND_PRIOR_AUDIT_ONLY",
+      "notes": "Local user-supplied source, not newly discovered and not official LEGO-authored digital CAD. Original assembly identities and provenance verified in earlier pipeline; current hashes checked. Complete container is not complete native-mould/connector certification. Original CAD redistribution not authorized. No new architecture adapted or source modified."
+    },
+    {
+      "id": "local7317",
+      "title": "Existing official-design source 7317",
+      "author": "Original private CAD author NOT_ESTABLISHED; official LEGO design",
+      "pageUrl": "https://www.lego.com/en-us/service/building-instructions/7317",
+      "advertisedFormat": "LXF + assembled derived MPD; independently hash-verified",
+      "payloadVerified": true,
+      "localModelPath": "/Users/pavlosidash/Documents/LEGO-Space-RTS-Source-Models/Life_on_Mars/7317 - Aero Tube Hangar/7317.lxf",
+      "observedDownloadUrl": null,
+      "rightsStatus": "PERMISSION_REQUIRED",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "EXISTING_SOURCE_HASH_AND_PRIOR_AUDIT_ONLY",
+      "notes": "Local user-supplied source, not newly discovered and not official LEGO-authored digital CAD. Original assembly identities and provenance verified in earlier pipeline; current hashes checked. Complete container is not complete native-mould/connector certification. Original CAD redistribution not authorized. No new architecture adapted or source modified."
+    },
+    {
+      "id": "local7315",
+      "title": "Existing official-design source 7315",
+      "author": "Original private CAD author NOT_ESTABLISHED; official LEGO design",
+      "pageUrl": "https://www.lego.com/en-us/service/building-instructions/7315",
+      "advertisedFormat": "LXF + assembled derived MPD; independently hash-verified",
+      "payloadVerified": true,
+      "localModelPath": "/Users/pavlosidash/Documents/LEGO-Space-RTS-Source-Models/Life_on_Mars/7315 - Solar Explorer/7315.lxf",
+      "observedDownloadUrl": null,
+      "rightsStatus": "PERMISSION_REQUIRED",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "EXISTING_SOURCE_HASH_AND_PRIOR_AUDIT_ONLY",
+      "notes": "Local user-supplied source, not newly discovered and not official LEGO-authored digital CAD. Original assembly identities and provenance verified in earlier pipeline; current hashes checked. Complete container is not complete native-mould/connector certification. Original CAD redistribution not authorized. No new architecture adapted or source modified."
+    },
+    {
+      "id": "local7690",
+      "title": "Existing official-design source 7690",
+      "author": "Original private CAD author NOT_ESTABLISHED; official LEGO design",
+      "pageUrl": "https://www.lego.com/en-us/service/building-instructions/7690",
+      "advertisedFormat": "LXF + assembled derived MPD; independently hash-verified",
+      "payloadVerified": true,
+      "localModelPath": "/Users/pavlosidash/Documents/LEGO-Space-RTS-Source-Models/Mars_Mission/7690 - MB-01 Eagle Command Base/7690.lxf",
+      "observedDownloadUrl": null,
+      "rightsStatus": "PERMISSION_REQUIRED",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "EXISTING_SOURCE_HASH_AND_PRIOR_AUDIT_ONLY",
+      "notes": "Local user-supplied source, not newly discovered and not official LEGO-authored digital CAD. Original assembly identities and provenance verified in earlier pipeline; current hashes checked. Complete container is not complete native-mould/connector certification. Original CAD redistribution not authorized. No new architecture adapted or source modified."
+    },
+    {
+      "id": "officialPdfs",
+      "title": "Existing official LEGO instruction corpus",
+      "author": "The LEGO Group",
+      "pageUrl": "https://www.lego.com/en-us/service/building-instructions/",
+      "advertisedFormat": "PDF instructions, not CAD assemblies",
+      "payloadVerified": false,
+      "localModelPath": null,
+      "observedDownloadUrl": null,
+      "rightsStatus": "REFERENCE_ONLY",
+      "shippingUseAuthorized": false,
+      "shippingAuthorizationScope": "This research has not granted CAD redistribution or shippable-derivative rights; independent existing LDraw mould licences are unaffected.",
+      "geometryColoursSubmodelsCheck": "NOT_RUN_NO_MODEL_BYTES",
+      "notes": "Five relevant retained PDF files (4990,7315,7317,two7690 books) freshly checked for existence/header/hash; evidence retains exact direct official download URLs. Other existing instructed modules do not automatically establish a complete suitable building."
+    }
+  ],
+  "existingLocalAssemblies": {
+    "4990": {
+      "originalLxf": "/Users/pavlosidash/Documents/LEGO-Space-RTS-Source-Models/Rock_Raiders/4990 - Rock Raiders HQ/4990.lxf",
+      "originalLxfSha256": "35533885481066f0bb1f4f0b1e2d39e3084f65397af9fb8773493373682ec43e",
+      "originalPartCount": 949,
+      "convertedMpd": "Artifacts/T084-Library-QA/converted/4990.mpd",
+      "convertedMpdSha256": "52c26f99b09acee41657f443f45c6ae7aa94ad9664a14621b7d5f3bc4af1fa3f",
+      "rights": "User-supplied private digital placement witness, verified against official instructions. Original CAD author/reuse licence not inferred; original LXF not redistributed or published. Runtime moulds retain their independent LDraw licences.",
+      "lxfExistsAndHashMatches": true,
+      "mpdExistsAndHashMatches": true,
+      "assembledNotInventory": true,
+      "newGeometryCertification": false
+    },
+    "7317": {
+      "originalLxf": "/Users/pavlosidash/Documents/LEGO-Space-RTS-Source-Models/Life_on_Mars/7317 - Aero Tube Hangar/7317.lxf",
+      "originalLxfSha256": "0bb59a2b8776fbf1c300e5b032b4d85e4056c306224999ead1649e98af46a144",
+      "originalPartCount": 1591,
+      "convertedMpd": "Artifacts/T084-Library-QA/converted/7317.mpd",
+      "convertedMpdSha256": "0abd291a34485e97e020997268803dfe82e9f921558ec4b95a55ff9064fc2f45",
+      "rights": "User-supplied private digital placement witness, verified against official instructions. Original CAD author/reuse licence not inferred; original LXF not redistributed or published. Runtime moulds retain their independent LDraw licences.",
+      "lxfExistsAndHashMatches": true,
+      "mpdExistsAndHashMatches": true,
+      "assembledNotInventory": true,
+      "newGeometryCertification": false
+    },
+    "7315": {
+      "originalLxf": "/Users/pavlosidash/Documents/LEGO-Space-RTS-Source-Models/Life_on_Mars/7315 - Solar Explorer/7315.lxf",
+      "originalLxfSha256": "05156295fda9fd4e8ad9917cdf716a161b5df3a0bb8c39ea7cc59093b2b08b59",
+      "originalPartCount": 267,
+      "convertedMpd": "Artifacts/T084-Library-QA/converted/7315.mpd",
+      "convertedMpdSha256": "9c1c59495e0089ec3df340e6b579fd6703ba02a785b7a6903c5c29021a0074b1",
+      "rights": "User-supplied private digital placement witness, verified against official instructions. Original CAD author/reuse licence not inferred; original LXF not redistributed or published. Runtime moulds retain their independent LDraw licences.",
+      "lxfExistsAndHashMatches": true,
+      "mpdExistsAndHashMatches": true,
+      "assembledNotInventory": true,
+      "newGeometryCertification": false
+    },
+    "7690": {
+      "originalLxf": "/Users/pavlosidash/Documents/LEGO-Space-RTS-Source-Models/Mars_Mission/7690 - MB-01 Eagle Command Base/7690.lxf",
+      "originalLxfSha256": "fa6bdcfe0d92a91ac6ab854be41df2c32f263f45a664fce9b0f437e84f3167d5",
+      "originalPartCount": 1435,
+      "convertedMpd": "Artifacts/T084-Library-QA/converted/7690.mpd",
+      "convertedMpdSha256": "1d95b0844f7f8b0687949f22272be7bc19dc53eed1f4efdf3e4a25ec242eb896",
+      "rights": "User-supplied private digital placement witness, verified against official instructions. Original CAD author/reuse licence not inferred; original LXF not redistributed or published. Runtime moulds retain their independent LDraw licences.",
+      "lxfExistsAndHashMatches": true,
+      "mpdExistsAndHashMatches": true,
+      "assembledNotInventory": true,
+      "newGeometryCertification": false
+    }
+  },
+  "verifiedOfficialPdfFiles": {
+    "4990": {
+      "path": "Artifacts/T086-Instruction-Based-2026-10-13/Instructions/4990.pdf",
+      "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4129017.pdf",
+      "bytes": 12409245,
+      "sha256": "eccfc7b81cc9799637011e45b143d87cac6a23ebe49d2fec4f0a42b322f66dae",
+      "pdfMagic": "%PDF-"
+    },
+    "7315": {
+      "path": "Artifacts/T086-Instruction-Based-2026-10-13/Instructions/7315.pdf",
+      "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4130810.pdf",
+      "bytes": 2849985,
+      "sha256": "8e449655497bc9875a47be8e15b923f06bac057833be11743a51d5df0cb2f8cc",
+      "pdfMagic": "%PDF-"
+    },
+    "7317": {
+      "path": "Artifacts/T086-Instruction-Based-2026-10-13/Instructions/7317.pdf",
+      "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4160159.pdf",
+      "bytes": 13430804,
+      "sha256": "a1335dde068f98300c23d84e7a0a3d0e7a84d23146125dfcd5a30d03d8a30e17",
+      "pdfMagic": "%PDF-"
+    },
+    "7690-1": {
+      "path": "Artifacts/T086-Instruction-Based-2026-10-13/Instructions/7690-1.pdf",
+      "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523177.pdf",
+      "bytes": 7799240,
+      "sha256": "42fe89e0b0996a36104423ba2b62964456f09933285ce8c1d692aaa441d6e700",
+      "pdfMagic": "%PDF-"
+    },
+    "7690-2": {
+      "path": "Artifacts/T086-Instruction-Based-2026-10-13/Instructions/7690-2.pdf",
+      "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523179.pdf",
+      "bytes": 9332296,
+      "sha256": "f9ae107d1a5b5258c0b9390734fc5ed02a20e58c969cb527423e6090becedcd3",
+      "pdfMagic": "%PDF-"
+    }
+  },
+  "buildings": [
+    {
+      "stableId": "building.rock_raiders.hq",
+      "name": "Rock Raiders HQ",
+      "faction": "RockRaiders",
+      "function": "Command / expansion",
+      "footprintMask": [
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111"
+      ],
+      "productionExit": {
+        "width": 2,
+        "depth": 2,
+        "largestFootprint": "Tiny"
+      },
+      "sourceLeadIds": [
+        "local4990"
+      ],
+      "leadStrategy": "D",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Existing 4990 command/crane/gantry donor is complete, but current adaptation is unaccepted; no new coherent whole HQ donor verified.",
+      "sidecarPath": "Content/Presentation/Assets/building.rock_raiders.hq.asset.json",
+      "sidecarSha256": "3c7ec06e075ab76489e2c7e31d9035163a2cb3bbffddd0208b156bd1895b9d7a",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Lamp": [
+          -18,
+          -10.25,
+          21.7
+        ],
+        "Socket_CrewExit": [
+          0,
+          24.0,
+          0
+        ],
+        "Socket_OreReceive": [
+          -14,
+          16,
+          1
+        ],
+        "Socket_Service": [
+          0,
+          3,
+          1
+        ],
+        "Socket_Worksite": [
+          0,
+          -20,
+          1
+        ],
+        "Socket_Interaction": [
+          -14,
+          12,
+          2
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          25
+        ],
+        "Socket_ProductionExit": [
+          0.0,
+          25.0,
+          0
+        ],
+        "Socket_LampTower": [
+          -18,
+          -10.25,
+          21.7
+        ],
+        "Socket_AudioCrane": [
+          7,
+          -12,
+          11
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.rock_raiders.ore_processing_plant",
+      "name": "Ore Processing Plant",
+      "faction": "RockRaiders",
+      "function": "Ore processing",
+      "footprintMask": [
+        "111111",
+        "111111",
+        "111111",
+        "111111",
+        "111111",
+        "111111"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "rru24",
+        "rru100",
+        "jimbob"
+      ],
+      "leadStrategy": "B",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Ore Refinery is the strongest matching function/silhouette lead; actual CAD and target comparison unverified. First priority if lawful bytes become available.",
+      "sidecarPath": "Content/Presentation/Assets/building.rock_raiders.ore_processing_plant.asset.json",
+      "sidecarSha256": "338f72b8cf1557efdc2695d720a831db87aeb8ffb2ecff6061e95bb5baf031b4",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_OreReceive": [
+          -8,
+          12,
+          1.6
+        ],
+        "Socket_OreOutput": [
+          17,
+          2,
+          2.4
+        ],
+        "Socket_ProcessDust": [
+          -8,
+          -1,
+          5
+        ],
+        "Socket_Lamp": [
+          -2,
+          -5.25,
+          7.7
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          13.5
+        ],
+        "Socket_AudioCrusher": [
+          -8,
+          0,
+          9
+        ]
+      },
+      "priority": "FIRST_TWO_IF_QUALIFIED",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.rock_raiders.power_station",
+      "name": "Power Station",
+      "faction": "RockRaiders",
+      "function": "Energy",
+      "footprintMask": [
+        "11111",
+        "11111",
+        "11111",
+        "11111",
+        "11111"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "rru24",
+        "rru100",
+        "galleryPower",
+        "jimbob"
+      ],
+      "leadStrategy": "B",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Power Station is the strongest complete generator lead; do not assume screenshot, IO contents, footprint or a game-redistribution licence.",
+      "sidecarPath": "Content/Presentation/Assets/building.rock_raiders.power_station.asset.json",
+      "sidecarSha256": "f9967da59737a3efab6e39adeb1766b36212dd10956e59148f919cc08f2a891d",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Lamp": [
+          6,
+          8.75,
+          2.7
+        ],
+        "Socket_PowerVfx": [
+          0,
+          1,
+          4
+        ],
+        "Socket_Interaction": [
+          -5,
+          8,
+          2
+        ],
+        "Socket_ExhaustLeft": [
+          -7,
+          -7,
+          10.8
+        ],
+        "Socket_ExhaustRight": [
+          7,
+          -7,
+          8.4
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          12.5
+        ],
+        "Socket_AudioGenerator": [
+          0,
+          1,
+          4
+        ]
+      },
+      "priority": "FIRST_TWO_IF_QUALIFIED",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.rock_raiders.vehicle_service_bay",
+      "name": "Vehicle Service Bay",
+      "faction": "RockRaiders",
+      "function": "Light production / repair",
+      "footprintMask": [
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111"
+      ],
+      "productionExit": {
+        "width": 3,
+        "depth": 3,
+        "largestFootprint": "Medium"
+      },
+      "sourceLeadIds": [
+        "local4990"
+      ],
+      "leadStrategy": "PRESERVE",
+      "selectedStrategy": "PRESERVE_ACCEPTED",
+      "geometryStatus": "FINAL_ACCEPTED_GEOMETRY",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Exact director-accepted freestanding service gantry; no replacement or geometry change.",
+      "sidecarPath": "Content/Presentation/Assets/building.rock_raiders.vehicle_service_bay.asset.json",
+      "sidecarSha256": "b3ec065b0049b9084e46e0f2db5eb4f98492e14e41201c69b522f153270a14e9",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Lamp": [
+          12.0,
+          5.75,
+          12.7
+        ],
+        "Socket_ServiceTarget": [
+          0,
+          -4,
+          2
+        ],
+        "Socket_Worksite": [
+          0,
+          -18.0,
+          1
+        ],
+        "Socket_Interaction": [
+          -15,
+          8,
+          2
+        ],
+        "Socket_RepairVfxLeft": [
+          0,
+          -10,
+          7
+        ],
+        "Socket_RepairVfxRight": [
+          -5.1,
+          0,
+          3.7
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          18
+        ],
+        "Socket_ProductionExit": [
+          -3.125,
+          18.75,
+          0
+        ],
+        "Socket_AudioGantry": [
+          0,
+          -10,
+          13
+        ]
+      },
+      "priority": "FROZEN",
+      "nextGate": "Preserve exact accepted version; separate later presentation integration",
+      "acceptedGeometry": {
+        "path": "GodotClient/InfrastructureReview/ProductionBatch/Models/building.rock_raiders.vehicle_service_bay.modular-ed5e85e3813ed04c.glb",
+        "sha256": "a50d6e65c99039613eb04971ddafc8901530ae999c16802dc5ec40c03f89f2f8",
+        "assetVersion": "ed5e85e3813ed04c074bf67e72f5f05c30dbb6ab0b88f2ed7f9b687fe52718ed",
+        "scope": "Geometry only; no animation, source-rights or normal-game integration approval inferred."
+      }
+    },
+    {
+      "stableId": "building.rock_raiders.engineering_workshop",
+      "name": "Engineering Workshop",
+      "faction": "RockRaiders",
+      "function": "Heavy production / technology",
+      "footprintMask": [
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111"
+      ],
+      "productionExit": {
+        "width": 5,
+        "depth": 5,
+        "largestFootprint": "Huge"
+      },
+      "sourceLeadIds": [
+        "rru24",
+        "rru100"
+      ],
+      "leadStrategy": "B",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Upgrade Station is a function lead only; must prove heavy-vehicle exit and complete coherent workshop architecture without rebuilding.",
+      "sidecarPath": "Content/Presentation/Assets/building.rock_raiders.engineering_workshop.asset.json",
+      "sidecarSha256": "ce4c66f5e2ac1c1e4b597c1b963c66c1189e0509a8312a129cbb308d70376957",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Lamp": [
+          16.0,
+          5.75,
+          18.7
+        ],
+        "Socket_HeavyAssembly": [
+          0,
+          -4,
+          2
+        ],
+        "Socket_Worksite": [
+          0,
+          -24.0,
+          1
+        ],
+        "Socket_Interaction": [
+          -19,
+          8,
+          2
+        ],
+        "Socket_LiftVfx": [
+          0,
+          -10,
+          13
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          24
+        ],
+        "Socket_ProductionExit": [
+          -3.125,
+          25.0,
+          0
+        ],
+        "Socket_AudioGantry": [
+          0,
+          -10,
+          19
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.rock_raiders.crystal_vault",
+      "name": "Crystal Vault",
+      "faction": "RockRaiders",
+      "function": "Crystal storage / advanced technology",
+      "footprintMask": [
+        "11111",
+        "11111",
+        "11111",
+        "11111",
+        "11111"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "local4990"
+      ],
+      "leadStrategy": "E",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "No complete reinforced crystal store found; a power machine or loose crystals are not an equivalent whole vault.",
+      "sidecarPath": "Content/Presentation/Assets/building.rock_raiders.crystal_vault.asset.json",
+      "sidecarSha256": "94a62eb521fe7a8eb81aa707ab3832739d8e4bf86926a7e21e9c874380102b44",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_CrystalReceive": [
+          0,
+          8,
+          2
+        ],
+        "Socket_CrystalChamber": [
+          0,
+          0,
+          3
+        ],
+        "Socket_TransferVfx": [
+          0,
+          5,
+          2
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          11.6
+        ],
+        "Socket_Lamp": [
+          0,
+          -7.5,
+          2
+        ],
+        "Socket_AudioClamp": [
+          0,
+          5,
+          1.6
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.rock_raiders.crusher_barrier",
+      "name": "Crusher Barrier",
+      "faction": "RockRaiders",
+      "function": "Anti-ground defense",
+      "footprintMask": [
+        "111"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "officialPdfs"
+      ],
+      "leadStrategy": "E",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Loader modules are only partial motifs; neither an electric fence nor generic turret preserves the physical crusher function.",
+      "sidecarPath": "Content/Presentation/Assets/building.rock_raiders.crusher_barrier.asset.json",
+      "sidecarSha256": "ed62d0fbaa87c2cca2dd27dbfa10d594ce3144859a088b79aa500f8d5ea59dc1",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_RamContact": [
+          0,
+          4.5,
+          2
+        ],
+        "Socket_ImpactVfx": [
+          0,
+          4.5,
+          2
+        ],
+        "Socket_Service": [
+          0,
+          -2,
+          2
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          5.6
+        ],
+        "Socket_AudioHydraulic": [
+          0,
+          2,
+          2
+        ],
+        "Socket_AudioImpact": [
+          0,
+          2,
+          2
+        ],
+        "Socket_Lamp": [
+          0,
+          -1.5,
+          2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.rock_raiders.cutter_mast",
+      "name": "Cutter Mast",
+      "faction": "RockRaiders",
+      "function": "Anti-air defense",
+      "footprintMask": [
+        "11",
+        "11"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "rru24",
+        "officialPdfs"
+      ],
+      "leadStrategy": "E",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Mining Laser is only a thematic lead; no complete crane-like anti-air cutter mast verified.",
+      "sidecarPath": "Content/Presentation/Assets/building.rock_raiders.cutter_mast.asset.json",
+      "sidecarSha256": "edf02670c4baedeb3afb9986733576e3ec0d7b2e40048e6a9075941415136ec6",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Lamp": [
+          -2,
+          1.75,
+          5.7
+        ],
+        "Socket_CutterBeam": [
+          0,
+          3.4,
+          12
+        ],
+        "Socket_TrackingSignal": [
+          0,
+          3.3,
+          12
+        ],
+        "Socket_Service": [
+          0,
+          -2,
+          2
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          14.6
+        ],
+        "Socket_AudioTracking": [
+          0,
+          0,
+          10.5
+        ],
+        "Socket_AudioCutter": [
+          0,
+          0,
+          10.5
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.ast.mb01_eagle_command_base",
+      "name": "MB-01 Eagle Command Base",
+      "faction": "Astronauts",
+      "function": "Command / expansion",
+      "footprintMask": [
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111"
+      ],
+      "productionExit": {
+        "width": 3,
+        "depth": 3,
+        "largestFootprint": "Small"
+      },
+      "sourceLeadIds": [
+        "local7690"
+      ],
+      "leadStrategy": "PRESERVE",
+      "selectedStrategy": "PRESERVE_ACCEPTED",
+      "geometryStatus": "FINAL_ACCEPTED_GEOMETRY",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Exact connection-v2 is accepted and frozen; do not replace with a different command base.",
+      "sidecarPath": "Content/Presentation/Assets/building.ast.mb01_eagle_command_base.asset.json",
+      "sidecarSha256": "fc15a68626df75f4c7ddf26d19deb7d080ddcdd21f4cac5295f008565e5ffa3e",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Lamp": [
+          -12,
+          0.75,
+          16.7
+        ],
+        "Socket_ResourceReceive": [
+          17,
+          12,
+          1
+        ],
+        "Socket_Command": [
+          2,
+          -16,
+          17
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          21.599999999999998
+        ],
+        "Socket_ProductionExit": [
+          -3.125,
+          25.0,
+          0
+        ],
+        "Socket_AudioOperations": [
+          -6,
+          -16,
+          19
+        ]
+      },
+      "priority": "FROZEN",
+      "nextGate": "Preserve exact accepted version; separate later presentation integration",
+      "acceptedGeometry": {
+        "path": "GodotClient/InfrastructureReview/InstructionReview/Models/building.ast.mb01_eagle_command_base.connection-v2.glb",
+        "sha256": "4475b9d2d2a9843277e6ba8ff696d22bb7ab360838cf2846950ce7af26b17f15",
+        "assetVersion": "cf0a1ada511fe81c104461f8b7caf57f3c053f509cfadbd9edfcf76306f2ff64",
+        "scope": "Geometry only; no animation, source-rights or normal-game integration approval inferred."
+      }
+    },
+    {
+      "stableId": "building.ast.field_systems_garage",
+      "name": "Field Systems Garage",
+      "faction": "Astronauts",
+      "function": "Field production",
+      "footprintMask": [
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111"
+      ],
+      "productionExit": {
+        "width": 4,
+        "depth": 4,
+        "largestFootprint": "Large"
+      },
+      "sourceLeadIds": [
+        "rbWarehouse",
+        "bh920",
+        "local7315"
+      ],
+      "leadStrategy": "E",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Available warehouse/Classic Space programme does not prove a LoM vehicle garage. A spacecraft donor needs most of the building invented.",
+      "sidecarPath": "Content/Presentation/Assets/building.ast.field_systems_garage.asset.json",
+      "sidecarSha256": "d038c88ad67fa81cb26e7b2ac16c6ee98d84ea96dc95f1f333b9511b703b3047",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Lamp": [
+          13,
+          3.75,
+          8.7
+        ],
+        "Socket_Service": [
+          0,
+          -2,
+          1
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          13.399999999999999
+        ],
+        "Socket_ProductionExit": [
+          -3.125,
+          18.75,
+          0
+        ],
+        "Socket_AudioOperations": [
+          -15,
+          3,
+          8
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.ast.mission_vehicle_bay",
+      "name": "Mission Vehicle Bay",
+      "faction": "Astronauts",
+      "function": "Mission ground production",
+      "footprintMask": [
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111"
+      ],
+      "productionExit": {
+        "width": 5,
+        "depth": 5,
+        "largestFootprint": "Huge"
+      },
+      "sourceLeadIds": [
+        "rbCurved",
+        "local7690"
+      ],
+      "leadStrategy": "E",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "No complete white/orange mission assembly hall with canonical large exit verified; ordinary warehouse is not accepted merely for availability.",
+      "sidecarPath": "Content/Presentation/Assets/building.ast.mission_vehicle_bay.asset.json",
+      "sidecarSha256": "8f43fd4ae6671d8633a9ff2f43a0638304787c10aec668bd3ba0981740c76010",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Lamp": [
+          -17,
+          2.75,
+          15.7
+        ],
+        "Socket_ModuleStage": [
+          18,
+          -10,
+          3
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          19.4
+        ],
+        "Socket_ProductionExit": [
+          -3.125,
+          21.875,
+          0
+        ],
+        "Socket_AudioOperations": [
+          0,
+          -17,
+          14
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.ast.flight_operations_pad",
+      "name": "Flight Operations Pad",
+      "faction": "Astronauts",
+      "function": "Aircraft production",
+      "footprintMask": [
+        "1111111111",
+        "1111111111",
+        "1111111111",
+        "1111111111",
+        "1111111111",
+        "1111111111",
+        "1111111111",
+        "1111111111"
+      ],
+      "productionExit": {
+        "width": 5,
+        "depth": 5,
+        "largestFootprint": "Huge"
+      },
+      "sourceLeadIds": [
+        "bhGalactica",
+        "local7690"
+      ],
+      "leadStrategy": "B",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Galactica launch diorama is an independent complete-file lead; payload unavailable and franchise/faction/footprint match unproven. Preserve open aerospace platform requirement.",
+      "sidecarPath": "Content/Presentation/Assets/building.ast.flight_operations_pad.asset.json",
+      "sidecarSha256": "4765ba8bcf9cf3464174ac92a5d3ab8331c86c900d0325542e46c33058bd8e75",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Landing": [
+          0,
+          0,
+          1
+        ],
+        "Socket_Service": [
+          -19,
+          -3,
+          3
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          9.6
+        ],
+        "Socket_ProductionExit": [
+          -3.125,
+          25.0,
+          0
+        ],
+        "Socket_AudioOperations": [
+          -19,
+          -3,
+          3
+        ],
+        "Socket_Lamp": [
+          0,
+          -12.0,
+          2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.ast.service_refit_hub",
+      "name": "Service & Refit Hub",
+      "faction": "Astronauts",
+      "function": "Technology / refit",
+      "footprintMask": [
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "local7315",
+        "local7690"
+      ],
+      "leadStrategy": "D",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Official modular service equipment exists, but no complete coherent refit building verified; combining loose pieces would resume original design.",
+      "sidecarPath": "Content/Presentation/Assets/building.ast.service_refit_hub.asset.json",
+      "sidecarSha256": "3457646f5466c442a488466876e7a6db914da13687b031d129065d64fdd227f0",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Lamp": [
+          15,
+          6.75,
+          3.7
+        ],
+        "Socket_Refit": [
+          0,
+          0,
+          2
+        ],
+        "Socket_ModuleStage": [
+          0,
+          -15,
+          4
+        ],
+        "Socket_Service": [
+          0,
+          -2,
+          1
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          12.215537243668512
+        ],
+        "Socket_AudioOperations": [
+          0,
+          0,
+          1.2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.ast.solar_energy_array",
+      "name": "Solar Energy Array",
+      "faction": "Astronauts",
+      "function": "Energy",
+      "footprintMask": [
+        "111111",
+        "111111",
+        "111111",
+        "111111",
+        "111111"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "local7315"
+      ],
+      "leadStrategy": "C",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Source craft has instructed panels, not the complete canonical six-panel field building. No complete minimal-adaptation array donor verified.",
+      "sidecarPath": "Content/Presentation/Assets/building.ast.solar_energy_array.asset.json",
+      "sidecarSha256": "3495092292d9b72bff4b992023aac061dc2f04ea771cd6e469916572fbbc4e3c",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Energy": [
+          14,
+          0,
+          1
+        ],
+        "Socket_PanelLeft": [
+          0,
+          -5,
+          3
+        ],
+        "Socket_PanelRight": [
+          0,
+          5,
+          3
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          5.6
+        ],
+        "Socket_AudioOperations": [
+          0,
+          -5,
+          3
+        ],
+        "Socket_Lamp": [
+          0,
+          -7.5,
+          2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.ast.frontier_extraction_station",
+      "name": "Frontier Extraction Station",
+      "faction": "Astronauts",
+      "function": "Resource processing",
+      "footprintMask": [
+        "111111",
+        "111111",
+        "111111",
+        "111111",
+        "111111",
+        "111111"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "officialPdfs"
+      ],
+      "leadStrategy": "C",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "7691 human station is an actual official architectural lead; current investigation found no new verified complete licensed CAD independent of existing unit blockers. No 7648/57702 substitution.",
+      "sidecarPath": "Content/Presentation/Assets/building.ast.frontier_extraction_station.asset.json",
+      "sidecarSha256": "d7e87e5bfbe9f458730f7f5f7c5136781ecc7e1c18616097faade872ead02c21",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Lamp": [
+          -7,
+          -8.25,
+          7.7
+        ],
+        "Socket_ResourceReceive": [
+          -7,
+          13,
+          2
+        ],
+        "Socket_ResourceOutput": [
+          13,
+          8,
+          2
+        ],
+        "Socket_TransferVfx": [
+          15,
+          -7,
+          4
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          12.215537243668512
+        ],
+        "Socket_AudioOperations": [
+          8,
+          -7,
+          9
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.ast.modular_sentinel_defense",
+      "name": "Modular Sentinel Defense",
+      "faction": "Astronauts",
+      "function": "Configurable ground / air defense",
+      "footprintMask": [
+        "11",
+        "11"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "officialPdfs"
+      ],
+      "leadStrategy": "E",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "No complete native interchangeable mission-defense pedestal verified; do not repaint a generic gun.",
+      "sidecarPath": "Content/Presentation/Assets/building.ast.modular_sentinel_defense.asset.json",
+      "sidecarSha256": "320573491f2ec8a19b66fde63b3f7e94ebb97153177375297754756380d8ce48",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Muzzle": [
+          -2,
+          4,
+          5.4
+        ],
+        "Socket_Module": [
+          0,
+          0,
+          4.4
+        ],
+        "Socket_Sensor": [
+          0,
+          0,
+          6
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          8
+        ],
+        "Socket_AudioWeapon": [
+          0,
+          0,
+          4.4
+        ],
+        "Socket_Lamp": [
+          0,
+          -3.0,
+          2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.ali.etx_command_core",
+      "name": "ETX Command Core",
+      "faction": "Aliens",
+      "function": "Command / expansion",
+      "footprintMask": [
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111"
+      ],
+      "productionExit": {
+        "width": 2,
+        "depth": 2,
+        "largestFootprint": "Tiny"
+      },
+      "sourceLeadIds": [
+        "officialPdfs"
+      ],
+      "leadStrategy": "E",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "No complete landed/unfolded ETX command building found. Full 7691 craft is not automatically a command core.",
+      "sidecarPath": "Content/Presentation/Assets/building.ali.etx_command_core.asset.json",
+      "sidecarSha256": "08b4a64fba19389f8a719cda956cd5215ba748e576bcd9a34e57ed72ad9cca55",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Command": [
+          0,
+          -8,
+          10
+        ],
+        "Socket_ResourceReceive": [
+          -12,
+          10,
+          1
+        ],
+        "Socket_Lamp": [
+          -7,
+          7.75,
+          2.7
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          13
+        ],
+        "Socket_ProductionExit": [
+          -3.125,
+          21.875,
+          0
+        ],
+        "Socket_AudioOperations": [
+          -14,
+          -8,
+          3.2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.ali.resonance_core",
+      "name": "Resonance Core",
+      "faction": "Aliens",
+      "function": "Crystal Charge",
+      "footprintMask": [
+        "1111",
+        "1111",
+        "1111",
+        "1111"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "officialPdfs"
+      ],
+      "leadStrategy": "E",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "No complete crystal-containment donor verified; retained restraint-hole failure is not resolved by source vocabulary.",
+      "sidecarPath": "Content/Presentation/Assets/building.ali.resonance_core.asset.json",
+      "sidecarSha256": "6335fd25c4404c00922c99ddbef6c9c693aabbcf18b18d3b0a04eb0be188224e",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Crystal": [
+          0,
+          7,
+          2
+        ],
+        "Socket_Charge": [
+          0,
+          0,
+          6
+        ],
+        "Socket_Energy": [
+          0,
+          -5,
+          1
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          9
+        ],
+        "Socket_AudioOperations": [
+          0,
+          0,
+          4.6
+        ],
+        "Socket_Lamp": [
+          0,
+          -6.0,
+          2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.ali.etx_fabricator",
+      "name": "ETX Fabricator",
+      "faction": "Aliens",
+      "function": "Light production",
+      "footprintMask": [
+        "111111",
+        "111111",
+        "111111",
+        "111111",
+        "111111",
+        "111111"
+      ],
+      "productionExit": {
+        "width": 3,
+        "depth": 3,
+        "largestFootprint": "Small"
+      },
+      "sourceLeadIds": [
+        "officialPdfs"
+      ],
+      "leadStrategy": "E",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "No complete low alien production dock with forward channel found; craft-on-pedestal is disallowed by Phase02A.",
+      "sidecarPath": "Content/Presentation/Assets/building.ali.etx_fabricator.asset.json",
+      "sidecarSha256": "b468d2972407af844d100ff1a673e25abd4c534596c574e3a3575ee6beff4557",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Assembly": [
+          0,
+          -2,
+          1
+        ],
+        "Socket_ResourceReceive": [
+          0,
+          -15,
+          1
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          10.868240888334652
+        ],
+        "Socket_ProductionExit": [
+          -3.125,
+          18.75,
+          0
+        ],
+        "Socket_AudioOperations": [
+          -11,
+          -4,
+          7
+        ],
+        "Socket_Lamp": [
+          0,
+          -9.0,
+          2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.ali.reconfiguration_dock",
+      "name": "Reconfiguration Dock",
+      "faction": "Aliens",
+      "function": "Advanced production / transformation",
+      "footprintMask": [
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111",
+        "11111111"
+      ],
+      "productionExit": {
+        "width": 5,
+        "depth": 5,
+        "largestFootprint": "Huge"
+      },
+      "sourceLeadIds": [
+        "officialPdfs"
+      ],
+      "leadStrategy": "E",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "No coherent split-shell transformation dock found; no new speculative hull composition.",
+      "sidecarPath": "Content/Presentation/Assets/building.ali.reconfiguration_dock.asset.json",
+      "sidecarSha256": "d0a9efffec147dc616436348634c832d1cebea27287e9364956cbf9df32db912",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Cradle": [
+          0,
+          -8,
+          7
+        ],
+        "Socket_Service": [
+          0,
+          2,
+          1
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          16.4
+        ],
+        "Socket_ProductionExit": [
+          -3.125,
+          21.875,
+          0
+        ],
+        "Socket_AudioOperations": [
+          -16,
+          -8,
+          2
+        ],
+        "Socket_Lamp": [
+          0,
+          -10.5,
+          2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.ali.power_coupler",
+      "name": "Power Coupler",
+      "faction": "Aliens",
+      "function": "Energy",
+      "footprintMask": [
+        "1111",
+        "1111",
+        "1111",
+        "1111"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "officialPdfs"
+      ],
+      "leadStrategy": "E",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "No complete opposed-coupler ETX node found; recolouring unrelated energy scenery is insufficient.",
+      "sidecarPath": "Content/Presentation/Assets/building.ali.power_coupler.asset.json",
+      "sidecarSha256": "2024f00f1486eab8690caacaf3ee9e4b53d649c3c8bf56bbca8ae9f80ad4234c",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Energy": [
+          0,
+          0,
+          2
+        ],
+        "Socket_CouplerLeft": [
+          -5,
+          0,
+          3.2
+        ],
+        "Socket_CouplerRight": [
+          5,
+          0,
+          3.2
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          10.2
+        ],
+        "Socket_AudioOperations": [
+          -5,
+          0,
+          3.2
+        ],
+        "Socket_Lamp": [
+          0,
+          -6.0,
+          2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.ali.etx_defense_node",
+      "name": "ETX Defense Node",
+      "faction": "Aliens",
+      "function": "Reconfigurable defense",
+      "footprintMask": [
+        "11",
+        "11"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "officialPdfs"
+      ],
+      "leadStrategy": "E",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Source craft equipment remains partial motifs; no complete grounded reconfiguration construction verified.",
+      "sidecarPath": "Content/Presentation/Assets/building.ali.etx_defense_node.asset.json",
+      "sidecarSha256": "8fc4ef9eabb99bd5e4fe94479d52adaa536c5d3cce12267f0d6e51c8b1cefa9a",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Muzzle": [
+          0,
+          4,
+          5.8
+        ],
+        "Socket_Sensor": [
+          0,
+          0,
+          6.8
+        ],
+        "Socket_Surge": [
+          0,
+          0,
+          4
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          8.6
+        ],
+        "Socket_AudioWeapon": [
+          0,
+          0,
+          4.4
+        ],
+        "Socket_Lamp": [
+          0,
+          -3.0,
+          2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.mar.aero_tube_hangar",
+      "name": "Aero Tube Hangar",
+      "faction": "Martians",
+      "function": "Command / major station",
+      "footprintMask": [
+        "111111111",
+        "111111111",
+        "111111111",
+        "111111111",
+        "111111111",
+        "111111111",
+        "111111111",
+        "111111111",
+        "111111111"
+      ],
+      "productionExit": {
+        "width": 3,
+        "depth": 3,
+        "largestFootprint": "Small"
+      },
+      "sourceLeadIds": [
+        "local7317",
+        "omr"
+      ],
+      "leadStrategy": "C",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Exact original 7317 assembly exists locally; native tube/pulley substitutions and accepted7302 passage mismatch remain. No scaling a finished source to disguise fit.",
+      "sidecarPath": "Content/Presentation/Assets/building.mar.aero_tube_hangar.asset.json",
+      "sidecarSha256": "b4a0704aa3368b6cb53ec04cd8dee9fad1255bf7131fac89ad456734c12d9a9f",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Lamp": [
+          20,
+          -7.25,
+          17.7
+        ],
+        "Socket_TubeExit": [
+          -5,
+          12.8,
+          5
+        ],
+        "Socket_ResourceReceive": [
+          -17,
+          12,
+          1
+        ],
+        "Socket_ProductionExit": [
+          0.0,
+          28.125,
+          0
+        ],
+        "Socket_Link01": [
+          -20,
+          0,
+          5
+        ],
+        "Socket_Link02": [
+          23.2,
+          -15,
+          5
+        ],
+        "Socket_Link03": [
+          -20,
+          0,
+          5
+        ],
+        "Socket_Link04": [
+          23.2,
+          -15,
+          5
+        ],
+        "Socket_Link05": [
+          -20,
+          0,
+          5
+        ],
+        "Socket_Link06": [
+          23.2,
+          -15,
+          5
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          21.599999999999998
+        ],
+        "Socket_AudioOperations": [
+          -18,
+          -14,
+          17
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.mar.settlement_station",
+      "name": "Settlement Station",
+      "faction": "Martians",
+      "function": "Expansion / network node",
+      "footprintMask": [
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111"
+      ],
+      "productionExit": {
+        "width": 2,
+        "depth": 2,
+        "largestFootprint": "Tiny"
+      },
+      "sourceLeadIds": [
+        "local7317",
+        "rbBase"
+      ],
+      "leadStrategy": "E",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "7317 platforms are partial; generic Space Base has no verified Tube/Worker architecture or CAD. Existing weak original design is deferred.",
+      "sidecarPath": "Content/Presentation/Assets/building.mar.settlement_station.asset.json",
+      "sidecarSha256": "47c2970a1357d3ead85dd817dc837016d03ab854259a048086fbb2f1965c971e",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_TubeExit": [
+          0,
+          6.6,
+          4.4
+        ],
+        "Socket_ResourceReceive": [
+          -15,
+          13,
+          1
+        ],
+        "Socket_Link01": [
+          -12,
+          -6,
+          4.4
+        ],
+        "Socket_Link02": [
+          12,
+          -6,
+          4.4
+        ],
+        "Socket_Link03": [
+          -12,
+          6,
+          4.4
+        ],
+        "Socket_Link04": [
+          12,
+          6,
+          4.4
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          16
+        ],
+        "Socket_ProductionExit": [
+          -3.125,
+          21.875,
+          0
+        ],
+        "Socket_AudioOperations": [
+          0,
+          -1,
+          7
+        ],
+        "Socket_Lamp": [
+          0,
+          -10.5,
+          2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.mar.mechanical_workshop",
+      "name": "Mechanical Workshop",
+      "faction": "Martians",
+      "function": "Production / support",
+      "footprintMask": [
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111",
+        "1111111"
+      ],
+      "productionExit": {
+        "width": 5,
+        "depth": 5,
+        "largestFootprint": "Huge"
+      },
+      "sourceLeadIds": [
+        "officialPdfs"
+      ],
+      "leadStrategy": "E",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Complete donor workshop for articulated LoM walkers not found; individual robot arms do not qualify as a whole building.",
+      "sidecarPath": "Content/Presentation/Assets/building.mar.mechanical_workshop.asset.json",
+      "sidecarSha256": "6419aeb08973fee92c44fa64f4737916826b83a2ab3619c7c279d35c1fb773d2",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Lamp": [
+          14,
+          3.75,
+          12.7
+        ],
+        "Socket_ModuleStage": [
+          -17,
+          -10,
+          4
+        ],
+        "Socket_Service": [
+          0,
+          -2,
+          1
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          18
+        ],
+        "Socket_ProductionExit": [
+          0.0,
+          18.75,
+          0
+        ],
+        "Socket_AudioOperations": [
+          -15,
+          2,
+          10
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.mar.pressure_generator",
+      "name": "Pressure Generator",
+      "faction": "Martians",
+      "function": "Energy / pneumatic pressure",
+      "footprintMask": [
+        "1111",
+        "1111",
+        "1111",
+        "1111"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "local7317"
+      ],
+      "leadStrategy": "C",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Existing exact appearance approval-by-comment retained, but pump factory-registration/soft-interface witness is still absent. No new source solves it.",
+      "sidecarPath": "Content/Presentation/Assets/building.mar.pressure_generator.asset.json",
+      "sidecarSha256": "c5eaaa99d10684f69fd336f72032596e196ff67afc9c777396007be776005c92",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_TubePressure": [
+          4,
+          -6,
+          3.2
+        ],
+        "Socket_Energy": [
+          5,
+          0,
+          1
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          11.600000000000001
+        ],
+        "Socket_AudioPump": [
+          0,
+          5,
+          3
+        ],
+        "Socket_Lamp": [
+          0,
+          -6.0,
+          2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement.",
+      "retainedAppearanceComment": "Exact 2026-10-16 explicit appearance comment remains recorded; technical blocker remains; not promoted to complete accepted geometry."
+    },
+    {
+      "stableId": "building.mar.routing_laboratory",
+      "name": "Routing Laboratory",
+      "faction": "Martians",
+      "function": "Technology / network support",
+      "footprintMask": [
+        "111111",
+        "111111",
+        "111111",
+        "111111",
+        "111111",
+        "111111"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "local7317"
+      ],
+      "leadStrategy": "E",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Complete suitable switching laboratory not found; existing custom drum demonstrator remains experimental.",
+      "sidecarPath": "Content/Presentation/Assets/building.mar.routing_laboratory.asset.json",
+      "sidecarSha256": "2b67d9d071c0139c71895391ace7d8ce22411186bc1aede560a2ff33aab50f7d",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_Lamp": [
+          12,
+          -2.25,
+          10.7
+        ],
+        "Socket_Research": [
+          7,
+          -8,
+          10
+        ],
+        "Socket_RouteSwitch": [
+          -10,
+          5,
+          3
+        ],
+        "Socket_Network": [
+          0,
+          14,
+          3.2
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          15.200000000000001
+        ],
+        "Socket_AudioOperations": [
+          -10,
+          5,
+          3
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.mar.excavation_plant",
+      "name": "Excavation Plant",
+      "faction": "Martians",
+      "function": "Resource processing",
+      "footprintMask": [
+        "111111",
+        "111111",
+        "111111",
+        "111111",
+        "111111",
+        "111111"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "officialPdfs"
+      ],
+      "leadStrategy": "D",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "7316 machinery is a partial instructed module, not an independently complete receiving plant. No new composition authorized.",
+      "sidecarPath": "Content/Presentation/Assets/building.mar.excavation_plant.asset.json",
+      "sidecarSha256": "92ebc6cc42570aafe6c19d8fceb154779076f62e5bdbd28c02e06698f00bf819",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_ResourceReceive": [
+          -12,
+          12,
+          1
+        ],
+        "Socket_ResourceOutput": [
+          10,
+          14,
+          3.2
+        ],
+        "Socket_TubeTransfer": [
+          10,
+          10,
+          3.2
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          15.4
+        ],
+        "Socket_AudioOperations": [
+          -12,
+          -9,
+          11
+        ],
+        "Socket_Lamp": [
+          0,
+          -9.0,
+          2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.mar.deflector_arm",
+      "name": "Deflector Arm",
+      "faction": "Martians",
+      "function": "Anti-ground displacement",
+      "footprintMask": [
+        "111",
+        "111",
+        "111"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "officialPdfs"
+      ],
+      "leadStrategy": "C",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Complete 7313/7316 arm mechanisms are source leads; stationary load-bearing base adaptation remains unverified. No invented mounting architecture.",
+      "sidecarPath": "Content/Presentation/Assets/building.mar.deflector_arm.asset.json",
+      "sidecarSha256": "85eda90dc1b0b102bc81ec59ac4bd57b627cc0ce70d0140d9a6d2c7ee3dcdba0",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_DeflectContact": [
+          5,
+          0,
+          2
+        ],
+        "Socket_Stability": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Energy": [
+          -5,
+          -5,
+          1
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          9.215537243668512
+        ],
+        "Socket_AudioMechanism": [
+          -2,
+          -2,
+          6
+        ],
+        "Socket_Lamp": [
+          0,
+          -4.5,
+          2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.mar.aero_guard_tower",
+      "name": "Aero Guard Tower",
+      "faction": "Martians",
+      "function": "Anti-air defense",
+      "footprintMask": [
+        "11",
+        "11"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "local7317",
+        "officialPdfs"
+      ],
+      "leadStrategy": "D",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "No complete elevated tracking tower donor found; source platform plus unrelated arm would need new structure design.",
+      "sidecarPath": "Content/Presentation/Assets/building.mar.aero_guard_tower.asset.json",
+      "sidecarSha256": "b90d116c6f779eb1649b0a718b0c718c85a53c72d51f30cd84cebc14acfe8b82",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_MuzzleLeft": [
+          -2,
+          5,
+          13
+        ],
+        "Socket_MuzzleRight": [
+          2,
+          5,
+          13
+        ],
+        "Socket_Detector": [
+          -3,
+          0,
+          8
+        ],
+        "Socket_Network": [
+          0,
+          -3,
+          1
+        ],
+        "Socket_Lamp": [
+          3,
+          0.75,
+          7.7
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          15
+        ],
+        "Socket_AudioWeapon": [
+          0,
+          0,
+          12
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement."
+    },
+    {
+      "stableId": "building.mar.aero_tube_link",
+      "name": "Aero Tube Link",
+      "faction": "Martians",
+      "function": "Network connection",
+      "footprintMask": [
+        "1"
+      ],
+      "productionExit": null,
+      "sourceLeadIds": [
+        "local7317"
+      ],
+      "leadStrategy": "C",
+      "selectedStrategy": "E",
+      "geometryStatus": "ART_REPLACEMENT_REQUIRED",
+      "gameplayAssetStatus": "TEMPORARY_GAMEPLAY_ASSET",
+      "normalGameIntegrationAuthorized": false,
+      "matchAssessment": "Appearance-comment approval is preserved. Native23221 bore about .96world cannot pass accepted7302 width4.105world; no rescale, false transit or topology change.",
+      "sidecarPath": "Content/Presentation/Assets/building.mar.aero_tube_link.asset.json",
+      "sidecarSha256": "fb1a068122b1d7f8d442c172971c99bdb931f1ed746381dae54af8232f60fc15",
+      "retainedExperimentalSidecarSockets": {
+        "Socket_LinkStart": [
+          0,
+          -14.4,
+          4
+        ],
+        "Socket_LinkEnd": [
+          0,
+          14.4,
+          4
+        ],
+        "Socket_TubePath": [
+          0,
+          0,
+          4
+        ],
+        "Socket_DamageVfx": [
+          0,
+          0,
+          4
+        ],
+        "Socket_Selection": [
+          0,
+          0,
+          0
+        ],
+        "Socket_Health": [
+          0,
+          0,
+          9.4
+        ],
+        "Socket_AudioPressure": [
+          0,
+          -14.4,
+          4
+        ],
+        "Socket_Lamp": [
+          0,
+          -1.5,
+          2
+        ]
+      },
+      "priority": "DEFER_ART",
+      "nextGate": "Complete suitable donor data + rights + actual architecture/24/44/72 review; otherwise keep temporary gameplay binding. No from-scratch replacement.",
+      "retainedAppearanceComment": "Exact 2026-10-16 explicit appearance comment remains recorded; technical blocker remains; not promoted to complete accepted geometry."
+    }
+  ],
+  "shortlist": [
+    {
+      "canonicalId": "building.rock_raiders.power_station",
+      "sourceIds": [
+        "rru24",
+        "rru100",
+        "galleryPower"
+      ],
+      "state": "UNVERIFIED_SOURCE_LEAD_NOT_A_QUALIFIED_CANDIDATE",
+      "missing": [
+        "lawfully accessible complete model bytes",
+        "author/contributor and dependency rights audit",
+        "geometry/colour/submodel closure",
+        "actual visual comparison",
+        "unchanged native scale/footprint/functional access"
+      ]
+    },
+    {
+      "canonicalId": "building.rock_raiders.ore_processing_plant",
+      "sourceIds": [
+        "rru24",
+        "rru100",
+        "jimbob"
+      ],
+      "state": "UNVERIFIED_SOURCE_LEAD_NOT_A_QUALIFIED_CANDIDATE",
+      "missing": [
+        "lawfully accessible complete model bytes (PDF alone is not CAD)",
+        "author/contributor and dependency rights audit",
+        "receiver/conveyor construction and part closure",
+        "actual visual comparison",
+        "native scale/footprint/material route fit"
+      ]
+    }
+  ],
+  "gateClassification": {
+    "completeSourceDataAndReviewRightsForImport": "BLOCKING_NOW_FOR_AFFECTED_IMPORT_ONLY",
+    "currentTaskContractAndAcceptedStatePreservation": "BLOCKING_NOW",
+    "shippingRightsAndFinalArt": "BLOCKING_LATER_FOR_DISTRIBUTABLE_ART_AND_M85_EXIT",
+    "historicalBuildCacheHashDrift": "DIAGNOSTIC_PREEXISTING_THREE_GENERATED_FILES",
+    "human24_44_72Appearance": "BLOCKING_LATER_UNTIL_ACTUAL_CANDIDATE_EXISTS"
+  },
+  "nextGameplayRecommendation": {
+    "task": "Bounded T075 Basic AI prototype using the existing M8 command API and temporary geometry",
+    "scope": "One Rock Raiders bot in a deterministic small fixture: existing harvest/build/produce/attack commands through legal prerequisites, no new roster/balance/AI architecture chosen in this task. Human can play a short internal match.",
+    "requiredPriorDecision": "Approve bounded implementation scope and review the proposed AI design before adding a major subsystem. No AI code written here.",
+    "validation": "Integration across economy/construction/combat plus deterministic replay; actual prepared internal playable fixture. Existing Stress60 remains deferred, not rewritten.",
+    "milestoneBoundary": "Parallel gameplay preparation per current director instruction; does not declare M8.5 complete, waive Phase09C or accept M9 Skirmish Alpha."
+  }
+}

@@ -33,6 +33,7 @@ public partial class SelectionController : Node
             Vector2 projected = _camera.UnprojectPosition(world);
             float radius = ScreenPickRadius(entity.Footprint) * 1.35f;
             float normalized = (projected - screen).LengthSquared() / (radius * radius);
+            if (entity.SelectableKind == SelectableKind.Building && !BuildingContains(entity, screen)) continue;
             if (normalized < bestNormalized) { bestNormalized = normalized; best = entity.EntityId; }
         }
         return best;
@@ -52,6 +53,7 @@ public partial class SelectionController : Node
             Vector2 projected = _camera.UnprojectPosition(world);
             float radius = EntityPickRadius(entity, projected);
             float normalized = (projected - screen).LengthSquared() / (radius * radius);
+            if (entity.SelectableKind == SelectableKind.Building && !BuildingContains(entity, screen)) continue;
             if (normalized < bestNormalized) { bestNormalized = normalized; best = entity.EntityId; }
         }
         return best;
@@ -71,6 +73,7 @@ public partial class SelectionController : Node
             Vector2 projected = _camera.UnprojectPosition(world);
             float radius = EntityPickRadius(entity, projected);
             float normalized = (projected - screen).LengthSquared() / (radius * radius);
+            if (entity.SelectableKind == SelectableKind.Building && !BuildingContains(entity, screen)) continue;
             if (normalized < bestNormalized) { bestNormalized = normalized; best = entity.EntityId; }
         }
         return best;
@@ -90,6 +93,7 @@ public partial class SelectionController : Node
             Vector2 projected = _camera.UnprojectPosition(world);
             float radius = EntityPickRadius(entity, projected);
             float normalized = (projected - screen).LengthSquared() / (radius * radius);
+            if (entity.SelectableKind == SelectableKind.Building && !BuildingContains(entity, screen)) continue;
             if (normalized < bestNormalized) { bestNormalized = normalized; best = entity.EntityId; }
         }
         return best;
@@ -108,6 +112,7 @@ public partial class SelectionController : Node
             Vector2 projected = _camera.UnprojectPosition(world);
             float radius = EntityPickRadius(entity, projected);
             float normalized = (projected - screen).LengthSquared() / (radius * radius);
+            if (entity.SelectableKind == SelectableKind.Building && !BuildingContains(entity, screen)) continue;
             if (normalized < bestNormalized) { bestNormalized = normalized; best = entity.EntityId; }
         }
         return best;
@@ -117,6 +122,8 @@ public partial class SelectionController : Node
     {
         _bridge = bridge;
         _camera = camera;
+        camera.CameraGesture += CancelDrag;
+        GetWindow().FocusExited += CancelDrag;
         ProcessPriority = 0;
 
         CanvasLayer layer = new() { Name = "SelectionMarqueeLayer", Layer = 30 };
@@ -130,32 +137,36 @@ public partial class SelectionController : Node
         if (_bridge is null || _camera is null) return;
         for (int i = _selected.Count - 1; i >= 0; i--)
             if (!_bridge.World.Entities.Selectable.Has(_selected[i])) _selected.RemoveAt(i);
-        Vector2 pointer = GetViewport().GetMousePosition();
-        Hovered = FindClosest(pointer);
-        bool down = Input.IsMouseButtonPressed(MouseButton.Left);
-        if (down && !_dragging)
+        Hovered = FindClosest(_camera.PointerPosition);
+    }
+
+    public override void _UnhandledInput(InputEvent ev)
+    {
+        if (_bridge is null || _camera is null) return;
+        if (ev is InputEventMouseButton mouse && mouse.ButtonIndex == MouseButton.Left && mouse.Pressed)
         {
-            // UI consumes its own clicks; do not start a world marquee underneath the debug HUD.
-            if (GetViewport().GuiGetHoveredControl() is not null) return;
-            _dragStart = pointer;
-            _dragging = true;
-            _marquee?.SetDrag(_dragStart, pointer);
+            _dragStart = mouse.Position; _dragging = true;
+            _marquee?.SetDrag(_dragStart, mouse.Position);
+            GetViewport().SetInputAsHandled();
         }
-        else if (down && _dragging)
-        {
-            _marquee?.SetDrag(_dragStart, pointer);
-        }
-        else if (!down && _dragging)
-        {
-            Vector2 end = pointer;
-            _dragging = false;
-            _marquee?.HideDrag();
-            bool shift = Input.IsKeyPressed(Key.Shift);
-            bool ctrl = Input.IsKeyPressed(Key.Ctrl);
-            bool subtract = Input.IsKeyPressed(Key.Alt);
-            if ((end - _dragStart).LengthSquared() < 25f) ClickSelect(end, shift, ctrl, subtract);
-            else BoxSelect(_dragStart, end, shift, ctrl, subtract);
-        }
+    }
+
+    public override void _Input(InputEvent ev)
+    {
+        if (!IsProcessing() || !_dragging) return;
+        if (ev is InputEventMouseMotion motion) _marquee?.SetDrag(_dragStart, motion.Position);
+        if (ev is not InputEventMouseButton mouse || mouse.ButtonIndex != MouseButton.Left || mouse.Pressed) return;
+        _dragging = false; _marquee?.HideDrag();
+        // Complete the gesture from the delivered event, not a later global mouse poll.
+        if ((mouse.Position - _dragStart).LengthSquared() < 25f)
+            ClickSelect(mouse.Position, mouse.ShiftPressed, mouse.CtrlPressed || mouse.DoubleClick, mouse.AltPressed);
+        else BoxSelect(_dragStart, mouse.Position, mouse.ShiftPressed, mouse.CtrlPressed, mouse.AltPressed);
+        GetViewport().SetInputAsHandled();
+    }
+
+    public void CancelDrag()
+    {
+        _dragging = false; _marquee?.HideDrag();
     }
 
     public void SetSelection(IEnumerable<EntityId> ids)
@@ -182,6 +193,7 @@ public partial class SelectionController : Node
             Vector2 sp = _camera.UnprojectPosition(world);
             float radius = EntityPickRadius(e, sp);
             float normalized = (sp - screen).LengthSquared() / (radius * radius);
+            if (e.SelectableKind == SelectableKind.Building && !BuildingContains(e, screen)) continue;
             if (normalized < bestNormalized) { bestNormalized = normalized; best = e.EntityId; }
         }
         return best;
@@ -255,6 +267,17 @@ public partial class SelectionController : Node
         FootprintClass.Huge => 36f,
         _ => 22f
     };
+
+    private bool BuildingContains(PresentationEntity entity, Vector2 screen)
+    {
+        Vector3 center = entity.Position.ToWorld(.5f);
+        float x = entity.BuildingWidth * GodotConversions.WorldUnitsPerBuildCell * .5f;
+        float z = entity.BuildingHeight * GodotConversions.WorldUnitsPerBuildCell * .5f;
+        Vector2[] polygon = { _camera!.UnprojectPosition(center + new Vector3(-x,0,-z)),
+            _camera.UnprojectPosition(center + new Vector3(x,0,-z)), _camera.UnprojectPosition(center + new Vector3(x,0,z)),
+            _camera.UnprojectPosition(center + new Vector3(-x,0,z)) };
+        return Geometry2D.IsPointInPolygon(screen, polygon);
+    }
 
     private float EntityPickRadius(PresentationEntity entity, Vector2 projectedCenter)
     {

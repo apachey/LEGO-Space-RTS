@@ -1,0 +1,367 @@
+{
+  "stableId": "building.mar.excavation_plant",
+  "variant": "ground",
+  "fileId": "building.mar.excavation_plant",
+  "decorations": 4,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Видобувний завод",
+  "faction": "Martians",
+  "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+  "sourceClassification": "COMPOSITE-ADAPTATION",
+  "sourceSets": [
+    "7316"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7316",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4130811.pdf",
+          "pageCount": 60,
+          "sha256": "52a46d869464d848dddd6012b6357b5ec7bed85003b7e87cb73b50412fb2c07d"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-16",
+          "evidence": "Forward tan/orange Excavation Searcher module with long drill, paired claws and separately built planted tool/leg assemblies."
+        },
+        {
+          "pages": "17-30",
+          "evidence": "Large irregular rear body, multiple spaced legs and tall articulated crane assemble, then dock to the forward module."
+        },
+        {
+          "pages": "31-33",
+          "evidence": "Independent low material sled/container builds and docks beneath the complete Searcher."
+        },
+        {
+          "pages": "34-57",
+          "evidence": "Separate dark excavation support rig with arches, hoses and human operator; useful opposition/industrial evidence, not direct Martian Searcher geometry."
+        },
+        {
+          "pages": "58-59",
+          "evidence": "Cross-set alternate humanoid rebuild; not a demonstrated primary Searcher transformation."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p1 and p27-33",
+        "rear": "PARTIAL p27-33",
+        "leftRight": "VERIFIED p2-33",
+        "top": "VERIFIED p2-33",
+        "threeQuarter": "VERIFIED p1 and p27-33",
+        "undersideInterior": "VERIFIED p2-33 staged modules and sled",
+        "mechanism": "PARTIAL p28-33 crane/claws/module docking; no primary gait, siege cycle or full material route"
+      },
+      "findings": [
+        "The Martian Excavation Searcher is a huge low many-legged machine assembled from visibly separate forward tool, rear processing/crane and underslung sled modules.",
+        "A long drill, paired orange claws and tall crane create three different working directions around the irregular body instead of one humanoid front.",
+        "The low sled demonstrates material handling beneath the chassis, while the separate dark rig and final humanoid rebuild must not be mistaken for the primary Martian silhouette."
+      ],
+      "openGaps": [
+        "The manual does not provide a walking gait, supported siege contact sequence, complete crane-to-processor route or game's manipulation attack; these require later semantic and motion contracts."
+      ]
+    }
+  ],
+  "designVersion": "454c2785746977d64e2118c9652ed16fe9a481325d88abe40f8dd97315f97aa2",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "d575d196a06ce67898dfb11e543a97ec83c8cae3fe5686dc4d2abf1d45979f0b",
+  "sourceBlend": "ArtSource/M85/building.mar.excavation_plant/building.mar.excavation_plant.blend",
+  "parts": 274,
+  "moulds": [
+    "2412b",
+    "3001",
+    "3003",
+    "3020",
+    "3031",
+    "3034",
+    "3039",
+    "3040b",
+    "3062b",
+    "3068b",
+    "3070b",
+    "32062",
+    "3298",
+    "3702",
+    "3703",
+    "3713",
+    "3937",
+    "3938",
+    "4476",
+    "4873",
+    "6059",
+    "61485"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 277371,
+      "drawSurfaces": 24,
+      "parts": 274,
+      "coincidentFacesRemoved": 2843,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 189763,
+      "drawSurfaces": 24,
+      "parts": 274,
+      "coincidentFacesRemoved": 664,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 74259,
+      "drawSurfaces": 19,
+      "parts": 271,
+      "coincidentFacesRemoved": 437,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 6
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -5.759999752044678,
+        -5.119999885559082,
+        -0.09600001573562622
+      ],
+      "max": [
+        5.119999885559082,
+        5.439999580383301,
+        4.729196071624756
+      ]
+    },
+    "Combat": {
+      "min": [
+        -5.759999752044678,
+        -5.119999885559082,
+        -0.09600001573562622
+      ],
+      "max": [
+        5.119999885559082,
+        5.439999580383301,
+        4.729196071624756
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -5.759999752044678,
+        -5.119999885559082,
+        -0.09600001573562622
+      ],
+      "max": [
+        5.119999885559082,
+        5.439999580383301,
+        4.729196071624756
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "111111",
+    "111111",
+    "111111",
+    "111111",
+    "111111",
+    "111111"
+  ],
+  "productionExit": null,
+  "root": "Asset_ExcavationPlant",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_CraneYaw": {
+      "position": [
+        -12,
+        -9,
+        11
+      ],
+      "axis": "Z",
+      "mode": "oscillate",
+      "amplitude": 22,
+      "period": 8,
+      "parent": "fixed"
+    },
+    "Pivot_CraneBoom": {
+      "position": [
+        -12,
+        -9,
+        12
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 7,
+      "period": 8,
+      "parent": "Pivot_CraneYaw"
+    },
+    "Pivot_CraneHook": {
+      "position": [
+        3,
+        -9,
+        14
+      ],
+      "axis": "Z",
+      "mode": "translate",
+      "amplitude": 0.8,
+      "period": 8,
+      "parent": "Pivot_CraneBoom"
+    },
+    "Pivot_HopperGate": {
+      "position": [
+        0,
+        -3,
+        5
+      ],
+      "axis": "X",
+      "mode": "oscillate",
+      "amplitude": 20,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_OutputSled": {
+      "position": [
+        10,
+        7,
+        3.2
+      ],
+      "axis": "Y",
+      "mode": "translate",
+      "amplitude": 1,
+      "period": 6,
+      "parent": "fixed"
+    }
+  },
+  "sockets": {
+    "Socket_ResourceReceive": [
+      -12,
+      12,
+      1
+    ],
+    "Socket_ResourceOutput": [
+      10,
+      14,
+      3.2
+    ],
+    "Socket_TubeTransfer": [
+      10,
+      10,
+      3.2
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      15.4
+    ],
+    "Socket_AudioOperations": [
+      -12,
+      -9,
+      11
+    ],
+    "Socket_Lamp": [
+      0,
+      -9.0,
+      2
+    ]
+  },
+  "notes": [
+    "Local tube throat is processing equipment; it does not add a TubeStation endpoint.",
+    "5 exact coincident helper placements consolidated into single physical parts before export.",
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Ecs/Components.cs",
+      "fields": "ResourceReceiver.AcceptedType/PendingHauledAmount; ResourceBank.Type/ProcessedAmount; ResourceCarrier.Type/Amount",
+      "use": "Delivery/process cue only when legal receiver event/state exists; content role alone does not prove runtime receiver registration.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Intake claw повільно перевіряє jaws над own stand; hopper спокійний. Без підтвердженого receiving event не показувати падіння матеріалу.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Intake claw повільно перевіряє jaws над own stand; hopper спокійний. Без підтвердженого receiving event не показувати падіння матеріалу.",
+    "working": "Кран на shoulder yaw повертає scoop до hopper; elbow підіймає claw, окремі jaws відпускають material proxy. HopperGate направляє матеріал до stationary berth, малий output sled робить лише косметичний short shuttle між двома локальними datums.",
+    "disabled": "Hopper closed, parked claw над stand. Network isolation гасить network display, але не стирає local bank.",
+    "damaged": "Пошкоджена jaw/pump hose, destruction high hopper осідає на planted frame. No harvestable spilled crystal.",
+    "destroyed": "Пошкоджена jaw/pump hose, destruction high hopper осідає на planted frame. No harvestable spilled crystal."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.mar.excavation_plant",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_martians_excavation_plant.png",
+      "sha256": "82f1c5e1bd846252b105bb9d7c4af1a3915aa723698ac5b247b932c76a77b5f0",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C63",
+      "name": "Excavation Plant",
+      "faction": "Martians",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Ore/Crystal receiving та processing із читаною local/network належністю.",
+  "constraints": "Plant не TubeStation; resource pool transfers абстрактні. На schematic output throat не малює реальний link.",
+  "mechanismDescription": "Кран на shoulder yaw повертає scoop до hopper; elbow підіймає claw, окремі jaws відпускають material proxy. HopperGate направляє матеріал до stationary berth, малий output sled робить лише косметичний short shuttle між двома локальними datums.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {},
+  "assetVersion": "fffc5ee21f935fddd0aa8b1befff0079ee769d5f0723ce71f4207f244cd096e2",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.mar.excavation_plant/building.mar.excavation_plant.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "fffc5ee21f935fddd0aa8b1befff0079ee769d5f0723ce71f4207f244cd096e2",
+    "limitations": []
+  }
+}

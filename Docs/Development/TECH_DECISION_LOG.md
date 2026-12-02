@@ -2198,3 +2198,276 @@ while ignored/private inputs remain outside Git. Missing pinned-library files ar
 an explicit reproducibility limitation, not permission to weaken hash validation.
 No modeling, research closure, production promotion or main merge occurs here.
 [Scope and verification](T084_CHECKPOINT_INTEGRATION.md).
+
+
+## 2026-10-12 — bounded7302 stylized walking presentation
+
+Director authority: “надихнись АТ-СТ із зоряних війн, можеш порушити правила
+фізики лега, або не порушуй, але зроби динамічний рух”. This explicitly supersedes
+7302's source-axis presentation blocker; neither priorA norB is silently adopted.
+Use finite two-foot world contacts with smooth alternate steps and analytical
+alignment of the actual hip/ankle link, allowing axial span extension. Preserve
+GLB bytes, operator assembly, simulation authority, all accepted presentations
+and historical receipts. No new navigation/terrain/physics subsystem or gameplay
+state. See [research and implementation](T087_7302_STYLIZED_WALK_2026-10-12.md).
+
+
+## 2026-10-15 — T086 bounded modular construction and diagnostics
+
+Authority: [explicit director instruction](../../Content/Presentation/t086-modular-engineering-authorization-2026-10-15.json).
+For HQ, Service Bay and Settlement Station, instruction-grounded genuine-part
+engineering supersedes instruction-only joint restrictions. Exact instructed
+modules, derived structural repetition/repositioning and custom LEGO-compatible
+connections are recorded per part. All real moulds retain native dimensions.
+This authorizes three presentation candidates, not gameplay/canon, animation
+acceptance, an external Tube route, new dependencies or normal-game integration.
+
+- Fit is checked against actual unscaled accepted1195/4910/7302 GLB triangles,
+  on the canonical off-centre production socket at x=-1world. Medium6x6 plan and
+  the unaccepted4950 whole-scene height remain a clearly labelled envelope only.
+- The station preserves the original27-part7317 control module; occupied side
+  alcoves leave all four cardinal gates open. Small native30585 fittings are
+  utility connections, never robot-sized Tube entrances. External23221 remains
+  too narrow for7302 and separately SOURCE BLOCKED.
+- M7 default outline remains unchanged. It saturates dense CAD surfaces at low
+  angles; only the access diagnostic disables the screen outline, with explicit
+  UI text. Geometry, unit scale and materials remain identical.
+- An actual repeated station export exposed opposite indexed interior faces
+  after strategic triangulation. The existing HQ cleanup is opt-in for this new
+  station only. Both internal sides are culled before Mesh.validate, removing
+  arbitrary normal choice. Two R6 exports are byte-identical; deep checks pass.
+  Accepted assets and other exporter paths are unchanged.
+- Two old functional regression tests now read the frozen failing source-only
+  fixtures rather than assuming the current Bay/Station must forever fail.
+  Failed-facet/version/acceptance guards remain intact; seven new regressions
+  cover actual fit, canonical socket, native dimensions, contacts, Loader
+  provenance, repeatability and readiness. No acceptance criteria were relaxed.
+
+See [construction, exact versions and verification](T086_MODULAR_ENGINEERING_HANDOFF_2026-10-15.md).
+
+## 2026-10-16 — T086 delegated native-part designer continuation
+
+[Explicit authority](../../Content/Presentation/t086-designer-authorization-2026-10-16.json)
+delegates layout/appearance judgement for recognizable genuine-part facilities.
+The bounded batch redesigns Settlement and builds Solar Array, Crystal Vault
+and Routing Laboratory. It changes no canon, gameplay, architecture, dependency
+or accepted model, and infers no final appearance acceptance.
+
+- Keep exact instructed modules, derived techniques and custom native joints
+  distinct per part. New explicit recipes do not call the rejected generic
+  facade generator. Preserve native mould dimensions and rigid transforms;
+  archive each version with Blender/LDR/assembly and the matching recipe.
+- Station replaces the tall mast/broad roof with four occupied glazed work
+  modules and a narrow supported command bridge. Actual unscaled7302, on the
+  canonical off-centre exit and both route orientations, determines clearance.
+  No small service fitting is represented as a robot Tube entrance.
+- Solar panels remain six flat rectangles, with genuine3937/3938 hinge axes
+  and one physically connected upper rail per row. Static12degree presentation
+  does not invent illumination/output or panel-tracking behavior.
+- Vault uses complete native58827 girders; three meaningful crystal racks fill
+  the enclosure. The normal-plate foundation is grounded explicitly. Crystal
+  moulds and decorative stock do not change economic capacity or emit light.
+- Laboratory uses a source7317 platform, native30134 stair and complete
+  same-origin3403/3404 turntable. Eight real48092 quarter bricks form the large
+  drum; three short throats demonstrate research rather than cargo routing.
+- A global AABB cannot measure clutch depth on tilted plates. Preserve raw BVH
+  contacts, repeat depth in an actual part frame, then classify only registered
+  native hinge/axle/bearing interfaces using measured pivots/axes/origins.
+  No general deep-contact exemption. Ground-connected AABB paths remain
+  DIAGNOSTIC, not manufacturing or stud-clutch certification.
+- A final native stud-row audit caught21 between-stud placements that triangle
+  intersection checks could not reject. Correct two Station seam plates and
+  nineteen Vault crystal/guard/clamp/tie placements;625 ordinary upright custom
+  parts now pass the bounded native-lattice check. The earlier internal versions
+  are retained and explicitly superseded as assembly-invalid, with regression
+  coverage proving their failure. No human had accepted those versions.
+- Existing deterministic opposed-interior-face cleanup is opt-in for these four
+  new exports. All four independent rebuilds produce identical GLB/LDR/assembly/
+  ink; accepted exporter paths/assets are not regenerated or changed.
+- Historical R6 regression binds its immutable exact manifest. It must retain
+  its old fit/rebuild assertions without asserting that every future authorized
+  Station has the R6 hash. Separate current-version regressions preserve all
+  failed-facet/stale-hash/readiness guards and current Worker-fit checks.
+
+Four engineering gates,31 regressions, targeted assets, actual Metal rendering
+and accepted-protection checks PASS. All four new exact versions still require
+director appearance judgement. [Current handoff](T086_DESIGNER_CONTINUATION_2026-10-16.md).
+
+
+## 2026-10-19 — T075 bounded RR command AI and shared building visibility
+
+Authority: director continuation request (one RR bot, prepared map, ordinary M8
+commands, no economy/combat rebalance) and explicit reply “Так, виправити однаково
+для гравця й AI” to the reproduced HQ self-occlusion issue. The sole canon edit
+clarifies that a currently visible occupied structure cell makes the entity
+visible. Fog cells and blocking behind the structure are unchanged. Shared
+EntityVisibility is used by knowledge, presentation/network snapshots, targeting
+and network command validation. No binary protocol, save format or dependency change.
+
+The initial bot is a small stateless priority profile at2Hz, with strategic opening,
+economy and tactical-group decisions. Tick plus copied player knowledge determine
+all commands. Normal CommandExecutionSystem, production/construction/combat/path
+systems execute them. The match adapter additionally applies the existing server
+command validator. Decisions have at most8 commands and6 placement previews;
+failed/unavailable economy/site work is reconsidered at10-second intervals.
+The existing pathfinder remains sole navigation authority. No coordinator/solver,
+new balance, hidden enemy state, freebies or scripted battle result was added.
+This matches the simple finite-state/priority approach, informed by primary
+[Game Programming Patterns](https://gameprogrammingpatterns.com/state.html) and
+[Godot's official FSM demo](https://github.com/godotengine/godot-demo-projects/tree/master/2d/finite_state_machine),
+without importing either implementation or a package.
+
+Replay uses the existing format. StateHasher includes pending command buffers;
+preloading a complete tape cannot be compared to a live intermediate hash with
+only one-tick input pending. The new harness keeps live boundary hashes separately,
+replays input at the original boundaries for those comparisons, and verifies the
+ordinary preloaded replay's final hash. Existing replay checkpoints/formats/tests
+are unchanged. A mid-match snapshot can reconstruct the stateless bot directly.
+
+A raw worker-removal regression exposed a stale primary-builder handle. The bot
+checks actual owned construction assignments before adding an assistant, avoiding
+repeated assistants and preserving the full canonical amount of builder work.
+Full-roster AI, expansion/technology/faction planners, public skirmish integration,
+full M8.5 art and M9 acceptance are outside this first bounded prototype.
+
+The destroyed-army regression originally waited only60s after a loss, shorter
+than the remaining serial queue plus a paid36s replacement. Its fixture now waits
+three canonical production durations plus10s and retains the exact3-unit assertion.
+This corrects test timing, not production timing or acceptance criteria.
+
+
+T075 quality stop: both the original single-visible-deposit opening and the
+subsequent two-deposit/least-assigned variant complete the legal match but expose
+persistent Crew delivery stalls. Current worker7 retains full cargo and a movement
+target for5136 stalled ticks. The no-idle-deadlock regression remains BLOCKING_NOW;
+no third attempt or navigation subsystem expansion follows without explicit
+scope approval. See T075_CREW_NAVIGATION_BLOCKER_2026-10-19.md. Final NUnit327/328
+PASS; replay checks32 live boundaries and final hashDA9034DFE7CB9CD5 before the
+navigation assertion fails. The whole integration profile is not PASS.
+
+## 2026-10-19 — T075 director-authorized shared Crew navigation repair
+
+The director explicitly authorized bounded root-cause investigation and changes
+to existing movement/navigation after the above stop. Preserve the old RED case,
+AI/map, canonical balance, collision rules and all acceptance history. No traffic
+coordinator, scheduler, new planner or replacement pathfinder is introduced.
+
+The original replay still hashesDA9034DFE7CB9CD5 under the pre-repair pipeline with
+read-only instrumentation. A frozen end1425 snapshot proves a consumed coarse
+waypoint is not exact arrival: worker9 remains0.53442 from its target and2.03440
+from Ore, with no intent. Independently, LocalSeparation skips immediate/future
+collision scoring for lower-priority neighbors; final safety cancels worker7's
+selected step against9 (and9 against stationary miner10). Repath returns the
+same valid route and cannot correct these local execution defects.
+
+Retain exact final endpoint steering for nonempty corridors, including existing
+formation staging endpoints; empty corridors remain stopped. Apply immediate
+candidate collision safety regardless of priority. Right of way between movers
+still governs anticipation, while stationary workers are anticipated as physical
+obstacles. This aligns candidate choice with unchanged final collision safety;
+terminal steering alone or immediate safety without stationary anticipation did
+not repair the complete hauling cycle. Radii, compression duration, priorities,
+rates, interaction distances, formats and stable14-candidate/24-neighbor bounds
+stay unchanged. Diagnostic callbacks are optional, unhashed and never used by AI.
+
+Original RED→GREEN tests preserve the exact snapshot and cargo accounting;
+worker7 deposits8 once at1442 and resumes mining. Full NUnit334/334 passes,
+including representative24, legal commands, economy/construction/production,
+combat/navigation and replay. Additional2/3-worker receiver congestion and
+closed→opened route tests pass. Two fresh actual matches and Godot produce
+victory6372,34 legal commands/0 rejected, final hash444E2F86CAAAA590; all31 live
+replay boundaries agree.100×3200 golden repeats agree at2927CEAE03C9E046.
+See T075_CREW_NAVIGATION_REPAIR_2026-10-19.md for exact evidence, integration
+receipt, preservation verification and the updated single playable launcher.
+Director gameplay acceptance remains pending; no T086/M8.5/M9 closure follows.
+
+## 2026-11-04 — T075 actual input and command UI gate
+
+The director's inability to play supersedes the prior gameplay-ready claim.
+AI/headless success and a rendered human HUD were insufficient evidence. Actual
+macOS launch showed correctly enabled player0 controllers after Грати, but stale
+polled pointer coordinates outside the viewport defeated selection and drove
+edge pan. Move/Attack were disabled UI placeholders and production lacked visible
+names/costs. Delivered viewport InputEvents are now the source for pointer and
+selection gestures; existing controllers, canonical commands and SimCore remain.
+
+The bounded client adds functional targeting/build/production controls and shared
+ServerCommandValidator checks/feedback, including fog-aware placement. It fixes
+marker scene lifecycle and duplicate Esc handling. Normal startup is human mode,
+with explicit observer separation and Ukrainian help. HUD command captions are
+opt-in for the actual client; accepted review/lab presentation assets stay frozen.
+
+The actual-input test uses Godot GUI/event routing, never direct command/action
+calls. Only its clock waits are accelerated; all human and AI commands execute
+normally. Its unfocusable test window avoids mixing OS events with synthesized
+gestures. Normal macOS focus and physical input are separately verified through
+the exact launcher. New evidence includes paid construction/production, real
+enemy HQ damage and replay C855F1EA6B15E114; pure AI remains444E2F86CAAAA590.
+Full NUnit334/334 and integration19/19 pass. See the current T075 playable-client
+handoff for exact traces, screenshots, preserved failed receipts and scope limits.
+No gameplay, balance, canon, navigation architecture, data format or dependency
+change. Director judgement remains pending; no full M8.5/M9 closure.
+
+## 2026-11-04 — T075 normal-play movement reliability
+
+Director preliminary play feedback approves the input/basic loop broadly but
+leaves movement quality unresolved; no unconditional T075 acceptance. Actual UI
+and authoritative traces isolate staging overshoot, stale neighbor predictions,
+avoidance-side reversal, persistent idle compression, occupied rally endpoints,
+and an HQ approach slot occupied by a visible enemy miner. Repair Phase09B in
+place: intentional staging stop; one bounded14-candidate reconsideration after
+safety; velocity-based avoidance continuity; bounded physical friendly yield;
+reuse existing formation endpoint search for friendly occupancy/rally; stop
+contact pursuit in legal range and reassign occupied known contact slots using
+its existing16-slot mask. No new coordinator/pathfinder, speed/radius/clearance,
+AI policy/map/economy/balance or replay-format change. Normal human victory is
+reported separately from the passive-player AI smoke requirements.
+
+Seven frozen/sourced movement regressions and original Worker7 PASS; full NUnit
+341/341, integration19/19,100 identical golden runs, actual-input three-Loader
+attack and native human victory replay verified. Dense six-worker no-progress
+up to10.45s remains disclosed for director feel judgement; Stress60/M9 stays
+separate. Evidence/limits: `T075_MOVEMENT_QUALITY_2026-11-04.md`.
+
+## 2026-11-04 — T075 rejected point-movement research; trackpad/playground
+
+The director rejects the movement design. RVO2/ORCA, DetourCrowd, OpenRA,
+Godot4.7.1 avoidance/native macOS input source and 0 A.D. movement code were
+inspected, including licenses and maintenance. No dependency or GPL code imported.
+Native floating avoidance does not satisfy fixed-point authoritative replay.
+
+Command-time compact destinations improved isolated click proximity, but failed
+the existing representative24 physical arrival gate. Two materially different
+local crowd experiments worsened the same frozen worker scenario. All candidate
+movement changes were rejected and restored to task-start source bytes. No third
+attempt, traffic subsystem or replacement is authorized. The focused
+`T075_MOVEMENT_ARCHITECTURE_REVIEW_2026-11-04.md` requests a separately approved
+isolated shared-point-arrival/local-avoidance comparison within preserved routing,
+kinematics, command and replay constraints; it is not production approval.
+
+Separate client work exposes primary-click M/G/A/E targeting, fractional native
+pan/magnify/wheel handling, smoothed .12s zoom with default¼ sensitivity, keyboard/
+UI zoom and GUI/focus/drag guards. The one existing launcher switches normal AI
+match and TEST ONLY playground with6 Crew/3 Loaders, authored terrain, real
+Ore/receiver/enemy HQ and restart. Normal opening, bot policy and economy stay.
+Actual renderer/GUI/input/replay tests pass in both modes; physical native trackpad
+gestures and director feel remain unverified. New requirement gates remain RED:
+NUnit343/346 with all original341 passing, integration18/19 overall FAIL.
+Restored100-repeat golden, snapshot/authority/replay and accepted-state protection
+pass. No movement acceptance or milestone closure; after movement/trackpad review,
+primary development returns to incomplete T086 and the graphics pipeline.
+
+## 2026-12-02 — T075 isolated A/B investigation disposition
+
+Director authorized exactly two isolated directions after the prior architecture
+review. Shared-point arrival A retained existing separation; B added a bounded
+Fix32 ORCA-informed velocity experiment. Neither was linked to normal projects.
+51 same-input runs and27 warmed timing runs were executed; experimental
+replays/snapshot continuations match on this ARM64 Mac. A passes full
+representative24 but retains worker spinning and worsens arrival oscillation;
+B fails Worker7/crowd, representative24 and terrain clearance. Reject B; do not
+integrate A. No third attempt or persistent traffic subsystem. Normal movement
+unchanged; normal343/346 NUnit and18/19 integration remain FAIL.
+See [decision/evidence](T075_MOVEMENT_LAB_DECISION_2026-11-05.md).
+Any next movement implementation needs focused architecture review. Movement
+acceptance is absent; after that review, priority returns to incomplete T086.

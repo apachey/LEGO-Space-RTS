@@ -1,0 +1,442 @@
+{
+  "stableId": "building.ast.field_systems_garage",
+  "variant": "ground",
+  "fileId": "building.ast.field_systems_garage",
+  "decorations": 8,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Гараж польових систем",
+  "faction": "Astronauts",
+  "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+  "sourceClassification": "COMPOSITE-ADAPTATION",
+  "sourceSets": [
+    "7301",
+    "7312",
+    "7315"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7301",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4156314.pdf",
+          "pageCount": 2,
+          "sha256": "ad8d3840e3a05b9095dd36e04400793a603c1a771f8a3d6291b7afb0d423b43b"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "1",
+          "evidence": "Complete seven-step Rover build, equipment mast and final operator view."
+        },
+        {
+          "pages": "2",
+          "evidence": "Promotional reverse page; no additional construction evidence."
+        }
+      ],
+      "viewCoverage": {
+        "front": "PARTIAL p1 final view",
+        "rear": "PARTIAL p1 steps 1-6",
+        "leftRight": "VERIFIED p1 final and staged construction",
+        "top": "VERIFIED p1 steps 3-6",
+        "threeQuarter": "VERIFIED p1 cover and final step",
+        "undersideInterior": "PARTIAL p1 bare chassis",
+        "mechanism": "MISSING static open rover"
+      },
+      "findings": [
+        "The Rover is a tiny open four-wheel platform rather than an enclosed car.",
+        "Its long forward scanner/tool boom projects beyond the wheels and dominates the side profile.",
+        "The seated operator, blue equipment box and tall antenna remain exposed above the flat white chassis."
+      ],
+      "openGaps": [
+        "A rear view is still required before final antenna, storage and propulsion placement."
+      ]
+    },
+    {
+      "setId": "7312",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4130807.pdf",
+          "pageCount": 20,
+          "sha256": "0b78a9e575580f1a99546d3b2f578a555245751070e8b6ea6363e8dc6fc88eae"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-9",
+          "evidence": "Central T3-Trike cockpit/chassis, twin front outriggers and large rear wheel assembly."
+        },
+        {
+          "pages": "10-13",
+          "evidence": "Separate service robot and scanner station modules."
+        },
+        {
+          "pages": "14-17",
+          "evidence": "Outrigger equipment, hoses, final three-wheel machine and operator scale."
+        },
+        {
+          "pages": "18",
+          "evidence": "Cross-set alternate walker; not direct T3-Trike geometry."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p1 and p14-17",
+        "rear": "PARTIAL p8-17",
+        "leftRight": "VERIFIED p2-17 construction sequence",
+        "top": "VERIFIED p2-16",
+        "threeQuarter": "VERIFIED p1 and p16-17",
+        "undersideInterior": "VERIFIED p2-8 exposed chassis",
+        "mechanism": "PARTIAL p14-16 rotating outrigger/tool mounts; no driving sequence"
+      },
+      "findings": [
+        "The signature layout is one huge rear wheel plus two long forward outriggers ending in smaller contact points.",
+        "The spherical transparent cockpit is the visual hub between wheel and outriggers.",
+        "Tools mount at the outrigger tips and central side sockets, supporting a visible refit language without changing the three-contact silhouette."
+      ],
+      "openGaps": [
+        "The source proves modular attachment points but not the game's Escort/Survey conversion sequence; that adaptation requires its own mechanical plan."
+      ]
+    },
+    {
+      "setId": "7315",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4130810.pdf",
+          "pageCount": 28,
+          "sha256": "8e449655497bc9875a47be8e15b923f06bac057833be11743a51d5df0cb2f8cc"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-7",
+          "evidence": "Detachable forward cockpit craft with low exploration nose and broad side plates."
+        },
+        {
+          "pages": "8-17",
+          "evidence": "Long modular habitation/cargo body under one curved honeycomb canopy plus separate small support pod."
+        },
+        {
+          "pages": "18-23",
+          "evidence": "Compact rear service section with circular frame, dome and paired small fins attached to the long body."
+        },
+        {
+          "pages": "24-26",
+          "evidence": "Cross-set alternate models and extended modular combinations; not direct production geometry."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p1 and p22-23",
+        "rear": "PARTIAL p18-23",
+        "leftRight": "VERIFIED p2-23",
+        "top": "VERIFIED p2-23",
+        "threeQuarter": "VERIFIED p1 and p22-26",
+        "undersideInterior": "VERIFIED p2-21 staged construction",
+        "mechanism": "PARTIAL p18-23 separable solar/service module; deployment not demonstrated"
+      },
+      "findings": [
+        "Solar Explorer identity comes from one long low non-wheeled modular carrier rather than from the separate small four-wheel rover.",
+        "The central habitat/cargo box is covered by one large curved honeycomb canopy; the compact rear section is organized around a circular frame, dome and paired small fins.",
+        "Detachable cockpit craft, habitat/cargo body, support pod and rear service section remain independently readable modules."
+      ],
+      "openGaps": [
+        "The manual supports separable modules but not the game's deployed Forward Service state; stabilizers, access route and deployment motion remain explicit adaptation work."
+      ]
+    }
+  ],
+  "designVersion": "1081ad9f5f2c45f8ee19218745ba84b076e5ea91f61bcf00382a089d6a1afb13",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "f0c93e90757b16328272889107b0d9b3157f37cf2f5ee8769f4dd7bf2730b483",
+  "sourceBlend": "ArtSource/M85/building.ast.field_systems_garage/building.ast.field_systems_garage.blend",
+  "parts": 325,
+  "moulds": [
+    "2412b",
+    "2449",
+    "3001",
+    "3003",
+    "3005",
+    "3020",
+    "3031",
+    "3034",
+    "3039",
+    "3062b",
+    "3068b",
+    "3070b",
+    "32062",
+    "3700",
+    "3702",
+    "3713",
+    "3894",
+    "3937",
+    "3938",
+    "3941",
+    "3957a",
+    "3960",
+    "4032a",
+    "4070",
+    "4476",
+    "4589",
+    "4864b",
+    "4873",
+    "6141"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 304498,
+      "drawSurfaces": 27,
+      "parts": 325,
+      "coincidentFacesRemoved": 2306,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 208848,
+      "drawSurfaces": 27,
+      "parts": 325,
+      "coincidentFacesRemoved": 508,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 83430,
+      "drawSurfaces": 22,
+      "parts": 317,
+      "coincidentFacesRemoved": 423,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 6
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -7.039999485015869,
+        -5.759999752044678,
+        -0.1119999811053276
+      ],
+      "max": [
+        7.039999485015869,
+        4.480000019073486,
+        3.8399999141693115
+      ]
+    },
+    "Combat": {
+      "min": [
+        -7.039999485015869,
+        -5.759999752044678,
+        -0.1119999811053276
+      ],
+      "max": [
+        7.039999485015869,
+        4.480000019073486,
+        3.8396787643432617
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -7.039999485015869,
+        -5.759999752044678,
+        -0.11540644615888596
+      ],
+      "max": [
+        7.039999485015869,
+        4.480000019073486,
+        3.8371355533599854
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "1111111",
+    "1111111",
+    "1111111",
+    "1111111",
+    "1111111",
+    "1111111"
+  ],
+  "productionExit": {
+    "width": 4,
+    "depth": 4,
+    "largestFootprint": "Large"
+  },
+  "root": "Asset_FieldSystemsGarage",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_FieldArmLeft": {
+      "position": [
+        -15,
+        3,
+        8
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_FieldArmLeftElbow": {
+      "position": [
+        -8.106345728914544,
+        3,
+        9.215537243668512
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 6,
+      "parent": "Pivot_FieldArmLeft"
+    },
+    "Pivot_FieldArmRight": {
+      "position": [
+        14,
+        -4,
+        7
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_FieldArmRightElbow": {
+      "position": [
+        18.92403876506104,
+        -4,
+        7.868240888334651
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 6,
+      "parent": "Pivot_FieldArmRight"
+    }
+  },
+  "sockets": {
+    "Socket_Lamp": [
+      13,
+      3.75,
+      8.7
+    ],
+    "Socket_Service": [
+      0,
+      -2,
+      1
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      13.399999999999999
+    ],
+    "Socket_ProductionExit": [
+      -3.125,
+      18.75,
+      0
+    ],
+    "Socket_AudioOperations": [
+      -15,
+      3,
+      8
+    ]
+  },
+  "notes": [
+    "16 exact coincident helper placements consolidated into single physical parts before export.",
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ProductionSystem.cs",
+      "fields": "Production.Count/SpawnBlocked; ProductionQueueItem.TotalTicks/RemainingTicks/RapidFabricationUsed",
+      "use": "Object-specific assembly/release; no extra production time.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Короткий огляд rack однією рукою, друга стоїть. Field lamp має нерівномірні за часом, але спокійні перевірки; не сигналить виробництво в порожньому гаражі.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Короткий огляд rack однією рукою, друга стоїть. Field lamp має нерівномірні за часом, але спокійні перевірки; не сигналить виробництво в порожньому гаражі.",
+    "working": "Дві різні руки: ліва коротка затискна підносить wheel/module до assembly datum, права довша перевіряє стики. Вузли кріпляться на пінових осях і опираються на rack; руки не левітують. Під час завершення всі інструменти прибираються до боків.",
+    "disabled": "На паузі руки тримають декоративний модуль над його support shelf; status відрізняє power pause від blocked exit.",
+    "damaged": "Зовнішній rack втрачає декоративний модуль; при destruction низька рама розходиться в боки й залишається контрастною Mission Bay.",
+    "destroyed": "Зовнішній rack втрачає декоративний модуль; при destruction низька рама розходиться в боки й залишається контрастною Mission Bay."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.ast.field_systems_garage",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_astronauts_field_systems_garage.png",
+      "sha256": "a0713f68fd44284e74092c845d1e2b53033bf5d92129685bc70b912433445701",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C31",
+      "name": "Field Systems Garage",
+      "faction": "Astronauts",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Виробництво Rover, T3-Trike та Solar Explorer: спадщина Life on Mars в економіці Astronauts.",
+  "constraints": "Repair-позу T082 не трактувати як автоматичне gameplay service право Garage. Solar Explorer має свої незмінні unit states.",
+  "mechanismDescription": "Дві різні руки: ліва коротка затискна підносить wheel/module до assembly datum, права довша перевіряє стики. Вузли кріпляться на пінових осях і опираються на rack; руки не левітують. Під час завершення всі інструменти прибираються до боків.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {},
+  "assetVersion": "13137bdd33143dd547d1c296080208d9895dabf2311b78021423f31ca44a4c8a",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.ast.field_systems_garage/building.ast.field_systems_garage.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "13137bdd33143dd547d1c296080208d9895dabf2311b78021423f31ca44a4c8a",
+    "limitations": []
+  }
+}

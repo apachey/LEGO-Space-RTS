@@ -1,0 +1,440 @@
+{
+  "stableId": "building.ast.mb01_eagle_command_base",
+  "variant": "ground",
+  "fileId": "building.ast.mb01_eagle_command_base",
+  "decorations": 0,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Командна база MB-01 Eagle",
+  "faction": "Astronauts",
+  "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+  "sourceClassification": "OFFICIAL-ADAPTED",
+  "sourceSets": [
+    "7690"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7690",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523177.pdf",
+          "pageCount": 76,
+          "sha256": "42fe89e0b0996a36104423ba2b62964456f09933285ce8c1d692aaa441d6e700"
+        },
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523179.pdf",
+          "pageCount": 76,
+          "sha256": "f9ae107d1a5b5258c0b9390734fc5ed02a20e58c969cb527423e6090becedcd3"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "book 1, 3-15",
+          "evidence": "Alien scout craft; supporting opposition evidence."
+        },
+        {
+          "pages": "book 1, 16-49",
+          "evidence": "Compact astronaut drilling/transfer station, pressure tank, hoses and material routes."
+        },
+        {
+          "pages": "book 1, 50-75; book 2, 2-31",
+          "evidence": "Tall open A-frame service gantry, crane/transfer boom and elevated mission modules."
+        },
+        {
+          "pages": "book 2, 32-68",
+          "evidence": "Long white/orange shuttle assembled and suspended within the gantry."
+        },
+        {
+          "pages": "book 2, 69-72",
+          "evidence": "Final base-wide views and explicit crane/transfer interaction."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED book 2 p23-72",
+        "rear": "VERIFIED book 2 p26-72",
+        "leftRight": "VERIFIED both books",
+        "top": "VERIFIED book 2 p17-72",
+        "threeQuarter": "VERIFIED covers and book 2 p29-72",
+        "undersideInterior": "VERIFIED staged open gantry and shuttle construction",
+        "mechanism": "VERIFIED book 1 p47-49 and book 2 p23-31 transfer hoses/crane; PARTIAL shuttle service cycle"
+      },
+      "findings": [
+        "MB-01 is an open mission complex dominated by a tall white A-frame gantry rather than an enclosed headquarters block.",
+        "A separate drilling/transfer station, pressure tank and routed hoses make resources and service physically legible.",
+        "The long shuttle hangs inside the gantry with visible overhead and side access, establishing a reusable Command Base, refit and flight-service grammar."
+      ],
+      "openGaps": [
+        "The source combines command, extraction and shuttle service in one playset; the game's Command Base, Refit Hub and Sentinel adaptations still need explicit boundaries between shared modules."
+      ]
+    }
+  ],
+  "designVersion": "a79d6fbff97119d52b527b72bc90de0aae36a299c50d403328328559b45d12eb",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "23b8897c33e2e0e66e54c8578f936c66803c4a9061b770fdc84417bb035dea3a",
+  "sourceBlend": "/Users/pavlosidash/Developer/Lego-Space-RTS/Artifacts/T086-Methodology-Rework-2026-10-13/BuildArchitectureV2/building.ast.mb01_eagle_command_base/building.ast.mb01_eagle_command_base.blend",
+  "parts": 519,
+  "moulds": [
+    "23221k01",
+    "23222",
+    "2357",
+    "2412b",
+    "2420",
+    "2431",
+    "2431pc0",
+    "2432",
+    "2445",
+    "2454b",
+    "2460",
+    "2465",
+    "2466",
+    "2540",
+    "2635",
+    "2639",
+    "2730",
+    "2780",
+    "3001",
+    "3003",
+    "3004",
+    "3006",
+    "3007",
+    "3010",
+    "30151a",
+    "30153",
+    "3021",
+    "3022",
+    "30236",
+    "3023b",
+    "3024",
+    "3030",
+    "3031",
+    "3032",
+    "3034",
+    "3035",
+    "3036",
+    "30374",
+    "30377",
+    "3040b",
+    "30584a",
+    "30587",
+    "30588",
+    "30589",
+    "3062b",
+    "3063b",
+    "3068b",
+    "3069b",
+    "32018",
+    "32034",
+    "32039",
+    "32054",
+    "32064a",
+    "32123a",
+    "32250",
+    "32316",
+    "32324",
+    "3245b",
+    "32526",
+    "3673",
+    "3679",
+    "3680",
+    "3701",
+    "3703",
+    "3707",
+    "3708",
+    "3709b",
+    "3710",
+    "3738",
+    "3795",
+    "3894",
+    "3937",
+    "3941",
+    "4032a",
+    "4081b",
+    "4085c",
+    "41539",
+    "4162",
+    "41862",
+    "4282",
+    "4285b",
+    "43093",
+    "44237",
+    "4460b",
+    "44676a",
+    "44822",
+    "4519",
+    "45590",
+    "4589",
+    "4740",
+    "4871",
+    "50450",
+    "52501",
+    "58947",
+    "6019",
+    "6087",
+    "6091",
+    "6112",
+    "6134",
+    "6141",
+    "6143",
+    "6538b",
+    "6541",
+    "6636",
+    "90258"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 407975,
+      "drawSurfaces": 17,
+      "parts": 519,
+      "coincidentFacesRemoved": 54,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 277846,
+      "drawSurfaces": 17,
+      "parts": 519,
+      "coincidentFacesRemoved": 32,
+      "collapsedReductionSliversRemoved": 42,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 140320,
+      "drawSurfaces": 17,
+      "parts": 519,
+      "coincidentFacesRemoved": 5,
+      "collapsedReductionSliversRemoved": 17,
+      "duplicateIndexedFacesRemovedBeforeExport": 6
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -7.888003826141357,
+        -0.6400096416473389,
+        0.0
+      ],
+      "max": [
+        7.892001628875732,
+        6.720000267028809,
+        10.938883781433105
+      ]
+    },
+    "Combat": {
+      "min": [
+        -7.888003826141357,
+        -0.6400096416473389,
+        0.0
+      ],
+      "max": [
+        7.892001628875732,
+        6.720000743865967,
+        10.938883781433105
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -7.9000773429870605,
+        -0.6400096416473389,
+        0.0
+      ],
+      "max": [
+        7.891387939453125,
+        6.720000267028809,
+        10.938883781433105
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111"
+  ],
+  "productionExit": {
+    "width": 3,
+    "depth": 3,
+    "largestFootprint": "Small"
+  },
+  "root": "Asset_Mb01EagleCommandBase",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_CommandArray": {
+      "position": [
+        -13,
+        3,
+        24.4
+      ],
+      "axis": "Z",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Operational command readiness; slow paused scan"
+    }
+  },
+  "sockets": {
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      28
+    ],
+    "Socket_ResourceReceive": [
+      -15,
+      12,
+      1
+    ],
+    "Socket_ProductionExit": [
+      0,
+      25,
+      0
+    ],
+    "Socket_Command": [
+      -4,
+      3,
+      22
+    ],
+    "Socket_Lamp": [
+      -12,
+      14,
+      1.6
+    ],
+    "Socket_AudioOperations": [
+      15,
+      3,
+      12
+    ]
+  },
+  "notes": [
+    "Official7690-derived structural witness, independently reconstructed from genuine pinned moulds. ADAPTED, not certified exact official fidelity. Hose/pump layout and ground worker lane adapted; source proxies not imported."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ProductionSystem.cs",
+      "fields": "Production.Count/SpawnBlocked; ProductionQueueItem.TotalTicks/RemainingTicks/RapidFabricationUsed",
+      "use": "Object-specific assembly/release; no extra production time.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Ecs/Components.cs",
+      "fields": "ResourceReceiver.AcceptedType/PendingHauledAmount; ResourceBank.Type/ProcessedAmount; ResourceCarrier.Type/Amount",
+      "use": "Delivery/process cue only when legal receiver event/state exists; content role alone does not prove runtime receiver registration.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Короткий рух антени з довгими паузами, насос перевіряє клапан без вигаданої доставки. Один окремий статусний сигнал показує command readiness.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Короткий рух антени з довгими паузами, насос перевіряє клапан без вигаданої доставки. Один окремий статусний сигнал показує command readiness.",
+    "working": "Передавальна стріла працює на власній поперечній осі над приймальним майданчиком. Насос і hose мають реальні attachment points; CommandArray сканує повільно й окремо. Ground Mono Jet виходить із низької смуги, не злітає із декоративного pad.",
+    "disabled": "Командна база не повністю гасне через brownout: припиняються лише авторитетно неопераційні auxiliaries.",
+    "damaged": "Відокремлюються бокові модулі; destruction руйнує A-frame зверху до опор. Уламки зберігають біло-помаранчеве людське читання.",
+    "destroyed": "Відокремлюються бокові модулі; destruction руйнує A-frame зверху до опор. Уламки зберігають біло-помаранчеве людське читання."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.ast.mb01_eagle_command_base",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_astronauts_mb01_eagle_command_base_rev3.png",
+      "sha256": "a0abd375208ab8e54d4a0e4047b50294209f8480e8c1e82fdfb962f39e035ab8",
+      "status": "DIRECTOR_ACCEPTED_CORRECTION_CANDIDATE",
+      "origin": "FullV2/generation_manifest.json:revisionCandidates",
+      "code": "C30",
+      "name": "MB-01 Eagle Command Base",
+      "faction": "Astronauts",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Спільний людський штаб, розширення, випуск Expedition Crew і наземного Mono Jet за поточним roster.",
+  "constraints": "Mono Jet = ground monowheel; історичний air-текст не авторитет. Не віддавати весь A-frame Service Hub.",
+  "mechanismDescription": "Передавальна стріла працює на власній поперечній осі над приймальним майданчиком. Насос і hose мають реальні attachment points; CommandArray сканує повільно й окремо. Ground Mono Jet виходить із низької смуги, не злітає із декоративного pad.",
+  "generatorSha256": "7e0da868734044267cb7b4f88517772c264e03788644856a5261eb2b967e3638",
+  "assembliesSha256": "b42b76c1691f3b24e714426a0fd8c6f44fc01ae1daee0cffa56fdc27588434bd",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {},
+  "subassemblies": [
+    {
+      "name": "7690_AFrameAndCommandDeck",
+      "purpose": "Recognizable official white two-level A-frame, orange operator enclosure, black cross rails and technical transfer stand."
+    },
+    {
+      "name": "PneumaticTransferPump",
+      "purpose": "Large black bellows seated in white pump casing; orange corrugated feed terminates in the transfer stand."
+    },
+    {
+      "name": "CommandScanner",
+      "purpose": "Small dish on top-deck bearing; bounded operational scan."
+    }
+  ],
+  "connections": [
+    {
+      "assembly": "7690_AFrameAndCommandDeck",
+      "connection": "Source complete MPD parent matrices; individual genuine moulds. Unrelated vehicles, figures, loose equipment and source hose proxies excluded."
+    },
+    {
+      "assembly": "PneumaticTransferPump",
+      "connection": "Canonical30584a base and30587/30588/30589/23222 concentric placement, source factory axes; no bellows scaling animation."
+    },
+    {
+      "assembly": "CommandScanner",
+      "connection": "Round plate/axle retained; entire building and bellows remain fixed."
+    }
+  ],
+  "mechanicalScenario": {
+    "kind": "command-scan",
+    "idle": "Operational command antenna only; no invented pumping or unit animation.",
+    "work": "Production lane is clear; building stays static. No new machinery invented to satisfy an animation count.",
+    "disabled": "Scanner stops and separate status lamps dim; authoritative command HQ remains available per canon."
+  },
+  "exemplarVersion": "architecture-v2",
+  "experimentalPredecessorPreserved": true
+}

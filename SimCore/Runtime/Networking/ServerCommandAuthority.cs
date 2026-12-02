@@ -652,7 +652,7 @@ public static class ServerCommandValidator
         if (!world.Entities.Exists(target) || !world.Entities.Transform.TryGet(target, out SimTransform transform))
             return NetworkCommandRejection.TargetNotVisible;
         int x = transform.Position.X.FloorToInt(), y = transform.Position.Y.FloorToInt();
-        if ((uint)x >= FogState.Width || (uint)y >= FogState.Height || !world.Fog.IsVisible(playerSlot, x, y))
+        if ((uint)x >= FogState.Width || (uint)y >= FogState.Height || !EntityVisibility.IsVisible(world, playerSlot, target))
             return NetworkCommandRejection.TargetNotVisible;
         return NetworkCommandRejection.None;
     }

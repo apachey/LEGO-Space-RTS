@@ -17,13 +17,40 @@ import t084_resolve_review as resolve
 
 CLOSED = {'REVIEWED_CANDIDATE', 'MACHINE_RESOLVED_CORRESPONDENCE', 'MACHINE_RESOLVED_OWNERSHIP', 'MACHINE_RESOLVED_TARGET_CORRESPONDENCE'}
 
+PILOT_ASSET='GodotClient/Assets/M85/unit.rock_raiders.hover_scout/unit.rock_raiders.hover_scout.glb'
+
+def verified_pilot_exception(name,digest,enabled):
+    """The director authorized exactly4910 geometry on2026-10-05.
+
+    Preserve the previous asset bytes and independently validate the replacement.
+    Default reconciliation-only auditing still rejects any changed game asset.
+    No wildcard, new baseline hash, blocked-manifest waiver or self-acceptance.
+    """
+    if not enabled or name!=PILOT_ASSET:return False
+    from validate_t084_production_pilot import OUT,run
+    assert w.sha(OUT/'before/unit.rock_raiders.hover_scout.glb')==digest
+    run() # Exact geometry, scope, unchanged manifests, protected sources, fit.
+    assert w.read(OUT/'asset-audit.json')['status']=='PASS'
+    return True
+
 
 def blocking(queue):
     return ({p['id'] for p in queue['part_cases'] if p['current_target_source_parts'] and p['priority'] not in CLOSED}
             | {a['id'] for a in queue['assembly_cases'] if a['priority'] not in CLOSED})
 
 
-def main(source_root, baseline_folder='blocker-resolution', expected_baseline=393):
+def manifest_part_blockers(queue, included, covered):
+    """A proved local subset cannot inherit another set's unallocated members.
+
+    This changes no global case, source ownership, unknown-identity requirement
+    or production gate. Every included member of an open case still requires
+    validated instruction/whole-allocation coverage; colour/quantity is not proof.
+    """
+    return [p['id'] for p in queue['part_cases'] if p['priority'] not in CLOSED
+            and (included.intersection(p['source_parts']) - covered.get(p['id'], set()))]
+
+
+def main(source_root, baseline_folder='blocker-resolution', expected_baseline=393, authorized_4910_geometry_pilot=False):
     folder = w.OUT / baseline_folder
     before = w.read(folder / 'before-queue-reduction.json')
     current = w.read(w.OUT / 'queue-reduction.json')
@@ -47,6 +74,7 @@ def main(source_root, baseline_folder='blocker-resolution', expected_baseline=39
     overrides = w.read(human_path)
     source = {p['source_part']: p for model in enriched['models'].values() for p in model['parts']}
     owners = reduce.effective_part_targets(source, data, overrides, current['auto_assembly_resolutions'], research)
+    covered = resolve.whole_target_coverage(research, data, overrides)
     qa = w.read(w.QA)
     for model in qa['models']:
         assert w.sha(source_root / model['source_file']) == model['source_sha256']
@@ -66,7 +94,7 @@ def main(source_root, baseline_folder='blocker-resolution', expected_baseline=39
         assert included == {pid for pid in expected if owners[pid] == manifest['target']}
         unknown_identity = [p['source_part'] for p in manifest['included_source_parts'] if not p.get('canonical_identity')]
         assert all(p.get('reason') for p in manifest['excluded_or_pending_source_parts'])
-        part_cases = [p['id'] for p in current['part_cases'] if p['priority'] not in CLOSED and included.intersection(p['source_parts'])]
+        part_cases = manifest_part_blockers(current, included, covered)
         # Unassigned components in this source set remain potential scope gates.
         # Do not certify an empty contributor or guess ownership to reduce totals.
         assembly_cases = [a['id'] for a in current['assembly_cases'] if a['priority'] not in CLOSED and a['set'] == manifest['set']]
@@ -91,12 +119,16 @@ def main(source_root, baseline_folder='blocker-resolution', expected_baseline=39
     groups.sort(key=lambda x: -x['target_placement_count'])
     protected = w.read(w.OUT / 'ux-review/before-fingerprints.json')
     checked = 0
+    authorized_asset_changes=[]
     for name, digest in protected.items():
         path = w.ROOT / name
         if any(segment in {'bin', 'obj', '.godot'} for segment in path.parts):
             continue
         if name.startswith(('SimCore/', 'Docs/Canon/', 'ArtSource/M85/T083/', 'GodotClient/Assets/')):
-            assert path.is_file() and w.sha(path) == digest, 'protected file changed: ' + name
+            assert path.is_file(),'protected file missing: '+name
+            if w.sha(path)!=digest:
+                assert verified_pilot_exception(name,digest,authorized_4910_geometry_pilot),'protected file changed: '+name
+                authorized_asset_changes.append(name)
             checked += 1
     result = {'schema': 't084-production-blocker-resolution-audit.v1', 'status': 'PASS',
               'baseline_blockers': expected_baseline, 'closed_baseline_cases': len(closed_ids), 'closed_case_ids': sorted(closed_ids),
@@ -111,6 +143,7 @@ def main(source_root, baseline_folder='blocker-resolution', expected_baseline=39
               'human_overrides_byte_identical': True, 'source_models_unchanged': len(qa['models']),
               'unique_source_parts_preserved': len(source), 'protected_files_unchanged': checked,
               'production_authorized': False, 'no_new_human_queue': not current['part_groups'],
+              'director_authorized_geometry_asset_changes':authorized_asset_changes,
               'reconciliation_evidence_complete_manifests': sum(m['reconciliation_evidence_complete'] for m in manifest_reports.values()),
               'production_ready_manifests': 0, 'manifest_reports': manifest_reports,
               'remaining_high_fanout_groups': groups,
@@ -127,5 +160,6 @@ if __name__ == '__main__':
     parser.add_argument('--source-root', type=Path, required=True)
     parser.add_argument('--baseline-folder', default='blocker-resolution')
     parser.add_argument('--expected-baseline', type=int, default=393)
+    parser.add_argument('--authorized-4910-geometry-pilot',action='store_true',help='Only the director2026-10-05 scoped4910 asset; archived original and independently validated replacement required')
     args = parser.parse_args()
-    main(args.source_root, args.baseline_folder, args.expected_baseline)
+    main(args.source_root, args.baseline_folder, args.expected_baseline,args.authorized_4910_geometry_pilot)

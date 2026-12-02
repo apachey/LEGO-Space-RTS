@@ -194,7 +194,10 @@ check('textures/vram_compression/import_etc2_astc=true' in project_godot, 'Godot
 export_presets = (ROOT/'GodotClient/export_presets.cfg').read_text()
 check('name="macOS"' in export_presets, 'macOS export preset missing')
 check('export_path="../Builds/macOS/LEGO Space RTS.app"' in export_presets, 'macOS export path mismatch')
-check(export_presets.count('include_filter="Compiled/*.contentbin,Compiled/*.mapbin"') == 2, 'compiled runtime data is not included in desktop exports')
+# Additional review ledgers must not invalidate the required runtime-data
+# contract. Check membership per preset rather than exact whole-string equality.
+export_include_filters = [set(value.split(',')) for value in re.findall(r'^include_filter="([^"]*)"$', export_presets, re.MULTILINE)]
+check(len(export_include_filters) == 2 and all({'Compiled/*.contentbin', 'Compiled/*.mapbin'} <= values for values in export_include_filters), 'compiled runtime data is not included in desktop exports')
 global_json = json.loads((ROOT/'global.json').read_text())
 check(global_json.get('sdk',{}).get('version') == '8.0.100', '.NET minimum SDK policy is not 8.0.100')
 check(global_json.get('sdk',{}).get('rollForward') == 'latestMajor', '.NET SDK roll-forward policy mismatch')

@@ -110,7 +110,8 @@ public sealed class PresentationSnapshot
             if (world.Entities.Building.TryGet(id, out Building building) && world.Entities.Transform.TryGet(id, out SimTransform buildingTransform) &&
                 world.Entities.Ownership.TryGet(id, out Ownership buildingOwner) && world.Entities.Selectable.TryGet(id, out Selectable buildingSelectable))
             {
-                VisibilityState buildingVisibility = buildingOwner.PlayerSlot == viewerPlayer ? VisibilityState.Visible : world.Fog.Get(viewerPlayer, buildingTransform.Position.X.FloorToInt(), buildingTransform.Position.Y.FloorToInt());
+                VisibilityState buildingVisibility = buildingOwner.PlayerSlot == viewerPlayer || EntityVisibility.IsVisible(world, viewerPlayer, id)
+                    ? VisibilityState.Visible : VisibilityState.Unseen;
                 if (buildingOwner.PlayerSlot != viewerPlayer && buildingVisibility != VisibilityState.Visible) continue;
                 bool isSite = world.Entities.ConstructionSite.TryGet(id, out ConstructionSite site);
                 ushort progress = isSite && site.RequiredTicks > 0 ? checked((ushort)((long)site.ProgressTicks * 10_000 / site.RequiredTicks)) : (ushort)10_000;

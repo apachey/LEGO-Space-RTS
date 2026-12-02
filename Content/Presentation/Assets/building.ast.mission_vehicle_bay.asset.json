@@ -1,0 +1,546 @@
+{
+  "stableId": "building.ast.mission_vehicle_bay",
+  "variant": "ground",
+  "fileId": "building.ast.mission_vehicle_bay",
+  "decorations": 8,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Складальний майданчик місій",
+  "faction": "Astronauts",
+  "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+  "sourceClassification": "COMPOSITE-ADAPTATION",
+  "sourceSets": [
+    "7645",
+    "7647",
+    "7697",
+    "7699"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7645",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4534846.pdf",
+          "pageCount": 76,
+          "sha256": "1b8452dfec80a9be23d2bc2e78bbb8194dbb085789fb1d25aad8cf8c8fda3c4b"
+        },
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4549395.pdf",
+          "pageCount": 76,
+          "sha256": "335a6f1a74eb8d0ffc45008fd3405970f1de59397429e22ecde8db7731cec06c"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "book 1, 3-26",
+          "evidence": "Alien attack craft; supporting opposition evidence."
+        },
+        {
+          "pages": "book 1, 27-50",
+          "evidence": "White/orange mining cab and initial wheeled working platform."
+        },
+        {
+          "pages": "book 1, 51-75; book 2, 2-17",
+          "evidence": "Separate tool, drill and support assemblies for the mining system."
+        },
+        {
+          "pages": "book 2, 18-45",
+          "evidence": "Large Crystal Reaper chassis, tracked conversion and twin front harvesting-wheel installation."
+        },
+        {
+          "pages": "book 2, 48-63",
+          "evidence": "Powered controls, cables and explicit harvesting play feature."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED book 2 p38-66",
+        "rear": "VERIFIED book 2 p44-66",
+        "leftRight": "VERIFIED both books",
+        "top": "VERIFIED book 2 p18-63",
+        "threeQuarter": "VERIFIED covers and book 2 p43-66",
+        "undersideInterior": "VERIFIED book 1 p27-75 and book 2 p18-45",
+        "mechanism": "VERIFIED book 2 p45-63 powered twin harvesting wheels and tracked conversion"
+      },
+      "findings": [
+        "Crystal Reaper configuration is defined by two enormous exposed harvesting wheels mounted ahead of a low tracked body.",
+        "Two distinct articulated manipulators remain visible around the front harvesting area instead of being collapsed into the saws.",
+        "The substantial upper cockpit/processing assembly docks directly onto the tracked chassis and retains a clear detachable-spacecraft seam; it is not a trailer.",
+        "Orange structural rails, cables and motor blocks remain visible around the white mission shell.",
+        "The source separates cockpit craft, tool modules and running gear, supporting one configurable Mobile Mining Platform family rather than a generic sealed harvester."
+      ],
+      "openGaps": [
+        "The source proves the detachable upper spacecraft assembly, but its exact gameplay processing role and the boundary between reusable Mobile Mining Platform chassis and Crystal-only harvesting module must be fixed during the asset-specific refit plan."
+      ]
+    },
+    {
+      "setId": "7647",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4525547.pdf",
+          "pageCount": 76,
+          "sha256": "4bfb7facd38a10a6d68ccb42c600cb3ff8c8aee0352a69664a9947a87284bd00"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-14",
+          "evidence": "Small alien attack craft; supporting opposition evidence."
+        },
+        {
+          "pages": "15-42",
+          "evidence": "Long orange-canopy Switch Fighter hull and layered side shell."
+        },
+        {
+          "pages": "43-58",
+          "evidence": "Separate full-span folding wing/chassis slab with six wheel mounts."
+        },
+        {
+          "pages": "59-64",
+          "evidence": "Explicit conversion: wing tips fold, slab docks under the hull, six wheels attach, then the wing unfolds for flight."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p37-64",
+        "rear": "VERIFIED p41-64",
+        "leftRight": "VERIFIED p15-64",
+        "top": "VERIFIED p15-64",
+        "threeQuarter": "VERIFIED p1 and p60-70",
+        "undersideInterior": "VERIFIED p43-60 separate chassis/wing slab",
+        "mechanism": "VERIFIED p58-64 physical ground-to-flight conversion"
+      },
+      "findings": [
+        "The ground vehicle and fighter are the same long cockpit hull carried by a separate folding wing/chassis slab.",
+        "Six orange wheels remain fully visible beneath the slab in ground state.",
+        "Transformation is readable through large wing-tip rotations and docking/undocking of the hull, not a cosmetic effect."
+      ],
+      "openGaps": [
+        "The manual demonstrates a hand-separated hull during conversion; the production animation must define a believable continuous connection without changing the canonical two-state read."
+      ]
+    },
+    {
+      "setId": "7697",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4515381.pdf",
+          "pageCount": 76,
+          "sha256": "4c2066be74288f4f459c9e277ad189d5b6248b16188f574b1213a27d7e84398e"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-15",
+          "evidence": "Alien ambush craft; supporting opposition evidence."
+        },
+        {
+          "pages": "16-36",
+          "evidence": "Low rectangular Claw-Tank running-gear frame, twin tracked sides and central rotation mount."
+        },
+        {
+          "pages": "37-47",
+          "evidence": "Circular upper body and orange transparent operator canopy."
+        },
+        {
+          "pages": "48-63",
+          "evidence": "Long articulated tool/claw arms, side equipment and wheel/track details."
+        },
+        {
+          "pages": "64-68",
+          "evidence": "Rotation and articulated-tool play evidence with final multi-angle views."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p58-68",
+        "rear": "VERIFIED p59-68",
+        "leftRight": "VERIFIED p16-68",
+        "top": "VERIFIED p16-68",
+        "threeQuarter": "VERIFIED p1 and p63-68",
+        "undersideInterior": "VERIFIED p16-47 staged base/turntable",
+        "mechanism": "VERIFIED p58-68 rotating upper body and articulated tool arms"
+      },
+      "findings": [
+        "MT-51 is organized around a circular orange-canopy upper body rotating above a low, wide tracked frame.",
+        "Long independently articulated tool/claw arms radiate from the turret instead of forming a conventional forward gun.",
+        "The broad running gear stays visually separate from the rotating body, supporting movement and weapon orientation in different directions.",
+        "The separately constructed Alien ambush craft belongs to the opposing side of the mixed set and must never be fused into the Claw-Tank silhouette."
+      ],
+      "openGaps": [
+        "The source demonstrates manual rotation and arm movement but not the game's exact multi-target attack cycle or fighting-retreat locomotion; animation timing remains open."
+      ]
+    },
+    {
+      "setId": "7699",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4517776.pdf",
+          "pageCount": 48,
+          "sha256": "9061c140e52fac2cbafbfc0c0097f249fec6db218b73ce12e887f7fa8b0407a1"
+        },
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4517777.pdf",
+          "pageCount": 48,
+          "sha256": "bb2ab56379230e4fae43e1ec5fbd10a0972e6e7fbb872d1a780bd6f749a763f7"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "book 1, 3-14",
+          "evidence": "Human two-wheel mini-bike (completed on p8) and separately built opposing Alien scout; distinguish contained human vehicle from excluded opponent."
+        },
+        {
+          "pages": "book 1, 15-29",
+          "evidence": "Detachable rear spacecraft with its own orange canopy, paired equipment cylinders and fins, completed on p29; this is not the permanent front cabin of the heavy chassis."
+        },
+        {
+          "pages": "book 1, 30-47; book 2, 2-17",
+          "evidence": "Long open suspended chassis, side rails and rear service bay."
+        },
+        {
+          "pages": "book 2, 18-27",
+          "evidence": "Six separately mounted huge orange wheels and completed heavy running gear."
+        },
+        {
+          "pages": "book 2, 28-34",
+          "evidence": "Forward shell and detachable support/tool components attach to the chassis."
+        },
+        {
+          "pages": "book 2, 35-43",
+          "evidence": "Permanent front cabin and independent upper launcher/drill; p43 explicitly separates the rear spacecraft from MT-101 and the mini-bike from the spacecraft."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED book 2 p24-43",
+        "rear": "VERIFIED book 2 p27-43",
+        "leftRight": "VERIFIED both books",
+        "top": "VERIFIED book 2 p2-43",
+        "threeQuarter": "VERIFIED covers and book 2 p35-43",
+        "undersideInterior": "VERIFIED book 1 p30-47 and book 2 p2-27",
+        "mechanism": "VERIFIED book 2 p35-43 rotating drill carriage and movable rear module"
+      },
+      "findings": [
+        "MT-101 is a long open heavy chassis suspended between six individually mounted broad hard-plastic orange barrel wheels.",
+        "The steep armored cockpit is a permanent part of the main vehicle at the front; detaching the rear spacecraft does not remove it.",
+        "Two large curved studded white side shells close above the central chassis and the docked rear module.",
+        "The rear spacecraft is an integrated detachable human module of MT-101, not an excluded unrelated support flyer.",
+        "The human two-wheel mini-bike enters the rear spacecraft from behind while the shells are open; book 2 p43 establishes hierarchy, not a literal upward extraction axis.",
+        "The drilling carriage stays exposed on a slender articulated boom above the forward cabin/frame; its black spiky tip, two star cutters and rear cup/collar remain distinct from the prominent horizontal Bionicle Zamor sphere launcher above the cabin, whose open oval rear frame and forked front jaws are major silhouette features.",
+        "The drill and launcher may not be merged into one conventional tank cannon."
+      ],
+      "sourceAssembly": {
+        "scope": "OFFICIAL_MODEL_STRUCTURE_ONLY_NOT_RUNTIME_ROSTER",
+        "components": [
+          {
+            "id": "MT101",
+            "parent": null,
+            "connection": "ROOT_HEAVY_CHASSIS_WITH_PERMANENT_FRONT_CABIN",
+            "evidencePages": "book 2, 35 and 43"
+          },
+          {
+            "id": "RearSpacecraft",
+            "parent": "MT101",
+            "connection": "DIRECTLY_DOCKED_DETACHABLE_MODULE_BELOW_CURVED_SHELLS",
+            "evidencePages": "book 1, 15-29; book 2, 42-43"
+          },
+          {
+            "id": "MiniBike",
+            "parent": "RearSpacecraft",
+            "connection": "REAR_LOADED_CONTAINED_TWO_WHEEL_VEHICLE",
+            "evidencePages": "book 1, 8; book 2, 42-43"
+          }
+        ],
+        "excludedOpponent": "Separately built Alien scout, book 1, 9-14; never substitute it for a human module.",
+        "gameplayBoundary": "Independent spacecraft/bike commands, roles, costs and entity ownership are not specified by current MT-101 canon; do not infer them from toy separability."
+      },
+      "openGaps": [
+        "The spring-projectile play action is not the game's contact-drill behavior; final drill reach, impact pose and chassis suspension response require a production animation plan.",
+        "Source-backed mini-bike stowage and extraction clearances still need production construction validation; current images/native controls do not prove the complete nested assembly.",
+        "Independent rear-spacecraft and mini-bike gameplay remains a director canon decision, not an automatic extra roster assignment."
+      ]
+    }
+  ],
+  "designVersion": "3d9d64ffdf8a98a3b37a4cdaf768519a91d42b9f969d471d81635c9b98871a98",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "62175774bd4dfcf80004e9049ce11bb282485c7c9c0dd566507a0e5dfc2a3a78",
+  "sourceBlend": "ArtSource/M85/building.ast.mission_vehicle_bay/building.ast.mission_vehicle_bay.blend",
+  "parts": 331,
+  "moulds": [
+    "2412b",
+    "2449",
+    "3001",
+    "3003",
+    "3005",
+    "3020",
+    "3031",
+    "3034",
+    "3039",
+    "3062b",
+    "3068b",
+    "3070b",
+    "32062",
+    "3700",
+    "3702",
+    "3713",
+    "3894",
+    "3937",
+    "3938",
+    "3941",
+    "3957a",
+    "3960",
+    "4032a",
+    "4070",
+    "4476",
+    "4589",
+    "4864b",
+    "4873",
+    "6141"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 346643,
+      "drawSurfaces": 23,
+      "parts": 331,
+      "coincidentFacesRemoved": 3445,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 237825,
+      "drawSurfaces": 23,
+      "parts": 331,
+      "coincidentFacesRemoved": 847,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 93905,
+      "drawSurfaces": 18,
+      "parts": 325,
+      "coincidentFacesRemoved": 576,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 9
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -7.359999656677246,
+        -7.039999485015869,
+        -0.1119999811053276
+      ],
+      "max": [
+        7.679999828338623,
+        4.480000019073486,
+        5.631999969482422
+      ]
+    },
+    "Combat": {
+      "min": [
+        -7.359999656677246,
+        -7.039999485015869,
+        -0.1119999811053276
+      ],
+      "max": [
+        7.679999828338623,
+        4.480000019073486,
+        5.631999969482422
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -7.359999656677246,
+        -7.039999485015869,
+        -0.11540644615888596
+      ],
+      "max": [
+        7.679999828338623,
+        4.480000019073486,
+        5.631999969482422
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111"
+  ],
+  "productionExit": {
+    "width": 5,
+    "depth": 5,
+    "largestFootprint": "Huge"
+  },
+  "root": "Asset_MissionVehicleBay",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_AssemblyLift": {
+      "position": [
+        0,
+        -17,
+        14
+      ],
+      "axis": "Z",
+      "mode": "translate",
+      "amplitude": 1.2,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_ModuleArm": {
+      "position": [
+        -18,
+        1,
+        8
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_ModuleArmElbow": {
+      "position": [
+        -11.106345728914544,
+        1,
+        9.215537243668512
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 6,
+      "parent": "Pivot_ModuleArm"
+    }
+  },
+  "sockets": {
+    "Socket_Lamp": [
+      -17,
+      2.75,
+      15.7
+    ],
+    "Socket_ModuleStage": [
+      18,
+      -10,
+      3
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      19.4
+    ],
+    "Socket_ProductionExit": [
+      -3.125,
+      21.875,
+      0
+    ],
+    "Socket_AudioOperations": [
+      0,
+      -17,
+      14
+    ]
+  },
+  "notes": [
+    "4 exact coincident helper placements consolidated into single physical parts before export.",
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ProductionSystem.cs",
+      "fields": "Production.Count/SpawnBlocked; ProductionQueueItem.TotalTicks/RemainingTicks/RapidFabricationUsed",
+      "use": "Object-specific assembly/release; no extra production time.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Lift parked нагорі, одна каретка робить коротку перевірку кінцевика й повертається. Симетрія рейок залишається читаною здалеку.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Lift parked нагорі, одна каретка робить коротку перевірку кінцевика й повертається. Симетрія рейок залишається читаною здалеку.",
+    "working": "Рейки пересувають декоративні монтажні каретки до боків chassis datum, вертикальна траверса опускає модуль; кріпильна головка по черзі завершує стики. Гусениці/колеса не ростуть із floor. Готовий юніт існує тільки після authoritative spawn; build silhouette не selectable.",
+    "disabled": "Каретки зупинені; останній візуальний етап не перезапускається після brownout. При blocked spawn готова silhouette стоїть, без повторного складання.",
+    "damaged": "Одна зовнішня каретка пошкоджується, при destruction міст відривається великими LEGO-подібними рамами; не змінює unit damage.",
+    "destroyed": "Одна зовнішня каретка пошкоджується, при destruction міст відривається великими LEGO-подібними рамами; не змінює unit damage."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.ast.mission_vehicle_bay",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_astronauts_mission_vehicle_bay.png",
+      "sha256": "598c626b2f3a73c4106c030bd40328e36e0dbe0a13c0c6f46e12ceb06622b3f1",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C32",
+      "name": "Mission Vehicle Bay",
+      "faction": "Astronauts",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Виробництво канонічних Mission ground chassis; зберігає поточний productionDefinitions roster.",
+  "constraints": "Не вигадувати mini-factory у кожного юніта чи новий транспорт матеріалів. T086 має перевірити highest nested module clearance.",
+  "mechanismDescription": "Рейки пересувають декоративні монтажні каретки до боків chassis datum, вертикальна траверса опускає модуль; кріпильна головка по черзі завершує стики. Гусениці/колеса не ростуть із floor. Готовий юніт існує тільки після authoritative spawn; build silhouette не selectable.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {},
+  "assetVersion": "31e4a5168b0fa95140d5765fbe46dac83f4ff4a9d681569dce027ef658e3702e",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.ast.mission_vehicle_bay/building.ast.mission_vehicle_bay.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "31e4a5168b0fa95140d5765fbe46dac83f4ff4a9d681569dce027ef658e3702e",
+    "limitations": []
+  }
+}

@@ -1,0 +1,39 @@
+<!doctype html><html lang="uk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T075 — baseline / A / B</title>
+<style>
+body{margin:22px;background:#101722;color:#e9edf5;font:16px system-ui,sans-serif}h1{font-size:23px;margin:0 0 10px}p{max-width:1160px;line-height:1.5}button,select{font:inherit;padding:8px;background:#243345;color:white;border:1px solid #5b718b;border-radius:5px}label{display:inline-block;margin:4px 12px 8px 0}#time{width:min(800px,75vw)}.panels{display:grid;grid-template-columns:repeat(3,minmax(250px,1fr));gap:12px;overflow:auto}.panel{border:1px solid #456077;padding:10px;border-radius:6px}h2{font-size:17px}canvas{width:100%;aspect-ratio:1;background:#142031}pre{white-space:pre-wrap;font:14px system-ui;line-height:1.6}small{color:#becbdc}#clock{font-variant-numeric:tabular-nums}
+</style>
+<h1>T075: поточна гра | експеримент A | експеримент B</h1>
+<p>Справжні координати SimCore: однакові початкові знімки та команди. Кола мають канонічні радіуси; зірка — натиснута точка, хрест — поточна фізична ціль. Кольорові лінії показують пройдений шлях. Це технічне зображення руху, без LEGO-моделей. Жоден варіант не прийнятий директором.</p>
+<label>Сцена <select id="scene"></select></label><button id="play">▶ Відтворити</button>
+<label>Швидкість <select id="speed"><option>1</option><option selected>4</option><option>12</option><option>30</option></select>×</label>
+<label><input id="trails" type="checkbox" checked>Траєкторії</label><label><input id="goals" type="checkbox" checked>Фізичні цілі</label>
+<div><input id="time" type="range" step="1"><span id="clock"></span></div>
+<div class="panels" id="panels"></div>
+<p><small>Симуляція: 20 Гц. Тут показано справжні позиції кожні 5 ticks, без інтерполяції. Детальні 20 Гц traces, replay, snapshot і метрики збережено поруч у Comparison/. Сині Crew, помаранчеві більші юніти, пурпуровий Large №14. Режим розробника показує топологію й усі діагностичні сутності; це не ігрова видимість через туман війни. Менша кількість розворотів при блокуванні не є успіхом.</small></p>
+<script>
+const scenes=/*TRACE_DATA*/[];
+const $=id=>document.getElementById(id), modes=['CURRENT BASELINE','EXPERIMENT A','EXPERIMENT B'];
+let active=0,playing=false,previous=0,tick=0;
+scenes.forEach((s,i)=>$('scene').add(new Option(s.title,i)));
+for(let i=0;i<3;i++)$('panels').insertAdjacentHTML('beforeend',`<div class="panel"><h2>${modes[i]}</h2><canvas id="c${i}" width="640" height="640"></canvas><pre id="m${i}"></pre></div>`);
+function color(u){return u.id===14?'#f282dc':u.r>30000?'#ffc46a':'#70c8ff'}
+function change(){active=+$('scene').value;const s=scenes[active];$('time').min=s.begin;$('time').max=s.end;tick=s.begin;$('time').value=tick;render()}
+function render(){const s=scenes[active];$('clock').textContent=` tick ${Math.round(tick)} · ${(tick/20).toFixed(1)} с`;s.modes.forEach((d,k)=>draw(d,k,s))}
+function draw(d,k,s){const canvas=$('c'+k),c=canvas.getContext('2d'),roi=s.roi,scale=600/Math.max(roi[2],roi[3]);const ox=20+(600-roi[2]*scale)/2,oy=20+(600-roi[3]*scale)/2;
+const px=x=>ox+(x-roi[0])*scale,py=y=>oy+(y-roi[1])*scale; c.clearRect(0,0,640,640);c.save();c.beginPath();c.rect(20,20,600,600);c.clip();
+c.strokeStyle='#24384b';c.lineWidth=.6;for(let x=Math.floor(roi[0]);x<roi[0]+roi[2];x++){c.beginPath();c.moveTo(px(x),py(roi[1]));c.lineTo(px(x),py(roi[1]+roi[3]));c.stroke()}for(let y=Math.floor(roi[1]);y<roi[1]+roi[3];y++){c.beginPath();c.moveTo(px(roi[0]),py(y));c.lineTo(px(roi[0]+roi[2]),py(y));c.stroke()}
+c.fillStyle='#34404d';d.terrain.forEach(([x,y,w])=>c.fillRect(px(x/2),py(y/2),w/2*scale,.5*scale));
+c.fillStyle='#49634b';d.map.buildings.forEach(b=>{c.fillRect(px(b.x),py(b.y),b.width*scale,b.height*scale);c.fillStyle='#cddccf';c.font='14px system-ui';c.fillText('HQ / receiver',px(b.x)+4,py(b.y)+16);c.fillStyle='#49634b'});
+c.fillStyle='#e3cc74';d.map.resources.forEach(r=>{c.beginPath();c.arc(px(r.x/65536),py(r.y/65536),Math.max(4,scale*.4),0,7);c.fill()});
+let fi=0;while(fi+1<d.frames.length&&d.frames[fi+1].tick<=tick)fi++;const f=d.frames[fi];
+if($('trails').checked){const paths=new Map();for(let j=0;j<=fi;j++){for(const u of d.frames[j].units){if(!paths.has(u.id))paths.set(u.id,[]);paths.get(u.id).push(u)}}c.globalAlpha=.5;for(const path of paths.values()){c.strokeStyle=color(path[0]);c.lineWidth=1.1;c.beginPath();path.forEach((u,j)=>j?c.lineTo(px(u.x/65536),py(u.y/65536)):c.moveTo(px(u.x/65536),py(u.y/65536)));c.stroke()}c.globalAlpha=1}
+const seen=new Set();for(const u of f.units){if(u.gx!=null&&!seen.has(u.gx+','+u.gy)){seen.add(u.gx+','+u.gy);c.fillStyle='#fff3ad';c.font='24px system-ui';c.fillText('★',px(u.gx/65536)-10,py(u.gy/65536)+8)}if($('goals').checked&&u.HasTarget){const x=px(u.tx/65536),y=py(u.ty/65536);c.strokeStyle=color(u);c.lineWidth=1;c.beginPath();c.moveTo(x-4,y);c.lineTo(x+4,y);c.moveTo(x,y-4);c.lineTo(x,y+4);c.stroke()}
+c.fillStyle=color(u);c.strokeStyle=u.HasTarget?'#ffffff':'#537057';c.lineWidth=1.6;c.beginPath();c.arc(px(u.x/65536),py(u.y/65536),Math.max(.8,u.r/65536*scale),0,7);c.fill();c.stroke();if(scale>12){c.fillStyle='#102030';c.textAlign='center';c.font='11px system-ui';c.fillText(u.id,px(u.x/65536),py(u.y/65536)+4);c.textAlign='start'}}c.restore();
+const m=d.metrics,us=m.units,ds=us.filter(u=>u.Distance!=null).map(u=>u.Distance),sum=n=>us.reduce((a,u)=>a+u[n],0);
+$('m'+k).textContent=`Фінальні метрики всього прогону:\nВідстань до точки: ${ds.length?(ds.reduce((a,b)=>a+b,0)/ds.length).toFixed(2)+' / max '+Math.max(...ds).toFixed(2):'—'}\nШлях ${sum('Travel').toFixed(2)} · розвороти ${sum('Reversals')}\nНезавершений рух ${us.filter(u=>u.Unfinished).length} · доставки ${sum('Delivered')}\nReplay / snapshot ${m.replayMatches&&m.snapshotMatches?'збігаються':'FAIL'} · p95 ${m.p95Ms.toFixed(3)} ms`;
+}
+$('scene').onchange=change;$('time').oninput=e=>{tick=+e.target.value;render()};$('trails').onchange=render;$('goals').onchange=render;
+$('play').onclick=()=>{playing=!playing;$('play').textContent=playing?'Ⅱ Пауза':'▶ Відтворити';previous=0};
+function animate(now){if(playing){if(previous)tick=Math.min(scenes[active].end,tick+(now-previous)/1000*20*+$('speed').value);$('time').value=tick;render();if(tick>=scenes[active].end){playing=false;$('play').textContent='▶ Відтворити'}}previous=now;requestAnimationFrame(animate)}change();requestAnimationFrame(animate);
+</script></html>

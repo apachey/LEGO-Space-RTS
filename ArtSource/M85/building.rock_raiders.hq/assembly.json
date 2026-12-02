@@ -1,0 +1,9846 @@
+[
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      -15.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      -11.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -8.0,
+      -15.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -8.0,
+      -11.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "4476",
+    "position": [
+      -10.0,
+      -11.0,
+      6.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "InclinedSourceStanchion"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -10.0,
+      -13.0,
+      7.6000000000000005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "UpperSupport"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -10.0,
+      -13.0,
+      8.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "UpperSupport"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -10.0,
+      -13.0,
+      9.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "GantryHeadPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      1.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      5.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -8.0,
+      1.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -8.0,
+      5.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "4476",
+    "position": [
+      -10.0,
+      5.0,
+      6.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "InclinedSourceStanchion"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -10.0,
+      3.0,
+      7.6000000000000005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "UpperSupport"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -10.0,
+      3.0,
+      8.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "UpperSupport"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -10.0,
+      3.0,
+      9.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "GantryHeadPlate"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      -10.0,
+      -9.0,
+      10.5
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "GuideRail"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      -10.0,
+      -1.0,
+      10.5
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "GuideRail"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      8.0,
+      -15.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      8.0,
+      -11.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      12.0,
+      -15.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      12.0,
+      -11.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "4476",
+    "position": [
+      10.0,
+      -11.0,
+      6.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "InclinedSourceStanchion"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      10.0,
+      -13.0,
+      7.6000000000000005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "UpperSupport"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      10.0,
+      -13.0,
+      8.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "UpperSupport"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      10.0,
+      -13.0,
+      9.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "GantryHeadPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      8.0,
+      1.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      8.0,
+      5.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      12.0,
+      1.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      12.0,
+      5.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "4476",
+    "position": [
+      10.0,
+      5.0,
+      6.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "InclinedSourceStanchion"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      10.0,
+      3.0,
+      7.6000000000000005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "UpperSupport"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      10.0,
+      3.0,
+      8.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "UpperSupport"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      10.0,
+      3.0,
+      9.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "GantryHeadPlate"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      10.0,
+      -9.0,
+      10.5
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "GuideRail"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      10.0,
+      -1.0,
+      10.5
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "GuideRail"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      -6,
+      -13.0,
+      10.5
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Yellow",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "HeaderTie"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      2,
+      -13.0,
+      10.5
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Yellow",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "HeaderTie"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -16,
+      -14,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -16,
+      -14,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -16,
+      -14,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -16,
+      -14,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -16,
+      -14,
+      4.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -16,
+      -14,
+      5.199999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -16,
+      -14,
+      6.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -16,
+      -14,
+      7.6000000000000005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -16,
+      -14,
+      8.799999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -16,
+      -14,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -16,
+      -14,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -16,
+      -14,
+      12.399999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -16,
+      -14,
+      13.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -16,
+      -14,
+      14.799999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -16,
+      -14,
+      15.999999999999998
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -16,
+      -14,
+      17.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      7,
+      -12,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      7,
+      -12,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      7,
+      -12,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      7,
+      -12,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      7,
+      -12,
+      4.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      7,
+      -12,
+      5.199999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      7,
+      -12,
+      6.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      7,
+      -12,
+      7.6000000000000005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      7,
+      -12,
+      8.799999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      7,
+      -12,
+      9.200000000000001
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "61485",
+    "position": [
+      7,
+      -12,
+      10.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "Pivot_CraneYaw",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "YawBearing"
+  },
+  {
+    "mould": "3703",
+    "position": [
+      14.5,
+      -12.65,
+      13
+    ],
+    "rotation": [
+      0,
+      -8,
+      0
+    ],
+    "colour": "Yellow",
+    "parent": "Pivot_CraneBoom",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "CraneBoom"
+  },
+  {
+    "mould": "3703",
+    "position": [
+      14.5,
+      -11.35,
+      13
+    ],
+    "rotation": [
+      0,
+      -8,
+      0
+    ],
+    "colour": "Yellow",
+    "parent": "Pivot_CraneBoom",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "CraneBoom"
+  },
+  {
+    "mould": "32062",
+    "position": [
+      7,
+      -12,
+      12
+    ],
+    "rotation": [
+      90,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "Pivot_CraneYaw",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Axle"
+  },
+  {
+    "mould": "3713",
+    "position": [
+      7,
+      -11.35,
+      12
+    ],
+    "rotation": [
+      90,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "Pivot_CraneYaw",
+    "role": "Neutral",
+    "importance": "Micro",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Retainer"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      22,
+      -12,
+      13.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "Pivot_CraneHook",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HoistSegment"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      22,
+      -12,
+      12.200000000000001
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "Pivot_CraneHook",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HoistSegment"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      22,
+      -12,
+      11.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "Pivot_CraneHook",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HoistSegment"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      22,
+      -12,
+      9.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "Pivot_CraneHook",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HoistSegment"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      22,
+      -12,
+      8.600000000000001
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "Pivot_CraneHook",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HoistSegment"
+  },
+  {
+    "mould": "3937",
+    "position": [
+      22,
+      -12,
+      7.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "Pivot_CraneHook",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HoistHook"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -16.0,
+      10.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -16.0,
+      14.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      10.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      14.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -14,
+      12,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ControlConsole"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -14,
+      11.7,
+      2.02
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ConsoleFace"
+  },
+  {
+    "mould": "3070b",
+    "position": [
+      -14.5,
+      11.7,
+      2.1
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Yellow",
+    "parent": "fixed",
+    "role": "Signal",
+    "importance": "Micro",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ConsoleKey"
+  },
+  {
+    "mould": "3070b",
+    "position": [
+      -13.5,
+      11.7,
+      2.1
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Yellow",
+    "parent": "fixed",
+    "role": "Signal",
+    "importance": "Micro",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ConsoleKey"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      -13.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      -9.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      -5.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      -1.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      3.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -8.0,
+      -13.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -8.0,
+      -9.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -8.0,
+      -5.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -8.0,
+      -1.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -8.0,
+      3.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -4.0,
+      -13.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -4.0,
+      -9.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -4.0,
+      -5.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -4.0,
+      -1.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -4.0,
+      3.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      0.0,
+      -13.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      0.0,
+      -9.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      0.0,
+      -5.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      0.0,
+      -1.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      0.0,
+      3.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      4.0,
+      -13.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      4.0,
+      -9.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      4.0,
+      -5.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      4.0,
+      -1.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      4.0,
+      3.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      8.0,
+      -13.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      8.0,
+      -9.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      8.0,
+      -5.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      8.0,
+      -1.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      8.0,
+      3.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      12.0,
+      -13.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      12.0,
+      -9.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      12.0,
+      -5.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      12.0,
+      -1.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      12.0,
+      3.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -20.0,
+      -18.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -20.0,
+      -14.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -20.0,
+      -10.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -16.0,
+      -18.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -16.0,
+      -10.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      -18.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      -14.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      -10.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      5.0,
+      -14.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      5.0,
+      -10.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      9.0,
+      -14.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      9.0,
+      -10.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -19,
+      -17,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -19,
+      -17,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -17,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -17,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -17,
+      4.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -17,
+      5.199999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -17,
+      6.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -17,
+      7.6000000000000005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -17,
+      8.799999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -17,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -17,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -17,
+      12.399999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -17,
+      13.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -17,
+      14.799999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -17,
+      15.999999999999998
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -17,
+      17.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -17,
+      18.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -19,
+      -17,
+      18.799999999999997
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -19,
+      -11,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -19,
+      -11,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -11,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -11,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -11,
+      4.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -11,
+      5.199999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -11,
+      6.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -11,
+      7.6000000000000005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -11,
+      8.799999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -11,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -11,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -11,
+      12.399999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -11,
+      13.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -11,
+      14.799999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -11,
+      15.999999999999998
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -11,
+      17.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -19,
+      -11,
+      18.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -19,
+      -11,
+      18.799999999999997
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -13,
+      -17,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -13,
+      -17,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -17,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -17,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -17,
+      4.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -17,
+      5.199999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -17,
+      6.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -17,
+      7.6000000000000005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -17,
+      8.799999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -17,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -17,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -17,
+      12.399999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -17,
+      13.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -17,
+      14.799999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -17,
+      15.999999999999998
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -17,
+      17.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -17,
+      18.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -13,
+      -17,
+      18.799999999999997
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -13,
+      -11,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -13,
+      -11,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -11,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -11,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -11,
+      4.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -11,
+      5.199999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -11,
+      6.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -11,
+      7.6000000000000005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -11,
+      8.799999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -11,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -11,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -11,
+      12.399999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -11,
+      13.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -11,
+      14.799999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -11,
+      15.999999999999998
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -11,
+      17.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -13,
+      -11,
+      18.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -13,
+      -11,
+      18.799999999999997
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -18.0,
+      -16.0,
+      18.799999999999997
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -18.0,
+      -12.0,
+      18.799999999999997
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -14.0,
+      -16.0,
+      18.799999999999997
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -14.0,
+      -12.0,
+      18.799999999999997
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3005",
+    "position": [
+      -19,
+      -17,
+      19.999999999999996
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabCorner"
+  },
+  {
+    "mould": "3005",
+    "position": [
+      -19,
+      -17,
+      21.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabCorner"
+  },
+  {
+    "mould": "3005",
+    "position": [
+      -19,
+      -11,
+      19.999999999999996
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabCorner"
+  },
+  {
+    "mould": "3005",
+    "position": [
+      -19,
+      -11,
+      21.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabCorner"
+  },
+  {
+    "mould": "3005",
+    "position": [
+      -13,
+      -17,
+      19.999999999999996
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabCorner"
+  },
+  {
+    "mould": "3005",
+    "position": [
+      -13,
+      -17,
+      21.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabCorner"
+  },
+  {
+    "mould": "3005",
+    "position": [
+      -13,
+      -11,
+      19.999999999999996
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabCorner"
+  },
+  {
+    "mould": "3005",
+    "position": [
+      -13,
+      -11,
+      21.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabCorner"
+  },
+  {
+    "mould": "4864b",
+    "position": [
+      -17,
+      -17,
+      21.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransLightBlue",
+    "parent": "fixed",
+    "role": "Glass",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabWindow"
+  },
+  {
+    "mould": "4864b",
+    "position": [
+      -19,
+      -15,
+      21.2
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "TransLightBlue",
+    "parent": "fixed",
+    "role": "Glass",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabWindow"
+  },
+  {
+    "mould": "4864b",
+    "position": [
+      -15,
+      -17,
+      21.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransLightBlue",
+    "parent": "fixed",
+    "role": "Glass",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabWindow"
+  },
+  {
+    "mould": "4864b",
+    "position": [
+      -19,
+      -13,
+      21.2
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "TransLightBlue",
+    "parent": "fixed",
+    "role": "Glass",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabWindow"
+  },
+  {
+    "mould": "4864b",
+    "position": [
+      -17,
+      -11,
+      21.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransLightBlue",
+    "parent": "fixed",
+    "role": "Glass",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabWindow"
+  },
+  {
+    "mould": "4864b",
+    "position": [
+      -13,
+      -15,
+      21.2
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "TransLightBlue",
+    "parent": "fixed",
+    "role": "Glass",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabWindow"
+  },
+  {
+    "mould": "4864b",
+    "position": [
+      -15,
+      -11,
+      21.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransLightBlue",
+    "parent": "fixed",
+    "role": "Glass",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabWindow"
+  },
+  {
+    "mould": "4864b",
+    "position": [
+      -13,
+      -13,
+      21.2
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "TransLightBlue",
+    "parent": "fixed",
+    "role": "Glass",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CabWindow"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -18.0,
+      -16.0,
+      21.599999999999998
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -18.0,
+      -12.0,
+      21.599999999999998
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -14.0,
+      -16.0,
+      21.599999999999998
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -14.0,
+      -12.0,
+      21.599999999999998
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3957a",
+    "position": [
+      -18,
+      -16,
+      21.599999999999998
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RadioAntenna"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -16,
+      -14,
+      19.999999999999996
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ControlConsole"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -16,
+      -14.3,
+      20.019999999999996
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ConsoleFace"
+  },
+  {
+    "mould": "3070b",
+    "position": [
+      -16.5,
+      -14.3,
+      20.099999999999998
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Yellow",
+    "parent": "fixed",
+    "role": "Signal",
+    "importance": "Micro",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ConsoleKey"
+  },
+  {
+    "mould": "3070b",
+    "position": [
+      -15.5,
+      -14.3,
+      20.099999999999998
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Yellow",
+    "parent": "fixed",
+    "role": "Signal",
+    "importance": "Micro",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ConsoleKey"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      5.0,
+      -14.0,
+      8.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      5.0,
+      -10.0,
+      8.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      9.0,
+      -14.0,
+      8.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      9.0,
+      -10.0,
+      8.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -10.0,
+      -14.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -10.0,
+      -10.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -10.0,
+      -6.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -10.0,
+      -2.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -10.0,
+      2.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12.0,
+      -14,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -12.0,
+      -14,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -8.0,
+      -14,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -8.0,
+      -14,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12.0,
+      -10,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -12.0,
+      -10,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -8.0,
+      -10,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -8.0,
+      -10,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12.0,
+      -6,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -12.0,
+      -6,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -8.0,
+      -6,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -8.0,
+      -6,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12.0,
+      -2,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -12.0,
+      -2,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -8.0,
+      -2,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -8.0,
+      -2,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12.0,
+      2,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -12.0,
+      2,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -8.0,
+      2,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -8.0,
+      2,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      10.0,
+      -14.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      10.0,
+      -10.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      10.0,
+      -6.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      10.0,
+      -2.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      10.0,
+      2.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      8.0,
+      -14,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      8.0,
+      -14,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      12.0,
+      -14,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      12.0,
+      -14,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      8.0,
+      -10,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      8.0,
+      -10,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      12.0,
+      -10,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      12.0,
+      -10,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      8.0,
+      -6,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      8.0,
+      -6,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      12.0,
+      -6,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      12.0,
+      -6,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      8.0,
+      -2,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      8.0,
+      -2,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      12.0,
+      -2,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      12.0,
+      -2,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      8.0,
+      2,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      8.0,
+      2,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      12.0,
+      2,
+      11.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyPost"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      12.0,
+      2,
+      11.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SafetyRail"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12,
+      7,
+      1.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -8,
+      7,
+      1.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -10,
+      7,
+      0.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderRung"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12,
+      7,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -8,
+      7,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -10,
+      7,
+      1.7999999999999998
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderRung"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12,
+      7,
+      3.5999999999999996
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -8,
+      7,
+      3.5999999999999996
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -10,
+      7,
+      3.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderRung"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12,
+      7,
+      4.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -8,
+      7,
+      4.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -10,
+      7,
+      4.199999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderRung"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12,
+      7,
+      6.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -8,
+      7,
+      6.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -10,
+      7,
+      5.3999999999999995
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderRung"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12,
+      7,
+      7.199999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -8,
+      7,
+      7.199999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -10,
+      7,
+      6.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderRung"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12,
+      7,
+      8.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -8,
+      7,
+      8.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -10,
+      7,
+      7.799999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderRung"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12,
+      7,
+      9.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -8,
+      7,
+      9.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpright"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -10,
+      7,
+      9.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderRung"
+  },
+  {
+    "mould": "6019",
+    "position": [
+      -12,
+      7,
+      9.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpperClip"
+  },
+  {
+    "mould": "6019",
+    "position": [
+      -8,
+      7,
+      9.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderUpperClip"
+  },
+  {
+    "mould": "3035",
+    "position": [
+      -10,
+      7,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LadderFoot"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      -19.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      -15.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -8.0,
+      -19.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -8.0,
+      -15.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -4.0,
+      -19.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -4.0,
+      -15.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      0.0,
+      -19.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      0.0,
+      -15.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      4.0,
+      -19.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      4.0,
+      -15.0,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -4,
+      -17,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -4,
+      -17,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -4,
+      -17,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -4,
+      -17,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -4,
+      -17,
+      4.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -4,
+      -17,
+      5.199999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -4,
+      -17,
+      6.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -4,
+      -17,
+      7.6000000000000005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -4,
+      -17,
+      8.799999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -4,
+      -17,
+      10.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -4,
+      -17,
+      10.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      -16,
+      9.0,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      -12,
+      9.0,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -17.0,
+      11,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -11.0,
+      11,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -17.0,
+      13,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -11.0,
+      13,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      -16,
+      9.0,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      -12,
+      9.0,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -17.0,
+      11,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -11.0,
+      11,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -17.0,
+      13,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -11.0,
+      13,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      -16,
+      9.0,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      -12,
+      9.0,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -17.0,
+      11,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -11.0,
+      11,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -17.0,
+      13,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -11.0,
+      13,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3020",
+    "position": [
+      -16,
+      9.0,
+      4.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Yellow",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HousingTrim"
+  },
+  {
+    "mould": "3020",
+    "position": [
+      -12,
+      9.0,
+      4.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Yellow",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HousingTrim"
+  },
+  {
+    "mould": "2412b",
+    "position": [
+      -17.0,
+      12,
+      4.419999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CoolingGrille"
+  },
+  {
+    "mould": "2412b",
+    "position": [
+      -11.0,
+      12,
+      4.419999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CoolingGrille"
+  },
+  {
+    "mould": "3298",
+    "position": [
+      -14,
+      16,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Yellow",
+    "parent": "fixed",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ReceiverRamp"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      5.0,
+      -16.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      5.0,
+      -12.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      9.0,
+      -16.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      9.0,
+      -12.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      5,
+      -17.0,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      5,
+      -11.0,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineFrontWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      9,
+      -17.0,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      9,
+      -11.0,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineFrontWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      4.0,
+      -15,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      10.0,
+      -15,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      4.0,
+      -13,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      10.0,
+      -13,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      5,
+      -17.0,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      5,
+      -11.0,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineFrontWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      9,
+      -17.0,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      9,
+      -11.0,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineFrontWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      4.0,
+      -15,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      10.0,
+      -15,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      4.0,
+      -13,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      10.0,
+      -13,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      5,
+      -17.0,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      5,
+      -11.0,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineFrontWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      9,
+      -17.0,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      9,
+      -11.0,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineFrontWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      4.0,
+      -15,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      10.0,
+      -15,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      4.0,
+      -13,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      10.0,
+      -13,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      5,
+      -17.0,
+      5.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      5,
+      -11.0,
+      5.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineFrontWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      9,
+      -17.0,
+      5.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      9,
+      -11.0,
+      5.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineFrontWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      4.0,
+      -15,
+      5.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      10.0,
+      -15,
+      5.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      4.0,
+      -13,
+      5.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      10.0,
+      -13,
+      5.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkTurquoise",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineSideWall"
+  },
+  {
+    "mould": "3020",
+    "position": [
+      5,
+      -17.0,
+      6.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Yellow",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HousingTrim"
+  },
+  {
+    "mould": "3020",
+    "position": [
+      9,
+      -17.0,
+      6.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Yellow",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HousingTrim"
+  },
+  {
+    "mould": "2412b",
+    "position": [
+      4.0,
+      -14,
+      5.619999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CoolingGrille"
+  },
+  {
+    "mould": "2412b",
+    "position": [
+      10.0,
+      -14,
+      5.619999999999999
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CoolingGrille"
+  },
+  {
+    "mould": "3937",
+    "position": [
+      21,
+      -12,
+      7
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "Pivot_CraneHook",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "GrabHingeBase"
+  },
+  {
+    "mould": "3938",
+    "position": [
+      21,
+      -12,
+      7
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "Yellow",
+    "parent": "Pivot_CraneHook",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "GrabHingeTop"
+  },
+  {
+    "mould": "3040b",
+    "position": [
+      21,
+      -12,
+      5.8
+    ],
+    "rotation": [
+      180,
+      0,
+      90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "Pivot_CraneHook",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ClawJaw"
+  },
+  {
+    "mould": "3937",
+    "position": [
+      23,
+      -12,
+      7
+    ],
+    "rotation": [
+      0,
+      0,
+      -90
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "Pivot_CraneHook",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "GrabHingeBase"
+  },
+  {
+    "mould": "3938",
+    "position": [
+      23,
+      -12,
+      7
+    ],
+    "rotation": [
+      0,
+      0,
+      -90
+    ],
+    "colour": "Yellow",
+    "parent": "Pivot_CraneHook",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "GrabHingeTop"
+  },
+  {
+    "mould": "3040b",
+    "position": [
+      23,
+      -12,
+      5.8
+    ],
+    "rotation": [
+      180,
+      0,
+      -90
+    ],
+    "colour": "LightBluishGray",
+    "parent": "Pivot_CraneHook",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ClawJaw"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12.785714285714286,
+      11.642857142857142,
+      4.0
+    ],
+    "rotation": [
+      0,
+      90.0,
+      -59.03624346792648
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12.357142857142858,
+      10.928571428571429,
+      4.0
+    ],
+    "rotation": [
+      0,
+      90.0,
+      -59.03624346792648
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -11.928571428571429,
+      10.214285714285714,
+      4.0
+    ],
+    "rotation": [
+      0,
+      90.0,
+      -59.03624346792648
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -11.5,
+      9.5,
+      4.0
+    ],
+    "rotation": [
+      0,
+      90.0,
+      -59.03624346792648
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -11.071428571428571,
+      8.785714285714285,
+      4.0
+    ],
+    "rotation": [
+      0,
+      90.0,
+      -59.03624346792648
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.642857142857142,
+      8.071428571428571,
+      4.0
+    ],
+    "rotation": [
+      0,
+      90.0,
+      -59.03624346792648
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.214285714285715,
+      7.357142857142857,
+      4.0
+    ],
+    "rotation": [
+      0,
+      90.0,
+      -59.03624346792648
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.0,
+      6.65,
+      4.25
+    ],
+    "rotation": [
+      0,
+      54.46232220802562,
+      -90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.0,
+      5.95,
+      4.75
+    ],
+    "rotation": [
+      0,
+      54.46232220802562,
+      -90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.0,
+      5.25,
+      5.25
+    ],
+    "rotation": [
+      0,
+      54.46232220802562,
+      -90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.0,
+      4.550000000000001,
+      5.75
+    ],
+    "rotation": [
+      0,
+      54.46232220802562,
+      -90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.0,
+      3.85,
+      6.25
+    ],
+    "rotation": [
+      0,
+      54.46232220802562,
+      -90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.0,
+      3.1499999999999995,
+      6.75
+    ],
+    "rotation": [
+      0,
+      54.46232220802562,
+      -90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.0,
+      2.45,
+      7.25
+    ],
+    "rotation": [
+      0,
+      54.46232220802562,
+      -90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.0,
+      1.75,
+      7.75
+    ],
+    "rotation": [
+      0,
+      54.46232220802562,
+      -90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.0,
+      1.0499999999999998,
+      8.25
+    ],
+    "rotation": [
+      0,
+      54.46232220802562,
+      -90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.0,
+      0.35000000000000053,
+      8.75
+    ],
+    "rotation": [
+      0,
+      54.46232220802562,
+      -90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.0,
+      -0.4,
+      9.1
+    ],
+    "rotation": [
+      0,
+      75.96375653207353,
+      -90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.0,
+      -1.2,
+      9.3
+    ],
+    "rotation": [
+      0,
+      75.96375653207353,
+      -90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.0,
+      -2.0,
+      9.5
+    ],
+    "rotation": [
+      0,
+      75.96375653207353,
+      -90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.0,
+      -2.8,
+      9.7
+    ],
+    "rotation": [
+      0,
+      75.96375653207353,
+      -90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.0,
+      -3.6,
+      9.9
+    ],
+    "rotation": [
+      0,
+      75.96375653207353,
+      -90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "4070",
+    "position": [
+      -19,
+      -10,
+      23
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LampMount"
+  },
+  {
+    "mould": "6141",
+    "position": [
+      -19,
+      -9.38,
+      22.7
+    ],
+    "rotation": [
+      90,
+      0,
+      0
+    ],
+    "colour": "TransYellow",
+    "parent": "fixed",
+    "role": "Lamp",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "WorkLamp"
+  },
+  {
+    "mould": "4070",
+    "position": [
+      -13,
+      -10,
+      23
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LampMount"
+  },
+  {
+    "mould": "6141",
+    "position": [
+      -13,
+      -9.38,
+      22.7
+    ],
+    "rotation": [
+      90,
+      0,
+      0
+    ],
+    "colour": "TransYellow",
+    "parent": "fixed",
+    "role": "Lamp",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "WorkLamp"
+  }
+]

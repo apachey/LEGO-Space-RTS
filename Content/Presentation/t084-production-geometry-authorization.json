@@ -1,0 +1,32 @@
+{
+  "schema": "t084-scoped-geometry-authorization.v1",
+  "directorDecision": "2026-10-05 explicit4910 visual acceptance and remaining13 geometry-work authorization",
+  "geometryWorkKeys": [
+    "1195:unit.martians.aero_skiff",
+    "1277:unit.rock_raiders.drill_craft",
+    "4910:unit.rock_raiders.hover_scout",
+    "4920:unit.rock_raiders.rapid_rider",
+    "4940:unit.rock_raiders.granite_grinder",
+    "5617:unit.aliens.alien_jet",
+    "7300:unit.martians.double_hover",
+    "7301:unit.astronauts.rover",
+    "7302:unit.martians.worker_robot",
+    "7303:unit.martians.jet_scooter",
+    "7311:unit.martians.red_planet_cruiser",
+    "7648:unit.astronauts.mobile_mining_platform",
+    "7691:unit.aliens.alien_mothership",
+    "7695:unit.astronauts.mission_fighter"
+  ],
+  "blockedManifestsAuthorized": false,
+  "globalProductionAuthorized": false,
+  "readinessSha256": "098ef099ac016a906e602110857082bf4e797f897b41f39f1380fcfa3fb04535",
+  "acceptedPilot": {
+    "key": "4910:unit.rock_raiders.hover_scout",
+    "status": "DIRECTOR_VISUAL_ACCEPTED",
+    "glbSha256": "0203d768d2dcd64b91a0c386f319e2908cde49da1ebca413711e82a39e50dbf6",
+    "mandatoryPipelineFix": "reflection parity triangle winding and inverse-transpose unit normals",
+    "reReviewRequiredOnlyForAppearanceChangingRegression": true
+  },
+  "batchVisualAcceptance": "PENDING",
+  "hoverMovementFollowUp": "T084-PILOT-F01 remains T087; no movement change"
+}

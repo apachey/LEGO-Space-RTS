@@ -78,8 +78,18 @@ class HoseEvidence(unittest.TestCase):
         for field in ['part_resolutions','assembly_resolutions','composite_allocations']:
             for record in old.get(field,[]):self.assertIn(record,current[field])
         records=[(m,a) for m in self.manifests.values() for a in m['research_composite_allocations'] if a['family']=='ribbed-hose']
-        self.assertEqual(len(records),14)
-        for m,a in records:
+        owned=[(m,a) for m,a in records if a['scope_status']=='OWNED_BY_TARGET']
+        shared=[(m,a) for m,a in records if a['scope_status']=='SHARED_INTEGRAL_ALLOCATION']
+        self.assertEqual(len(owned),14)  # original evidence still intact
+        self.assertEqual({a['id'] for m,a in shared},{'7316:installed13L:0','7316:installed13L:1'})
+        r.validate_shared_integral_allocations(current)
+        for m,a in shared:
+            self.assertEqual(len(a['included_endpoint_source_parts']),2)
+            self.assertEqual(len(a['excluded_diagnostic_source_parts']),17)
+            self.assertTrue(set(a['included_endpoint_source_parts']) <= {p['source_part'] for p in m['included_source_parts']})
+            self.assertTrue(set(a['excluded_diagnostic_source_parts']) <= {p['source_part'] for p in m['excluded_or_pending_source_parts']})
+            self.assertFalse(m['production_authorized'])
+        for m,a in owned:
             self.assertTrue(set(a['source_parts'])<={p['source_part'] for p in m['included_source_parts']})
             self.assertFalse(m['production_authorized'])
         silver=[a for a in self.e['composite_allocations'] if a['source_colour']=='179']

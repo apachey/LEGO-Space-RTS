@@ -1,0 +1,622 @@
+{
+  "stableId": "building.ali.resonance_core",
+  "variant": "ground",
+  "fileId": "building.ali.resonance_core",
+  "decorations": 0,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Резонансне ядро",
+  "faction": "Aliens",
+  "constructionApproach": "ORIGINAL_LEGO_CONSTRUCTION",
+  "sourceClassification": "NEW GAME CONTENT",
+  "sourceSets": [
+    "7691",
+    "7646"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7691",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4516029.pdf",
+          "pageCount": 76,
+          "sha256": "2a6d4ddeac8fd1b67fa0a405fa623a4de15369db8458a27fb923666779752e8f"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-27",
+          "evidence": "Astronaut extraction station; supporting opposition evidence."
+        },
+        {
+          "pages": "28-49",
+          "evidence": "Large circular Mothership carrier hull, open central machinery channel, lime conduits, docking hardpoints and long multi-blade tail."
+        },
+        {
+          "pages": "50-56",
+          "evidence": "Two mirrored narrow seated weapon craft are built as independent modules for the carrier."
+        },
+        {
+          "pages": "57-63",
+          "evidence": "A long lime-conduit front/central craft is assembled independently and docked into the carrier's open machinery channel."
+        },
+        {
+          "pages": "64-67",
+          "evidence": "Two disc-like alien jetpack modules are built separately, accept individual aliens and dock at the carrier's outer wing/arm ends."
+        },
+        {
+          "pages": "68",
+          "evidence": "Completed assembled Mothership shows the central/front craft, both seated side craft and both outer jetpack modules docked simultaneously; all pilot locations are exposed rather than inside a sealed crew cabin."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p43-49",
+        "rear": "VERIFIED p44-49",
+        "leftRight": "VERIFIED p28-49",
+        "top": "VERIFIED p28-49",
+        "threeQuarter": "VERIFIED cover and p43-50",
+        "undersideInterior": "VERIFIED p28-48 staged circular frame; interior remains open rather than enclosed",
+        "mechanism": "VERIFIED p50-67 detachable subcraft and capture/weapon pods; carrier launch cycle remains partial"
+      },
+      "findings": [
+        "The Mothership is one huge flattened circular black carrier interrupted by a visible central machinery channel rather than a sealed saucer.",
+        "Several long black and translucent-lime tail blades extend from one side, preventing a rotationally symmetric disc silhouette.",
+        "Its separately assembled front craft, two seated side craft and two jetpack modules are contained/docked parts of the flagship presentation: they establish how the single Mothership can open, unfold and expose internal craft bays rather than defining separate Mothership entities.",
+        "Pages 63 and 68 show an exposed Alien in the central/front craft; page 68 shows one exposed Alien in each side seat, while pages 67-68 show that each outer disc-like jetpack accepts its own figure. These are source crew placements, not a five-unit gameplay capacity or a production queue."
+      ],
+      "openGaps": [
+        "The manual proves docked subcraft but not the game's launch/recovery timing, unfolding sequence, reinforcement function or Charge-support state; all require a single-unit carrier contract.",
+        "Training eligible Alien units inside the Mothership is a game-director proposal. The exact roster, cost, build time, capacity interaction and whether production requires an unfolded state remain unresolved gameplay decisions and are not locked by T082."
+      ]
+    },
+    {
+      "setId": "7646",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4534848.pdf",
+          "pageCount": 76,
+          "sha256": "15aba2ed35ddc960572d1c1b79ecedb81fb5e8d6a549ffbdfb47f75d4a6487d0"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-27",
+          "evidence": "Astronaut equipment and figures; supporting opposition evidence."
+        },
+        {
+          "pages": "29-50",
+          "evidence": "Long central Infiltrator craft with split nose, exposed crew/tool bay, red weapon tips and lime conduits."
+        },
+        {
+          "pages": "51-67",
+          "evidence": "Two independent curved side modules attach to the central craft and receive weapons, cables and flexible lime conduits."
+        },
+        {
+          "pages": "68",
+          "evidence": "Explicit conversion: both curved side modules and the long forward hull rotate downward into a planted three-leg walker."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p49-50 and p67-68",
+        "rear": "VERIFIED p47-50 and p67-68",
+        "leftRight": "VERIFIED p29-68",
+        "top": "VERIFIED p29-67",
+        "threeQuarter": "VERIFIED cover and p49-50/p67-68",
+        "undersideInterior": "VERIFIED p29-67 staged modules",
+        "mechanism": "VERIFIED p68 craft-to-three-leg walker conversion; gait and weapon cycle remain partial"
+      },
+      "findings": [
+        "Infiltrator flight state is a long central two-seat craft flanked by two separately built crescent modules.",
+        "The walker has three planted members, not a generic four- or six-legged spider: the two curved side modules and the long split nose rotate downward.",
+        "Flexible lime conduits visibly link the crew/energy core to the moving side modules, making the transformation mechanical rather than magical."
+      ],
+      "openGaps": [
+        "The source proves the large rotations but not a continuous gait, stable planted attack pose, heavy-target weapon path or detector sweep; those remain explicit production motion contracts."
+      ]
+    }
+  ],
+  "designVersion": "8cc3e91c910f2311a85909ecf618e704c8fcf9720461e401ade2e215184602bd",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "e41fb4e587c04e67d3ca5e0a42e15f3abfd3e68db065c0ffe816ade7ad155278",
+  "sourceBlend": "/Users/pavlosidash/Developer/Lego-Space-RTS/Artifacts/T086-Methodology-Rework-2026-10-13/BuildArchitectureV3/building.ali.resonance_core/building.ali.resonance_core.blend",
+  "parts": 287,
+  "moulds": [
+    "2653",
+    "3003",
+    "3005",
+    "3021",
+    "30213",
+    "3031",
+    "3032",
+    "3034",
+    "30385",
+    "3039",
+    "3069b",
+    "3678b",
+    "3701",
+    "3702",
+    "3713",
+    "3894",
+    "3937",
+    "3938",
+    "3941",
+    "4032a",
+    "41748",
+    "4519",
+    "4873",
+    "50950",
+    "58846",
+    "6141",
+    "6177",
+    "71944k02"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 288518,
+      "drawSurfaces": 23,
+      "parts": 287,
+      "coincidentFacesRemoved": 4,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 196940,
+      "drawSurfaces": 23,
+      "parts": 287,
+      "coincidentFacesRemoved": 23,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 81180,
+      "drawSurfaces": 23,
+      "parts": 287,
+      "coincidentFacesRemoved": 0,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 22
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -3.1999998092651367,
+        -3.200000047683716,
+        0.0
+      ],
+      "max": [
+        3.1999998092651367,
+        3.200000047683716,
+        4.2510576248168945
+      ]
+    },
+    "Combat": {
+      "min": [
+        -3.1999998092651367,
+        -3.200000047683716,
+        0.0
+      ],
+      "max": [
+        3.1999998092651367,
+        3.200000047683716,
+        4.2510576248168945
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -3.2064223289489746,
+        -3.2064223289489746,
+        -2.294778823852539e-06
+      ],
+      "max": [
+        3.2064220905303955,
+        3.2064223289489746,
+        4.2510576248168945
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "1111",
+    "1111",
+    "1111",
+    "1111"
+  ],
+  "productionExit": null,
+  "root": "Asset_ResonanceCore",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_CommitDrawer": {
+      "position": [
+        0,
+        4,
+        1.8
+      ],
+      "axis": "Y",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Explicit Commit transition fixture only; fixed home4studY, pickup7studY"
+    },
+    "Pivot_SlotCrystal0": {
+      "position": [
+        2.143131898507868e-16,
+        3.5,
+        2.6
+      ],
+      "axis": "Z",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "Pivot_CommitDrawer",
+      "driver": "CommittedSlotMask only; slots4/5 expansion-only"
+    },
+    "Pivot_SlotLatch0": {
+      "position": [
+        3.061616997868383e-16,
+        5.0,
+        2.9
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "Pivot_CommitDrawer",
+      "driver": "Native3937/3938 shared hinge centreZ-.5; selected slot only",
+      "axisSource": [
+        1.0,
+        0.0,
+        0
+      ]
+    },
+    "Pivot_SlotCrystal1": {
+      "position": [
+        -3.0310889132455356,
+        1.7499999999999998,
+        3
+      ],
+      "axis": "Z",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "CommittedSlotMask only; slots4/5 expansion-only"
+    },
+    "Pivot_SlotLatch1": {
+      "position": [
+        -4.330127018922194,
+        2.4999999999999996,
+        3.5
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Native3937/3938 shared hinge centreZ-.5; selected slot only",
+      "axisSource": [
+        0.4999999999999999,
+        0.8660254037844387,
+        0
+      ]
+    },
+    "Pivot_SlotCrystal2": {
+      "position": [
+        -3.031088913245535,
+        -1.7500000000000004,
+        3
+      ],
+      "axis": "Z",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "CommittedSlotMask only; slots4/5 expansion-only"
+    },
+    "Pivot_SlotLatch2": {
+      "position": [
+        -4.330127018922193,
+        -2.5000000000000004,
+        3.5
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Native3937/3938 shared hinge centreZ-.5; selected slot only",
+      "axisSource": [
+        -0.5000000000000002,
+        0.8660254037844386,
+        0
+      ]
+    },
+    "Pivot_SlotCrystal3": {
+      "position": [
+        -6.429395695523604e-16,
+        -3.5,
+        3
+      ],
+      "axis": "Z",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "CommittedSlotMask only; slots4/5 expansion-only"
+    },
+    "Pivot_SlotLatch3": {
+      "position": [
+        -9.184850993605148e-16,
+        -5.0,
+        3.5
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Native3937/3938 shared hinge centreZ-.5; selected slot only",
+      "axisSource": [
+        -1.0,
+        1.2246467991473532e-16,
+        0
+      ]
+    },
+    "Pivot_SlotCrystal4": {
+      "position": [
+        3.0310889132455343,
+        -1.7500000000000016,
+        3
+      ],
+      "axis": "Z",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "CommittedSlotMask only; slots4/5 expansion-only"
+    },
+    "Pivot_SlotLatch4": {
+      "position": [
+        4.330127018922192,
+        -2.500000000000002,
+        3.5
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Native3937/3938 shared hinge centreZ-.5; selected slot only",
+      "axisSource": [
+        -0.5000000000000004,
+        -0.8660254037844384,
+        0
+      ]
+    },
+    "Pivot_SlotCrystal5": {
+      "position": [
+        3.031088913245535,
+        1.75,
+        3
+      ],
+      "axis": "Z",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "CommittedSlotMask only; slots4/5 expansion-only"
+    },
+    "Pivot_SlotLatch5": {
+      "position": [
+        4.330127018922193,
+        2.5,
+        3.5
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Native3937/3938 shared hinge centreZ-.5; selected slot only",
+      "axisSource": [
+        0.5000000000000001,
+        -0.8660254037844386,
+        0
+      ]
+    }
+  },
+  "sockets": {
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      14
+    ],
+    "Socket_Crystal": [
+      0,
+      8,
+      1.4
+    ],
+    "Socket_Charge": [
+      0,
+      0,
+      2.4
+    ],
+    "Socket_Energy": [
+      8,
+      -2,
+      1
+    ],
+    "Socket_AudioOperations": [
+      0,
+      0,
+      1.6
+    ],
+    "Socket_Lamp": [
+      0,
+      6,
+      1.4
+    ]
+  },
+  "notes": [
+    "ORIGINAL_LEGO_CONSTRUCTION: crystal restraint purpose and Alien landed-shell grammar from canon/T082/T085. No unit/blocked donor geometry imported.",
+    "Four structural claws do not determine resource slot count;6 sockets display only existing4 baseline +2 expanded capacity. Fixed hero crystal is a containment display architecture, not additional gameplay stock.",
+    "Main claws remain still in operating states. Only selected slot latch, bounded intake drawer and separate charge feedback lamps have causal motion."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ResearchSystem.cs",
+      "fields": "ResearchJob.TotalTicks/RemainingTicks; completed research IDs",
+      "use": "Object-specific research display; no invented unlock.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ResonanceCoreSystem.cs",
+      "fields": "ResonanceCore.CommittedSlotMask/TransitionKind/TransitionTotalTicks/TransitionRemainingTicks/ExpandedLatticeUnlocked",
+      "use": "Commit/Withdraw drawer and slot state; baseline4/expanded6.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/AlienChargeSystem.cs",
+      "fields": "AlienChargeState.CurrentMillicharge/MaximumMillicharge; SurgeZone.BuildupRemainingTicks/ActiveRemainingTicks",
+      "use": "Charge ring/Surge, not fourth map resource.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "При operational Charge generation один ring повільно індексується з паузами; без commitment — спокійна containment-ready поза. Raw crystal прозорий, лише справжні signal faces світяться.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. При operational Charge generation один ring повільно індексується з паузами; без commitment — спокійна containment-ready поза. Raw crystal прозорий, лише справжні signal faces світяться.",
+    "working": "При Commit видимий кристал проходить у slot через нижній drawer, відповідний lock замикається; Withdraw розмикає лише відповідний lock після authoritative transition. Три головні claws не відпускають усю касету. Ring індексується на окремому bearing; Charge signal заповнює bounded arc, а не обертає всю crystal mass.",
+    "disabled": "Brownout зупиняє ring та Charge-generation cues; locks лишаються закритими. Commit/Withdraw paused state відповідає існуючим timer fields, а не часам анімації.",
+    "damaged": "Пошкоджується зовнішній ring; destruction розкриває restraint sections лише після resolution. Installed/committed values не відновлюються зі стану уламків.",
+    "destroyed": "Пошкоджується зовнішній ring; destruction розкриває restraint sections лише після resolution. Installed/committed values не відновлюються зі стану уламків."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.ali.resonance_core",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_aliens_resonance_core.png",
+      "sha256": "b65151800ab401c959ca203ce11ce686cd0912ddbf8c92e0a77144fa2539ea63",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C45",
+      "name": "Resonance Core",
+      "faction": "Aliens",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Фізична Crystal commitment система: capacity/generation Charge, Commit/Withdraw та Surge у межах існуючих правил.",
+  "constraints": "Не ототожнювати три claws із slots. Базові/expanded slots читати з ResonanceCoreSystem, не з artwork. Surge — окремий event cue.",
+  "mechanismDescription": "При Commit видимий кристал проходить у slot через нижній drawer, відповідний lock замикається; Withdraw розмикає лише відповідний lock після authoritative transition. Три головні claws не відпускають усю касету. Ring індексується на окремому bearing; Charge signal заповнює bounded arc, а не обертає всю crystal mass.",
+  "generatorSha256": "3227145c1f4b939e7b9644ed755b956dd95715dbffe2e2e557e59eea3e76d8c3",
+  "assembliesSha256": "e25a5df5ebb9cd80868ce084d219db256c41db8cf14e58fe9266699c96ef7e8f",
+  "geometrySource": "Pinned LDraw2026-08 moulds with retained per-file licences;58947 uses separately hash-locked installed LEGO Digital Designer CCAL2.0 shape. No accepted or blocked unit assemblies imported.",
+  "socketParents": {},
+  "subassemblies": [
+    {
+      "name": "RadialRestraintFoundation",
+      "purpose": "Low round layered base with four structural anchoring feet; central planted cassette."
+    },
+    {
+      "name": "FourContainmentClaws",
+      "purpose": "Four tall inward-curving black load-bearing restraints around the visible crystal cassette; not the crystal slot count."
+    },
+    {
+      "name": "SixSlotCrystalCassette",
+      "purpose": "Six separate sockets (four baseline, two expansion-only), dominant brick-built crystalline centre, individually restrained contents."
+    },
+    {
+      "name": "FixedChargeBus",
+      "purpose": "Four joined outer foundation quadrants and separate charge lamps; crystal restraint never rotates."
+    },
+    {
+      "name": "CommitDrawer",
+      "purpose": "Forward grooved rails carry the selectedCrystal cassette into its home socket; rear retaining leaf opens before insertion and settles afterwards."
+    }
+  ],
+  "connections": [
+    {
+      "assembly": "RadialRestraintFoundation",
+      "connection": "Round LEGO plate plus radial bonded foundations and pinned four-limb clevis mounts. No rectangular human factory deck."
+    },
+    {
+      "assembly": "FourContainmentClaws",
+      "connection": "Paired Technic beams, lower and upper transverse axles, armored wedge panels; all claws are static in operation. Construction unfolding is deferred, not invented idle waving."
+    },
+    {
+      "assembly": "SixSlotCrystalCassette",
+      "connection": "Each slot has bonded pedestal, real crystal mould, its own latch; central crystal column is fixed display architecture, never rotated as an energy effect."
+    },
+    {
+      "assembly": "FixedChargeBus",
+      "connection": "Four58846 quadrants share their actual native curvature centre; the fixed6177 cassette plate seats above them. Drawer has a clear corridor between diagonal limbs."
+    },
+    {
+      "assembly": "CommitDrawer",
+      "connection": "Unscaled3x2LEGO tray and genuine2653 grooved rails. Native hinge datum is shared by3937/3938; no duplicate phantom transfer crystal."
+    }
+  ],
+  "mechanicalScenario": {
+    "kind": "crystal-commit",
+    "drawerHomeSource": [
+      0,
+      4,
+      1.8
+    ],
+    "drawerPickupOffsetStuds": 3,
+    "selectedSlot": 0,
+    "commitAtSeconds": 3,
+    "idle": "Containment fixed; separate charge lamps only when committed capacity is nonzero and operational.",
+    "work": "Single selected-slot Commit or Withdraw fixture; no mass opening and no random claw oscillation.",
+    "disabled": "Transition progress freezes; the structural claws remain closed."
+  },
+  "exemplarVersion": "architecture-v3",
+  "experimentalPredecessorPreserved": true
+}

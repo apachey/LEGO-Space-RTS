@@ -1,0 +1,5200 @@
+[
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      -6.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      -2.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      2.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -12.0,
+      6.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -8.0,
+      -6.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -8.0,
+      -2.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -8.0,
+      2.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -8.0,
+      6.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -4.0,
+      -6.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -4.0,
+      -2.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -4.0,
+      2.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -4.0,
+      6.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      0.0,
+      -6.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      0.0,
+      -2.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      0.0,
+      2.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      0.0,
+      6.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      4.0,
+      -6.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      4.0,
+      -2.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      4.0,
+      2.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      4.0,
+      6.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      8.0,
+      -6.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      8.0,
+      -2.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      8.0,
+      2.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      8.0,
+      6.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      12.0,
+      -6.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      12.0,
+      -2.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      12.0,
+      2.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      12.0,
+      6.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -11,
+      -5,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -11,
+      -5,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -11,
+      -5,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -11,
+      -5,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -5,
+      -5,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -5,
+      -5,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -5,
+      -5,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -5,
+      -5,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3036",
+    "position": [
+      -8,
+      -5,
+      3.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Blue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarPanelBacking"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -11,
+      -7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -11,
+      -5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -11,
+      -3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -9,
+      -7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -9,
+      -5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -9,
+      -3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -7,
+      -7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -7,
+      -5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -7,
+      -3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -5,
+      -7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -5,
+      -5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -5,
+      -3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3937",
+    "position": [
+      -8,
+      -5,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarHingeBase"
+  },
+  {
+    "mould": "3938",
+    "position": [
+      -8,
+      -5,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "Pivot_PanelLeft",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarHingeTop"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -3,
+      -5,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -3,
+      -5,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -3,
+      -5,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -3,
+      -5,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      3,
+      -5,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      3,
+      -5,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      3,
+      -5,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      3,
+      -5,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3036",
+    "position": [
+      0,
+      -5,
+      3.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Blue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarPanelBacking"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -3,
+      -7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -3,
+      -5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -3,
+      -3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -1,
+      -7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -1,
+      -5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -1,
+      -3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      1,
+      -7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      1,
+      -5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      1,
+      -3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      3,
+      -7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      3,
+      -5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      3,
+      -3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3937",
+    "position": [
+      0,
+      -5,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarHingeBase"
+  },
+  {
+    "mould": "3938",
+    "position": [
+      0,
+      -5,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "Pivot_PanelLeft",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarHingeTop"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      5,
+      -5,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      5,
+      -5,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      5,
+      -5,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      5,
+      -5,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      11,
+      -5,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      11,
+      -5,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      11,
+      -5,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      11,
+      -5,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3036",
+    "position": [
+      8,
+      -5,
+      3.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Blue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarPanelBacking"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      5,
+      -7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      5,
+      -5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      5,
+      -3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      7,
+      -7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      7,
+      -5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      7,
+      -3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      9,
+      -7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      9,
+      -5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      9,
+      -3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      11,
+      -7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      11,
+      -5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      11,
+      -3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelLeft",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3937",
+    "position": [
+      8,
+      -5,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarHingeBase"
+  },
+  {
+    "mould": "3938",
+    "position": [
+      8,
+      -5,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "Pivot_PanelLeft",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarHingeTop"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -11,
+      5,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -11,
+      5,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -11,
+      5,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -11,
+      5,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -5,
+      5,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -5,
+      5,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -5,
+      5,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -5,
+      5,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3036",
+    "position": [
+      -8,
+      5,
+      3.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Blue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarPanelBacking"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -11,
+      3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -11,
+      5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -11,
+      7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -9,
+      3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -9,
+      5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -9,
+      7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -7,
+      3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -7,
+      5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -7,
+      7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -5,
+      3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -5,
+      5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -5,
+      7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3937",
+    "position": [
+      -8,
+      5,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarHingeBase"
+  },
+  {
+    "mould": "3938",
+    "position": [
+      -8,
+      5,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "Pivot_PanelRight",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarHingeTop"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -3,
+      5,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -3,
+      5,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -3,
+      5,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -3,
+      5,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      3,
+      5,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      3,
+      5,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      3,
+      5,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      3,
+      5,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3036",
+    "position": [
+      0,
+      5,
+      3.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Blue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarPanelBacking"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -3,
+      3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -3,
+      5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -3,
+      7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -1,
+      3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -1,
+      5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      -1,
+      7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      1,
+      3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      1,
+      5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      1,
+      7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      3,
+      3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      3,
+      5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      3,
+      7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3937",
+    "position": [
+      0,
+      5,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarHingeBase"
+  },
+  {
+    "mould": "3938",
+    "position": [
+      0,
+      5,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "Pivot_PanelRight",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarHingeTop"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      5,
+      5,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      5,
+      5,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      5,
+      5,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      5,
+      5,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      11,
+      5,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      11,
+      5,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      11,
+      5,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      11,
+      5,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "3036",
+    "position": [
+      8,
+      5,
+      3.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Blue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarPanelBacking"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      5,
+      3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      5,
+      5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      5,
+      7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      7,
+      3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      7,
+      5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      7,
+      7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      9,
+      3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      9,
+      5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      9,
+      7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      11,
+      3,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      11,
+      5,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      11,
+      7,
+      3.43
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBlue",
+    "parent": "Pivot_PanelRight",
+    "role": "Body",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PhotovoltaicCell"
+  },
+  {
+    "mould": "3937",
+    "position": [
+      8,
+      5,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarHingeBase"
+  },
+  {
+    "mould": "3938",
+    "position": [
+      8,
+      5,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "Pivot_PanelRight",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarHingeTop"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      14,
+      0,
+      2.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "White",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ControlConsole"
+  },
+  {
+    "mould": "3068b",
+    "position": [
+      14,
+      -0.3,
+      2.2199999999999998
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ConsoleFace"
+  },
+  {
+    "mould": "3070b",
+    "position": [
+      13.5,
+      -0.3,
+      2.3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Orange",
+    "parent": "fixed",
+    "role": "Signal",
+    "importance": "Micro",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ConsoleKey"
+  },
+  {
+    "mould": "3070b",
+    "position": [
+      14.5,
+      -0.3,
+      2.3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Orange",
+    "parent": "fixed",
+    "role": "Signal",
+    "importance": "Micro",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ConsoleKey"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      14.0,
+      0.0,
+      0.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      14,
+      -1.0,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      14,
+      1.0,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineFrontWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      14,
+      -1.0,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineRearWall"
+  },
+  {
+    "mould": "3001",
+    "position": [
+      14,
+      1.0,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "MachineFrontWall"
+  },
+  {
+    "mould": "3020",
+    "position": [
+      14,
+      -1.0,
+      3.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Orange",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HousingTrim"
+  },
+  {
+    "mould": "2412b",
+    "position": [
+      13.0,
+      0,
+      3.22
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CoolingGrille"
+  },
+  {
+    "mould": "2412b",
+    "position": [
+      15.0,
+      0,
+      3.22
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CoolingGrille"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      14,
+      0,
+      3.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "White",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SolarControlCover"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      -8,
+      -5,
+      2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "PanelHingeRail"
+  },
+  {
+    "mould": "2449",
+    "position": [
+      -8,
+      -5,
+      2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PanelStrut"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      0,
+      -5,
+      2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "PanelHingeRail"
+  },
+  {
+    "mould": "2449",
+    "position": [
+      0,
+      -5,
+      2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PanelStrut"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      8,
+      -5,
+      2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "PanelHingeRail"
+  },
+  {
+    "mould": "2449",
+    "position": [
+      8,
+      -5,
+      2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PanelStrut"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      -8,
+      5,
+      2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "PanelHingeRail"
+  },
+  {
+    "mould": "2449",
+    "position": [
+      -8,
+      5,
+      2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PanelStrut"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      0,
+      5,
+      2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "PanelHingeRail"
+  },
+  {
+    "mould": "2449",
+    "position": [
+      0,
+      5,
+      2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PanelStrut"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      8,
+      5,
+      2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "PanelHingeRail"
+  },
+  {
+    "mould": "2449",
+    "position": [
+      8,
+      5,
+      2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "PanelStrut"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12.0,
+      -4.583333333333333,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12.0,
+      -3.75,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12.0,
+      -2.9166666666666665,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12.0,
+      -2.083333333333333,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12.0,
+      -1.25,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -12.0,
+      -0.41666666666666696,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      90.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -11.551724137931034,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -10.655172413793103,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -9.758620689655173,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -8.862068965517242,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -7.9655172413793105,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -7.06896551724138,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -6.172413793103448,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -5.275862068965517,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -4.379310344827587,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -3.482758620689655,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -2.586206896551724,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -1.6896551724137936,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -0.793103448275863,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      0.1034482758620694,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      1.0,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      1.8965517241379306,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      2.793103448275863,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      3.6896551724137936,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      4.586206896551726,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      5.482758620689655,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      6.379310344827587,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      7.27586206896552,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      8.172413793103448,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      9.068965517241377,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      9.96551724137931,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      10.862068965517242,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      11.758620689655174,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      12.655172413793103,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      13.551724137931032,
+      0.0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      90.0,
+      0.0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  }
+]

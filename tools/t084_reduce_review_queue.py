@@ -143,9 +143,9 @@ def build():
                     for candidate in row["canonical_candidates"])):
             priority, reason = "DEFERRED_SAME_LOGICAL_MOLD", "Selected LDraw and inventory candidate are the same file; age/alias alone does not change logical identity."
         elif not isinstance(row["source_ldraw"], str) or "ls01.dat" in row["source_ldraw"]:
-            priority, reason = "TECHNICAL_EVIDENCE_BLOCKER", "No single verified source geometry to compare; a human mapping choice would be guesswork."
+            priority, reason = "TECHNICAL_EVIDENCE_BLOCKER", "Flexible source signature still needs installation/end-point inventory allocation. Final replacement mesh, fit and appearance are separate later gates."
         elif not row["candidate_ldraw"]:
-            priority, reason = "TECHNICAL_EVIDENCE_BLOCKER", "No inventory-backed canonical geometry candidate; research this signature before requesting a human choice."
+            priority, reason = "TECHNICAL_EVIDENCE_BLOCKER", "No complete installation-bound canonical identity/allocation proof for the current target contributors. Missing final replacement mesh alone cannot block correspondence."
         elif row["source_ldraw"] in row["candidate_ldraw"]:
             priority, reason = "DEFERRED_QUANTITY_SCOPE", "Source and candidate use the same LDraw file; remaining discrepancy is inventory quantity or target scope."
         else:
@@ -169,6 +169,10 @@ def build():
                                  'accepted_logical_mold': mold_progress[row['id']]['canonical_part'],
                                  'remaining_gates': mold_progress[row['id']]['remaining_gates'],
                                  'priority_reason': 'Modern logical mold accepted. Separate colour/quantity/print evidence remains unresolved.'})
+    from t084_dependency_cluster_pass import apply_classification
+    # Terminal routing is subordinate to the actual correspondence ledger.
+    # Historical/standalone queues with no evidence retain their original routes.
+    dependency_states = apply_classification(part_rows, assembly_rows) if research else {}
     groups = defaultdict(list)
     for row in part_rows:
         if row["priority"] != "BLOCKING_NOW":
@@ -205,6 +209,7 @@ def build():
                                "reconciliation": workbench.sha(workbench.RECON),
                                "overrides": workbench.sha(OUT / "review-overrides.v1.json")},
               "summary": {"auto_primary_assembly_candidates": len(auto),
+                          "concrete_dependency_evidence_states": dependency_states,
                           "blocking_assembly_decisions": len(active_assemblies),
                           "blocking_assembly_set_groups": len({a["set"] for a in active_assemblies}),
                           "blocking_part_cases": len(active_parts),

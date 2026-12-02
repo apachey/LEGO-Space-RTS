@@ -1,0 +1,14 @@
+[
+  {
+    "Key": "7694:unit.astronauts.t3_trike",
+    "Name": "T3 Trike · 7694 MT-31 Trike (Survey)",
+    "Glb": "res://Assets/M85/unit.astronauts.t3_trike/unit.astronauts.t3_trike.glb",
+    "RawGlb": "res://Assets/T084Batch/7694-complete-unit.glb.bytes",
+    "GlbSha256": "58029d3320384b79bb0fd9f6c69a59d4d1877fe920e8345d0a08454a883264a4",
+    "Ready": true,
+    "ReviewEligible": false,
+    "Message": "",
+    "DirectorVisualAccepted": true,
+    "DirectorDecision": "ACCEPT"
+  }
+]

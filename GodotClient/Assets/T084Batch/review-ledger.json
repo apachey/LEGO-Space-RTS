@@ -1,0 +1,132 @@
+[
+  {
+    "Key": "1195:unit.martians.aero_skiff",
+    "Name": "Aero Skiff · Alien Encounter",
+    "Glb": "res://Assets/M85/unit.martians.aero_skiff/unit.martians.aero_skiff.glb",
+    "RawGlb": "res://Assets/T084Batch/1195-complete-unit.glb.bytes",
+    "GlbSha256": "8bf5cad9702b6c68ce69cf6e4511649ef20c255b4f2c9aa47aad69b633377eca",
+    "Ready": true,
+    "ReviewEligible": false,
+    "Message": ""
+  },
+  {
+    "Key": "1277:unit.rock_raiders.drill_craft",
+    "Name": "Drill Craft · Drill Craft",
+    "Glb": "res://Assets/M85/unit.rock_raiders.drill_craft/unit.rock_raiders.drill_craft.glb",
+    "RawGlb": "res://Assets/T084Batch/1277-complete-unit.glb.bytes",
+    "GlbSha256": "a6fc6885c52e5d9f3ccd5532ce2b69e5b02794d75ad6953473eee2b5304fbb2b",
+    "Ready": true,
+    "ReviewEligible": false,
+    "Message": ""
+  },
+  {
+    "Key": "4920:unit.rock_raiders.rapid_rider",
+    "Name": "Rapid Rider · Rapid Rider",
+    "Glb": "res://Assets/M85/unit.rock_raiders.rapid_rider/unit.rock_raiders.rapid_rider.glb",
+    "RawGlb": "res://Assets/T084Batch/4920-complete-unit.glb.bytes",
+    "GlbSha256": "20d8dab2fa9dd742e6266091c5bd327170e43f3426c66c65d93da69cf8a06d6c",
+    "Ready": true,
+    "ReviewEligible": false,
+    "Message": ""
+  },
+  {
+    "Key": "4940:unit.rock_raiders.granite_grinder",
+    "Name": "Granite Grinder · Granite Grinder",
+    "Glb": "res://Assets/M85/unit.rock_raiders.granite_grinder/unit.rock_raiders.granite_grinder.glb",
+    "RawGlb": "res://Assets/T084Batch/4940-complete-unit.glb.bytes",
+    "GlbSha256": "5d914a634d622e3bfd274bb7d923b18018de32fc50004f276d47c3194bf92ce0",
+    "Ready": true,
+    "ReviewEligible": true,
+    "Message": ""
+  },
+  {
+    "Key": "5617:unit.aliens.alien_jet",
+    "Name": "Alien Jet · Alien Jet",
+    "Glb": "res://Assets/M85/unit.aliens.alien_jet/unit.aliens.alien_jet.glb",
+    "RawGlb": "res://Assets/T084Batch/5617-complete-unit.glb.bytes",
+    "GlbSha256": "efe147b11a93468e86510feb8adb1565b14fec71aba51630882400aefbb3d7c4",
+    "Ready": true,
+    "ReviewEligible": false,
+    "Message": ""
+  },
+  {
+    "Key": "7300:unit.martians.double_hover",
+    "Name": "Double Hover · Double Hover",
+    "Glb": "res://Assets/M85/unit.martians.double_hover/unit.martians.double_hover.glb",
+    "RawGlb": "res://Assets/T084Batch/7300-complete-unit.glb.bytes",
+    "GlbSha256": "2d7a6d4f61d28438314f3b59b1cfcea77a31edc69c958dc48e94224d4c1eb471",
+    "Ready": true,
+    "ReviewEligible": false,
+    "Message": ""
+  },
+  {
+    "Key": "7301:unit.astronauts.rover",
+    "Name": "Rover · Rover",
+    "Glb": "res://Assets/M85/unit.astronauts.rover/unit.astronauts.rover.glb",
+    "RawGlb": "res://Assets/T084Batch/7301-complete-unit.glb.bytes",
+    "GlbSha256": "6c4ef74d02451e8196dc273f6b7badde15f1cc51d0be2fe40ee5242c716f85b5",
+    "Ready": true,
+    "ReviewEligible": false,
+    "Message": ""
+  },
+  {
+    "Key": "7302:unit.martians.worker_robot",
+    "Name": "Worker Robot · Worker Robot",
+    "Glb": "res://Assets/M85/unit.martians.worker_robot/unit.martians.worker_robot.glb",
+    "RawGlb": "res://Assets/T084Batch/7302-complete-unit.glb.bytes",
+    "GlbSha256": "c30f3e726633c838a30756886d18974ecd78ee78ec6c7af6f2189ccf69292dcd",
+    "Ready": true,
+    "ReviewEligible": false,
+    "Message": ""
+  },
+  {
+    "Key": "7303:unit.martians.jet_scooter",
+    "Name": "Jet Scooter · Jet Scooter",
+    "Glb": "res://Assets/M85/unit.martians.jet_scooter/unit.martians.jet_scooter.glb",
+    "RawGlb": "res://Assets/T084Batch/7303-complete-unit.glb.bytes",
+    "GlbSha256": "9e841795ac949f561a962d4058936c0bbfa3a67ce881b3e3aabccd686992e739",
+    "Ready": true,
+    "ReviewEligible": true,
+    "Message": ""
+  },
+  {
+    "Key": "7311:unit.martians.red_planet_cruiser",
+    "Name": "Red Planet Cruiser · Red Planet Cruiser",
+    "Glb": "res://Assets/M85/unit.martians.red_planet_cruiser/unit.martians.red_planet_cruiser.glb",
+    "RawGlb": "res://Assets/T084Batch/7311-complete-unit.glb.bytes",
+    "GlbSha256": "e3e9f89292ac7c46d9ca286265b6c86183f238709dd56f9ad65d06f9c34f89d3",
+    "Ready": true,
+    "ReviewEligible": false,
+    "Message": ""
+  },
+  {
+    "Key": "7648:unit.astronauts.mobile_mining_platform",
+    "Name": "Mobile Mining Platform · MT-21 Mobile Mining Unit",
+    "Glb": "",
+    "RawGlb": "",
+    "GlbSha256": "",
+    "Ready": false,
+    "ReviewEligible": false,
+    "Message": "7648: бракує точної геометрії 57702 — шість деталей конфігурації Crystal Reaper; неповна платформа не показується."
+  },
+  {
+    "Key": "7691:unit.aliens.alien_mothership",
+    "Name": "Alien Mothership · ETX Alien Mothership Assault",
+    "Glb": "res://Assets/M85/unit.aliens.alien_mothership/unit.aliens.alien_mothership.glb",
+    "RawGlb": "res://Assets/T084Batch/7691-complete-unit.glb.bytes",
+    "GlbSha256": "184141d77bdee091c9dd8591b599b03be4304929c0098c0be7e7caa4514a3825",
+    "Ready": true,
+    "ReviewEligible": false,
+    "Message": ""
+  },
+  {
+    "Key": "7695:unit.astronauts.mission_fighter",
+    "Name": "Mission Fighter · MX-11 Astro Fighter",
+    "Glb": "res://Assets/M85/unit.astronauts.mission_fighter/unit.astronauts.mission_fighter.glb",
+    "RawGlb": "res://Assets/T084Batch/7695-complete-unit.glb.bytes",
+    "GlbSha256": "b002f8a233290c47f599bfde446cc8d86f4809fcf7c5fd6b506a83f74c023c16",
+    "Ready": true,
+    "ReviewEligible": true,
+    "Message": ""
+  }
+]

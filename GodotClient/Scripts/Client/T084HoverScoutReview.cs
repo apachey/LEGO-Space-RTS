@@ -17,6 +17,8 @@ public partial class T084HoverScoutReview : Node3D
     private int _frames;
     private bool _cohort;
     private bool _captureSignal;
+    private bool _diagnostics;
+    private MeshInstance3D _selectionRing=null!;
     private readonly List<double> _frameMs=new();
     public static string? Argument(string[] args,string key)
     {
@@ -29,6 +31,7 @@ public partial class T084HoverScoutReview : Node3D
         if(float.TryParse(Argument(args,"--t084-zoom"),out float z)) _zoom=z;
         if(float.TryParse(Argument(args,"--t084-yaw"),out float y)) _yaw=y;
         _motion=args.Contains("--t084-pivots"); _cohort=args.Contains("--t084-45"); _captureSignal=args.Contains("--t084-signal");
+        _diagnostics=args.Contains("--t084-diagnostics");
         _camera=new Camera3D { Current=true,Fov=36,Near=.1f,Far=400 }; AddChild(_camera);
         M7LookProfile look=M7LookProfile.CreateDefault(); look.Outline.Enabled=true; look.WorldCycle.Enabled=true; look.WorldCycle.AnimatePreview=false;
         look.WorldCycle.Environment=(int)M7WorldEnvironment.Earth; look.WorldCycle.LocalTimeHours=14;
@@ -51,21 +54,25 @@ public partial class T084HoverScoutReview : Node3D
             MaterialOverride=new StandardMaterial3D {AlbedoColor=new Color("52605b"),Roughness=.92f} });
         for(int i=0;i<3;i++)
         {
-            HoverScoutProductionView model=new() {Position=new Vector3((i-1)*3.2f,0,0)};
+            HoverScoutProductionView model=new() {Position=_diagnostics ? new Vector3((i-1)*3.2f,0,0) : Vector3.Zero};
             AddChild(model); model.SetLod(HoverScoutProductionView.Lods[i]); model.SetTeam((byte)(i==1?1:0));
             _models.Add(model);
-            AddLabel(HoverScoutProductionView.Lods[i]+" · "+model.LodStats(HoverScoutProductionView.Lods[i]).Triangles+" tris",
+            if(_diagnostics) AddLabel(HoverScoutProductionView.Lods[i]+" · "+model.LodStats(HoverScoutProductionView.Lods[i]).Triangles+" tris",
                 model.Position+new Vector3(0,2.25f,0));
         }
         // Existing Crew proxy: no second production unit is authored here.
-        AddChild(new MeshInstance3D {Mesh=new CapsuleMesh {Radius=.35f,Height=1,RadialSegments=16,Rings=8},
+        if(_diagnostics) AddChild(new MeshInstance3D {Mesh=new CapsuleMesh {Radius=.35f,Height=1,RadialSegments=16,Rings=8},
             Scale=new Vector3(2,1.45f,2),Position=new Vector3(-5.8f,.725f,0),
             MaterialOverride=LegoMaterialLibrary.MoldedPolymer(new Color("19d1a8"))});
-        AddLabel("Crew · current game proxy\n1.45 world units",new Vector3(-5.8f,2.25f,0));
+        if(_diagnostics) AddLabel("Crew · current game proxy\n1.45 world units",new Vector3(-5.8f,2.25f,0));
+        _selectionRing=new MeshInstance3D {Name="PilotSelection",Mesh=new TorusMesh {InnerRadius=1.12f,OuterRadius=1.15f,Rings=48,RingSegments=6},
+            Position=new Vector3(0,.015f,0),MaterialOverride=new StandardMaterial3D {AlbedoColor=new Color("f1da4a"),ShadingMode=BaseMaterial3D.ShadingModeEnum.Unshaded}};
+        AddChild(_selectionRing);
         CanvasLayer ui=new(); AddChild(ui);
         _status=new Label {Position=new Vector2(20,20)}; _status.AddThemeFontSizeOverride("font_size",18); ui.AddChild(_status);
         UpdateCamera();
         Verify();
+        UpdateCamera();
         GD.Print("T084 MODE: Hover Scout review ready; controls=Z/X/C,Q/E,D,P,Space,Esc");
         if(_cohort)
         {
@@ -87,8 +94,10 @@ public partial class T084HoverScoutReview : Node3D
         float distance=_zoom*2*.5f/(Mathf.Tan(Mathf.DegToRad(18))*size.X/size.Y);
         bool detail=_zoom<24;
         float yaw=Mathf.DegToRad(_yaw),pitch=Mathf.DegToRad(detail?38:58);
-        Vector3 focus=detail?new(-3.2f,.9f,0):new(-1.2f,.8f,0);
-        for(int i=0;i<_models.Count;i++) _models[i].Visible=!detail || i==0;
+        Vector3 focus=_diagnostics ? (detail?new(-3.2f,.9f,0):new(-1.2f,.8f,0)) : new(0,1,0);
+        for(int i=0;i<_models.Count;i++) _models[i].Visible=(_diagnostics && !detail) || i==0;
+        _selectionRing.Visible=!_diagnostics;
+        if(!_diagnostics) _models[0].SetLod(_zoom<30?"Close":_zoom>62?"Strategic":"Combat");
         foreach(Node child in GetChildren())
         {
             if(child is Label3D label) label.Visible=!detail;
@@ -96,15 +105,16 @@ public partial class T084HoverScoutReview : Node3D
         }
         _camera.Position=focus+new Vector3(Mathf.Sin(yaw)*Mathf.Cos(pitch),Mathf.Sin(pitch),Mathf.Cos(yaw)*Mathf.Cos(pitch))*distance;
         _camera.LookAt(focus);
-        _status.Text=$"T084 · HOVER SCOUT 4910 · CANDIDATE, NOT ACCEPTED\n"+
+        _status.Text=_diagnostics ? $"T084 · HOVER SCOUT 4910 · CANDIDATE, NOT ACCEPTED\n"+
             $"Z/X/C: 24/44/72 cells · Q/E: orbit · D: detail · P: diagnostic pivots · Space: short signal · Esc: ordinary game\n"+
-            $"Zoom {_zoom} · scanner pivots {(_motion?"DIAGNOSTIC MOTION":"source rest")}; gameplay uses brief signal only";
+            $"Zoom {_zoom} · scanner pivots {(_motion?"DIAGNOSTIC MOTION":"source rest")}; gameplay uses brief signal only" :
+            "Hover Scout · 4910\nQ / E — повернути · Z / X / C — відстань · D — деталі · Space — сигнал\nEsc — підготовлена гра";
     }
     private void Verify()
     {
         foreach(HoverScoutProductionView model in _models)
         {
-            if(!model.VerifyTeamIsolation()) throw new InvalidOperationException("Team tile recolored LEGO source colors");
+            if(!model.VerifyTeamIsolation()) throw new InvalidOperationException("Clean review contains team marker or source recoloring");
             int previous=int.MaxValue;
             foreach(string lod in HoverScoutProductionView.Lods)
             {
@@ -113,21 +123,24 @@ public partial class T084HoverScoutReview : Node3D
                     throw new InvalidOperationException("T084 LOD/batching regression");
                 previous=stats.Triangles;
                 Node3D lr=(Node3D)model.Model.FindChild("LOD_"+lod,true,false)!;
+                string[] limbs={"ArmRight","ArmLeft","HandRight","HandLeft","LegRight","LegLeft"};
+                var limbNodes=lr.FindChildren("Body_Minifig_*_"+lod,"MeshInstance3D",true,false);
+                if(limbNodes.Count!=6) throw new InvalidOperationException("Duplicate/missing imported source/replacement limb");
+                foreach(string name in limbs)
+                {
+                    var found=limbNodes.OfType<MeshInstance3D>().Where(n=>n.Name=="Body_Minifig_"+name+"_"+lod).ToArray();
+                    if(found.Length!=1 || found[0].Mesh!.GetSurfaceCount()!=1 || Math.Abs(found[0].GlobalBasis.Determinant()-1)>1e-5)
+                        throw new InvalidOperationException("Imported limb frame/surface/count regression: "+name);
+                }
                 string suffix=lod=="Close"?"":"_"+lod;
                 Node3D pivot=(Node3D)lr.FindChild("Pivot_ToolPitch"+suffix,true,false)!;
-                MeshInstance3D mesh=(MeshInstance3D)pivot.GetChildren().First(n=>n is MeshInstance3D);
+                if(pivot.GetChildren().Any(n=>n is MeshInstance3D))
+                    throw new InvalidOperationException("Removed binocular geometry reappeared");
                 model.SetLod(lod);
                 Vector3 socketPoint=model.SurveySocket.GlobalPosition;
-                Vector3 point=mesh.ToGlobal(mesh.GetAabb().End);
-                foreach((float yaw,float pitch) in new[]{(.13f,0f),(0f,.11f)})
-                {
-                    model.SetDiagnosticPose(yaw,pitch);
-                    if(socketPoint.DistanceTo(model.SurveySocket.GlobalPosition)<.001f)
-                        throw new InvalidOperationException("Scanner socket did not follow active pivot");
-                    if(point.DistanceTo(mesh.ToGlobal(mesh.GetAabb().End))<.001f)
-                        throw new InvalidOperationException("Pivot did not move actual LOD geometry");
-                    model.SetDiagnosticPose(0,0);
-                }
+                model.SetDiagnosticPose(.13f,.11f);
+                if(!pivot.Rotation.IsEqualApprox(Vector3.Zero) || socketPoint.DistanceTo(model.SurveySocket.GlobalPosition)>.00001f)
+                    throw new InvalidOperationException("Neutral pilot/socket moved with retired tool pivot");
             }
             model.SetLod("Combat");
             var state=new LegoSpaceRTS.SimCore.PresentationEntity();
@@ -137,8 +150,14 @@ public partial class T084HoverScoutReview : Node3D
                 if(model.CurrentLod!=expected) throw new InvalidOperationException("LOD switching regression");
             }
         }
+        foreach(float angle in new[]{0f,90f,180f,270f})
+        {
+            Vector3 forward=new Basis(Vector3.Up,Mathf.DegToRad(HoverScoutProductionView.GameplayYawDegrees(angle)))*Vector3.Forward;
+            Vector3 expected=new(Mathf.Cos(Mathf.DegToRad(angle)),0,Mathf.Sin(Mathf.DegToRad(angle)));
+            if(forward.Dot(expected)<.99999f) throw new InvalidOperationException("Hover Scout gameplay forward mismatch");
+        }
         for(int i=0;i<3;i++) { _models[i].SetLod(HoverScoutProductionView.Lods[i]); _models[i].SetTeam((byte)(i==1?1:0)); }
-        GD.Print("T084 CONTRACT: PASS imported geometry pivots=all-3-LODs lod-switch=24/44/72 scale=1 sockets=source names=bound");
+        GD.Print("T084 CONTRACT: PASS imported geometry neutral-pilot=all-3-LODs no-marker no-binoculars lod-switch=24/44/72 scale=1 sockets=source names=bound");
     }
     public override void _Process(double delta)
     {

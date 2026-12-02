@@ -331,7 +331,7 @@ public sealed class CommandExecutionSystem : ISimSystem
             _formationComparer.World = world;
             world.ScratchEntities.Sort(_formationComparer);
             int columns = FormationPlanner.EstimateColumns(world, command.TargetPosition, world.ScratchEntities.Count, spacingClass);
-            FixVec2[] slotCloud = FormationPlanner.GetSlotCloud(world, command.TargetPosition, world.ScratchEntities.Count, spacingClass, heading, columns);
+            FixVec2[] slotCloud = FormationPlanner.GetSlotCloud(world, command.TargetPosition, world.ScratchEntities.Count, spacingClass, heading, columns, world.ScratchEntities);
             int[] assignedSlots = FormationPlanner.AssignSlots(world, world.ScratchEntities, slotCloud);
             for (int i = 0; i < world.ScratchEntities.Count; i++)
             {
@@ -797,7 +797,7 @@ for (int y = center.Y + 1; y < MapGrid.NavHeight && world.Pathfinder.IsPassable(
         return center + right * lateral + forward * longitudinal;
     }
 
-    public static FixVec2[] GetSlotCloud(SimulationWorld world, FixVec2 center, int count, FootprintClass footprint, FixVec2 heading, int columns)
+    public static FixVec2[] GetSlotCloud(SimulationWorld world, FixVec2 center, int count, FootprintClass footprint, FixVec2 heading, int columns, IReadOnlyList<EntityId>? members = null)
     {
         if (world == null) throw new ArgumentNullException(nameof(world));
         if (count < 0 || count > 128) throw new ArgumentOutOfRangeException(nameof(count));
@@ -806,7 +806,7 @@ for (int y = center.Y + 1; y < MapGrid.NavHeight && world.Pathfinder.IsPassable(
         for (int i = 0; i < count; i++)
         {
             FixVec2 desired = GetSlot(center, i, count, footprint, heading, columns);
-            slots[i] = FindLegalCloudSlot(world, desired, footprint, minimumSpacing, slots, i);
+            slots[i] = FindLegalCloudSlot(world, desired, footprint, minimumSpacing, slots, i, members);
         }
         return slots;
     }
@@ -852,10 +852,10 @@ for (int y = center.Y + 1; y < MapGrid.NavHeight && world.Pathfinder.IsPassable(
         return Fix32.Max(legacySpacing, collisionSpacing);
     }
 
-    private static FixVec2 FindLegalCloudSlot(SimulationWorld world, FixVec2 desired, FootprintClass footprint, Fix32 minimumSpacing, FixVec2[] accepted, int acceptedCount)
+    private static FixVec2 FindLegalCloudSlot(SimulationWorld world, FixVec2 desired, FootprintClass footprint, Fix32 minimumSpacing, FixVec2[] accepted, int acceptedCount, IReadOnlyList<EntityId>? members)
     {
         NavCell desiredCell = MapGrid.BuildToNav(desired);
-        if (world.Pathfinder.IsPassable(desiredCell, footprint) && HasCloudClearance(desired, minimumSpacing, accepted, acceptedCount)) return desired;
+        if (world.Pathfinder.IsPassable(desiredCell, footprint) && HasCloudClearance(desired, minimumSpacing, accepted, acceptedCount) && HasFriendlyArrivalClearance(world, desired, footprint, members)) return desired;
 
         const int LocalSearchRadiusNav = 64;
         for (int radius = 0; radius <= LocalSearchRadiusNav; radius++)
@@ -864,13 +864,13 @@ for (int y = center.Y + 1; y < MapGrid.NavHeight && world.Pathfinder.IsPassable(
             int minX = desiredCell.X - radius, maxX = desiredCell.X + radius, minY = desiredCell.Y - radius, maxY = desiredCell.Y + radius;
             for (int x = minX; x <= maxX; x++)
             {
-                ConsiderCloudCandidate(world, x, minY, desired, footprint, minimumSpacing, accepted, acceptedCount, ref found, ref best, ref bestDistance, ref bestY, ref bestX);
-                if (maxY != minY) ConsiderCloudCandidate(world, x, maxY, desired, footprint, minimumSpacing, accepted, acceptedCount, ref found, ref best, ref bestDistance, ref bestY, ref bestX);
+                ConsiderCloudCandidate(world, x, minY, desired, footprint, minimumSpacing, accepted, acceptedCount, members, ref found, ref best, ref bestDistance, ref bestY, ref bestX);
+                if (maxY != minY) ConsiderCloudCandidate(world, x, maxY, desired, footprint, minimumSpacing, accepted, acceptedCount, members, ref found, ref best, ref bestDistance, ref bestY, ref bestX);
             }
             for (int y = minY + 1; y < maxY; y++)
             {
-                ConsiderCloudCandidate(world, minX, y, desired, footprint, minimumSpacing, accepted, acceptedCount, ref found, ref best, ref bestDistance, ref bestY, ref bestX);
-                if (maxX != minX) ConsiderCloudCandidate(world, maxX, y, desired, footprint, minimumSpacing, accepted, acceptedCount, ref found, ref best, ref bestDistance, ref bestY, ref bestX);
+                ConsiderCloudCandidate(world, minX, y, desired, footprint, minimumSpacing, accepted, acceptedCount, members, ref found, ref best, ref bestDistance, ref bestY, ref bestX);
+                if (maxX != minX) ConsiderCloudCandidate(world, maxX, y, desired, footprint, minimumSpacing, accepted, acceptedCount, members, ref found, ref best, ref bestDistance, ref bestY, ref bestX);
             }
             if (found) return best;
         }
@@ -878,23 +878,48 @@ for (int y = center.Y + 1; y < MapGrid.NavHeight && world.Pathfinder.IsPassable(
         bool fallbackFound = false; FixVec2 fallback = default; long fallbackDistance = long.MaxValue; int fallbackY = int.MaxValue, fallbackX = int.MaxValue;
         for (int y = 0; y < MapGrid.NavHeight; y++)
             for (int x = 0; x < MapGrid.NavWidth; x++)
-                ConsiderCloudCandidate(world, x, y, desired, footprint, minimumSpacing, accepted, acceptedCount, ref fallbackFound, ref fallback, ref fallbackDistance, ref fallbackY, ref fallbackX);
+                ConsiderCloudCandidate(world, x, y, desired, footprint, minimumSpacing, accepted, acceptedCount, members, ref fallbackFound, ref fallback, ref fallbackDistance, ref fallbackY, ref fallbackX);
         if (!fallbackFound) throw new InvalidOperationException("No legal non-overlapping destination exists for the commanded formation.");
         return fallback;
     }
 
     private static void ConsiderCloudCandidate(SimulationWorld world, int x, int y, FixVec2 desired, FootprintClass footprint, Fix32 minimumSpacing,
-        FixVec2[] accepted, int acceptedCount, ref bool found, ref FixVec2 best, ref long bestDistance, ref int bestY, ref int bestX)
+        FixVec2[] accepted, int acceptedCount, IReadOnlyList<EntityId>? members, ref bool found, ref FixVec2 best, ref long bestDistance, ref int bestY, ref int bestX)
     {
         if ((uint)x >= MapGrid.NavWidth || (uint)y >= MapGrid.NavHeight) return;
         NavCell cell = new(checked((short)x), checked((short)y));
         if (!world.Pathfinder.IsPassable(cell, footprint)) return;
         FixVec2 candidate = MapGrid.NavCellCenterToBuild(cell);
-        if (!HasCloudClearance(candidate, minimumSpacing, accepted, acceptedCount)) return;
+        if (!HasCloudClearance(candidate, minimumSpacing, accepted, acceptedCount) || !HasFriendlyArrivalClearance(world, candidate, footprint, members)) return;
         long dx = (long)candidate.X.Raw - desired.X.Raw, dy = (long)candidate.Y.Raw - desired.Y.Raw;
         long distance = dx * dx + dy * dy;
         if (!found || distance < bestDistance || (distance == bestDistance && (y < bestY || (y == bestY && x < bestX))))
         { found = true; best = candidate; bestDistance = distance; bestY = y; bestX = x; }
+    }
+
+    // Reuse the formation endpoint search for successive rally arrivals. This
+    // is a one-time spatial choice, not an occupancy schedule or new squad state.
+    public static FixVec2 ResolveFriendlyArrivalSlot(SimulationWorld world, EntityId arriving, FixVec2 desired)
+        => FindLegalCloudSlot(world, desired, world.Entities.Navigation.Get(arriving).Footprint,
+            GetSlotSpacing(world.Entities.Navigation.Get(arriving).Footprint), Array.Empty<FixVec2>(), 0, new[]{arriving});
+
+    private static bool HasFriendlyArrivalClearance(SimulationWorld world, FixVec2 candidate, FootprintClass footprint, IReadOnlyList<EntityId>? members)
+    {
+        if (members == null || members.Count == 0 || !world.Entities.Ownership.TryGet(members[0], out Ownership owner)) return true;
+        foreach (EntityId other in world.Entities.Alive)
+        {
+            if (!world.Entities.Navigation.TryGet(other, out NavigationAgent nav) || nav.Layer == MovementLayer.TrueAir ||
+                !world.Entities.Movement.TryGet(other, out Movement move) ||
+                !world.Entities.Transform.TryGet(other, out SimTransform transform) ||
+                !world.Entities.Ownership.TryGet(other, out Ownership otherOwner) || otherOwner.PlayerSlot != owner.PlayerSlot ||
+                (nav.HasTarget && !move.CurrentVelocity.Equals(FixVec2.Zero))) continue;
+            bool member = false;
+            for (int i = 0; i < members.Count; i++) if (members[i] == other) { member = true; break; }
+            if (member) continue;
+            Fix32 spacing = FootprintRules.CollisionRadiusBuild(footprint) + FootprintRules.CollisionRadiusBuild(nav.Footprint) + Fix32.FromRatio(35, 100);
+            if (FixVec2.Distance(candidate, transform.Position) < spacing) return false;
+        }
+        return true;
     }
 
     private static bool HasCloudClearance(FixVec2 candidate, Fix32 minimumSpacing, FixVec2[] accepted, int acceptedCount)
@@ -1104,19 +1129,30 @@ public sealed class MovementIntentSystem : ISimSystem
             if (!world.Entities.Navigation.TryGet(id, out NavigationAgent nav) || !world.Entities.Movement.Has(id) || !world.Entities.Transform.TryGet(id, out SimTransform transform)) continue;
             ref Movement move = ref world.Entities.Movement.Get(id);
             move.DesiredMovement = FixVec2.Zero;
-            if (!nav.HasTarget || move.State == MovementState.Holding || !world.Corridors.TryGetValue(id.Value, out RouteCorridor path) || move.PathIndex >= path.Cells.Count)
+            if (!nav.HasTarget || move.State == MovementState.Holding || !world.Corridors.TryGetValue(id.Value, out RouteCorridor path) || !path.IsValid)
             { world.PendingVelocity[id.Value] = FixVec2.Zero; continue; }
 
-            FixVec2 waypoint = MapGrid.NavCellCenterToBuild(path.Cells[move.PathIndex]);
+            // Grid centres guide the route, but consuming its final cell is not arrival
+            // at an exact sub-cell interaction point. Keep steering the terminal leg,
+            // including after PathIndex has advanced past the last coarse waypoint.
+            // Formation staging is the current route endpoint when arrival is ordered.
+            FixVec2 routeTarget = world.FormationArrivalTargets.TryGetValue(id.Value, out FixVec2 arrivalTarget) ? arrivalTarget : nav.Target;
+            // A rear row waits here for the front row to settle. This is not
+            // completion of its final order, but neither is it a point to orbit.
+            if (world.FormationArrivalTargets.ContainsKey(id.Value) &&
+                FixVec2.Distance(transform.Position, routeTarget) <= Fix32.FromRatio(2, 5))
+            { world.PendingVelocity[id.Value] = FixVec2.Zero; continue; }
+            bool terminalLeg = move.PathIndex >= path.Cells.Count - 1;
+            FixVec2 waypoint = terminalLeg ? routeTarget : MapGrid.NavCellCenterToBuild(path.Cells[move.PathIndex]);
             FixVec2 delta = waypoint - transform.Position;
             Fix32 distance = delta.Length();
             if (distance.Raw == 0) { world.PendingVelocity[id.Value] = FixVec2.Zero; continue; }
             // Intermediate waypoints are steering points, not stop points. v0.3 braked at every
             // 0.5-cell A* node, producing visibly jerky movement and queue delays.
-            bool finalWaypoint = move.PathIndex >= path.Cells.Count - 1 && world.GetQueue(id).Count == 0;
+            bool finalWaypoint = terminalLeg && world.GetQueue(id).Count == 0;
             Fix32 effectiveMaxSpeed = world.Entities.TubeTransfer.TryGet(id, out TubeTransfer transfer) && transfer.State == TubeTransferState.ArrivalRecovery
                 ? move.MaxSpeed * Fix32.FromRatio(3, 5) : move.MaxSpeed;
-            Fix32 brakingSpeed = finalWaypoint ? Fix32.Sqrt(Two * move.Deceleration * FixVec2.Distance(transform.Position, nav.Target)) : effectiveMaxSpeed;
+            Fix32 brakingSpeed = finalWaypoint ? Fix32.Sqrt(Two * move.Deceleration * FixVec2.Distance(transform.Position, routeTarget)) : effectiveMaxSpeed;
             Fix32 speedLimit = effectiveMaxSpeed * TransportSystem.MovementMultiplier(world, id);
             Fix32 desiredSpeed = Fix32.Min(speedLimit, brakingSpeed);
             if (world.Entities.Targeting.TryGet(id, out Targeting targeting) && targeting.CurrentTarget != EntityId.None &&
@@ -1144,6 +1180,38 @@ public sealed class LocalSeparationSystem : ISimSystem
     {
         world.CompressionUsed.Clear();
         IReadOnlyList<EntityId> alive = world.Entities.Alive;
+        _neighborComparer.World = world;
+        // Temporary friendly compression must also clear after orders finish.
+        // Idle agents previously never entered local resolution, so a miner or
+        // an arrived attacker could remain a permanently compressed obstacle.
+        for (int i = 0; i < alive.Count; i++)
+        {
+            EntityId id = alive[i];
+            if (!world.Entities.Transform.TryGet(id, out SimTransform self) ||
+                !world.Entities.Navigation.TryGet(id, out NavigationAgent nav) || nav.Layer == MovementLayer.TrueAir ||
+                !world.Entities.Movement.TryGet(id, out Movement move) ||
+                !world.Entities.Ownership.TryGet(id, out Ownership owner) ||
+                !world.PendingVelocity.TryGetValue(id.Value, out FixVec2 step) || !step.Equals(FixVec2.Zero)) continue;
+            world.Spatial.Query(self.Position, 4, _neighbors);
+            _neighborComparer.Center = self.Position; _neighbors.Sort(_neighborComparer);
+            Fix32 largestOverlap = Fix32.Zero; FixVec2 away = FixVec2.Zero; EntityId chosen = EntityId.None;
+            for (int n = 0; n < Math.Min(_neighbors.Count, NeighborCap); n++)
+            {
+                EntityId other = _neighbors[n];
+                if (other == id || !world.Entities.Navigation.TryGet(other, out NavigationAgent otherNav) || otherNav.Layer == MovementLayer.TrueAir ||
+                    !world.Entities.Transform.TryGet(other, out SimTransform otherTransform) ||
+                    !world.Entities.Ownership.TryGet(other, out Ownership otherOwner) || otherOwner.PlayerSlot != owner.PlayerSlot ||
+                    CompareMovementPriority(id, nav, other, otherNav) > 0) continue;
+                FixVec2 difference = self.Position - otherTransform.Position;
+                Fix32 overlap = FootprintRules.CollisionRadiusBuild(nav.Footprint) + FootprintRules.CollisionRadiusBuild(otherNav.Footprint) - difference.Length();
+                if (overlap > largestOverlap || (overlap == largestOverlap && overlap.Raw > 0 && other.Value < chosen.Value))
+                { largestOverlap = overlap; away = difference; chosen = other; }
+            }
+            if (largestOverlap.Raw <= 0) continue;
+            if (away.Equals(FixVec2.Zero)) away = new FixVec2(Fix32.One, Fix32.Zero);
+            world.PendingVelocity[id.Value] = away.NormalizeSafe() * Fix32.Min(move.MaxSpeed * SimClock.TickSeconds, largestOverlap + Fix32.FromRaw(2));
+            world.MovementTrace?.Invoke(new MovementDecisionSample("idle-yield", id, chosen, -1, world.PendingVelocity[id.Value], 0));
+        }
         world.ScratchEntities.Clear();
         for (int i = 0; i < alive.Count; i++)
         {
@@ -1169,11 +1237,41 @@ public sealed class LocalSeparationSystem : ISimSystem
                 // an expired compression contact that cannot clear sideways.
                 else candidate=Rotate(desired,Cos[candidateIndex],Sin[candidateIndex]);
                 long score = ScoreCandidate(world,id,self,selfNav,selfMove,candidate,desired,candidateIndex);
+                world.MovementTrace?.Invoke(new MovementDecisionSample("candidate", id, EntityId.None, candidateIndex, candidate, score));
                 if(score<bestScore){bestScore=score;best=candidate;}
             }
             world.PendingVelocity[id.Value]=best;
+            world.MovementTrace?.Invoke(new MovementDecisionSample("selected", id, EntityId.None, -1, best, bestScore));
         }
         EnforceFinalSafety(world);
+        // A neighbor may have stopped during resolution. Reconsider stopped
+        // proposals once against those executable steps, rather than predicting
+        // the same impossible departure on every subsequent tick. This is one
+        // bounded local pass; final collision safety remains authoritative.
+        for (int i = 0; i < world.ScratchEntities.Count; i++)
+        {
+            EntityId id = world.ScratchEntities[i];
+            if (!world.PendingVelocity[id.Value].Equals(FixVec2.Zero)) continue;
+            SimTransform self = world.Entities.Transform.Get(id);
+            NavigationAgent nav = world.Entities.Navigation.Get(id);
+            Movement move = world.Entities.Movement.Get(id);
+            FixVec2 desired = move.DesiredMovement * SimClock.TickSeconds;
+            world.Spatial.Query(self.Position, 4, _neighbors);
+            _neighborComparer.Center = self.Position; _neighbors.Sort(_neighborComparer);
+            FixVec2 best = FixVec2.Zero; long bestScore = long.MaxValue;
+            for (int c = 0; c < Cos.Length; c++)
+            {
+                FixVec2 candidate = c == 11 ? desired * Fix32.Half : c == 12 ? FixVec2.Zero : Rotate(desired, Cos[c], Sin[c]);
+                long score = ScoreCandidate(world, id, self, nav, move, candidate, desired, c);
+                if (score < bestScore) { bestScore = score; best = candidate; }
+            }
+            world.PendingVelocity[id.Value] = best;
+            world.MovementTrace?.Invoke(new MovementDecisionSample("reconsidered", id, EntityId.None, -1, best, bestScore));
+        }
+        EnforceFinalSafety(world);
+        if (world.MovementTrace != null)
+            foreach (EntityId id in world.ScratchEntities)
+                world.MovementTrace(new MovementDecisionSample("resolved", id, EntityId.None, -1, world.PendingVelocity[id.Value], 0));
         UpdateFriendlyCompression(world);
     }
 
@@ -1220,16 +1318,19 @@ public sealed class LocalSeparationSystem : ISimSystem
                     if(!yieldingDesired.Equals(FixVec2.Zero)&&yieldingEscapeDistance>currentDistance&&!otherDesired.Equals(FixVec2.Zero))
                     {
                         world.PendingVelocity[otherId.Value]=FixVec2.Zero;
+                        world.MovementTrace?.Invoke(new MovementDecisionSample("safety-cancel", otherId, yieldingId, -1, FixVec2.Zero, 0));
                         changed=true;
                     }
                     else if(!yieldingDesired.Equals(FixVec2.Zero))
                     {
                         world.PendingVelocity[yieldingId.Value]=FixVec2.Zero;
+                        world.MovementTrace?.Invoke(new MovementDecisionSample("safety-cancel", yieldingId, otherId, -1, FixVec2.Zero, 0));
                         changed=true;
                     }
                     else if(!otherDesired.Equals(FixVec2.Zero))
                     {
                         world.PendingVelocity[otherId.Value]=FixVec2.Zero;
+                        world.MovementTrace?.Invoke(new MovementDecisionSample("safety-cancel", otherId, yieldingId, -1, FixVec2.Zero, 0));
                         changed=true;
                     }
                 }
@@ -1250,6 +1351,15 @@ public sealed class LocalSeparationSystem : ISimSystem
         long score = -dotRaw * 8L;
         int headingWeight=selfMove.StuckTicks>=20?2:12;
         score += (long)candidateIndex*headingWeight*Fix32.OneRaw;
+        // Avoid swapping avoidance sides on every tick. A direct route candidate
+        // remains exempt, preserving prompt response to a changed destination.
+        FixVec2 priorStep = selfMove.CurrentVelocity * SimClock.TickSeconds;
+        long motionDot = (long)candidate.X.Raw * priorStep.X.Raw + (long)candidate.Y.Raw * priorStep.Y.Raw;
+        if (candidateIndex != 0 && motionDot < 0)
+        {
+            long dx = (long)candidate.X.Raw - priorStep.X.Raw, dy = (long)candidate.Y.Raw - priorStep.Y.Raw;
+            score += (dx * dx + dy * dy) * 64L;
+        }
         if(candidate.Equals(FixVec2.Zero))score += selfMove.StuckTicks>=20?Fix32.OneRaw:Fix32.OneRaw*20L;
 
         FixVec2 selfFuture=self.Position+executableCandidate*Fix32.FromInt(LookaheadTicks);
@@ -1266,8 +1376,7 @@ public sealed class LocalSeparationSystem : ISimSystem
             bool compressionAvailable=friendly&&selfMove.CompressionTicks<30&&otherMove.CompressionTicks<30;
             Fix32 allowed=compressionAvailable?min*Fix32.FromRatio(85,100):min;
             int priority=friendly?CompareMovementPriority(selfId,selfNav,otherId,otherNav):0;
-            bool ownsRightOfWay=friendly&&priority>0;
-            if(ownsRightOfWay)continue;
+            bool ownsRightOfWay=friendly&&priority>0&&!otherDesired.Equals(FixVec2.Zero);
 
             // Immediate one-tick collision safety. v0.3 only evaluated the 12-tick horizon,
             // which allowed two units to overlap before the future penalty became useful.
@@ -1291,6 +1400,12 @@ public sealed class LocalSeparationSystem : ISimSystem
                 if(overlap.Raw>0)score+=(long)overlap.Raw*overlap.Raw*512L;
             }
 
+            // Right of way between movers controls anticipation, not immediate safety.
+            // A stationary worker (e.g. mining) cannot yield: anticipate that obstacle
+            // too, rather than oscillating along its one-tick collision boundary.
+            // Otherwise a priority mover repeatedly selects a step that final safety
+            // must cancel when the yielding neighbor is stopped or blocked itself.
+            if(ownsRightOfWay)continue;
             FixVec2 otherFuture=other.Position+otherStep*Fix32.FromInt(LookaheadTicks);
             Fix32 futureDistance=FixVec2.Distance(selfFuture,otherFuture);
             if(futureDistance<allowed)

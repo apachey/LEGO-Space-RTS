@@ -19,6 +19,16 @@ public partial class RtsInputController : Node
         "building.rock_raiders.vehicle_service_bay",
         "building.rock_raiders.hq"
     };
+    private enum TargetMode { None, Move, Attack, Gather, Interact }
+    private TargetMode _targetMode;
+    public string TargetPrompt => _buildMode ? BuildStatus : _targetMode switch
+    { TargetMode.Move => "РУХ: ЛКМ по землі • Esc — скасувати", TargetMode.Attack => "АТАКА: ЛКМ по ворогу або землі • Esc — скасувати",
+      TargetMode.Gather => "ЗБІР: ЛКМ по родовищу • Esc — скасувати", TargetMode.Interact => "ВЗАЄМОДІЯ: ЛКМ по об'єкту • Esc — скасувати",
+      _ => "M: рух • G: збір • A: атака → ЛКМ • E: взаємодія • B: будувати" };
+    public string Feedback { get; private set; } = "";
+    public bool FeedbackAccepted { get; private set; } = true;
+    public IReadOnlyList<string> BuildingKeys => BuildKeys;
+    public bool HasSelectedBuilder => _selection != null && _selection.Selected.Any(id => _bridge!.World.Entities.Builder.Has(id));
     private bool _buildMode;
     private int _buildIndex;
     private byte _buildOrientation;
@@ -39,6 +49,8 @@ public partial class RtsInputController : Node
     {
         _bridge = bridge; _selection = selection; _camera = camera;
         ProcessPriority = 10;
+        bridge.CommandQueued += command => { if (command.PlayerSlot == 0) Notify($"{CommandName(command.Type)}: наказ прийнято"); };
+        bridge.CommandRejected += (command, reason) => { if (command.PlayerSlot == 0) Notify($"{CommandName(command.Type)}: {RejectionText(reason)}", false); };
     }
 
     public override void _Process(double delta)
@@ -54,11 +66,16 @@ public partial class RtsInputController : Node
         if (Input.IsActionJustPressed("build_cancel_recent") && Input.IsKeyPressed(Key.Ctrl)) CancelMostRecentSite();
         if (_buildMode) UpdateBuildPreview();
 
-        if (Input.IsActionJustPressed("command_move") && _selection.Selected.Count > 0 && _camera.TryProjectToGround(GetViewport().GetMousePosition(), out Vector3 movePoint)) IssueMove(movePoint);
+        if (Input.IsActionJustPressed("command_move")) BeginMove();
+        if (Input.IsActionJustPressed("command_attack")) BeginAttack();
+        if (Input.IsActionJustPressed("command_gather")) BeginGather();
+        if (Input.IsActionJustPressed("command_interact")) BeginInteract();
+        if (Input.IsActionJustPressed("command_cancel")) CancelAction();
+        if (Input.IsActionJustPressed("selection_center") && _selection.Selected.Count > 0 && TryGetCameraPosition(_selection.Selected[0], out FixVec2 focus)) _camera.CenterOn(focus.ToWorld());
         if (Input.IsActionJustPressed("command_stop") && _selection.Selected.Count > 0 && !Input.IsKeyPressed(Key.Ctrl)) { IssueSimple(SimCommandType.Stop); ClearMovePreviews(); }
         if (Input.IsActionJustPressed("command_hold") && _selection.Selected.Count > 0) { IssueSimple(SimCommandType.HoldPosition); ClearMovePreviews(); }
         if (Input.IsActionJustPressed("command_load") && _selection.Selected.Count > 0) IssueLoadSelected();
-        if (Input.IsActionJustPressed("command_unload") && _selection.Selected.Count > 0 && _camera.TryProjectToGround(GetViewport().GetMousePosition(), out Vector3 unloadPoint)) IssueUnload(unloadPoint);
+        if (Input.IsActionJustPressed("command_unload") && _selection.Selected.Count > 0 && _camera.TryProjectToGround(_camera.PointerPosition, out Vector3 unloadPoint)) IssueUnload(unloadPoint);
         if (Input.IsActionJustPressed("command_state_change") && _selection.Selected.Count > 0) IssueSimple(SimCommandType.StateChange);
         if (Input.IsActionJustPressed("debug_open_excavatable"))
             _bridge.Enqueue(new CommandEnvelope(_bridge.World.Tick.Next(), 0, _sequence++, SimCommandType.DebugOpenExcavatable, Array.Empty<EntityId>(), FixVec2.Zero, debugFeatureId: DevMapFactory.ExcavatableFeatureId));
@@ -88,6 +105,31 @@ public partial class RtsInputController : Node
     public override void _UnhandledInput(InputEvent @event)
     {
         if (_bridge is null || _selection is null || _camera is null) return;
+        if (_targetMode != TargetMode.None && @event is InputEventMouseButton targetMouse && targetMouse.Pressed)
+        {
+            if (targetMouse.ButtonIndex == MouseButton.Right) { _targetMode = TargetMode.None; }
+            else if (targetMouse.ButtonIndex == MouseButton.Left)
+            {
+                TargetMode mode = _targetMode; _targetMode = TargetMode.None;
+                EntityId enemy = _selection.FindVisibleEnemyAtScreen(targetMouse.Position);
+                if (mode == TargetMode.Gather)
+                {
+                    EntityId resource = _selection.FindResourceAtScreen(targetMouse.Position);
+                    if (resource != EntityId.None) IssueHarvest(resource);
+                    else { _targetMode = mode; Notify("Оберіть видиме родовище", false); }
+                }
+                else if (mode == TargetMode.Interact) IssueContext(targetMouse.Position);
+                else if (mode == TargetMode.Attack && enemy != EntityId.None) IssueAttack(enemy);
+                else if (_camera.TryProjectToGround(targetMouse.Position, out Vector3 point))
+                {
+                    if (mode == TargetMode.Move && HasSelectedProduction()) IssueRally(point, _selection.FindResourceAtScreen(targetMouse.Position));
+                    else if (mode == TargetMode.Move) IssueMove(point);
+                    else IssueAttackMove(point);
+                }
+            }
+            else return;
+            GetViewport().SetInputAsHandled(); return;
+        }
         if (_buildMode && @event is InputEventMouseButton buildMouse && buildMouse.Pressed)
         {
             if (buildMouse.ButtonIndex == MouseButton.Left) ConfirmBuildPlacement(buildMouse.Position);
@@ -96,43 +138,45 @@ public partial class RtsInputController : Node
             GetViewport().SetInputAsHandled();
             return;
         }
-        if (_buildMode && @event is InputEventKey buildKey && buildKey.Pressed && buildKey.Keycode == Key.Escape)
-        {
-            ExitBuildMode(); GetViewport().SetInputAsHandled(); return;
-        }
         if (@event is InputEventMouseButton mouse && mouse.Pressed && mouse.ButtonIndex == MouseButton.Right && _selection.Selected.Count > 0)
         {
-            EntityId enemy = _selection.FindVisibleEnemyAtScreen(mouse.Position);
-            EntityId damagedFriendly = _selection.FindDamagedFriendlyAtScreen(mouse.Position);
-            EntityId friendlyTransport = _selection.FindFriendlyTransportAtScreen(mouse.Position);
-            EntityId constructionSite = _selection.FindConstructionSiteAtScreen(mouse.Position);
-            EntityId resource = _selection.FindResourceAtScreen(mouse.Position);
-            if (enemy != EntityId.None) IssueAttack(enemy);
-            else if (damagedFriendly != EntityId.None && HasSelectedRepairer()) IssueRepair(damagedFriendly);
-            else if (friendlyTransport != EntityId.None && HasSelectedLoadablePassenger()) IssueLoad(friendlyTransport);
-            else if (HasSelectedProduction() && _camera.TryProjectToGround(mouse.Position, out Vector3 rallyPoint)) IssueRally(rallyPoint, resource);
-            else if (constructionSite != EntityId.None) IssueAssistConstruction(constructionSite);
-            else if (resource != EntityId.None) IssueHarvest(resource);
-            else if (_camera.TryProjectToGround(mouse.Position, out Vector3 point)) IssueMove(point);
+            IssueContext(mouse.Position);
             GetViewport().SetInputAsHandled();
         }
     }
 
-    public bool CanQueueProduction(string unitKey)
+    private void IssueContext(Vector2 position)
+    {
+        if (_bridge is null || _selection is null || _camera is null || _selection.Selected.Count == 0) return;
+        EntityId enemy = _selection.FindVisibleEnemyAtScreen(position);
+        EntityId damagedFriendly = _selection.FindDamagedFriendlyAtScreen(position);
+        EntityId friendlyTransport = _selection.FindFriendlyTransportAtScreen(position);
+        EntityId constructionSite = _selection.FindConstructionSiteAtScreen(position);
+        EntityId resource = _selection.FindResourceAtScreen(position);
+        if (enemy != EntityId.None) IssueAttack(enemy);
+        else if (damagedFriendly != EntityId.None && HasSelectedRepairer()) IssueRepair(damagedFriendly);
+        else if (friendlyTransport != EntityId.None && HasSelectedLoadablePassenger()) IssueLoad(friendlyTransport);
+        else if (HasSelectedProduction() && _camera.TryProjectToGround(position, out Vector3 rallyPoint)) IssueRally(rallyPoint, resource);
+        else if (constructionSite != EntityId.None && HasSelectedBuilder) IssueAssistConstruction(constructionSite);
+        else if (resource != EntityId.None && _selection.Selected.Any(id => _bridge.World.Entities.Worker.Has(id))) IssueHarvest(resource);
+        else if (_camera.TryProjectToGround(position, out Vector3 point)) IssueMove(point);
+    }
+
+    public bool CanQueueProduction(string unitKey) => ProductionAvailability(unitKey) == NetworkCommandRejection.None;
+
+    public NetworkCommandRejection ProductionAvailability(string unitKey)
     {
         if (_bridge is null || _selection is null || !_bridge.World.Content.TryGetEntity(unitKey, out PrototypeEntityDefinition unit) ||
-            !ProductionSystem.IsRuntimeEnabledUnit(unit.Id) ||
-            !_bridge.World.Content.TryGetProduction(unit.Id, out UnitProductionDefinition definition)) return false;
-        OperationsCapacityState capacity = _bridge.World.GetOperationsCapacity(0);
-        if (capacity.Used + definition.OperationsCapacity > capacity.Maximum) return false;
-        for (int i = 0; i < _selection.Selected.Count; i++)
+            !_bridge.World.Content.TryGetProduction(unit.Id, out UnitProductionDefinition definition)) return NetworkCommandRejection.CommandIneligible;
+        NetworkCommandRejection reason = NetworkCommandRejection.CommandIneligible;
+        foreach (EntityId id in _selection.Selected)
         {
-            EntityId id = _selection.Selected[i];
-            if (_bridge.World.Entities.Production.TryGet(id, out Production production) && production.Count < Production.Capacity &&
-                _bridge.World.Entities.Building.TryGet(id, out Building building) && building.State == BuildingState.Completed && definition.CanProduceAt(building.Type) &&
-                EnergyDomainSystem.CanSpendForEntity(_bridge.World, id, 0, definition.EnergyCost)) return true;
+            if (!_bridge.World.Entities.Building.TryGet(id, out Building building) || !definition.CanProduceAt(building.Type)) continue;
+            reason = ServerCommandValidator.Validate(_bridge.World, 0, new CommandEnvelope(_bridge.World.Tick.Next(), 0, _sequence,
+                SimCommandType.QueueProduction, Array.Empty<EntityId>(), FixVec2.Zero, targetEntity: id, contentType: unit.Id));
+            if (reason == NetworkCommandRejection.None) return reason;
         }
-        return false;
+        return reason;
     }
 
     public void QueueProduction(string unitKey, bool fiveCopies = false)
@@ -607,7 +651,7 @@ public partial class RtsInputController : Node
             EntityId id = _selection.Selected[i];
             if (TargetingSystem.IsLegalTarget(_bridge.World, id, target, requireVisible: true)) attackers.Add(id);
         }
-        if (attackers.Count == 0) return;
+        if (attackers.Count == 0) { Notify("Вибрані юніти не можуть атакувати цю ціль", false); return; }
         CommandModifiers modifiers = Input.IsKeyPressed(Key.Shift) ? CommandModifiers.Queue : CommandModifiers.None;
         _bridge.Enqueue(new CommandEnvelope(_bridge.World.Tick.Next(), 0, _sequence++, SimCommandType.Attack,
             attackers.ToArray(), FixVec2.Zero, modifiers, target));
@@ -648,7 +692,7 @@ public partial class RtsInputController : Node
         for (int i = 0; i < ids.Length; i++)
             if (_bridge.World.Entities.Navigation.TryGet(ids[i], out NavigationAgent nav) && nav.Layer != MovementLayer.TrueAir)
             { hasGround = true; if (nav.Footprint > largest) largest = nav.Footprint; }
-        if (hasGround && !_bridge.World.Pathfinder.IsPassable(MapGrid.BuildToNav(target), largest)) return;
+        if (hasGround && !_bridge.World.Pathfinder.IsPassable(MapGrid.BuildToNav(target), largest)) { Notify("Рух неможливий: місце заблоковане", false); return; }
         CommandModifiers modifiers = queued ? CommandModifiers.Queue : CommandModifiers.None;
         _bridge.Enqueue(new CommandEnvelope(_bridge.World.Tick.Next(), 0, _sequence++, SimCommandType.Move, ids, target, modifiers));
 
@@ -675,8 +719,50 @@ public partial class RtsInputController : Node
 
     private void IssueSimple(SimCommandType type) => _bridge!.Enqueue(new CommandEnvelope(_bridge.World.Tick.Next(), 0, _sequence++, type, SelectionArray(), FixVec2.Zero));
 
+    public void BeginMove() { ExitBuildMode(); _selection?.CancelDrag(); _targetMode = TargetMode.Move; }
+    public void BeginAttack() { ExitBuildMode(); _selection?.CancelDrag(); _targetMode = TargetMode.Attack; }
+    public void BeginGather() { ExitBuildMode(); _selection?.CancelDrag(); _targetMode = TargetMode.Gather; }
+    public void BeginInteract() { ExitBuildMode(); _selection?.CancelDrag(); _targetMode = TargetMode.Interact; }
+    public void BeginBuild(string? key = null)
+    {
+        EnterBuildMode();
+        if (key != null) { int index = Array.IndexOf(BuildKeys, key); if (index >= 0) _buildIndex = index; }
+    }
+    public void CancelAction()
+    {
+        if (_buildMode) ExitBuildMode();
+        else if (_targetMode != TargetMode.None) _targetMode = TargetMode.None;
+        else _selection?.SetSelection(Array.Empty<EntityId>());
+        _selection?.CancelDrag();
+    }
+    public void SuspendInput() { ExitBuildMode(); _targetMode = TargetMode.None; _selection?.CancelDrag(); }
+    public void HoldSelected() => IssueSimple(SimCommandType.HoldPosition);
+    public void Notify(string text, bool accepted = true) { Feedback = text; FeedbackAccepted = accepted; }
+    public static string RejectionText(NetworkCommandRejection reason) => reason switch
+    {
+        NetworkCommandRejection.None => "Доступно",
+        NetworkCommandRejection.InsufficientResources => "Недостатньо руди або кристалів",
+        NetworkCommandRejection.InsufficientEnergyOrCharge => "Недостатньо енергії",
+        NetworkCommandRejection.TechnologyLocked => "Потрібні споруда або дослідження",
+        NetworkCommandRejection.InvalidPlacement => "Недопустиме місце будівництва",
+        NetworkCommandRejection.TargetNotVisible => "Ціль прихована туманом",
+        NetworkCommandRejection.EntityNotOwned => "Це не ваш юніт",
+        NetworkCommandRejection.StateBlocked => "Черга заповнена або споруда недоступна",
+        NetworkCommandRejection.DebugCommandForbidden => "Команда розробника вимкнена в матчі",
+        _ => "Команда недоступна для вибраних юнітів / цілі"
+    };
+    private static string CommandName(SimCommandType type) => type switch
+    { SimCommandType.Move => "Рух", SimCommandType.Attack => "Атака", SimCommandType.AttackMove => "Рух з атакою",
+      SimCommandType.Harvest => "Збір руди", SimCommandType.Build => "Будівництво", SimCommandType.QueueProduction => "Виробництво", _ => type.ToString() };
+    private void IssueAttackMove(Vector3 point)
+    {
+        if (_bridge == null || _selection == null || _selection.Selected.Count == 0) return;
+        _bridge.Enqueue(new CommandEnvelope(_bridge.World.Tick.Next(), 0, _sequence++, SimCommandType.AttackMove, SelectionArray(), point.ToFixedBuild()));
+    }
+
     private void EnterBuildMode()
     {
+        _targetMode = TargetMode.None; _selection?.CancelDrag();
         _buildMode = true; _buildIndex = 0; _buildOrientation = 0; ClearMovePreviews();
         if (_buildGhost is null)
         {
@@ -716,7 +802,7 @@ public partial class RtsInputController : Node
     {
         if (_bridge is null || _camera is null || _buildGhost is null || _buildGhostMaterial is null ||
             !_bridge.World.Content.TryGetBuilding(BuildKeys[_buildIndex], out BuildingDefinition definition) ||
-            !_camera.TryProjectToGround(GetViewport().GetMousePosition(), out Vector3 point))
+            !_camera.TryProjectToGround(_camera.PointerPosition, out Vector3 point))
         {
             if (_buildGhost is not null) _buildGhost.Visible = false;
             return;
@@ -728,8 +814,11 @@ public partial class RtsInputController : Node
         _buildGhost.GlobalPosition = center.ToWorld(0.22f);
         _buildGhost.Scale = new Vector3(width * GodotConversions.WorldUnitsPerBuildCell, 0.35f, height * GodotConversions.WorldUnitsPerBuildCell);
         PlacementValidation validation = ConstructionPlacement.Validate(_bridge.World, 0, SelectionArray(), definition.Id, anchorX, anchorY, _buildOrientation);
-        _buildGhostMaterial.AlbedoColor = validation.IsValid ? new Color(0.18f, 0.92f, 0.55f, 0.55f) : new Color(1f, 0.20f, 0.12f, 0.58f);
-        _buildStatus = $"{DisplayName(definition.StableKey)} — {definition.OreCost} Ore + {definition.EnergyCost} Energy / {PlacementFailureText(validation.Failure)}";
+        NetworkCommandRejection rejection = ValidateBuildCommand(definition.Id, anchorX, anchorY);
+        bool valid = validation.IsValid && rejection == NetworkCommandRejection.None;
+        _buildGhostMaterial.AlbedoColor = valid ? new Color(0.18f, 0.92f, 0.55f, 0.55f) : new Color(1f, 0.20f, 0.12f, 0.58f);
+        string reason = rejection == NetworkCommandRejection.TargetNotVisible ? RejectionText(rejection) : !validation.IsValid ? PlacementFailureText(validation.Failure) : rejection != NetworkCommandRejection.None ? RejectionText(rejection) : PlacementFailureText(PlacementFailure.None);
+        _buildStatus = $"{DisplayName(definition.StableKey)} — {definition.OreCost} Ore + {definition.EnergyCost} Energy / {reason}";
     }
 
     private void ConfirmBuildPlacement(Vector2 mousePosition)
@@ -738,13 +827,21 @@ public partial class RtsInputController : Node
             !_camera.TryProjectToGround(mousePosition, out Vector3 point)) return;
         GetBuildAnchor(point, definition, out short anchorX, out short anchorY);
         EntityId[] builders = SelectionArray();
+        if (ValidateBuildCommand(definition.Id, anchorX, anchorY) == NetworkCommandRejection.TargetNotVisible)
+        { Notify(RejectionText(NetworkCommandRejection.TargetNotVisible), false); return; }
         PlacementValidation validation = ConstructionPlacement.Validate(_bridge.World, 0, builders, definition.Id, anchorX, anchorY, _buildOrientation);
-        if (!validation.IsValid) { _buildStatus = $"{DisplayName(definition.StableKey)} — {PlacementFailureText(validation.Failure)}"; return; }
+        if (!validation.IsValid) { _buildStatus = $"{DisplayName(definition.StableKey)} — {PlacementFailureText(validation.Failure)}"; Notify(_buildStatus, false); return; }
+        NetworkCommandRejection rejection = ValidateBuildCommand(definition.Id, anchorX, anchorY);
+        if (rejection != NetworkCommandRejection.None) { Notify(RejectionText(rejection), false); return; }
         CommandModifiers modifiers = Input.IsKeyPressed(Key.Shift) ? CommandModifiers.Queue : CommandModifiers.None;
         _bridge.Enqueue(new CommandEnvelope(_bridge.World.Tick.Next(), 0, _sequence++, SimCommandType.Build, builders,
             FixVec2.FromInts(anchorX, anchorY), modifiers, contentType: definition.Id, orientation: _buildOrientation));
         if (!Input.IsKeyPressed(Key.Shift)) ExitBuildMode();
     }
+
+    private NetworkCommandRejection ValidateBuildCommand(ContentId type, short x, short y)
+        => ServerCommandValidator.Validate(_bridge!.World, 0, new CommandEnvelope(_bridge.World.Tick.Next(), 0, _sequence,
+            SimCommandType.Build, SelectionArray(), FixVec2.FromInts(x,y), contentType:type, orientation:_buildOrientation));
 
     private void CancelMostRecentSite()
     {
@@ -779,15 +876,15 @@ public partial class RtsInputController : Node
 
     private static string PlacementFailureText(PlacementFailure failure) => failure switch
     {
-        PlacementFailure.None => "Valid — left click to place",
-        PlacementFailure.CommandUnavailable => "Command unavailable until roster integration",
-        PlacementFailure.NoEligibleBuilder => "Select a Crew builder",
-        PlacementFailure.MissingPrerequisite => "Requires a completed HQ",
-        PlacementFailure.OutsideMap => "Outside map",
-        PlacementFailure.FootprintOccupied => "Footprint occupied",
-        PlacementFailure.ResourceAccessBlocked => "Resource access blocked",
-        PlacementFailure.NonBuildableTerrain => "Non-buildable terrain",
-        PlacementFailure.TerrainFeature => "Terrain feature prevents construction",
+        PlacementFailure.None => "Вільно — ЛКМ розмістити",
+        PlacementFailure.CommandUnavailable => "Споруда недоступна",
+        PlacementFailure.NoEligibleBuilder => "Виберіть Crew-будівельника",
+        PlacementFailure.MissingPrerequisite => "Потрібен готовий HQ",
+        PlacementFailure.OutsideMap => "Поза картою",
+        PlacementFailure.FootprintOccupied => "Ділянка зайнята",
+        PlacementFailure.ResourceAccessBlocked => "Блокує доступ до руди",
+        PlacementFailure.NonBuildableTerrain => "Тут не можна будувати",
+        PlacementFailure.TerrainFeature => "Перешкода на ділянці",
         PlacementFailure.NoLegalProductionExit => "No legal production exit",
         PlacementFailure.InsufficientOre => "Insufficient processed Ore",
         PlacementFailure.NoEnergyDomain => "No connected Energy Domain",
@@ -798,8 +895,8 @@ public partial class RtsInputController : Node
     private void AddMovePreview(FixVec2 target, bool queued)
     {
         Node3D marker = CreateMoveMarker(queued);
-        marker.GlobalPosition = target.ToWorld(0.09f);
         AddChild(marker);
+        marker.GlobalPosition = target.ToWorld(0.09f);
         _movePreviewMarkers.Add(marker);
         SceneTreeTimer lifetime = GetTree().CreateTimer(queued ? 0.9 : 0.65);
         lifetime.Timeout += () => RemoveMovePreview(marker);

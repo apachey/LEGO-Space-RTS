@@ -1,0 +1,58 @@
+{
+  "schema": "t086-director-chat-approval.v1",
+  "recordedDateLocal": "2026-10-14",
+  "source": {
+    "kind": "EXPLICIT_DIRECTOR_MESSAGE_IN_CURRENT_CODEX_CHAT",
+    "threadId": "01a1378e-44ad-74c2-8d54-6c4c55d34787",
+    "quote": "все виправлено",
+    "messageTimestamp": "NOT_EXPOSED",
+    "context": "Initial prompt described three approved pilots; the director explicitly clarified in the same chat that the verdict applies only to Astronaut Base. This is not a Godot receipt."
+  },
+  "constructionMethodApproved": true,
+  "requestedPilotIds": [
+    "building.ast.mb01_eagle_command_base",
+    "building.rock_raiders.ore_processing_plant",
+    "building.ali.resonance_core"
+  ],
+  "boundPilotApprovals": [
+    {
+      "stableId": "building.ast.mb01_eagle_command_base",
+      "assetVersion": "cf0a1ada511fe81c104461f8b7caf57f3c053f509cfadbd9edfcf76306f2ff64",
+      "glbSha256": "4475b9d2d2a9843277e6ba8ff696d22bb7ab360838cf2846950ce7af26b17f15",
+      "geometry": "GodotClient/InfrastructureReview/InstructionReview/Models/building.ast.mb01_eagle_command_base.connection-v2.glb",
+      "approvalKind": "DIRECTOR_CHAT_VISUAL_APPROVAL",
+      "normalGameIntegrationAuthorized": false
+    }
+  ],
+  "newCandidatesDirectorAccepted": 0,
+  "godotAcceptReceiptsCreated": 0,
+  "approvalDoesNotCoverLegacyBatch": true,
+  "directorClarification": {
+    "kind": "EXPLICIT_DIRECTOR_MESSAGE_IN_CURRENT_CODEX_CHAT",
+    "threadId": "01a1378e-44ad-74c2-8d54-6c4c55d34787",
+    "quote": "все виправлено стосувалось тільки бази астронавтів",
+    "messageTimestamp": "NOT_EXPOSED",
+    "scope": "ONLY_ASTRONAUT_BASE_CONNECTION_V2",
+    "orePlantAndResonanceCoreApproved": false
+  },
+  "excludedPilotApprovals": [
+    {
+      "stableId": "building.rock_raiders.ore_processing_plant",
+      "latestLocatedVersion": "d61891e74f1c7fd1619999013060632ba47b1d23148fd396dee7c5914e492d42",
+      "latestLocatedGlbSha256": "59527c64e3ba57ae968cf63e0c7c0d9ffc0a9ef1002fad440993a173945e70d6",
+      "repositoryStatus": "INCOMPLETE_SHAFT_HOLE_AXIS_MISMATCH",
+      "approvalBinding": "NOT_APPROVED_DIRECTOR_SCOPE_CLARIFIED",
+      "preservedHistoricalModel": "GodotClient/InfrastructureReview/Examples/Models/building.rock_raiders.ore_processing_plant.glb"
+    },
+    {
+      "stableId": "building.ali.resonance_core",
+      "latestLocatedVersion": "db56492e14b346adcb5b7e97c10bcc3d3937f3706c04605c29d3dd5c73aa8970",
+      "latestLocatedGlbSha256": "e41fb4e587c04e67d3ca5e0a42e15f3abfd3e68db065c0ffe816ade7ad155278",
+      "repositoryStatus": "INCOMPLETE_RESTRAINT_HOLE_SPAN_MISMATCH",
+      "approvalBinding": "NOT_APPROVED_DIRECTOR_SCOPE_CLARIFIED",
+      "preservedHistoricalModel": "GodotClient/InfrastructureReview/Examples/Models/building.ali.resonance_core.glb"
+    }
+  ],
+  "unresolvedPilotBindings": [],
+  "preservedPriorRecord": "Artifacts/T086-Production-2026-10-14/DirectorClarification/Before/Content/Presentation/t086-director-chat-approval-2026-10-14.json"
+}

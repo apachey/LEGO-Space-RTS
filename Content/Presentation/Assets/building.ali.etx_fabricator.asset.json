@@ -1,0 +1,418 @@
+{
+  "stableId": "building.ali.etx_fabricator",
+  "variant": "ground",
+  "fileId": "building.ali.etx_fabricator",
+  "decorations": 4,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Фабрикатор ETX",
+  "faction": "Aliens",
+  "constructionApproach": "ORIGINAL_LEGO_CONSTRUCTION",
+  "sourceClassification": "NEW GAME CONTENT",
+  "sourceSets": [
+    "7691",
+    "7690"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7691",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4516029.pdf",
+          "pageCount": 76,
+          "sha256": "2a6d4ddeac8fd1b67fa0a405fa623a4de15369db8458a27fb923666779752e8f"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-27",
+          "evidence": "Astronaut extraction station; supporting opposition evidence."
+        },
+        {
+          "pages": "28-49",
+          "evidence": "Large circular Mothership carrier hull, open central machinery channel, lime conduits, docking hardpoints and long multi-blade tail."
+        },
+        {
+          "pages": "50-56",
+          "evidence": "Two mirrored narrow seated weapon craft are built as independent modules for the carrier."
+        },
+        {
+          "pages": "57-63",
+          "evidence": "A long lime-conduit front/central craft is assembled independently and docked into the carrier's open machinery channel."
+        },
+        {
+          "pages": "64-67",
+          "evidence": "Two disc-like alien jetpack modules are built separately, accept individual aliens and dock at the carrier's outer wing/arm ends."
+        },
+        {
+          "pages": "68",
+          "evidence": "Completed assembled Mothership shows the central/front craft, both seated side craft and both outer jetpack modules docked simultaneously; all pilot locations are exposed rather than inside a sealed crew cabin."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p43-49",
+        "rear": "VERIFIED p44-49",
+        "leftRight": "VERIFIED p28-49",
+        "top": "VERIFIED p28-49",
+        "threeQuarter": "VERIFIED cover and p43-50",
+        "undersideInterior": "VERIFIED p28-48 staged circular frame; interior remains open rather than enclosed",
+        "mechanism": "VERIFIED p50-67 detachable subcraft and capture/weapon pods; carrier launch cycle remains partial"
+      },
+      "findings": [
+        "The Mothership is one huge flattened circular black carrier interrupted by a visible central machinery channel rather than a sealed saucer.",
+        "Several long black and translucent-lime tail blades extend from one side, preventing a rotationally symmetric disc silhouette.",
+        "Its separately assembled front craft, two seated side craft and two jetpack modules are contained/docked parts of the flagship presentation: they establish how the single Mothership can open, unfold and expose internal craft bays rather than defining separate Mothership entities.",
+        "Pages 63 and 68 show an exposed Alien in the central/front craft; page 68 shows one exposed Alien in each side seat, while pages 67-68 show that each outer disc-like jetpack accepts its own figure. These are source crew placements, not a five-unit gameplay capacity or a production queue."
+      ],
+      "openGaps": [
+        "The manual proves docked subcraft but not the game's launch/recovery timing, unfolding sequence, reinforcement function or Charge-support state; all require a single-unit carrier contract.",
+        "Training eligible Alien units inside the Mothership is a game-director proposal. The exact roster, cost, build time, capacity interaction and whether production requires an unfolded state remain unresolved gameplay decisions and are not locked by T082."
+      ]
+    },
+    {
+      "setId": "7690",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523177.pdf",
+          "pageCount": 76,
+          "sha256": "42fe89e0b0996a36104423ba2b62964456f09933285ce8c1d692aaa441d6e700"
+        },
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523179.pdf",
+          "pageCount": 76,
+          "sha256": "f9ae107d1a5b5258c0b9390734fc5ed02a20e58c969cb527423e6090becedcd3"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "book 1, 3-15",
+          "evidence": "Complete compact Alien scout craft with paired curved outer lobes, central open pilot/tool frame, lime arches and long rear fin."
+        },
+        {
+          "pages": "book 1, 16-75; book 2, 2-72",
+          "evidence": "Astronaut command base, gantry and shuttle; supporting containment/docking opposition evidence, not small-craft geometry."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED book 1 p12-15",
+        "rear": "PARTIAL book 1 p10-15",
+        "leftRight": "VERIFIED book 1 p3-15",
+        "top": "VERIFIED book 1 p3-15",
+        "threeQuarter": "VERIFIED cover and book 1 p12-15",
+        "undersideInterior": "VERIFIED book 1 p3-12 staged open frame",
+        "mechanism": "PARTIAL book 1 p12-15 flexible conduits and weapon mounts; no locomotion sequence"
+      },
+      "findings": [
+        "The scout uses two broad curved black lobes around an exposed central operator/tool frame, producing a broken crescent silhouette.",
+        "Paired lime conduits arch forward over the center while several small yellow emitters remain distributed across the lobes.",
+        "One long lime rear fin gives the otherwise round craft a strong directional tail."
+      ],
+      "openGaps": [
+        "The source does not establish whether the consolidated Razor/Servitor family retains the tail fin, distributed emitters or central exposed operator, so those choices must be resolved in the cross-source construction map."
+      ]
+    }
+  ],
+  "designVersion": "dd43ec4a5666459833e048b1891917c6a7aeeb1b3cd25fb85ac027c3c461c28d",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "c6917964c1fe27515e6b01f4d7b372802b79e9c9b4135590ebf53f2eb584a077",
+  "sourceBlend": "ArtSource/M85/building.ali.etx_fabricator/building.ali.etx_fabricator.blend",
+  "parts": 323,
+  "moulds": [
+    "2412b",
+    "3001",
+    "3003",
+    "3020",
+    "3022",
+    "3031",
+    "3039",
+    "3040b",
+    "3062b",
+    "3068b",
+    "3070b",
+    "32062",
+    "3298",
+    "3700",
+    "3702",
+    "3713",
+    "3894",
+    "3937",
+    "3938",
+    "3941",
+    "4032a",
+    "4589",
+    "47974",
+    "61485",
+    "61678"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 196778,
+      "drawSurfaces": 26,
+      "parts": 323,
+      "coincidentFacesRemoved": 1840,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 140233,
+      "drawSurfaces": 26,
+      "parts": 323,
+      "coincidentFacesRemoved": 552,
+      "collapsedReductionSliversRemoved": 10,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 55335,
+      "drawSurfaces": 19,
+      "parts": 317,
+      "coincidentFacesRemoved": 235,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 4
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -4.480000019073486,
+        -5.119999885559082,
+        0.0
+      ],
+      "max": [
+        5.415692329406738,
+        3.743999719619751,
+        3.075103998184204
+      ]
+    },
+    "Combat": {
+      "min": [
+        -4.480000019073486,
+        -5.119999885559082,
+        0.0
+      ],
+      "max": [
+        5.415692329406738,
+        3.743999719619751,
+        3.0749189853668213
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -4.480000019073486,
+        -5.119999885559082,
+        0.0
+      ],
+      "max": [
+        5.415692329406738,
+        3.743999719619751,
+        3.076361894607544
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "111111",
+    "111111",
+    "111111",
+    "111111",
+    "111111",
+    "111111"
+  ],
+  "productionExit": {
+    "width": 3,
+    "depth": 3,
+    "largestFootprint": "Small"
+  },
+  "root": "Asset_EtxFabricator",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_FeedArmLeft": {
+      "position": [
+        -11,
+        -4,
+        7
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_FeedArmLeftElbow": {
+      "position": [
+        -4.106345728914544,
+        -4,
+        8.215537243668512
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 6,
+      "parent": "Pivot_FeedArmLeft"
+    },
+    "Pivot_FeedArmRight": {
+      "position": [
+        11,
+        -8,
+        8
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_FeedArmRightElbow": {
+      "position": [
+        15.92403876506104,
+        -8,
+        8.868240888334652
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 6,
+      "parent": "Pivot_FeedArmRight"
+    }
+  },
+  "sockets": {
+    "Socket_Assembly": [
+      0,
+      -2,
+      1
+    ],
+    "Socket_ResourceReceive": [
+      0,
+      -15,
+      1
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      10.868240888334652
+    ],
+    "Socket_ProductionExit": [
+      -3.125,
+      18.75,
+      0
+    ],
+    "Socket_AudioOperations": [
+      -11,
+      -4,
+      7
+    ],
+    "Socket_Lamp": [
+      0,
+      -9.0,
+      2
+    ]
+  },
+  "notes": [
+    "2 exact coincident helper placements consolidated into single physical parts before export.",
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ProductionSystem.cs",
+      "fields": "Production.Count/SpawnBlocked; ProductionQueueItem.TotalTicks/RemainingTicks/RapidFabricationUsed",
+      "use": "Object-specific assembly/release; no extra production time.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Ecs/Components.cs",
+      "fields": "ResourceReceiver.AcceptedType/PendingHauledAmount; ResourceBank.Type/ProcessedAmount; ResourceCarrier.Type/Amount",
+      "use": "Delivery/process cue only when legal receiver event/state exists; content role alone does not prove runtime receiver registration.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Одне плече перевіряє clamp над edge, інше спокійно стоїть. Channel порожній без production job; living conduit не пульсує всім корпусом.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Одне плече перевіряє clamp над edge, інше спокійно стоїть. Channel порожній без production job; living conduit не пульсує всім корпусом.",
+    "working": "Feed arms із shoulder/elbow pin hinges підносять decorative shell module до assembly cradle. Clamps підтримують модуль, lime conduit має slack біля elbow. RapidFabrication змінює читаний ритм/інтенсивність, але не додає timer чи autonomous actor.",
+    "disabled": "Контактні feed-cues зупинені; open channel лишається видимим. SpawnBlocked показує held finished silhouette та stop-mark, не безперервне повторне виробництво.",
+    "damaged": "Відривається один arm guard, destruction розводить low hull halves та відкриває сухі supports.",
+    "destroyed": "Відривається один arm guard, destruction розводить low hull halves та відкриває сухі supports."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.ali.etx_fabricator",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_aliens_etx_fabricator.png",
+      "sha256": "f8d3c57138166e364a239476a78d6ffd1de4e8758b9c23af75d4be7fa4137b45",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C46",
+      "name": "ETX Fabricator",
+      "faction": "Aliens",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Випуск Servitor, Razor Skimmer та Alien Jet; light production і чинний Rapid Fabrication.",
+  "constraints": "Не створювати mini-Servitor work entities під час assembly. Exact donor joints/parts ще не доведені.",
+  "mechanismDescription": "Feed arms із shoulder/elbow pin hinges підносять decorative shell module до assembly cradle. Clamps підтримують модуль, lime conduit має slack біля elbow. RapidFabrication змінює читаний ритм/інтенсивність, але не додає timer чи autonomous actor.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {},
+  "assetVersion": "fefb3a4590c3df76809d86b5788a65adda25cb51a4e44e792ef98be182ce4ea6",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.ali.etx_fabricator/building.ali.etx_fabricator.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "fefb3a4590c3df76809d86b5788a65adda25cb51a4e44e792ef98be182ce4ea6",
+    "limitations": []
+  }
+}

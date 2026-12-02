@@ -1,3 +1,4 @@
+using System;
 using System.Diagnostics;
 
 namespace LegoSpaceRTS.SimCore
@@ -92,9 +93,17 @@ public sealed class SimulationRunner
     }
 
     public void StepOneTick()
+        => StepOneTick(null);
+
+    /// <summary>Read-only diagnostic observer; not serialized and never used for decisions.</summary>
+    public void StepOneTick(Action<string, SimulationWorld>? observer)
     {
         World.Tick = World.Tick.Next();
-        for (int i = 0; i < _systems.Length; i++) _systems[i].Step(World);
+        for (int i = 0; i < _systems.Length; i++)
+        {
+            _systems[i].Step(World);
+            observer?.Invoke(_systems[i].GetType().Name, World);
+        }
     }
 
     /// <summary>Development-only timing path. Stopwatch values never influence authoritative state.</summary>

@@ -1,0 +1,484 @@
+{
+  "stableId": "building.rock_raiders.engineering_workshop",
+  "variant": "ground",
+  "fileId": "building.rock_raiders.engineering_workshop",
+  "decorations": 4,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Інженерна майстерня",
+  "faction": "RockRaiders",
+  "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+  "sourceClassification": "COMPOSITE-ADAPTATION",
+  "sourceSets": [
+    "4940",
+    "4970",
+    "4990"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "4940",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4128317.pdf",
+          "pageCount": 24,
+          "sha256": "893e7639981954dfb4dcb329caa5f2fda001134707c16397e40988049e98c072"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-12",
+          "evidence": "Two mirrored ski-foot/leg modules and their shared upper bridge are assembled independently."
+        },
+        {
+          "pages": "13-22",
+          "evidence": "Long central drill craft body, cockpit cage, rear wheel/tool mass and drill boom are built as a separate module."
+        },
+        {
+          "pages": "23-24",
+          "evidence": "Upper drill module is mounted across the paired leg modules; final operator-scale three-quarter view."
+        }
+      ],
+      "viewCoverage": {
+        "front": "PARTIAL p1 and p24",
+        "rear": "PARTIAL p18-22",
+        "leftRight": "VERIFIED p13-24 construction rotation",
+        "top": "VERIFIED p13-23",
+        "threeQuarter": "VERIFIED p1 and p23-24",
+        "undersideInterior": "VERIFIED p2-16 staged subassemblies",
+        "mechanism": "PARTIAL p23 module connection; gait and drill motion not demonstrated"
+      },
+      "findings": [
+        "The recognizable walker is a bridge between two mirrored planted foot modules, not a wheeled chassis with decorative legs.",
+        "The drill/cockpit body is a removable longitudinal module carried above the feet.",
+        "The long drill is structurally balanced by rear wheel/equipment mass and a high open cage."
+      ],
+      "openGaps": [
+        "The manual proves modular construction but not a walking gait; leg articulation and contact phases remain an explicit adaptation decision."
+      ]
+    },
+    {
+      "setId": "4970",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4129264.pdf",
+          "pageCount": 36,
+          "sha256": "21c5d295b105a36c967740bdac29965b73c58946601a1e7542bae3a547475c5d"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-11",
+          "evidence": "Long forked chassis and independently built front control side modules."
+        },
+        {
+          "pages": "12-26",
+          "evidence": "Motor block, raised frame, cockpit cage, cargo deck and flexible power/tool routing."
+        },
+        {
+          "pages": "27-33",
+          "evidence": "Overhead tool/light beam, drill subassembly, wheel/light modules and final machine assembly."
+        },
+        {
+          "pages": "34-36",
+          "evidence": "Drill motor operation/safety evidence and final mechanism instructions."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p1 and p29-34",
+        "rear": "PARTIAL p21-26",
+        "leftRight": "VERIFIED p2-34 construction sequence",
+        "top": "VERIFIED p2-33",
+        "threeQuarter": "VERIFIED p1 and p29-33",
+        "undersideInterior": "VERIFIED p2-20 chassis and motor build",
+        "mechanism": "VERIFIED p27-36 drill drive, wheel modules and movable tool/light assembly"
+      },
+      "findings": [
+        "The vehicle is a long open industrial chassis wrapped around motor, cargo and tool systems rather than a solid armored hull.",
+        "The powered drill projects far beyond the front cage and is mechanically connected to the internal motor.",
+        "Four huge wheels are separate side modules; the raised work-light/tool beam forms a second skyline above the drill."
+      ],
+      "openGaps": [
+        "A strict orthogonal rear photograph remains desirable for final cargo and cable clearance."
+      ]
+    },
+    {
+      "setId": "4990",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4129017.pdf",
+          "pageCount": 43,
+          "sha256": "eccfc7b81cc9799637011e45b143d87cac6a23ebe49d2fec4f0a42b322f66dae"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-7",
+          "evidence": "Small work vehicles, crystal handling and compact workstation modules."
+        },
+        {
+          "pages": "8-10",
+          "evidence": "Tall illuminated machinery/power tower with open service access."
+        },
+        {
+          "pages": "11-19",
+          "evidence": "Long articulated crane/tool boom mounted to the tower and used for rock handling."
+        },
+        {
+          "pages": "20-29",
+          "evidence": "Open vehicle-width gantry/workshop with sloped supports, lamps and overhead rails."
+        },
+        {
+          "pages": "30-34",
+          "evidence": "Conveyor/processing module attaches to the gantry and completes a visible material route."
+        },
+        {
+          "pages": "35-40",
+          "evidence": "Modules connect across an irregular rock worksite base rather than a sealed building shell."
+        },
+        {
+          "pages": "41-43",
+          "evidence": "Final product photography supplies overall skyline, module spacing and worksite context."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p41-43",
+        "rear": "PARTIAL p35-43",
+        "leftRight": "VERIFIED p35-43",
+        "top": "VERIFIED p35-40",
+        "threeQuarter": "VERIFIED p1 and p41-43",
+        "undersideInterior": "VERIFIED p2-40 staged module and base construction",
+        "mechanism": "VERIFIED p11-19 crane/tool boom; PARTIAL p20-34 gantry/conveyor service path"
+      },
+      "findings": [
+        "HQ identity comes from a loose network of independently readable work modules on an uneven base, not from a single enclosed headquarters block.",
+        "Tower, articulated crane, open vehicle gantry and conveyor/processing path establish the reusable infrastructure grammar.",
+        "Entrances and service lanes remain physically open and minifigure/vehicle scaled."
+      ],
+      "openGaps": [
+        "The manual supports modular industrial functions but does not assign the game's exact Ore Plant, Power Station, Service Bay or Workshop boundaries; those remain explicit canonical adaptations."
+      ]
+    }
+  ],
+  "designVersion": "d319701747ba51b2a8d174e7f2b91887e361b742d8cbe9163bf5cdda7cafa758",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "1bb963d34eb034ffb505004e2208001fe0effdd451242a40c07eb10659091549",
+  "sourceBlend": "ArtSource/M85/building.rock_raiders.engineering_workshop/building.rock_raiders.engineering_workshop.blend",
+  "parts": 378,
+  "moulds": [
+    "2412b",
+    "2449",
+    "3001",
+    "3003",
+    "3020",
+    "3031",
+    "3034",
+    "3035",
+    "3039",
+    "3062b",
+    "3068b",
+    "3070b",
+    "32062",
+    "3648b",
+    "3700",
+    "3702",
+    "3713",
+    "3894",
+    "3937",
+    "3938",
+    "3941",
+    "3960",
+    "4032a",
+    "4070",
+    "4476",
+    "4589",
+    "4873",
+    "6019",
+    "6141"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 387564,
+      "drawSurfaces": 24,
+      "parts": 378,
+      "coincidentFacesRemoved": 12150,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 263752,
+      "drawSurfaces": 24,
+      "parts": 378,
+      "coincidentFacesRemoved": 2773,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 103974,
+      "drawSurfaces": 19,
+      "parts": 374,
+      "coincidentFacesRemoved": 1929,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 13
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -7.999999523162842,
+        -6.399999618530273,
+        -0.19200000166893005
+      ],
+      "max": [
+        7.999999523162842,
+        3.8399999141693115,
+        7.104000091552734
+      ]
+    },
+    "Combat": {
+      "min": [
+        -7.999999523162842,
+        -6.399999618530273,
+        -0.19200000166893005
+      ],
+      "max": [
+        7.999999523162842,
+        3.8399999141693115,
+        7.104000091552734
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -7.999999523162842,
+        -6.399999618530273,
+        -0.19200000166893005
+      ],
+      "max": [
+        7.999999523162842,
+        3.8399999141693115,
+        7.104000091552734
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111"
+  ],
+  "productionExit": {
+    "width": 5,
+    "depth": 5,
+    "largestFootprint": "Huge"
+  },
+  "root": "Asset_EngineeringWorkshop",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_HeavyGantry": {
+      "position": [
+        0,
+        -10,
+        19
+      ],
+      "axis": "Y",
+      "mode": "translate",
+      "amplitude": 2,
+      "period": 7,
+      "parent": "fixed"
+    },
+    "Pivot_LiftRig": {
+      "position": [
+        0,
+        -10,
+        18
+      ],
+      "axis": "Z",
+      "mode": "translate",
+      "amplitude": 1.2,
+      "period": 7,
+      "parent": "Pivot_HeavyGantry"
+    },
+    "Pivot_ToolRig": {
+      "position": [
+        -16.0,
+        0,
+        8
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_ToolRigElbow": {
+      "position": [
+        -9.106345728914544,
+        0,
+        9.215537243668512
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 6,
+      "parent": "Pivot_ToolRig"
+    }
+  },
+  "sockets": {
+    "Socket_Lamp": [
+      16.0,
+      5.75,
+      18.7
+    ],
+    "Socket_HeavyAssembly": [
+      0,
+      -4,
+      2
+    ],
+    "Socket_Worksite": [
+      0,
+      -24.0,
+      1
+    ],
+    "Socket_Interaction": [
+      -19,
+      8,
+      2
+    ],
+    "Socket_LiftVfx": [
+      0,
+      -10,
+      13
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      24
+    ],
+    "Socket_ProductionExit": [
+      -3.125,
+      25.0,
+      0
+    ],
+    "Socket_AudioGantry": [
+      0,
+      -10,
+      19
+    ]
+  },
+  "notes": [
+    "8 exact coincident helper placements consolidated into single physical parts before export.",
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ProductionSystem.cs",
+      "fields": "Production.Count/SpawnBlocked; ProductionQueueItem.TotalTicks/RemainingTicks/RapidFabricationUsed",
+      "use": "Object-specific assembly/release; no extra production time.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ResearchSystem.cs",
+      "fields": "ResearchJob.TotalTicks/RemainingTicks; completed research IDs",
+      "use": "Object-specific research display; no invented unlock.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Порожній підвіс перевіряє натяг, мала сервісна головка обслуговує власний стенд. Високий кран переважно стоїть — це важка машина, а не карусель.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Порожній підвіс перевіряє натяг, мала сервісна головка обслуговує власний стенд. Високий кран переважно стоїть — це важка машина, а не карусель.",
+    "working": "Подвійний рейковий візок переносить траверсу; двоточковий трос піднімає модуль без неможливого перевороту. Після опускання інструментальна стріла коротко приєднує вузол і повертається. Для авіатранспорту показувати модулі ротора на боковому стелажі, але не запускати самостійний ігровий об’єкт.",
+    "disabled": "Вантаж зупиняється на підвісі; показати механічний стопор на візку. Затримка виробництва та заблокований випуск читаються різними сигналами.",
+    "damaged": "Спершу пошкоджуються зовнішній інструмент і стелаж; при знищенні ферма ламається великими вузлами, зберігаючи відмінну від штабу форму уламків.",
+    "destroyed": "Спершу пошкоджуються зовнішній інструмент і стелаж; при знищенні ферма ламається великими вузлами, зберігаючи відмінну від штабу форму уламків."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.rock_raiders.engineering_workshop",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_rock_raiders_engineering_workshop.png",
+      "sha256": "7eb37751cb0efd9168176cf05a12213622159e4f06555cf1704c9de39e5ca938",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C13",
+      "name": "Engineering Workshop",
+      "faction": "RockRaiders",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Важке виробництво Drill Craft, Granite Grinder, Chrome Crusher і Tunnel Transport; промислові дослідження.",
+  "constraints": "Повна повітряна/наземна clearance Tunnel Transport — пізніша T086 перевірка. Видима підготовка не затримує spawn.",
+  "mechanismDescription": "Подвійний рейковий візок переносить траверсу; двоточковий трос піднімає модуль без неможливого перевороту. Після опускання інструментальна стріла коротко приєднує вузол і повертається. Для авіатранспорту показувати модулі ротора на боковому стелажі, але не запускати самостійний ігровий об’єкт.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {
+    "Socket_LiftVfx": "Pivot_LiftRig"
+  },
+  "assetVersion": "91f8151eab564e3d1bbc92f8aa51608a4570f524a3a9c76f9fc78a04fc1da44c",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.rock_raiders.engineering_workshop/building.rock_raiders.engineering_workshop.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "91f8151eab564e3d1bbc92f8aa51608a4570f524a3a9c76f9fc78a04fc1da44c",
+    "limitations": []
+  }
+}

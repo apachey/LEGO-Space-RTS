@@ -355,10 +355,11 @@ def rebuild():
                     proxy_groups[part["proxy_cluster"]].append(part["source_part"])
             manifests[f"{sid}:{tid}"] = {"set": sid, "target": tid, "status": "CANDIDATE_NOT_AUTHORIZED",
                 "production_authorized": False, "source_file_sha256": model["source_file_sha256"],
+                "production_gates": [gate for gate in resolver.validated_production_gates(research)
+                    if gate['set'] == sid and set(gate['source_parts']).intersection(included_ids)],
                 "research_composite_allocations": [allocation | {
                     "target_source_parts": [pid for pid in allocation['source_parts'] if pid in included_ids],
-                    "scope_status": "OWNED_BY_TARGET" if set(allocation['source_parts']) <= included_ids
-                                    else "UNRESOLVED_SPLIT_SCOPE",
+                    "scope_status": resolver.manifest_allocation_scope(allocation, included_ids),
                     "production_authorized": False}
                     for allocation in resolver.materialized_allocations(research)
                     if allocation['set'] == sid and set(allocation['source_parts']).intersection(included_ids)],

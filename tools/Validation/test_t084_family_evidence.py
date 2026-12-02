@@ -97,6 +97,8 @@ class FamilyEvidence(unittest.TestCase):
             self.assertIn(record,new['part_resolutions'])
 
     def test_real_manifest_composites_do_not_approve_or_drop_parts(self):
+        from t084_grabber_pair_evidence import validate_allocations as validate_grabber_pairs
+        paired_ids=validate_grabber_pairs(r.current_evidence())
         manifest=w.read(w.OUT/'reviewed-production-manifest-candidates.json')
         before=w.read(f.FOLDER/'before-reviewed-production-manifest-candidates.json')
         self.assertEqual(len(manifest['manifests']),34)
@@ -108,8 +110,23 @@ class FamilyEvidence(unittest.TestCase):
             self.assertEqual(set(ids),set(previous));self.assertEqual(len(ids),len(set(ids)))
             allocated=[]
             for a in m['research_composite_allocations']:
-                self.assertFalse(a['production_authorized']);self.assertEqual(a['canonical_quantity'],1)
-                self.assertEqual(a['scope_status'],'OWNED_BY_TARGET')
+                self.assertFalse(a['production_authorized'])
+                self.assertEqual(a['canonical_quantity'],2 if a['id'] in paired_ids else 1)
+                if a['id'] in paired_ids:
+                    self.assertEqual(a['official_quantity'],2)
+                    self.assertEqual(len(a['individual_slots']),2)
+                    self.assertEqual(len(a['shared_interface_source_parts']),1)
+                if a['scope_status']=='SHARED_INTEGRAL_ALLOCATION':
+                    self.assertIn(a['id'],{'7316:installed13L:0','7316:installed13L:1'})
+                    included={p['source_part'] for p in m['included_source_parts']}
+                    excluded={p['source_part'] for p in m['excluded_or_pending_source_parts']}
+                    self.assertEqual(set(a['target_source_parts']),set(a['included_endpoint_source_parts']))
+                    self.assertTrue(set(a['included_endpoint_source_parts']) <= included)
+                    self.assertTrue(set(a['excluded_diagnostic_source_parts']) <= excluded)
+                    self.assertEqual(set(a['source_parts']),set(a['included_endpoint_source_parts'])|set(a['excluded_diagnostic_source_parts']))
+                    r.validate_shared_integral_allocations(r.current_evidence())
+                else:
+                    self.assertEqual(a['scope_status'],'OWNED_BY_TARGET')
                 allocated.extend(a['source_parts'])
             self.assertEqual(len(allocated),len(set(allocated)))
         tread=next(m for m in manifest['manifests'].values() if m['set']=='7697')

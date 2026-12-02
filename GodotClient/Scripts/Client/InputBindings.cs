@@ -13,7 +13,14 @@ public static class InputBindings
         BindKey("camera_rotate_left", Key.Comma);
         BindKey("camera_rotate_right", Key.Period);
         BindKey("camera_reset", Key.Home);
+        BindKey("camera_zoom_in", Key.Equal);
+        BindKey("camera_zoom_out", Key.Minus);
         BindKey("command_move", Key.M);
+        BindKey("command_attack", Key.A);
+        BindKey("command_gather", Key.G);
+        BindKey("command_interact", Key.E);
+        BindKey("selection_center", Key.C);
+        BindKey("command_cancel", Key.Escape);
         BindKey("command_stop", Key.S);
         BindKey("command_hold", Key.H);
         BindKey("command_load", Key.L);

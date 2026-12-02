@@ -1,0 +1,366 @@
+{
+  "stableId": "building.ali.power_coupler",
+  "variant": "ground",
+  "fileId": "building.ali.power_coupler",
+  "decorations": 4,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Енергетичний сполучник",
+  "faction": "Aliens",
+  "constructionApproach": "ORIGINAL_LEGO_CONSTRUCTION",
+  "sourceClassification": "NEW GAME CONTENT",
+  "sourceSets": [
+    "7691",
+    "7646"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7691",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4516029.pdf",
+          "pageCount": 76,
+          "sha256": "2a6d4ddeac8fd1b67fa0a405fa623a4de15369db8458a27fb923666779752e8f"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-27",
+          "evidence": "Astronaut extraction station; supporting opposition evidence."
+        },
+        {
+          "pages": "28-49",
+          "evidence": "Large circular Mothership carrier hull, open central machinery channel, lime conduits, docking hardpoints and long multi-blade tail."
+        },
+        {
+          "pages": "50-56",
+          "evidence": "Two mirrored narrow seated weapon craft are built as independent modules for the carrier."
+        },
+        {
+          "pages": "57-63",
+          "evidence": "A long lime-conduit front/central craft is assembled independently and docked into the carrier's open machinery channel."
+        },
+        {
+          "pages": "64-67",
+          "evidence": "Two disc-like alien jetpack modules are built separately, accept individual aliens and dock at the carrier's outer wing/arm ends."
+        },
+        {
+          "pages": "68",
+          "evidence": "Completed assembled Mothership shows the central/front craft, both seated side craft and both outer jetpack modules docked simultaneously; all pilot locations are exposed rather than inside a sealed crew cabin."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p43-49",
+        "rear": "VERIFIED p44-49",
+        "leftRight": "VERIFIED p28-49",
+        "top": "VERIFIED p28-49",
+        "threeQuarter": "VERIFIED cover and p43-50",
+        "undersideInterior": "VERIFIED p28-48 staged circular frame; interior remains open rather than enclosed",
+        "mechanism": "VERIFIED p50-67 detachable subcraft and capture/weapon pods; carrier launch cycle remains partial"
+      },
+      "findings": [
+        "The Mothership is one huge flattened circular black carrier interrupted by a visible central machinery channel rather than a sealed saucer.",
+        "Several long black and translucent-lime tail blades extend from one side, preventing a rotationally symmetric disc silhouette.",
+        "Its separately assembled front craft, two seated side craft and two jetpack modules are contained/docked parts of the flagship presentation: they establish how the single Mothership can open, unfold and expose internal craft bays rather than defining separate Mothership entities.",
+        "Pages 63 and 68 show an exposed Alien in the central/front craft; page 68 shows one exposed Alien in each side seat, while pages 67-68 show that each outer disc-like jetpack accepts its own figure. These are source crew placements, not a five-unit gameplay capacity or a production queue."
+      ],
+      "openGaps": [
+        "The manual proves docked subcraft but not the game's launch/recovery timing, unfolding sequence, reinforcement function or Charge-support state; all require a single-unit carrier contract.",
+        "Training eligible Alien units inside the Mothership is a game-director proposal. The exact roster, cost, build time, capacity interaction and whether production requires an unfolded state remain unresolved gameplay decisions and are not locked by T082."
+      ]
+    },
+    {
+      "setId": "7646",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4534848.pdf",
+          "pageCount": 76,
+          "sha256": "15aba2ed35ddc960572d1c1b79ecedb81fb5e8d6a549ffbdfb47f75d4a6487d0"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-27",
+          "evidence": "Astronaut equipment and figures; supporting opposition evidence."
+        },
+        {
+          "pages": "29-50",
+          "evidence": "Long central Infiltrator craft with split nose, exposed crew/tool bay, red weapon tips and lime conduits."
+        },
+        {
+          "pages": "51-67",
+          "evidence": "Two independent curved side modules attach to the central craft and receive weapons, cables and flexible lime conduits."
+        },
+        {
+          "pages": "68",
+          "evidence": "Explicit conversion: both curved side modules and the long forward hull rotate downward into a planted three-leg walker."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p49-50 and p67-68",
+        "rear": "VERIFIED p47-50 and p67-68",
+        "leftRight": "VERIFIED p29-68",
+        "top": "VERIFIED p29-67",
+        "threeQuarter": "VERIFIED cover and p49-50/p67-68",
+        "undersideInterior": "VERIFIED p29-67 staged modules",
+        "mechanism": "VERIFIED p68 craft-to-three-leg walker conversion; gait and weapon cycle remain partial"
+      },
+      "findings": [
+        "Infiltrator flight state is a long central two-seat craft flanked by two separately built crescent modules.",
+        "The walker has three planted members, not a generic four- or six-legged spider: the two curved side modules and the long split nose rotate downward.",
+        "Flexible lime conduits visibly link the crew/energy core to the moving side modules, making the transformation mechanical rather than magical."
+      ],
+      "openGaps": [
+        "The source proves the large rotations but not a continuous gait, stable planted attack pose, heavy-target weapon path or detector sweep; those remain explicit production motion contracts."
+      ]
+    }
+  ],
+  "designVersion": "a39ff17ddbcecf96d1108683b9d1f7097eedbd9bb2479cf39dc0f7b4ecdee030",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "20e067ab02eaed19cf81aacfa6205d13c05e38fb49630bfd5c11440860bcf367",
+  "sourceBlend": "ArtSource/M85/building.ali.power_coupler/building.ali.power_coupler.blend",
+  "parts": 100,
+  "moulds": [
+    "3003",
+    "3022",
+    "3031",
+    "30382",
+    "3039",
+    "3062b",
+    "3068b",
+    "3070b",
+    "3298",
+    "3894",
+    "3941",
+    "3960",
+    "4032a",
+    "6141",
+    "61678"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 79926,
+      "drawSurfaces": 18,
+      "parts": 100,
+      "coincidentFacesRemoved": 0,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 54969,
+      "drawSurfaces": 18,
+      "parts": 100,
+      "coincidentFacesRemoved": 37,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 24550,
+      "drawSurfaces": 14,
+      "parts": 98,
+      "coincidentFacesRemoved": 31,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -2.880000114440918,
+        -1.9199999570846558,
+        0.0
+      ],
+      "max": [
+        2.880000114440918,
+        2.1439998149871826,
+        4.808909893035889
+      ]
+    },
+    "Combat": {
+      "min": [
+        -2.880000114440918,
+        -1.9199999570846558,
+        0.0
+      ],
+      "max": [
+        2.880000114440918,
+        2.1439998149871826,
+        4.808909893035889
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -2.880000114440918,
+        -1.9199999570846558,
+        0.0
+      ],
+      "max": [
+        2.880000114440918,
+        2.1439998149871826,
+        4.808909893035889
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "1111",
+    "1111",
+    "1111",
+    "1111"
+  ],
+  "productionExit": null,
+  "root": "Asset_PowerCoupler",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_CouplerLeft": {
+      "position": [
+        -5,
+        0,
+        3.2
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 7,
+      "period": 10,
+      "parent": "fixed"
+    },
+    "Pivot_CouplerRight": {
+      "position": [
+        5,
+        0,
+        3.2
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 7,
+      "period": 10,
+      "parent": "fixed"
+    }
+  },
+  "sockets": {
+    "Socket_Energy": [
+      0,
+      0,
+      2
+    ],
+    "Socket_CouplerLeft": [
+      -5,
+      0,
+      3.2
+    ],
+    "Socket_CouplerRight": [
+      5,
+      0,
+      3.2
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      10.2
+    ],
+    "Socket_AudioOperations": [
+      -5,
+      0,
+      3.2
+    ],
+    "Socket_Lamp": [
+      0,
+      -6.0,
+      2
+    ]
+  },
+  "notes": [
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    }
+  ],
+  "states": {
+    "idle": "Мала несинхронна regulation-корекція, потім довга stable generation поза. Дуги лишаються впізнаваними.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Мала несинхронна regulation-корекція, потім довга stable generation поза. Дуги лишаються впізнаваними.",
+    "working": "Дуги обертаються навколо lower pin hinges до operating focus angle і защіпаються у fixed stops. Під час роботи малий regulation-vane робить коротку корекцію, conductor не левітує й не розтягується. Енергія читається в одному bounded signal, не в emission всіх lime parts.",
+    "disabled": "Grid brownout не вимикає власну Energy generation. Повний collapse signal лише при власному non-operational state.",
+    "damaged": "Пошкоджена дуга втрачає outer panel, destruction conductor лишається прикріпленим до base до розпаду.",
+    "destroyed": "Пошкоджена дуга втрачає outer panel, destruction conductor лишається прикріпленим до base до розпаду."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.ali.power_coupler",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_aliens_power_coupler.png",
+      "sha256": "77ce0a7e49684fd6300b7597903002720f9e26bba0cbc02dcf4478311d6d6531",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C48",
+      "name": "Power Coupler",
+      "faction": "Aliens",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Незалежна Energy генерація Aliens. Не підміняє Crystal Charge economy.",
+  "constraints": "Не показувати commitment drawer, Charge slots або пов’язаний з Crystals fuel intake.",
+  "mechanismDescription": "Дуги обертаються навколо lower pin hinges до operating focus angle і защіпаються у fixed stops. Під час роботи малий regulation-vane робить коротку корекцію, conductor не левітує й не розтягується. Енергія читається в одному bounded signal, не в emission всіх lime parts.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {},
+  "assetVersion": "5d2ac01ff183b97efad3725db91cb49c5ecf8dda96f8bb2971b84e9a6afeb7de",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.ali.power_coupler/building.ali.power_coupler.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "5d2ac01ff183b97efad3725db91cb49c5ecf8dda96f8bb2971b84e9a6afeb7de",
+    "limitations": []
+  }
+}

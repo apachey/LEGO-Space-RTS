@@ -1,0 +1,704 @@
+{
+  "stableId": "building.ast.modular_sentinel_defense",
+  "variant": "ground",
+  "fileId": "building.ast.modular_sentinel_defense",
+  "decorations": 0,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Модульна оборонна установка Sentinel",
+  "faction": "Astronauts",
+  "constructionApproach": "ORIGINAL_LEGO_CONSTRUCTION",
+  "sourceClassification": "NEW GAME CONTENT",
+  "sourceSets": [
+    "7690",
+    "7695"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7690",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523177.pdf",
+          "pageCount": 76,
+          "sha256": "42fe89e0b0996a36104423ba2b62964456f09933285ce8c1d692aaa441d6e700"
+        },
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523179.pdf",
+          "pageCount": 76,
+          "sha256": "f9ae107d1a5b5258c0b9390734fc5ed02a20e58c969cb527423e6090becedcd3"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "book 1, 3-15",
+          "evidence": "Alien scout craft; supporting opposition evidence."
+        },
+        {
+          "pages": "book 1, 16-49",
+          "evidence": "Compact astronaut drilling/transfer station, pressure tank, hoses and material routes."
+        },
+        {
+          "pages": "book 1, 50-75; book 2, 2-31",
+          "evidence": "Tall open A-frame service gantry, crane/transfer boom and elevated mission modules."
+        },
+        {
+          "pages": "book 2, 32-68",
+          "evidence": "Long white/orange shuttle assembled and suspended within the gantry."
+        },
+        {
+          "pages": "book 2, 69-72",
+          "evidence": "Final base-wide views and explicit crane/transfer interaction."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED book 2 p23-72",
+        "rear": "VERIFIED book 2 p26-72",
+        "leftRight": "VERIFIED both books",
+        "top": "VERIFIED book 2 p17-72",
+        "threeQuarter": "VERIFIED covers and book 2 p29-72",
+        "undersideInterior": "VERIFIED staged open gantry and shuttle construction",
+        "mechanism": "VERIFIED book 1 p47-49 and book 2 p23-31 transfer hoses/crane; PARTIAL shuttle service cycle"
+      },
+      "findings": [
+        "MB-01 is an open mission complex dominated by a tall white A-frame gantry rather than an enclosed headquarters block.",
+        "A separate drilling/transfer station, pressure tank and routed hoses make resources and service physically legible.",
+        "The long shuttle hangs inside the gantry with visible overhead and side access, establishing a reusable Command Base, refit and flight-service grammar."
+      ],
+      "openGaps": [
+        "The source combines command, extraction and shuttle service in one playset; the game's Command Base, Refit Hub and Sentinel adaptations still need explicit boundaries between shared modules."
+      ]
+    },
+    {
+      "setId": "7695",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4517774.pdf",
+          "pageCount": 24,
+          "sha256": "3cc714938fac7127e521e4f9f2e0c9c51b4522d6a65090c7dd6e5c721e06c498"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-13",
+          "evidence": "Complete MX-11 Astro Fighter build: flat wing plate, orange canopy nose, tail/antenna and pilot scale."
+        },
+        {
+          "pages": "14-24",
+          "evidence": "Inventory and promotional pages; no additional construction evidence."
+        }
+      ],
+      "viewCoverage": {
+        "front": "PARTIAL p9-13",
+        "rear": "PARTIAL p10-13",
+        "leftRight": "VERIFIED p2-13",
+        "top": "VERIFIED p2-13",
+        "threeQuarter": "VERIFIED p1 and p11-13",
+        "undersideInterior": "VERIFIED p2-9 staged plate build",
+        "mechanism": "MISSING static micro-fighter"
+      },
+      "findings": [
+        "MX-11 is a thin white delta-wing craft with a sharp orange canopy/nose at its center.",
+        "The entire fighter stays close to one plate thickness, separating it from bulkier mission aircraft.",
+        "A small dark rear equipment block and antenna provide the only raised mass behind the pilot."
+      ],
+      "openGaps": [
+        "Clean underside and propulsion views are still required before consolidating MX-11 with the Crystal Hawk into one Mission Fighter family."
+      ]
+    }
+  ],
+  "designVersion": "8d8b4ac7060428bed48d74c7014a7896dc253e3d9e04fa45ba12ac5ac84eeed9",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "83933d3b1525bedc7027a5766b4398d027fdad83d820f1d6269b939b9e566e8c",
+  "sourceBlend": "ArtSource/M85/building.ast.modular_sentinel_defense/building.ast.modular_sentinel_defense.blend",
+  "parts": 21,
+  "moulds": [
+    "3003",
+    "3031",
+    "3039",
+    "3298",
+    "3941",
+    "3957a",
+    "4032a",
+    "61485"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 17340,
+      "drawSurfaces": 8,
+      "parts": 21,
+      "coincidentFacesRemoved": 1152,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 12232,
+      "drawSurfaces": 8,
+      "parts": 21,
+      "coincidentFacesRemoved": 80,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 5576,
+      "drawSurfaces": 8,
+      "parts": 21,
+      "coincidentFacesRemoved": 62,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -1.4399999380111694,
+        -2.0799999237060547,
+        0.0
+      ],
+      "max": [
+        1.4399999380111694,
+        2.0799999237060547,
+        3.328000068664551
+      ]
+    },
+    "Combat": {
+      "min": [
+        -1.4399999380111694,
+        -2.0799999237060547,
+        0.0
+      ],
+      "max": [
+        1.4399999380111694,
+        2.0799999237060547,
+        3.327678918838501
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -1.4399999380111694,
+        -2.090240001678467,
+        0.0
+      ],
+      "max": [
+        1.4399999380111694,
+        2.090240001678467,
+        3.3251357078552246
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "11",
+    "11"
+  ],
+  "productionExit": null,
+  "root": "Asset_ModularSentinelDefense",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_SentinelYaw": {
+      "position": [
+        0,
+        0,
+        4.4
+      ],
+      "axis": "Z",
+      "mode": "oscillate",
+      "amplitude": 35,
+      "period": 8,
+      "parent": "fixed"
+    },
+    "Pivot_SentinelPitch": {
+      "position": [
+        0,
+        0,
+        5.2
+      ],
+      "axis": "X",
+      "mode": "oscillate",
+      "amplitude": 12,
+      "period": 8,
+      "parent": "Pivot_SentinelYaw"
+    }
+  },
+  "sockets": {
+    "Socket_Muzzle": [
+      -2,
+      4,
+      5.4
+    ],
+    "Socket_Module": [
+      0,
+      0,
+      4.4
+    ],
+    "Socket_Sensor": [
+      0,
+      0,
+      6
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      8
+    ],
+    "Socket_AudioWeapon": [
+      0,
+      0,
+      4.4
+    ],
+    "Socket_Lamp": [
+      0,
+      -3.0,
+      2
+    ]
+  },
+  "notes": [
+    "Ground Interdiction candidate. Air Interception head built as separate mutually exclusive presentation configuration.",
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Ecs/Components.cs",
+      "fields": "WeaponState.FireSequence/LastFiredTarget/WeaponProfile; Stability where applicable",
+      "use": "Existing state types are not proof of building weapon registration. Infrastructure fire/target/eligibility binding needs later audit; idle fallback now.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Повільна коротка calibration-sweep поточного head; Ground лишається низьким, Air вище. Частота світлових імпульсів не є індикатором cooldown.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Повільна коротка calibration-sweep поточного head; Ground лишається низьким, Air вище. Частота світлових імпульсів не є індикатором cooldown.",
+    "working": "Yaw neck несе окрему pitch-fork. На refit head вимикається, latch розкривається, декоративний head переходить до side tray, новий защіпається. Немає одночасної роботи обох head; відсутній runtime binding не замінювати декоративним автоматичним switch.",
+    "disabled": "На power pause обидва emitters мовчать; при refit distinct mechanical open latch і статус downtime. Disabled не схожий на активний Air head.",
+    "damaged": "Зовнішній sensor відколюється; destruction відділяє fitted module від planted base, без другого weapon entity.",
+    "destroyed": "Зовнішній sensor відколюється; destruction відділяє fitted module від planted base, без другого weapon entity."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.ast.modular_sentinel_defense",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_astronauts_modular_sentinel_defense.png",
+      "sha256": "3ac07814e7a9ccc0251c9ebc0ec1d4e78b74bdbc199e86dcaa8e13f0f2cfe7cd",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C37",
+      "name": "Modular Sentinel Defense",
+      "faction": "Astronauts",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Одна стаціонарна база з Ground Interdiction або Air Interception module; роль і downtime визначає канон.",
+  "constraints": "Universal Sentinel refit/fire snapshot ще не підтверджено. Це BLOCKING_LATER для integration, не дозвіл додати gameplay у SimCore.",
+  "mechanismDescription": "Yaw neck несе окрему pitch-fork. На refit head вимикається, latch розкривається, декоративний head переходить до side tray, новий защіпається. Немає одночасної роботи обох head; відсутній runtime binding не замінювати декоративним автоматичним switch.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {
+    "Socket_Muzzle": "Pivot_SentinelPitch"
+  },
+  "assetVersion": "f697ed4ffc632084ca5c57a97c92fd9aeddfc800ffcc244d3af4802ae7b07c0b",
+  "alternateConfiguration": {
+    "stableId": "building.ast.modular_sentinel_defense",
+    "variant": "air",
+    "fileId": "building.ast.modular_sentinel_defense.air",
+    "decorations": 0,
+    "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+    "nameUa": "Модульна оборонна установка Sentinel",
+    "faction": "Astronauts",
+    "constructionApproach": "ORIGINAL_LEGO_CONSTRUCTION",
+    "sourceClassification": "NEW GAME CONTENT",
+    "sourceSets": [
+      "7690",
+      "7695"
+    ],
+    "sourceEvidence": [
+      {
+        "setId": "7690",
+        "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+        "instructionPdfs": [
+          {
+            "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523177.pdf",
+            "pageCount": 76,
+            "sha256": "42fe89e0b0996a36104423ba2b62964456f09933285ce8c1d692aaa441d6e700"
+          },
+          {
+            "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523179.pdf",
+            "pageCount": 76,
+            "sha256": "f9ae107d1a5b5258c0b9390734fc5ed02a20e58c969cb527423e6090becedcd3"
+          }
+        ],
+        "constructionRanges": [
+          {
+            "pages": "book 1, 3-15",
+            "evidence": "Alien scout craft; supporting opposition evidence."
+          },
+          {
+            "pages": "book 1, 16-49",
+            "evidence": "Compact astronaut drilling/transfer station, pressure tank, hoses and material routes."
+          },
+          {
+            "pages": "book 1, 50-75; book 2, 2-31",
+            "evidence": "Tall open A-frame service gantry, crane/transfer boom and elevated mission modules."
+          },
+          {
+            "pages": "book 2, 32-68",
+            "evidence": "Long white/orange shuttle assembled and suspended within the gantry."
+          },
+          {
+            "pages": "book 2, 69-72",
+            "evidence": "Final base-wide views and explicit crane/transfer interaction."
+          }
+        ],
+        "viewCoverage": {
+          "front": "VERIFIED book 2 p23-72",
+          "rear": "VERIFIED book 2 p26-72",
+          "leftRight": "VERIFIED both books",
+          "top": "VERIFIED book 2 p17-72",
+          "threeQuarter": "VERIFIED covers and book 2 p29-72",
+          "undersideInterior": "VERIFIED staged open gantry and shuttle construction",
+          "mechanism": "VERIFIED book 1 p47-49 and book 2 p23-31 transfer hoses/crane; PARTIAL shuttle service cycle"
+        },
+        "findings": [
+          "MB-01 is an open mission complex dominated by a tall white A-frame gantry rather than an enclosed headquarters block.",
+          "A separate drilling/transfer station, pressure tank and routed hoses make resources and service physically legible.",
+          "The long shuttle hangs inside the gantry with visible overhead and side access, establishing a reusable Command Base, refit and flight-service grammar."
+        ],
+        "openGaps": [
+          "The source combines command, extraction and shuttle service in one playset; the game's Command Base, Refit Hub and Sentinel adaptations still need explicit boundaries between shared modules."
+        ]
+      },
+      {
+        "setId": "7695",
+        "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+        "instructionPdfs": [
+          {
+            "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4517774.pdf",
+            "pageCount": 24,
+            "sha256": "3cc714938fac7127e521e4f9f2e0c9c51b4522d6a65090c7dd6e5c721e06c498"
+          }
+        ],
+        "constructionRanges": [
+          {
+            "pages": "2-13",
+            "evidence": "Complete MX-11 Astro Fighter build: flat wing plate, orange canopy nose, tail/antenna and pilot scale."
+          },
+          {
+            "pages": "14-24",
+            "evidence": "Inventory and promotional pages; no additional construction evidence."
+          }
+        ],
+        "viewCoverage": {
+          "front": "PARTIAL p9-13",
+          "rear": "PARTIAL p10-13",
+          "leftRight": "VERIFIED p2-13",
+          "top": "VERIFIED p2-13",
+          "threeQuarter": "VERIFIED p1 and p11-13",
+          "undersideInterior": "VERIFIED p2-9 staged plate build",
+          "mechanism": "MISSING static micro-fighter"
+        },
+        "findings": [
+          "MX-11 is a thin white delta-wing craft with a sharp orange canopy/nose at its center.",
+          "The entire fighter stays close to one plate thickness, separating it from bulkier mission aircraft.",
+          "A small dark rear equipment block and antenna provide the only raised mass behind the pilot."
+        ],
+        "openGaps": [
+          "Clean underside and propulsion views are still required before consolidating MX-11 with the Crystal Hawk into one Mission Fighter family."
+        ]
+      }
+    ],
+    "designVersion": "8d8b4ac7060428bed48d74c7014a7896dc253e3d9e04fa45ba12ac5ac84eeed9",
+    "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+    "directorAccepted": false,
+    "globalIntegrationAuthorized": false,
+    "glbSha256": "eb6cb4d6177248c1b206b859021ad915b730ba1170dda6cf576c93eaf793e19c",
+    "sourceBlend": "/Users/pavlosidash/Developer/Lego-Space-RTS/Artifacts/T086-Infrastructure-2026-10-12/Build/building.ast.modular_sentinel_defense.air/building.ast.modular_sentinel_defense.air.blend",
+    "parts": 24,
+    "moulds": [
+      "3003",
+      "3031",
+      "3039",
+      "3298",
+      "3894",
+      "3941",
+      "3957a",
+      "3960",
+      "4032a",
+      "61485",
+      "61678"
+    ],
+    "lods": {
+      "Close": {
+        "triangles": 22984,
+        "drawSurfaces": 10,
+        "parts": 24,
+        "coincidentFacesRemoved": 1152,
+        "collapsedReductionSliversRemoved": 0,
+        "duplicateIndexedFacesRemovedBeforeExport": 0
+      },
+      "Combat": {
+        "triangles": 16118,
+        "drawSurfaces": 10,
+        "parts": 24,
+        "coincidentFacesRemoved": 80,
+        "collapsedReductionSliversRemoved": 0,
+        "duplicateIndexedFacesRemovedBeforeExport": 0
+      },
+      "Strategic": {
+        "triangles": 7048,
+        "drawSurfaces": 10,
+        "parts": 24,
+        "coincidentFacesRemoved": 62,
+        "collapsedReductionSliversRemoved": 0,
+        "duplicateIndexedFacesRemovedBeforeExport": 0
+      }
+    },
+    "boundsBlender": {
+      "Close": {
+        "min": [
+          -1.4399999380111694,
+          -2.0799999237060547,
+          0.0
+        ],
+        "max": [
+          1.4399999380111694,
+          2.0799999237060547,
+          3.328000068664551
+        ]
+      },
+      "Combat": {
+        "min": [
+          -1.4399999380111694,
+          -2.0799999237060547,
+          0.0
+        ],
+        "max": [
+          1.4399999380111694,
+          2.0799999237060547,
+          3.327678918838501
+        ]
+      },
+      "Strategic": {
+        "min": [
+          -1.4399999380111694,
+          -2.090240001678467,
+          0.0
+        ],
+        "max": [
+          1.4399999380111694,
+          2.090240001678467,
+          3.3251357078552246
+        ]
+      }
+    },
+    "studWorldUnits": 0.32,
+    "footprintMask": [
+      "11",
+      "11"
+    ],
+    "productionExit": null,
+    "root": "Asset_ModularSentinelDefense",
+    "coordinateContract": {
+      "sourceUp": "+Z",
+      "sourceForward": "+Y",
+      "godotUp": "+Y",
+      "godotForward": "-Z",
+      "rootOrigin": "authoritative-footprint-centre",
+      "rootScale": [
+        1,
+        1,
+        1
+      ],
+      "cellWorldUnits": 2
+    },
+    "mechanisms": {
+      "Pivot_SentinelYaw": {
+        "position": [
+          0,
+          0,
+          4.4
+        ],
+        "axis": "Z",
+        "mode": "oscillate",
+        "amplitude": 35,
+        "period": 8,
+        "parent": "fixed"
+      },
+      "Pivot_SentinelPitch": {
+        "position": [
+          0,
+          0,
+          5.2
+        ],
+        "axis": "X",
+        "mode": "oscillate",
+        "amplitude": 12,
+        "period": 8,
+        "parent": "Pivot_SentinelYaw"
+      }
+    },
+    "sockets": {
+      "Socket_Muzzle": [
+        -2,
+        2,
+        9
+      ],
+      "Socket_Module": [
+        0,
+        0,
+        4.4
+      ],
+      "Socket_Sensor": [
+        0,
+        0,
+        6
+      ],
+      "Socket_Selection": [
+        0,
+        0,
+        0
+      ],
+      "Socket_Health": [
+        0,
+        0,
+        12
+      ],
+      "Socket_AudioWeapon": [
+        0,
+        0,
+        4.4
+      ],
+      "Socket_Lamp": [
+        0,
+        -3.0,
+        2
+      ]
+    },
+    "notes": [
+      "Ground Interdiction candidate. Air Interception head built as separate mutually exclusive presentation configuration.",
+      "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+    ],
+    "eventBindings": [
+      {
+        "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+        "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+        "fields": [
+          "ContentType",
+          "Owner",
+          "Position",
+          "Orientation",
+          "BuildingWidth",
+          "BuildingHeight",
+          "IsConstructionSite",
+          "ConstructionProgressBasisPoints",
+          "IsEnergyConsumer",
+          "IsPowered",
+          "HasHealth",
+          "CurrentHitPointsRaw",
+          "MaximumHitPointsRaw",
+          "LastDamageTick",
+          "IsDestroyed",
+          "DestructionProgressBasisPoints",
+          "NonBlockingDebrisTicks",
+          "PersistentDebris"
+        ],
+        "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+      },
+      {
+        "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+        "source": "SimCore/Runtime/Ecs/Components.cs",
+        "fields": "WeaponState.FireSequence/LastFiredTarget/WeaponProfile; Stability where applicable",
+        "use": "Existing state types are not proof of building weapon registration. Infrastructure fire/target/eligibility binding needs later audit; idle fallback now.",
+        "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+      }
+    ],
+    "states": {
+      "idle": "Повільна коротка calibration-sweep поточного head; Ground лишається низьким, Air вище. Частота світлових імпульсів не є індикатором cooldown.",
+      "active": "Готовність / власна операційність показана окремим службовим сигналом. Повільна коротка calibration-sweep поточного head; Ground лишається низьким, Air вище. Частота світлових імпульсів не є індикатором cooldown.",
+      "working": "Yaw neck несе окрему pitch-fork. На refit head вимикається, latch розкривається, декоративний head переходить до side tray, новий защіпається. Немає одночасної роботи обох head; відсутній runtime binding не замінювати декоративним автоматичним switch.",
+      "disabled": "На power pause обидва emitters мовчать; при refit distinct mechanical open latch і статус downtime. Disabled не схожий на активний Air head.",
+      "damaged": "Зовнішній sensor відколюється; destruction відділяє fitted module від planted base, без другого weapon entity.",
+      "destroyed": "Зовнішній sensor відколюється; destruction відділяє fitted module від planted base, без другого weapon entity."
+    },
+    "visualReferences": [
+      {
+        "stableId": "building.ast.modular_sentinel_defense",
+        "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_astronauts_modular_sentinel_defense.png",
+        "sha256": "3ac07814e7a9ccc0251c9ebc0ec1d4e78b74bdbc199e86dcaa8e13f0f2cfe7cd",
+        "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+        "origin": "FullV2/generation_manifest.json:assets",
+        "code": "C37",
+        "name": "Modular Sentinel Defense",
+        "faction": "Astronauts",
+        "priorityPending": false,
+        "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+      }
+    ],
+    "purpose": "Одна стаціонарна база з Ground Interdiction або Air Interception module; роль і downtime визначає канон.",
+    "constraints": "Universal Sentinel refit/fire snapshot ще не підтверджено. Це BLOCKING_LATER для integration, не дозвіл додати gameplay у SimCore.",
+    "mechanismDescription": "Yaw neck несе окрему pitch-fork. На refit head вимикається, latch розкривається, декоративний head переходить до side tray, новий защіпається. Немає одночасної роботи обох head; відсутній runtime binding не замінювати декоративним автоматичним switch.",
+    "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+    "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+    "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+    "socketParents": {
+      "Socket_Muzzle": "Pivot_SentinelPitch"
+    },
+    "glb": "res://Models/building.ast.modular_sentinel_defense.air.glb"
+  },
+  "runtimeGlb": "GodotClient/Assets/M85/building.ast.modular_sentinel_defense/building.ast.modular_sentinel_defense.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "f697ed4ffc632084ca5c57a97c92fd9aeddfc800ffcc244d3af4802ae7b07c0b",
+    "limitations": []
+  }
+}

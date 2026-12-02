@@ -29,6 +29,8 @@ public partial class HudView : Control
     private readonly Button[] _commandButtons = new Button[CommandCapacity];
     private readonly Label[] _commandIconLabels = new Label[CommandCapacity];
     private readonly Label[] _commandHotkeyLabels = new Label[CommandCapacity];
+    public bool ShowCommandNames { get; set; }
+    private readonly Label[] _commandNameLabels = new Label[CommandCapacity];
     private readonly Label[] _commandCostLabels = new Label[CommandCapacity];
     private readonly Button[] _groupButtons = new Button[GroupCapacity];
     private readonly ProgressBar[] _groupHealth = new ProgressBar[GroupCapacity];
@@ -526,6 +528,16 @@ public partial class HudView : Control
             _commandIconLabels[i].HorizontalAlignment = HorizontalAlignment.Center;
             _commandIconLabels[i].VerticalAlignment = VerticalAlignment.Center;
             _commandButtons[i].AddChild(_commandIconLabels[i]);
+            _commandNameLabels[i] = CommandOverlayLabel(string.Empty, TextRole.Meta);
+            _commandNameLabels[i].Name = $"CommandName{i}";
+            _commandNameLabels[i].AnchorTop = .32f;
+            _commandNameLabels[i].AnchorRight = 1f;
+            _commandNameLabels[i].AnchorBottom = .72f;
+            _commandNameLabels[i].HorizontalAlignment = HorizontalAlignment.Center;
+            _commandNameLabels[i].VerticalAlignment = VerticalAlignment.Center;
+            _commandNameLabels[i].AutowrapMode = TextServer.AutowrapMode.WordSmart;
+            _commandNameLabels[i].AddThemeFontSizeOverride("font_size", 12);
+            _commandButtons[i].AddChild(_commandNameLabels[i]);
             _commandHotkeyLabels[i] = CommandOverlayLabel(string.Empty, TextRole.Meta);
             _commandHotkeyLabels[i].AnchorLeft = 0.68f;
             _commandHotkeyLabels[i].AnchorRight = 1f;
@@ -1059,14 +1071,17 @@ public partial class HudView : Control
                 _commandCostLabels[i].Text = string.Empty;
                 continue;
             }
+            _commandNameLabels[i].Visible = ShowCommandNames;
+            if (ShowCommandNames) _commandIconLabels[i].AnchorBottom = .3f;
             HudCommandFrame command = commands[i];
+            _commandNameLabels[i].Text = command.Name.Replace(" ", "\n");
             button.Modulate = Colors.White;
             button.Text = string.Empty;
             _commandIconLabels[i].Text = CommandGlyph(command.Id);
             _commandHotkeyLabels[i].Text = _profile.Content.ShowHotkeys && command.Hotkey.Length > 0
                 ? command.Hotkey.ToUpperInvariant()
                 : string.Empty;
-            _commandCostLabels[i].Text = _profile.Content.ShowCommandCosts ? command.Cost : string.Empty;
+            _commandCostLabels[i].Text = ShowCommandNames ? command.Cost.Replace(" • ", "\n") : _profile.Content.ShowCommandCosts ? command.Cost : string.Empty;
             button.TooltipText = command.Cost.Length > 0
                 ? $"{command.Name} · {command.Cost}\n{command.Tooltip}"
                 : $"{command.Name}\n{command.Tooltip}";
@@ -1077,15 +1092,16 @@ public partial class HudView : Control
             _commandIconLabels[i].Modulate = overlayModulate;
             _commandHotkeyLabels[i].Modulate = overlayModulate;
             _commandCostLabels[i].Modulate = overlayModulate;
+            _commandNameLabels[i].Modulate = overlayModulate;
         }
     }
 
-    private static string CommandGlyph(string id) => id.Trim().ToLowerInvariant() switch
+    private static string CommandGlyph(string id) => id.Trim().ToLowerInvariant().Replace("unit.rock_raiders.", "") switch
     {
         "move" => "➜", "attack" => "◎", "stop" => "■", "hold" => "⌂",
         "patrol" => "↻", "spread" => "↔", "repair" => "✚", "load" => "⇥",
         "unload" => "⇤", "special" => "◆", "state" => "⇄", "detail" => "≡",
-        "crew" => "●", "scout" => "◇", "rider" => "▶", "dozer" => "▰",
+        "crew" => "●", "scout" or "hover_scout" => "◇", "rider" or "rapid_rider" => "▶", "dozer" or "loader_dozer" => "▰",
         _ => "◆"
     };
 
@@ -1323,6 +1339,7 @@ public partial class HudView : Control
     private Button Button(string text, string name)
     {
         Button button = new() { Name = name, Text = text };
+        button.FocusMode = FocusModeEnum.None;
         _allButtons.Add(button);
         return button;
     }

@@ -1,0 +1,35 @@
+{
+  "schema": "t086.explicit-director-modular-engineering-authorization.v1",
+  "dateLocal": "2026-10-15",
+  "provenance": {
+    "kind": "EXPLICIT_DIRECTOR_CHAT_CARRIED_IN_AUTHORIZED_NEW_CONVERSATION_REQUEST",
+    "sourceThreadId": "01a1378e-44ad-74c2-8d54-6c4c55d34787",
+    "evidence": "The initial user-authorized delegation in this conversation explicitly records the director decision and the three production targets. This file records that instruction, not a human Godot receipt.",
+    "exactPolicyQuote": "INSTRUCTION-GROUNDED MODULAR LEGO ENGINEERING replaces the excessively restrictive instruction-only policy.",
+    "exactEngineeringQuote": "You are explicitly authorized to design necessary connecting structures with genuine LEGO parts and legitimate LEGO connection techniques."
+  },
+  "targets": [
+    "building.rock_raiders.hq",
+    "building.rock_raiders.vehicle_service_bay",
+    "building.mar.settlement_station"
+  ],
+  "authorized": [
+    "Combine significant instructed/verified modules with traceable donors",
+    "Widen, extend or repeat structural arrangements through genuine unscaled parts",
+    "Custom foundations, floors, supports, access, functional connectors and simple compatible connective assemblies",
+    "Revise implementation-specific arrangement while preserving hard gameplay canon and building identity"
+  ],
+  "constructionClasses": [
+    "INSTRUCTION_EXACT_ASSEMBLY",
+    "INSTRUCTION_DERIVED_ADAPTATION",
+    "CUSTOM_LEGO_COMPATIBLE_CONNECTING_ASSEMBLY"
+  ],
+  "fourQualityGatesRetained": ["assemblyValidity", "architecturalCompleteness", "functionalCredibility", "referenceFidelity"],
+  "forbidden": ["Primitive procedural building shells", "Random decorative brick distribution", "Stretched/deformed or nonexistent parts", "Disconnected donor clusters", "Unrelated sets renamed as target facilities"],
+  "geometryAccepted": false,
+  "animationAccepted": false,
+  "normalGameIntegrationAuthorized": false,
+  "gameplayCanonChangesAuthorized": false,
+  "protectedAcceptedEagleGlbSha256Verified": "4475b9d2d2a9843277e6ba8ff696d22bb7ab360838cf2846950ce7af26b17f15",
+  "supersedes": "Prior instruction-only restriction for this explicitly bounded production work; all prior geometry/history and the single Eagle approval remain preserved."
+}

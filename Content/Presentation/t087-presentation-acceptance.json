@@ -1,0 +1,26 @@
+{
+  "schema": "t087-presentation-acceptance.v1",
+  "accepted": [
+    {
+      "key": "4910:unit.rock_raiders.hover_scout",
+      "status": "T087 PRESENTATION ACCEPTED",
+      "decision": "ACCEPT",
+      "presentationVersion": "852b728503c22ade1cb2d28ba7b6adc48600a91825d132cea2efc31901d6185f",
+      "sourceSha256": {
+        "GodotClient/Scripts/Presentation/HoverScoutProductionView.cs": "70ef12ee01a3da61cd20d7fd3d0773dc9ed6c3708637a8895360855023d142f7",
+        "GodotClient/Scripts/Presentation/PresentationAnimationDriver.cs": "9f381745fd6b9aa20f354d09f590e17ef1411adee13d8dc2c7e29d3bc2621716"
+      },
+      "glbSha256": "0203d768d2dcd64b91a0c386f319e2908cde49da1ebca413711e82a39e50dbf6",
+      "covers": [
+        "hover motion",
+        "idle/moving bob",
+        "mechanical settling",
+        "green front/orange rear lamp presentation"
+      ],
+      "authority": "Explicit director acceptance in this Codex chat on 2026-10-07",
+      "geometryAcceptance": "UNCHANGED",
+      "acceptedExportAssemblySha256": "f21a198edb15d85e2c9d3cf15304c62ec871b0208cac5ce23313672ce139d9a7"
+    }
+  ],
+  "remaining13": "PENDING_SEPARATE_T087_PRESENTATION_REVIEW"
+}

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "stableId": "unit.aliens.alien_jet",
+  "productionStatus": "COMPLETE_GEOMETRY_CANDIDATE_AWAITING_DIRECTOR",
+  "sourceSets": [
+    "5617"
+  ],
+  "sourceBlend": "ArtSource/M85/unit.aliens.alien_jet/unit.aliens.alien_jet.blend",
+  "runtimeGlb": "GodotClient/Assets/M85/unit.aliens.alien_jet/unit.aliens.alien_jet.glb",
+  "glbSha256": "efe147b11a93468e86510feb8adb1565b14fec71aba51630882400aefbb3d7c4",
+  "rootNode": "Asset_AlienJet",
+  "generator": "tools/blender/generate_t084_batch.py",
+  "blenderVersion": "4.4.0",
+  "coordinateContract": {
+    "blenderUp": "+Z",
+    "blenderForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "selected-unit-ground-bounds-centre",
+    "worldUnitsPerBlenderMetre": 1
+  },
+  "studWorldUnits": 0.32,
+  "footprintClass": "Small",
+  "gameplayFootprintChanged": false,
+  "collisionAuthority": "Existing SimCore footprint; review has no gameplay collision/navigation authority",
+  "selectionBounds": {
+    "min": [
+      -1.599428653717041,
+      0.0,
+      -1.4521093368530273
+    ],
+    "max": [
+      1.599428653717041,
+      1.2728564739227295,
+      1.4521093368530273
+    ]
+  },
+  "lodBounds": {
+    "Close": {
+      "min": [
+        -1.599428653717041,
+        0.0,
+        -1.4521093368530273
+      ],
+      "max": [
+        1.599428653717041,
+        1.2728564739227295,
+        1.4521093368530273
+      ]
+    },
+    "Combat": {
+      "min": [
+        -1.599428653717041,
+        -6.128208496214427e-10,
+        -1.4521093368530273
+      ],
+      "max": [
+        1.599428653717041,
+        1.2728564739227295,
+        1.4521093368530273
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -1.599953532218933,
+        -1.683298944676892e-09,
+        -1.4521074295043945
+      ],
+      "max": [
+        1.599953532218933,
+        1.2728564739227295,
+        1.4521093368530273
+      ]
+    }
+  },
+  "lods": {
+    "Close": {
+      "triangles": 14752,
+      "maximumSurfaceErrorWorld": 0,
+      "exactCoincidentTrianglesRemoved": 0,
+      "numericalDegenerateTrianglesRemoved": 0,
+      "meshValidationRepairedInvalidData": false,
+      "invalidTessellatedFaceNormalsCorrected": 0,
+      "geometryDefinedContactFaces": 0
+    },
+    "Combat": {
+      "triangles": 11489,
+      "maximumSurfaceErrorWorld": 0.0018261580262333155,
+      "exactCoincidentTrianglesRemoved": 0,
+      "numericalDegenerateTrianglesRemoved": 0,
+      "meshValidationRepairedInvalidData": false,
+      "invalidTessellatedFaceNormalsCorrected": 26,
+      "geometryDefinedContactFaces": 25
+    },
+    "Strategic": {
+      "triangles": 6682,
+      "maximumSurfaceErrorWorld": 0.007844672538340092,
+      "exactCoincidentTrianglesRemoved": 0,
+      "numericalDegenerateTrianglesRemoved": 0,
+      "meshValidationRepairedInvalidData": false,
+      "invalidTessellatedFaceNormalsCorrected": 25,
+      "geometryDefinedContactFaces": 25
+    }
+  },
+  "productionAllocation": "Artifacts/T084-Production-Batch/5617/production-assembly.json",
+  "frozenManifestChanged": false,
+  "productionGeometryQa": {
+    "status": "PASS",
+    "lodTriangles": {
+      "Close": 14752,
+      "Combat": 11489,
+      "Strategic": 6682
+    },
+    "lodBounds": {
+      "Close": {
+        "min": [
+          -1.599428653717041,
+          0.0,
+          -1.4521093368530273
+        ],
+        "max": [
+          1.599428653717041,
+          1.2728564739227295,
+          1.4521093368530273
+        ]
+      },
+      "Combat": {
+        "min": [
+          -1.599428653717041,
+          -6.128208496214427e-10,
+          -1.4521093368530273
+        ],
+        "max": [
+          1.599428653717041,
+          1.2728564739227295,
+          1.4521093368530273
+        ]
+      },
+      "Strategic": {
+        "min": [
+          -1.599953532218933,
+          -1.683298944676892e-09,
+          -1.4521074295043945
+        ],
+        "max": [
+          1.599953532218933,
+          1.2728564739227295,
+          1.4521093368530273
+        ]
+      }
+    },
+    "closeCanonicalTriangles": 14752,
+    "maximumFloat32DriftWorld": 5.9588344258898474e-08,
+    "authoredLodProductionContract": "PASS",
+    "sourceCoverage": "PASS",
+    "reflectedWinding": "PASS",
+    "finiteUnitNormals": "PASS",
+    "duplicateGeometry": "PASS",
+    "scale": 0.32,
+    "completeness": "PASS",
+    "unitForwardSeatingFootprintAppearance": "PENDING_RUNTIME_QA"
+  },
+  "directorVisualAccepted": false,
+  "globalProductionAuthorized": false
+}

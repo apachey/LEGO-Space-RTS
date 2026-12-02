@@ -1,0 +1,478 @@
+{
+  "stableId": "building.ali.reconfiguration_dock",
+  "variant": "ground",
+  "fileId": "building.ali.reconfiguration_dock",
+  "decorations": 4,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Док переконфігурації",
+  "faction": "Aliens",
+  "constructionApproach": "ORIGINAL_LEGO_CONSTRUCTION",
+  "sourceClassification": "NEW GAME CONTENT",
+  "sourceSets": [
+    "7646",
+    "7693",
+    "7691"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7646",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4534848.pdf",
+          "pageCount": 76,
+          "sha256": "15aba2ed35ddc960572d1c1b79ecedb81fb5e8d6a549ffbdfb47f75d4a6487d0"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-27",
+          "evidence": "Astronaut equipment and figures; supporting opposition evidence."
+        },
+        {
+          "pages": "29-50",
+          "evidence": "Long central Infiltrator craft with split nose, exposed crew/tool bay, red weapon tips and lime conduits."
+        },
+        {
+          "pages": "51-67",
+          "evidence": "Two independent curved side modules attach to the central craft and receive weapons, cables and flexible lime conduits."
+        },
+        {
+          "pages": "68",
+          "evidence": "Explicit conversion: both curved side modules and the long forward hull rotate downward into a planted three-leg walker."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p49-50 and p67-68",
+        "rear": "VERIFIED p47-50 and p67-68",
+        "leftRight": "VERIFIED p29-68",
+        "top": "VERIFIED p29-67",
+        "threeQuarter": "VERIFIED cover and p49-50/p67-68",
+        "undersideInterior": "VERIFIED p29-67 staged modules",
+        "mechanism": "VERIFIED p68 craft-to-three-leg walker conversion; gait and weapon cycle remain partial"
+      },
+      "findings": [
+        "Infiltrator flight state is a long central two-seat craft flanked by two separately built crescent modules.",
+        "The walker has three planted members, not a generic four- or six-legged spider: the two curved side modules and the long split nose rotate downward.",
+        "Flexible lime conduits visibly link the crew/energy core to the moving side modules, making the transformation mechanical rather than magical."
+      ],
+      "openGaps": [
+        "The source proves the large rotations but not a continuous gait, stable planted attack pose, heavy-target weapon path or detector sweep; those remain explicit production motion contracts."
+      ]
+    },
+    {
+      "setId": "7693",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523183.pdf",
+          "pageCount": 60,
+          "sha256": "0faf9ebb3927f8a7ade575e72b3b027b4bd246527f67bd285ead69b38bb93439"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-16",
+          "evidence": "Astronaut mining vehicle; supporting opposition evidence."
+        },
+        {
+          "pages": "17-35",
+          "evidence": "ETX Alien Strike central keel, hinged side frames, paired crescent lobes, detachable corner modules and long translucent-lime tail blades."
+        },
+        {
+          "pages": "36-59",
+          "evidence": "Cross-set alternate astronaut craft; not direct Alien Strike production geometry."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p28-35",
+        "rear": "PARTIAL p28-35",
+        "leftRight": "VERIFIED p17-35",
+        "top": "VERIFIED p17-35",
+        "threeQuarter": "VERIFIED cover and p28-35",
+        "undersideInterior": "VERIFIED p17-28 staged open frame",
+        "mechanism": "VERIFIED p24-35 hinged crescent/side modules and detachable corner pads within one airborne craft; no ground, walking or siege-deployment sequence"
+      },
+      "findings": [
+        "Alien Strike is built around a long central black keel with a lime multi-blade tail and two huge crescent side lobes.",
+        "The lobes and smaller corner pads attach through visible pivots that articulate the continuous flying silhouette; they are not legs, planted braces or a ground mode.",
+        "Gray central structure, red forward facets and translucent-lime tail layers remain deliberately exposed inside the black shell."
+      ],
+      "openGaps": [
+        "Exact low/high flight presentation, banking range and emitter-aim articulation remain production decisions; none may introduce a ground or siege state."
+      ]
+    },
+    {
+      "setId": "7691",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4516029.pdf",
+          "pageCount": 76,
+          "sha256": "2a6d4ddeac8fd1b67fa0a405fa623a4de15369db8458a27fb923666779752e8f"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-27",
+          "evidence": "Astronaut extraction station; supporting opposition evidence."
+        },
+        {
+          "pages": "28-49",
+          "evidence": "Large circular Mothership carrier hull, open central machinery channel, lime conduits, docking hardpoints and long multi-blade tail."
+        },
+        {
+          "pages": "50-56",
+          "evidence": "Two mirrored narrow seated weapon craft are built as independent modules for the carrier."
+        },
+        {
+          "pages": "57-63",
+          "evidence": "A long lime-conduit front/central craft is assembled independently and docked into the carrier's open machinery channel."
+        },
+        {
+          "pages": "64-67",
+          "evidence": "Two disc-like alien jetpack modules are built separately, accept individual aliens and dock at the carrier's outer wing/arm ends."
+        },
+        {
+          "pages": "68",
+          "evidence": "Completed assembled Mothership shows the central/front craft, both seated side craft and both outer jetpack modules docked simultaneously; all pilot locations are exposed rather than inside a sealed crew cabin."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p43-49",
+        "rear": "VERIFIED p44-49",
+        "leftRight": "VERIFIED p28-49",
+        "top": "VERIFIED p28-49",
+        "threeQuarter": "VERIFIED cover and p43-50",
+        "undersideInterior": "VERIFIED p28-48 staged circular frame; interior remains open rather than enclosed",
+        "mechanism": "VERIFIED p50-67 detachable subcraft and capture/weapon pods; carrier launch cycle remains partial"
+      },
+      "findings": [
+        "The Mothership is one huge flattened circular black carrier interrupted by a visible central machinery channel rather than a sealed saucer.",
+        "Several long black and translucent-lime tail blades extend from one side, preventing a rotationally symmetric disc silhouette.",
+        "Its separately assembled front craft, two seated side craft and two jetpack modules are contained/docked parts of the flagship presentation: they establish how the single Mothership can open, unfold and expose internal craft bays rather than defining separate Mothership entities.",
+        "Pages 63 and 68 show an exposed Alien in the central/front craft; page 68 shows one exposed Alien in each side seat, while pages 67-68 show that each outer disc-like jetpack accepts its own figure. These are source crew placements, not a five-unit gameplay capacity or a production queue."
+      ],
+      "openGaps": [
+        "The manual proves docked subcraft but not the game's launch/recovery timing, unfolding sequence, reinforcement function or Charge-support state; all require a single-unit carrier contract.",
+        "Training eligible Alien units inside the Mothership is a game-director proposal. The exact roster, cost, build time, capacity interaction and whether production requires an unfolded state remain unresolved gameplay decisions and are not locked by T082."
+      ]
+    }
+  ],
+  "designVersion": "d2971af9d0b19b5202b774b85ef777d433628512b60e8f3ec745d75edaf882bb",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "db94d4f16d481fa3b9a14e16d6db48edc264ce4eb30f1181f7aec2781cd39519",
+  "sourceBlend": "ArtSource/M85/building.ali.reconfiguration_dock/building.ali.reconfiguration_dock.blend",
+  "parts": 435,
+  "moulds": [
+    "2412b",
+    "3001",
+    "3003",
+    "3020",
+    "3022",
+    "3031",
+    "3039",
+    "3062b",
+    "3068b",
+    "3070b",
+    "32062",
+    "3298",
+    "3700",
+    "3702",
+    "3703",
+    "3713",
+    "3894",
+    "3937",
+    "3938",
+    "3941",
+    "4032a",
+    "4589",
+    "47974",
+    "61485",
+    "61678"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 253547,
+      "drawSurfaces": 25,
+      "parts": 435,
+      "coincidentFacesRemoved": 6387,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 181954,
+      "drawSurfaces": 25,
+      "parts": 435,
+      "coincidentFacesRemoved": 1499,
+      "collapsedReductionSliversRemoved": 2,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 69929,
+      "drawSurfaces": 19,
+      "parts": 431,
+      "coincidentFacesRemoved": 710,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 1
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -6.400000095367432,
+        -5.759999752044678,
+        0.0
+      ],
+      "max": [
+        6.400000095367432,
+        3.743999719619751,
+        5.440000057220459
+      ]
+    },
+    "Combat": {
+      "min": [
+        -6.400000095367432,
+        -5.759999752044678,
+        0.0
+      ],
+      "max": [
+        6.400000095367432,
+        3.743999719619751,
+        5.440000057220459
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -6.400000095367432,
+        -5.759999752044678,
+        0.0
+      ],
+      "max": [
+        6.400000095367432,
+        3.743999719619751,
+        5.440000057220459
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111",
+    "11111111"
+  ],
+  "productionExit": {
+    "width": 5,
+    "depth": 5,
+    "largestFootprint": "Huge"
+  },
+  "root": "Asset_ReconfigurationDock",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_DockShellLeft": {
+      "position": [
+        -16,
+        -8,
+        2
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 7,
+      "period": 8,
+      "parent": "fixed"
+    },
+    "Pivot_DockShellRight": {
+      "position": [
+        16,
+        -8,
+        2
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 7,
+      "period": 8,
+      "parent": "fixed"
+    },
+    "Pivot_Cradle": {
+      "position": [
+        0,
+        -8,
+        7
+      ],
+      "axis": "Z",
+      "mode": "translate",
+      "amplitude": 1,
+      "period": 8,
+      "parent": "fixed"
+    },
+    "Pivot_TransformArm": {
+      "position": [
+        -16,
+        2,
+        10
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_TransformArmElbow": {
+      "position": [
+        -9.106345728914544,
+        2,
+        11.215537243668512
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 6,
+      "parent": "Pivot_TransformArm"
+    }
+  },
+  "sockets": {
+    "Socket_Cradle": [
+      0,
+      -8,
+      7
+    ],
+    "Socket_Service": [
+      0,
+      2,
+      1
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      16.4
+    ],
+    "Socket_ProductionExit": [
+      -3.125,
+      21.875,
+      0
+    ],
+    "Socket_AudioOperations": [
+      -16,
+      -8,
+      2
+    ],
+    "Socket_Lamp": [
+      0,
+      -10.5,
+      2
+    ]
+  },
+  "notes": [
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ProductionSystem.cs",
+      "fields": "Production.Count/SpawnBlocked; ProductionQueueItem.TotalTicks/RemainingTicks/RapidFabricationUsed",
+      "use": "Object-specific assembly/release; no extra production time.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ResearchSystem.cs",
+      "fields": "ResearchJob.TotalTicks/RemainingTicks; completed research IDs",
+      "use": "Object-specific research display; no invented unlock.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Cradle без вантажу повільно перевіряє короткий lift path; shell mostly open. Нерівні service arms рухаються по черзі.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Cradle без вантажу повільно перевіряє короткий lift path; shell mostly open. Нерівні service arms рухаються по черзі.",
+    "working": "Shell halves відкриваються на visible base bearings; cradle підіймається по двох guides із захопленням за structural mount. Малі transformation arms обслуговують interfaces; ціль не є силовою опорою tower. Unit transformation залишається accepted unit presentation, dock не підміняє її своїм jig.",
+    "disabled": "Декоративний cradle утримується на guides; authoritative produced unit не зависає в dock після дозволеного release. Blocked exit окремий stop cue.",
+    "damaged": "Пошкоджується зовнішня panel/guide guard; destruction towers падають великими оболонками, не звільняють незавершену unit.",
+    "destroyed": "Пошкоджується зовнішня panel/guide guard; destruction towers падають великими оболонками, не звільняють незавершену unit."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.ali.reconfiguration_dock",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_aliens_reconfiguration_dock.png",
+      "sha256": "6c2f733648e4a699c867d064df21b20934195b60ec9935ee4fbea08e8c5501bf",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C47",
+      "name": "Reconfiguration Dock",
+      "faction": "Aliens",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Advanced production Mothership, Strike, Infiltrator та advanced tech/service, без зміни правил трансформації юнітів.",
+  "constraints": "Найбільший Mothership clearance ще не доведений. Піднятий decorative build не змінює altitude чи spawn позицію реального юніта.",
+  "mechanismDescription": "Shell halves відкриваються на visible base bearings; cradle підіймається по двох guides із захопленням за structural mount. Малі transformation arms обслуговують interfaces; ціль не є силовою опорою tower. Unit transformation залишається accepted unit presentation, dock не підміняє її своїм jig.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {},
+  "assetVersion": "848f98d4f3a6ab6798d75ab8df4e96524d4ca677aaa23519e02549c26d1a13b6",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.ali.reconfiguration_dock/building.ali.reconfiguration_dock.glb",
+  "productionStatus": "INCOMPLETE_LOD_NORMALS_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "FAIL",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "INCOMPLETE_LOD_NORMALS",
+    "version": "848f98d4f3a6ab6798d75ab8df4e96524d4ca677aaa23519e02549c26d1a13b6",
+    "limitations": [
+      "Combat LOD: winding/normals disagree, fixed_Black_Combat.001 triangle 18691; ACCEPT disabled. Two repair attempts exhausted; no third attempt authorized under AGENTS.md."
+    ]
+  }
+}

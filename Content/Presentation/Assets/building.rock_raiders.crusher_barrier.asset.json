@@ -1,0 +1,326 @@
+{
+  "stableId": "building.rock_raiders.crusher_barrier",
+  "variant": "ground",
+  "fileId": "building.rock_raiders.crusher_barrier",
+  "decorations": 4,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Бар’єр-подрібнювач",
+  "faction": "RockRaiders",
+  "constructionApproach": "ORIGINAL_LEGO_CONSTRUCTION",
+  "sourceClassification": "NEW GAME CONTENT",
+  "sourceSets": [
+    "4950"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "4950",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4128419.pdf",
+          "pageCount": 24,
+          "sha256": "e27833b6b1a196a7f2e895cfbba63ee851b451340d417afae78125ddcd38586a"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-10",
+          "evidence": "Wide low chassis, rear frame, control station and paired structural side rails."
+        },
+        {
+          "pages": "11-20",
+          "evidence": "Full-width bucket, front linkage, high cage, lighting and wheel mounts."
+        },
+        {
+          "pages": "21-22",
+          "evidence": "Explicit bucket lift/tilt play feature and rock-loading pose."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p1 and p11-22",
+        "rear": "PARTIAL p17-20",
+        "leftRight": "VERIFIED p2-22 construction sequence",
+        "top": "VERIFIED p2-20",
+        "threeQuarter": "VERIFIED p1 and p21-24",
+        "undersideInterior": "VERIFIED p2-8 chassis build",
+        "mechanism": "VERIFIED p21-22 bucket lift/tilt linkage"
+      },
+      "findings": [
+        "The bucket is carried by visible side linkages and must remain the dominant forward mass.",
+        "Four equal large wheels sit outside a broad plate-built chassis.",
+        "The operator cage is rear-weighted, leaving the front linkage and bucket visually exposed."
+      ],
+      "openGaps": [
+        "Opposite-side product photography is still desirable for exact hose and control placement."
+      ]
+    }
+  ],
+  "designVersion": "f5d4c620364ab2a37cabeb1a0b848b78fedbe2e425faeba55ea50f9008399cfd",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "4347ddd25837cdd7d2503bf6512fdaa5443bb598f924428ee0bc50e29843148d",
+  "sourceBlend": "ArtSource/M85/building.rock_raiders.crusher_barrier/building.rock_raiders.crusher_barrier.blend",
+  "parts": 68,
+  "moulds": [
+    "2412b",
+    "3001",
+    "3003",
+    "3020",
+    "3031",
+    "3039",
+    "3062b",
+    "3068b",
+    "3070b",
+    "3702",
+    "3706",
+    "3941"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 44202,
+      "drawSurfaces": 13,
+      "parts": 68,
+      "coincidentFacesRemoved": 3240,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 31019,
+      "drawSurfaces": 13,
+      "parts": 68,
+      "coincidentFacesRemoved": 579,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 13409,
+      "drawSurfaces": 10,
+      "parts": 66,
+      "coincidentFacesRemoved": 293,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -2.871999979019165,
+        -1.1200000047683716,
+        0.0
+      ],
+      "max": [
+        2.871999979019165,
+        1.600000023841858,
+        1.215999960899353
+      ]
+    },
+    "Combat": {
+      "min": [
+        -2.87251353263855,
+        -1.1200000047683716,
+        0.0
+      ],
+      "max": [
+        2.87251353263855,
+        1.600000023841858,
+        1.215999960899353
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -2.8738420009613037,
+        -1.131636381149292,
+        0.0
+      ],
+      "max": [
+        2.873830556869507,
+        1.600000023841858,
+        1.215999960899353
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "111"
+  ],
+  "productionExit": null,
+  "root": "Asset_CrusherBarrier",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_CrusherFace": {
+      "position": [
+        0,
+        2,
+        2
+      ],
+      "axis": "Y",
+      "mode": "translate",
+      "amplitude": 0.65,
+      "period": 4,
+      "parent": "fixed"
+    },
+    "Pivot_BraceLeft": {
+      "position": [
+        -6,
+        0,
+        2.2
+      ],
+      "axis": "Y",
+      "mode": "translate",
+      "amplitude": 0.3,
+      "period": 4,
+      "parent": "fixed"
+    },
+    "Pivot_BraceRight": {
+      "position": [
+        6,
+        0,
+        2.2
+      ],
+      "axis": "Y",
+      "mode": "translate",
+      "amplitude": 0.3,
+      "period": 4,
+      "parent": "fixed"
+    }
+  },
+  "sockets": {
+    "Socket_RamContact": [
+      0,
+      4.5,
+      2
+    ],
+    "Socket_ImpactVfx": [
+      0,
+      4.5,
+      2
+    ],
+    "Socket_Service": [
+      0,
+      -2,
+      2
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      5.6
+    ],
+    "Socket_AudioHydraulic": [
+      0,
+      2,
+      2
+    ],
+    "Socket_AudioImpact": [
+      0,
+      2,
+      2
+    ],
+    "Socket_Lamp": [
+      0,
+      -1.5,
+      2
+    ]
+  },
+  "notes": [
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Ecs/Components.cs",
+      "fields": "WeaponState.FireSequence/LastFiredTarget/WeaponProfile; Stability where applicable",
+      "use": "Existing state types are not proof of building weapon registration. Infrastructure fire/target/eligibility binding needs later audit; idle fallback now.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Перевірка зворотного клапана/короткий хід порожньої службової тяги; головне лезо лишається в захисній позиції. Не показувати атаки без цілі.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Перевірка зворотного клапана/короткий хід порожньої службової тяги; головне лезо лишається в захисній позиції. Не показувати атаки без цілі.",
+    "working": "Два паралельні штоки штовхають одне жорстке лезо вздовж коротких напрямних. Підготовка навантажує бічні шарніри, подача один раз відповідає attack event, потім повернення і важке осідання. Не стискати тверде LEGO-лезо чи фундамент.",
+    "disabled": "За даними поточного content continuous demand = 0: не нав’язувати brownout блокування. Загальний disabled лише коли авторитетна оборона неопераційна.",
+    "damaged": "Пошкодження відкриває один циліндр, ударна панель відколюється при destruction. Blocking визначає simulation, а не форма візуально впалого леза.",
+    "destroyed": "Пошкодження відкриває один циліндр, ударна панель відколюється при destruction. Blocking визначає simulation, а не форма візуально впалого леза."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.rock_raiders.crusher_barrier",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_rock_raiders_crusher_barrier.png",
+      "sha256": "ff68b87014977cd3c72967dfc964473a67d148204d4d8202042558e24aa3c0a7",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C15",
+      "name": "Crusher Barrier",
+      "faction": "RockRaiders",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Низька промислова оборона проти наземних легких атакувальників; фізична перепона й контактний удар.",
+  "constraints": "Немає розворотної башти. Короткий рух леза не збільшує дальність чи відштовхування понад канон.",
+  "mechanismDescription": "Два паралельні штоки штовхають одне жорстке лезо вздовж коротких напрямних. Підготовка навантажує бічні шарніри, подача один раз відповідає attack event, потім повернення і важке осідання. Не стискати тверде LEGO-лезо чи фундамент.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {
+    "Socket_RamContact": "Pivot_CrusherFace",
+    "Socket_ImpactVfx": "Pivot_CrusherFace"
+  },
+  "assetVersion": "1403d639ab8c4afbffbbc4caae822d0f54363f693f04f93b8a6a561f50c214cb",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.rock_raiders.crusher_barrier/building.rock_raiders.crusher_barrier.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "1403d639ab8c4afbffbbc4caae822d0f54363f693f04f93b8a6a561f50c214cb",
+    "limitations": []
+  }
+}

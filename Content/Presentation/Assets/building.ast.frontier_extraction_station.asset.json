@@ -1,0 +1,396 @@
+{
+  "stableId": "building.ast.frontier_extraction_station",
+  "variant": "ground",
+  "fileId": "building.ast.frontier_extraction_station",
+  "decorations": 8,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Прикордонна видобувна станція",
+  "faction": "Astronauts",
+  "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+  "sourceClassification": "COMPOSITE-ADAPTATION",
+  "sourceSets": [
+    "7691",
+    "7648"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7691",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4516029.pdf",
+          "pageCount": 76,
+          "sha256": "2a6d4ddeac8fd1b67fa0a405fa623a4de15369db8458a27fb923666779752e8f"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-27",
+          "evidence": "Human extraction station with long rail/sled, upright operator rig, flexible transfer hose and canister."
+        },
+        {
+          "pages": "28-49",
+          "evidence": "Large circular alien mothership body; supporting opposition evidence."
+        },
+        {
+          "pages": "50-68",
+          "evidence": "Alien subcraft and attachment mechanisms; supporting opposition evidence."
+        }
+      ],
+      "viewCoverage": {
+        "front": "PARTIAL p17-27 human station",
+        "rear": "PARTIAL p20-27 human station",
+        "leftRight": "VERIFIED p3-27",
+        "top": "VERIFIED p3-27",
+        "threeQuarter": "VERIFIED p1 and p21-27",
+        "undersideInterior": "VERIFIED p3-23 staged human station",
+        "mechanism": "VERIFIED p20-27 hose/canister extraction play; station processing cycle remains partial"
+      },
+      "findings": [
+        "The human station is a narrow linear extraction rig rather than a broad factory.",
+        "A low rail/sled leads to a small upright operator tower with a visible hose and external material canister.",
+        "The compact open structure supports a frontier receiver identity but does not justify a sealed processing building."
+      ],
+      "openGaps": [
+        "The exact resource intake, storage and outgoing process for the composite Frontier Extraction Station must be added from other verified Mars Mission mining sources."
+      ]
+    },
+    {
+      "setId": "7648",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4525546.pdf",
+          "pageCount": 40,
+          "sha256": "31f19234a860155251ee9954305d6a9c195f59d6d70637d042b69514b85a39bf"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-16",
+          "evidence": "Compact orange/white mining rover with exposed low chassis and large wheels."
+        },
+        {
+          "pages": "17-25",
+          "evidence": "Separate tall articulated extraction/tool mast on a small wheeled base."
+        },
+        {
+          "pages": "26-28",
+          "evidence": "Both modules shown together at operator scale."
+        }
+      ],
+      "viewCoverage": {
+        "front": "PARTIAL p15-28",
+        "rear": "PARTIAL p15-28",
+        "leftRight": "VERIFIED p3-28",
+        "top": "VERIFIED p3-25",
+        "threeQuarter": "VERIFIED p1 and p25-28",
+        "undersideInterior": "VERIFIED p3-20 staged chassis",
+        "mechanism": "PARTIAL p17-25 hinged tool mast; extraction cycle not demonstrated"
+      },
+      "findings": [
+        "The source is a paired mining system: a compact rover and a visibly independent upright tool platform.",
+        "Both machines use low exposed white frames with orange wheel or equipment masses rather than armored hulls.",
+        "The tall mast gives the support module a distinct vertical read beside the horizontal rover."
+      ],
+      "openGaps": [
+        "The game combines this source with other mining vehicles, so the retained mini-robot/support-module relationship must be defined without creating an extra buildable unit."
+      ]
+    }
+  ],
+  "designVersion": "f370c4a2b554e7c6799e6dcc6f525d02bd1e8a97f308cf311b42920af3cb7fd4",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "3a0576a3ce92feaf527ff85397537ee3d88cf6ac0db9bdee5d97159976ef01d4",
+  "sourceBlend": "ArtSource/M85/building.ast.frontier_extraction_station/building.ast.frontier_extraction_station.blend",
+  "parts": 216,
+  "moulds": [
+    "2412b",
+    "3001",
+    "3003",
+    "3005",
+    "3020",
+    "3031",
+    "3034",
+    "3039",
+    "3040b",
+    "3062b",
+    "3068b",
+    "3070b",
+    "32062",
+    "3700",
+    "3702",
+    "3713",
+    "3894",
+    "3937",
+    "3938",
+    "3941",
+    "3957a",
+    "3960",
+    "4032a",
+    "4070",
+    "4589",
+    "4864b",
+    "6141"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 211121,
+      "drawSurfaces": 23,
+      "parts": 216,
+      "coincidentFacesRemoved": 1793,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 146669,
+      "drawSurfaces": 23,
+      "parts": 216,
+      "coincidentFacesRemoved": 554,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 61661,
+      "drawSurfaces": 18,
+      "parts": 210,
+      "coincidentFacesRemoved": 278,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 3
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -4.159999847412109,
+        -4.480000019073486,
+        0.0
+      ],
+      "max": [
+        5.599999904632568,
+        4.480000019073486,
+        4.095999717712402
+      ]
+    },
+    "Combat": {
+      "min": [
+        -4.159999847412109,
+        -4.480000019073486,
+        0.0
+      ],
+      "max": [
+        5.599999904632568,
+        4.480000019073486,
+        4.095678806304932
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -4.159999847412109,
+        -4.480000019073486,
+        0.0
+      ],
+      "max": [
+        5.599999904632568,
+        4.480000019073486,
+        4.093135356903076
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "111111",
+    "111111",
+    "111111",
+    "111111",
+    "111111",
+    "111111"
+  ],
+  "productionExit": null,
+  "root": "Asset_FrontierExtractionStation",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_HandlingArm": {
+      "position": [
+        8,
+        -7,
+        9
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_HandlingArmElbow": {
+      "position": [
+        14.893654271085456,
+        -7,
+        10.215537243668512
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 6,
+      "parent": "Pivot_HandlingArm"
+    },
+    "Pivot_ReceiverGate": {
+      "position": [
+        -7,
+        10,
+        2
+      ],
+      "axis": "X",
+      "mode": "oscillate",
+      "amplitude": 22,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_BellowsPump": {
+      "position": [
+        8,
+        4,
+        3
+      ],
+      "axis": "Z",
+      "mode": "translate",
+      "amplitude": 0.25,
+      "period": 3,
+      "parent": "fixed"
+    }
+  },
+  "sockets": {
+    "Socket_Lamp": [
+      -7,
+      -8.25,
+      7.7
+    ],
+    "Socket_ResourceReceive": [
+      -7,
+      13,
+      2
+    ],
+    "Socket_ResourceOutput": [
+      13,
+      8,
+      2
+    ],
+    "Socket_TransferVfx": [
+      15,
+      -7,
+      4
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      12.215537243668512
+    ],
+    "Socket_AudioOperations": [
+      8,
+      -7,
+      9
+    ]
+  },
+  "notes": [
+    "4 exact coincident helper placements consolidated into single physical parts before export.",
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Ecs/Components.cs",
+      "fields": "ResourceReceiver.AcceptedType/PendingHauledAmount; ResourceBank.Type/ProcessedAmount; ResourceCarrier.Type/Amount",
+      "use": "Delivery/process cue only when legal receiver event/state exists; content role alone does not prove runtime receiver registration.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Receiving mouth відкритий, pump робить рідку перевірку малого ходу без material pieces. Operator posture невелика, не створює нового Crew entity.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Receiving mouth відкритий, pump робить рідку перевірку малого ходу без material pieces. Operator posture невелика, не створює нового Crew entity.",
+    "working": "Затискна handling arm перекладає декоративний матеріал у low receiving mouth. Заслінка направляє його до sealed container, hose з’єднує receiver з видимим bellows pump. Насос стискає складчастий вузол уздовж його осі; не телепортує матеріал крізь сидіння.",
+    "disabled": "Hopper gate закритий, transfer pulses припинені; underlying pending/processed balances незмінні.",
+    "damaged": "Рветься бокова hose, контейнер лишається в rack; destruction обвалює operator mast на власну ground rail.",
+    "destroyed": "Рветься бокова hose, контейнер лишається в rack; destruction обвалює operator mast на власну ground rail."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.ast.frontier_extraction_station",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_astronauts_frontier_extraction_station_composed_rev1.png",
+      "sha256": "04b0cc5f9b072dcafa87b6194109388030cfbb805751bc230571b754e980d166",
+      "status": "DIRECTOR_ACCEPTED_CORRECTION_CANDIDATE",
+      "origin": "Docs/Development/M85_T082_COMPOSED_REVIEW_AND_BIOMECHANICAL_CONFLICT.md:director item 2",
+      "code": "C36",
+      "name": "Frontier Extraction Station",
+      "faction": "Astronauts",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Приймання/переробка Ore та Crystals і expedition support у межах чинної економіки.",
+  "constraints": "Не запозичувати blocked 7648 meshes і не відновлювати launcher defense. Вибрано новий простий піновий mast, точні part IDs потребують T086 fit evidence.",
+  "mechanismDescription": "Затискна handling arm перекладає декоративний матеріал у low receiving mouth. Заслінка направляє його до sealed container, hose з’єднує receiver з видимим bellows pump. Насос стискає складчастий вузол уздовж його осі; не телепортує матеріал крізь сидіння.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {
+    "Socket_TransferVfx": "Pivot_HandlingArmElbow"
+  },
+  "assetVersion": "2025ee3b75c4993724ac40628ed4465c8256849f742b8052df5183075374162d",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.ast.frontier_extraction_station/building.ast.frontier_extraction_station.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "2025ee3b75c4993724ac40628ed4465c8256849f742b8052df5183075374162d",
+    "limitations": []
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema": "t086.source-derived-director-appearance-feedback.v1",
+  "dateLocal": "2026-10-18",
+  "origin": "DIRECTOR_CURRENT_CHAT",
+  "decisionScope": "Positive appearance feedback for both exact reviewed versions, as explicitly instructed; not synthesized Godot ACCEPT receipts.",
+  "preferredMethod": "Existing complete professionally designed LEGO assemblies; preserve native architecture, minimally adapt, isolate pending rights.",
+  "existingGodotJournalSha256": "770f2bc8c26b1f7f3d4b743ed59333ec61842a6ce0e259c8b4e0ff4453dd9ad3",
+  "models": [
+    {
+      "stableId": "building.rock_raiders.power_station",
+      "assetVersion": "edcd2b6381759e154d922c583a9eedf2c48119c0f5714fd2e2fd083636231c1d",
+      "glbSha256": "19f271ab5df415de0443829f96ddbc4be131cf182967924919f514f86276c61f",
+      "sourcePayloadSha256": "0b83264992fb452fd35e01a5773f20e54e2f3d6e61bfb3da2592919ffa1a45f0",
+      "reviewRuntimeSha256": "29900702799c2e3b2a10fa985028c10905b62dbcb8df3e0724899eb86b47c96e",
+      "feedback": "запустив — виглядає добре",
+      "origin": "DIRECTOR_CHAT_EXPLICIT_SCOPE_BOTH_REVIEWED_IMPORTS",
+      "appearanceStatus": "POSITIVE_DIRECTOR_APPEARANCE_FEEDBACK",
+      "godotReceiptFabricated": false,
+      "commercialRedistributionRights": false,
+      "physicalManufacturabilityCertified": false,
+      "operationalAnimationAccepted": false,
+      "normalGameIntegrationAccepted": false,
+      "fullT086Accepted": false
+    },
+    {
+      "stableId": "building.rock_raiders.ore_processing_plant",
+      "assetVersion": "73aa5f83d42ef14590ffe2eca3e1f2964f86727ca9a2af2ff0f1567dbcf6628e",
+      "glbSha256": "4a846647acc4180cc0a7997e59b6cb56d1507c59879aded4436e0fb55fd27d0c",
+      "sourcePayloadSha256": "99c757c7315a5d35e930880ceba8e55a66f02ff380e568f082a7b1a16f31fb41",
+      "reviewRuntimeSha256": "29900702799c2e3b2a10fa985028c10905b62dbcb8df3e0724899eb86b47c96e",
+      "feedback": "запустив — виглядає добре",
+      "origin": "DIRECTOR_CHAT_EXPLICIT_SCOPE_BOTH_REVIEWED_IMPORTS",
+      "appearanceStatus": "POSITIVE_DIRECTOR_APPEARANCE_FEEDBACK",
+      "godotReceiptFabricated": false,
+      "commercialRedistributionRights": false,
+      "physicalManufacturabilityCertified": false,
+      "operationalAnimationAccepted": false,
+      "normalGameIntegrationAccepted": false,
+      "fullT086Accepted": false
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schema": "t087-director-acceptance.v1",
+  "presentationVersion": "5dfe8541171cf5d97ae237ef682b76f7cdfad7c2a6976f4a5da743dd64e45594",
+  "journalSha256": "c7c0cb7daa452b05f655300274cbfce3b0767b4bb56419fc88249dd3129ec88b",
+  "accepted": [
+    {
+      "scope": "T087:1277:unit.rock_raiders.drill_craft",
+      "presentationRevision": "director-followup-v4",
+      "presentationBuild": "afa48309-9c6d-419d-9718-915b7331ae4d",
+      "geometrySha256": "a6fc6885c52e5d9f3ccd5532ce2b69e5b02794d75ad6953473eee2b5304fbb2b",
+      "bindingSha256": "581D6C48D50D2E1EFCA703EFE90446130A7DCB7D8FF708ECF5B6E2EBFC964FF1",
+      "decision": "ACCEPT",
+      "comment": "",
+      "utc": "2026-10-12T12:09:09.8192580Z",
+      "zoom": 24,
+      "lampPreview": 0,
+      "toolPreview": true,
+      "geometryAcceptance": "UNCHANGED"
+    },
+    {
+      "scope": "T087:4920:unit.rock_raiders.rapid_rider",
+      "presentationRevision": "director-followup-v4",
+      "presentationBuild": "afa48309-9c6d-419d-9718-915b7331ae4d",
+      "geometrySha256": "20d8dab2fa9dd742e6266091c5bd327170e43f3426c66c65d93da69cf8a06d6c",
+      "bindingSha256": "581D6C48D50D2E1EFCA703EFE90446130A7DCB7D8FF708ECF5B6E2EBFC964FF1",
+      "decision": "ACCEPT",
+      "comment": "",
+      "utc": "2026-10-12T12:09:25.1878340Z",
+      "zoom": 24,
+      "lampPreview": 1,
+      "toolPreview": false,
+      "geometryAcceptance": "UNCHANGED"
+    }
+  ],
+  "problems": [
+    {
+      "scope": "T087:4940:unit.rock_raiders.granite_grinder",
+      "presentationRevision": "director-followup-v4",
+      "presentationBuild": "afa48309-9c6d-419d-9718-915b7331ae4d",
+      "geometrySha256": "5d914a634d622e3bfd274bb7d923b18018de32fc50004f276d47c3194bf92ce0",
+      "bindingSha256": "581D6C48D50D2E1EFCA703EFE90446130A7DCB7D8FF708ECF5B6E2EBFC964FF1",
+      "decision": "PROBLEM",
+      "comment": "майже воно: він занадто різко скаче на анімації",
+      "utc": "2026-10-12T12:09:55.1138650Z",
+      "zoom": 24,
+      "lampPreview": 1,
+      "toolPreview": false,
+      "geometryAcceptance": "UNCHANGED"
+    },
+    {
+      "scope": "T087:7302:unit.martians.worker_robot",
+      "presentationRevision": "director-followup-v4",
+      "presentationBuild": "afa48309-9c6d-419d-9718-915b7331ae4d",
+      "geometrySha256": "c30f3e726633c838a30756886d18974ecd78ee78ec6c7af6f2189ccf69292dcd",
+      "bindingSha256": "581D6C48D50D2E1EFCA703EFE90446130A7DCB7D8FF708ECF5B6E2EBFC964FF1",
+      "decision": "PROBLEM",
+      "comment": "він повинен рухатись саме ногами, зараз як метелик — це неправильно",
+      "utc": "2026-10-12T12:10:29.7565800Z",
+      "zoom": 24,
+      "lampPreview": 1,
+      "toolPreview": false,
+      "geometryAcceptance": "UNCHANGED"
+    }
+  ],
+  "robot7302": "Option A rejected by latest inspection; no approval of B or new joint axes"
+}

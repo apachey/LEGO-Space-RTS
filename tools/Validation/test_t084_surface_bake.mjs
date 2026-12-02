@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {bakedCornerOrder,assertFacing} from '../t084_production_pilot/bake_surface.mjs';
+assert.deepEqual(bakedCornerOrder(1),[0,1,2]);
+assert.deepEqual(bakedCornerOrder(-1),[0,2,1]);
+assert.deepEqual(bakedCornerOrder(2*3*4),[0,1,2]);
+assert.deepEqual(bakedCornerOrder(-2*3*4),[0,2,1]);
+for(const d of [0,NaN,Infinity]) assert.throws(()=>bakedCornerOrder(d));
+const n=[0,0,1,0,0,1,0,0,1];
+assertFacing([0,0,0,1,0,0,0,1,0],n);
+assert.throws(()=>assertFacing([0,0,0,-1,0,0,0,1,0],n));
+const reflected=[0,0,0,-1,0,0,0,1,0];
+const baked=bakedCornerOrder(-1).flatMap(i=>reflected.slice(i*3,i*3+3));
+assertFacing(baked,n);
+console.log('PASS affine bake: positive/reflected/nonuniform parity, singular rejection, opposed-winding regression');

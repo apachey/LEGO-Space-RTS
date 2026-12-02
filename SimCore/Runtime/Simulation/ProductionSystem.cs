@@ -236,7 +236,7 @@ public sealed class ProductionSystem : ISimSystem
         if (production.RallyTargetEntity != EntityId.None && world.Entities.Worker.Has(spawned) && CommandExecutionSystem.StartHarvest(world, spawned, production.RallyTargetEntity)) return;
         if (!world.Entities.Navigation.TryGet(spawned, out NavigationAgent navigation) ||
             !world.Pathfinder.IsPassable(MapGrid.BuildToNav(production.RallyPoint), navigation.Footprint)) return;
-        CommandExecutionSystem.SetMove(world, spawned, production.RallyPoint);
+        CommandExecutionSystem.SetMove(world, spawned, FormationPlanner.ResolveFriendlyArrivalSlot(world, spawned, production.RallyPoint));
     }
 
     private readonly struct SpawnReservation

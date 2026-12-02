@@ -27,17 +27,18 @@ class PinsOwnershipEvidence(unittest.TestCase):
 
     def test_pin_case_not_closed_by_partial_inventory_budget(self):
         e=r.current_evidence();data=w.read(w.OUT/'review-data.json');h=w.read(w.OUT/'review-overrides.v1.json')
-        # The original partial proof must still leave gaps. A later, independent
-        # p41 engine-installation proof closes 0103; do not require it to stay open.
+        # The original partial proof must still leave gaps. Independent p41
+        # engine and p24 pin-station proofs close 0103 and 0195 respectively.
         original_evidence=copy.deepcopy(e)
-        original_evidence['instruction_correspondence_extensions']=[row for row in e.get('instruction_correspondence_extensions',[]) if row.get('id')!='IDENTITY_ENGINE_PIN:identity:0103']
+        later_proofs={'IDENTITY_ENGINE_PIN:identity:0103','PIN_STATIONS:identity:0195'}
+        original_evidence['instruction_correspondence_extensions']=[row for row in e.get('instruction_correspondence_extensions',[]) if row.get('id') not in later_proofs]
         coverage=r.whole_target_coverage(original_evidence,data,h)
         for cid in ['identity:0103','identity:0195']:
             original=next(p for p in data['part_cases'] if p['id']==cid)
             self.assertLess(coverage[cid],set(original['source_parts']))
         coverage=r.whole_target_coverage(e,data,h)
-        self.assertEqual(coverage['identity:0103'],set(next(p for p in data['part_cases'] if p['id']=='identity:0103')['source_parts']))
-        self.assertLess(coverage['identity:0195'],set(next(p for p in data['part_cases'] if p['id']=='identity:0195')['source_parts']))
+        for cid in ['identity:0103','identity:0195']:
+            self.assertEqual(coverage[cid],set(next(p for p in data['part_cases'] if p['id']==cid)['source_parts']))
 
     def test_attachment_inherits_existing_director_owner(self):
         e=pins.current();h=w.read(w.OUT/'review-overrides.v1.json')

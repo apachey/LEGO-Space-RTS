@@ -35,7 +35,7 @@ public partial class BasicHud : CanvasLayer
         Name = "BasicHUD";
         Layer = 10;
         ProcessPriority = 200;
-        _view = new HudView();
+        _view = new HudView { ShowCommandNames = true };
         AddChild(_view);
         _view.Configure(M7HudProfile.CreateDefault());
         _view.CommandRequested += HandleCommand;
@@ -73,6 +73,7 @@ public partial class BasicHud : CanvasLayer
         frame.MatchState = $"{FormatMatchTime(_bridge!.World.Tick.Value)}  •  PLAYER 1";
         frame.Events = BuildEventFeed(frame);
         frame.Commands = BuildCommands();
+        if (_input != null) frame.Selection.StatusText = _input.TargetPrompt + "\n" + _input.Feedback;
         frame.EnergyPopoverVisible = _energyPopoverVisible;
         if (_minimapSource is not null && _bridge.Current is not null)
             frame.Minimap = _minimapSource.Capture(_bridge.World, _bridge.Current, _selection!.Selected);
@@ -295,7 +296,15 @@ public partial class BasicHud : CanvasLayer
         List<HudCommandFrame> commands = new();
         if (_selection!.Selected.Count == 0)
         {
-            commands.Add(Command("build", "BUILD", "B", "", "Open categorized Build Mode.", false));
+            commands.Add(Command("build", "BUILD", "B", "", "Виберіть Crew для будівництва.", false));
+            return commands;
+        }
+        if (_input!.BuildModeActive)
+        {
+            foreach (string key in _input.BuildingKeys)
+                if (_bridge!.World.Content.TryGetBuilding(key, out BuildingDefinition building))
+                    commands.Add(new HudCommandFrame { Id = key, Name = building.StableKey.Split('.').Last().Replace('_', ' '),
+                        Cost = $"{building.OreCost} ORE • {building.EnergyCost} E", Tooltip = $"{building.BuildTicks / 20}s • {_input.BuildStatus}", Enabled = _input.HasSelectedBuilder });
             return commands;
         }
         bool hasProducer = _selection.Selected.Any(id => _bridge!.World.Entities.Production.Has(id));
@@ -304,18 +313,20 @@ public partial class BasicHud : CanvasLayer
             for (int i = 0; i < ProductionKeys.Length; i++)
             {
                 string key = ProductionKeys[i];
-                commands.Add(new HudCommandFrame { Id = key, Name = ProductionName(key), Cost = ProductionCost(key), Tooltip = ProductionTooltip(key), Enabled = _input!.CanQueueProduction(key), QueueFive = true });
+                commands.Add(new HudCommandFrame { Id = key, Name = ProductionName(key), Cost = ProductionCost(key), Tooltip = ProductionTooltip(key) + " • " + RtsInputController.RejectionText(_input!.ProductionAvailability(key)), Enabled = _input.CanQueueProduction(key), QueueFive = true });
             }
+            commands.Add(Command("move", "ТОЧКА ЗБОРУ", "M", "", "ЛКМ по землі або родовищу: задати точку збору.", true));
         }
         else
         {
-            commands.Add(Command("move", "MOVE", "M", "", "Target terrain in the world; RMB uses contextual Move.", false));
-            commands.Add(Command("attack", "ATTACK", "A", "", "Target a visible enemy in the world; RMB uses contextual Attack.", false));
-            commands.Add(Command("stop", "STOP", "S", "", "Immediately stop the selected entities.", true));
-            commands.Add(Command("hold", "HOLD", "H", "", "Command slot reserved for T073 complete catalog.", false));
-            commands.Add(Command("patrol", "PATROL", "P", "", "Command slot reserved for T073 complete catalog.", false));
-            commands.Add(Command("spread", "SPREAD", "V", "", "Command slot reserved for T073 complete catalog.", false));
+            commands.Add(Command("move", "РУХ", "M", "", "ЛКМ по землі після вибору наказу; ПКМ — контекстна дія.", true));
+            commands.Add(Command("attack", "АТАКА", "A", "", "ЛКМ по ворогу — атака; по землі — рух з атакою.", true));
+            commands.Add(Command("stop", "СТОП", "S", "", "Immediately stop the selected entities.", true));
+            commands.Add(Command("hold", "УТРИМАТИ", "H", "", "Зупинитися й утримувати позицію.", true));
+            if (_input.HasSelectedBuilder) commands.Add(Command("build", "БУДУВАТИ", "B", "", "Оберіть споруду, потім вільну видиму ділянку.", true));
             if (_selection.Selected.Any(id => _bridge!.World.Entities.Transformation.Has(id))) commands.Add(Command("state", "STATE CHANGE", "Q", "", "Toggle the selected tactical state.", true));
+            if (_selection.Selected.Any(id => _bridge!.World.Entities.Worker.Has(id))) commands.Add(Command("gather", "ЗБІР", "G", "", "ЛКМ по видимому родовищу.", true));
+            commands.Add(Command("interact", "ВЗАЄМОДІЯ", "E", "", "ЛКМ: ремонт / допомога будівництву / посадка / контекстна дія.", true));
         }
         return commands;
     }
@@ -337,6 +348,13 @@ public partial class BasicHud : CanvasLayer
     {
         if (_input is null) return;
         if (id.StartsWith("unit.", StringComparison.Ordinal)) _input.QueueProduction(id, fiveCopies);
+        else if (id.StartsWith("building.", StringComparison.Ordinal)) _input.BeginBuild(id);
+        else if (id == "build") _input.BeginBuild();
+        else if (id == "move") _input.BeginMove();
+        else if (id == "attack") _input.BeginAttack();
+        else if (id == "gather") _input.BeginGather();
+        else if (id == "interact") _input.BeginInteract();
+        else if (id == "hold") _input.HoldSelected();
         else if (id == "stop") _input.StopSelected();
         else if (id == "state") _input.StateChangeSelected();
         RefreshNow();
@@ -402,7 +420,7 @@ public partial class BasicHud : CanvasLayer
     private static string UnitName(ContentId id) { for (int i = 0; i < ProductionKeys.Length; i++) if (StableId.FromKey(ProductionKeys[i]) == id) return ProductionName(ProductionKeys[i]); return id.Value.ToString(); }
     private static string ProductionName(string key) => key switch { "unit.rock_raiders.crew" => "CREW", "unit.rock_raiders.hover_scout" => "HOVER SCOUT", "unit.rock_raiders.rapid_rider" => "RAPID RIDER", "unit.rock_raiders.loader_dozer" => "LOADER DOZER", _ => key };
     private static string ProductionCost(string key) => key switch { "unit.rock_raiders.crew" => "50 ORE • 1 OC", "unit.rock_raiders.hover_scout" => "75 ORE • 10 E • 1 OC", "unit.rock_raiders.rapid_rider" => "90 ORE • 10 E • 2 OC", "unit.rock_raiders.loader_dozer" => "125 ORE • 15 E • 3 OC", _ => string.Empty };
-    private static string ProductionTooltip(string key) => key switch { "unit.rock_raiders.crew" => "16 seconds • Worker, builder and repair Crew", "unit.rock_raiders.hover_scout" => "20 seconds • Fast reconnaissance vehicle", "unit.rock_raiders.rapid_rider" => "28 seconds • Mobile logistics and support vehicle", "unit.rock_raiders.loader_dozer" => "36 seconds • Heavy industrial utility vehicle", _ => key };
+    private static string ProductionTooltip(string key) => key switch { "unit.rock_raiders.crew" => "HQ • 16 секунд • робітник, будівництво, ремонт", "unit.rock_raiders.hover_scout" => "Service Bay • 20 секунд • розвідка", "unit.rock_raiders.rapid_rider" => "Service Bay • 28 секунд • транспорт", "unit.rock_raiders.loader_dozer" => "Service Bay • 36 секунд • важка бойова машина", _ => key };
     private static string DisplayName(string key) => key switch
     {
         "building.rock_raiders.hq" => "Rock Raiders HQ", "building.rock_raiders.ore_processing_plant" => "Ore Processing Plant", "building.rock_raiders.power_station" => "Power Station", "building.rock_raiders.vehicle_service_bay" => "Vehicle Service Bay",

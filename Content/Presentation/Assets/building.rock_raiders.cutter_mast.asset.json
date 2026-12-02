@@ -1,0 +1,376 @@
+{
+  "stableId": "building.rock_raiders.cutter_mast",
+  "variant": "ground",
+  "fileId": "building.rock_raiders.cutter_mast",
+  "decorations": 0,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Щогла різального променя",
+  "faction": "RockRaiders",
+  "constructionApproach": "ORIGINAL_LEGO_CONSTRUCTION",
+  "sourceClassification": "NEW GAME CONTENT",
+  "sourceSets": [
+    "4910",
+    "4990"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "4910",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4128290.pdf",
+          "pageCount": 2,
+          "sha256": "df5c632dabec93ba1e31d15b4fd045f8f76b2e4e997a9ef217a56701ab1e3a0a"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "1",
+          "evidence": "Complete Hover Scout build from flat base plate through open operator deck, front scanner/tool mass and rear equipment."
+        },
+        {
+          "pages": "2",
+          "evidence": "Separate small worksite/scanner station; useful for the Cutter Mast base language, not a reverse view of the Scout."
+        }
+      ],
+      "viewCoverage": {
+        "front": "PARTIAL p1 cover/final build",
+        "rear": "PARTIAL p1 final steps",
+        "leftRight": "PARTIAL p1 construction sequence",
+        "top": "VERIFIED p1 steps 3-7",
+        "threeQuarter": "VERIFIED p1 cover and steps",
+        "undersideInterior": "MISSING",
+        "mechanism": "PARTIAL p1 scanner/tool mounting; no authored movement sequence"
+      },
+      "findings": [
+        "The Scout is an exposed plate-built sled rather than a closed hovercraft.",
+        "The operator, scanner/tool and rear rack are independent readable masses.",
+        "The second-page station provides a source-faithful tripod/pedestal vocabulary for later survey-derived infrastructure."
+      ],
+      "openGaps": [
+        "Acquire explicit underside and opposite-side evidence before final modeling.",
+        "Any animated scanner sweep is an approved presentation interpretation, not proven by the manual."
+      ]
+    },
+    {
+      "setId": "4990",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4129017.pdf",
+          "pageCount": 43,
+          "sha256": "eccfc7b81cc9799637011e45b143d87cac6a23ebe49d2fec4f0a42b322f66dae"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-7",
+          "evidence": "Small work vehicles, crystal handling and compact workstation modules."
+        },
+        {
+          "pages": "8-10",
+          "evidence": "Tall illuminated machinery/power tower with open service access."
+        },
+        {
+          "pages": "11-19",
+          "evidence": "Long articulated crane/tool boom mounted to the tower and used for rock handling."
+        },
+        {
+          "pages": "20-29",
+          "evidence": "Open vehicle-width gantry/workshop with sloped supports, lamps and overhead rails."
+        },
+        {
+          "pages": "30-34",
+          "evidence": "Conveyor/processing module attaches to the gantry and completes a visible material route."
+        },
+        {
+          "pages": "35-40",
+          "evidence": "Modules connect across an irregular rock worksite base rather than a sealed building shell."
+        },
+        {
+          "pages": "41-43",
+          "evidence": "Final product photography supplies overall skyline, module spacing and worksite context."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p41-43",
+        "rear": "PARTIAL p35-43",
+        "leftRight": "VERIFIED p35-43",
+        "top": "VERIFIED p35-40",
+        "threeQuarter": "VERIFIED p1 and p41-43",
+        "undersideInterior": "VERIFIED p2-40 staged module and base construction",
+        "mechanism": "VERIFIED p11-19 crane/tool boom; PARTIAL p20-34 gantry/conveyor service path"
+      },
+      "findings": [
+        "HQ identity comes from a loose network of independently readable work modules on an uneven base, not from a single enclosed headquarters block.",
+        "Tower, articulated crane, open vehicle gantry and conveyor/processing path establish the reusable infrastructure grammar.",
+        "Entrances and service lanes remain physically open and minifigure/vehicle scaled."
+      ],
+      "openGaps": [
+        "The manual supports modular industrial functions but does not assign the game's exact Ore Plant, Power Station, Service Bay or Workshop boundaries; those remain explicit canonical adaptations."
+      ]
+    }
+  ],
+  "designVersion": "4069a46e7b17594cb18f1624349cf15d78c03fbce92eccdbb0e38a01530f5e0d",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "8c6fc36d84ad29a20ab0c62e905da693cbc9cea3fe22fae4c08009fa2eb0ab1b",
+  "sourceBlend": "ArtSource/M85/building.rock_raiders.cutter_mast/building.rock_raiders.cutter_mast.blend",
+  "parts": 53,
+  "moulds": [
+    "2412b",
+    "2449",
+    "3001",
+    "3003",
+    "3020",
+    "3031",
+    "3039",
+    "3062b",
+    "32062",
+    "3701",
+    "3702",
+    "3713",
+    "3960",
+    "4070",
+    "4476",
+    "6141",
+    "61485"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 42808,
+      "drawSurfaces": 12,
+      "parts": 53,
+      "coincidentFacesRemoved": 1152,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 29722,
+      "drawSurfaces": 12,
+      "parts": 53,
+      "coincidentFacesRemoved": 90,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 11905,
+      "drawSurfaces": 12,
+      "parts": 52,
+      "coincidentFacesRemoved": 72,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 1
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -1.2799999713897705,
+        -1.2799999713897705,
+        0.0
+      ],
+      "max": [
+        1.2799999713897705,
+        1.2799999713897705,
+        4.480000019073486
+      ]
+    },
+    "Combat": {
+      "min": [
+        -1.2799999713897705,
+        -1.2799999713897705,
+        0.0
+      ],
+      "max": [
+        1.2799999713897705,
+        1.2799999713897705,
+        4.480000019073486
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -1.2799999713897705,
+        -1.2799999713897705,
+        -0.0020140409469604492
+      ],
+      "max": [
+        1.2799999713897705,
+        1.2799999713897705,
+        4.4834065437316895
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "11",
+    "11"
+  ],
+  "productionExit": null,
+  "root": "Asset_CutterMast",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_CutterYaw": {
+      "position": [
+        0,
+        0,
+        10.5
+      ],
+      "axis": "Z",
+      "mode": "oscillate",
+      "amplitude": 35,
+      "period": 7,
+      "parent": "fixed"
+    },
+    "Pivot_CutterPitch": {
+      "position": [
+        0,
+        0,
+        12
+      ],
+      "axis": "X",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 7,
+      "parent": "Pivot_CutterYaw"
+    }
+  },
+  "sockets": {
+    "Socket_Lamp": [
+      -2,
+      1.75,
+      5.7
+    ],
+    "Socket_CutterBeam": [
+      0,
+      3.4,
+      12
+    ],
+    "Socket_TrackingSignal": [
+      0,
+      3.3,
+      12
+    ],
+    "Socket_Service": [
+      0,
+      -2,
+      2
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      14.6
+    ],
+    "Socket_AudioTracking": [
+      0,
+      0,
+      10.5
+    ],
+    "Socket_AudioCutter": [
+      0,
+      0,
+      10.5
+    ]
+  },
+  "notes": [
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Ecs/Components.cs",
+      "fields": "WeaponState.FireSequence/LastFiredTarget/WeaponProfile; Stability where applicable",
+      "use": "Existing state types are not proof of building weapon registration. Infrastructure fire/target/eligibility binding needs later audit; idle fallback now.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Невеликий підйом сканувальної голови з паузами; службовий прожектор не повторює weapon flash. При цілі — плавне наведення, утримання на час імпульсу, settle.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Невеликий підйом сканувальної голови з паузами; службовий прожектор не повторює weapon flash. При цілі — плавне наведення, утримання на час імпульсу, settle.",
+    "working": "Поворотний підшипник несе pitch-вилку. Обрано візуальний slip-ring у закритій шийці: зовнішній кабель закінчується під yaw, коротка петля обслуговує лише pitch. Тому yaw не накручує шланг і не обмежує канонічне наведення. Промінь виходить із фізичної cutter-face.",
+    "disabled": "Powered-сигнал гасне, голова переходить у безпечну високу park-позицію; фізична основа залишається нерухомою.",
+    "damaged": "Спочатку ламається маленька робоча лампа; секції щогли при destruction складаються через видимі шарніри/місця зламу.",
+    "destroyed": "Спочатку ламається маленька робоча лампа; секції щогли при destruction складаються через видимі шарніри/місця зламу."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.rock_raiders.cutter_mast",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_rock_raiders_cutter_mast.png",
+      "sha256": "b655e0c6d087a1ef442109e8f22a734beb8691a06bf40c27e178478373e48532",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C16",
+      "name": "Cutter Mast",
+      "faction": "RockRaiders",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Промислова точна anti-air оборона; зберігає поточні цілі/дальність, не стає наземною гарматою.",
+  "constraints": "Slip-ring — запропонована конструкція, не source-proven LEGO part. Не обмежувати gameplay tracking через кабель.",
+  "mechanismDescription": "Поворотний підшипник несе pitch-вилку. Обрано візуальний slip-ring у закритій шийці: зовнішній кабель закінчується під yaw, коротка петля обслуговує лише pitch. Тому yaw не накручує шланг і не обмежує канонічне наведення. Промінь виходить із фізичної cutter-face.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {
+    "Socket_CutterBeam": "Pivot_CutterPitch",
+    "Socket_TrackingSignal": "Pivot_CutterPitch"
+  },
+  "assetVersion": "a20e2ea3eab0d59a6c84f29c95db22a41241e565ef58615bb01f3831a3fa52d0",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.rock_raiders.cutter_mast/building.rock_raiders.cutter_mast.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "a20e2ea3eab0d59a6c84f29c95db22a41241e565ef58615bb01f3831a3fa52d0",
+    "limitations": []
+  }
+}

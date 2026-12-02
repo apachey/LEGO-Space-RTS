@@ -1,6 +1,10 @@
 using System.Diagnostics;
 using LegoSpaceRTS.SimCore;
 
+if (args.Contains("--t075-point-comparison")) { Environment.ExitCode = T075PointMovementComparison.Run(args.SkipWhile(a => a != "--t075-point-comparison").ToArray()); return; }
+if (args.Contains("--t075-movement-trace")) { Environment.ExitCode = T075MovementTrace.Run(args.SkipWhile(a => a != "--t075-movement-trace").ToArray()); return; }
+if (args.Contains("--t075-match")) { Environment.ExitCode = T075MatchDiagnostic.Run(args.SkipWhile(a => a != "--t075-match").ToArray()); return; }
+
 static string? Arg(string[] args, string name)
 {
     for (int i = 0; i < args.Length; i++) if (args[i] == name && i + 1 < args.Length) return args[i + 1];

@@ -1,0 +1,922 @@
+[
+  {
+    "mould": "3031",
+    "position": [
+      0,
+      0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Tan",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RegisteredFoundation"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      0,
+      0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ButtressFoot"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      0,
+      0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      0,
+      0,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      0,
+      0,
+      4.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LoadColumn"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      0,
+      0,
+      4.3999999999999995
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ColumnCap"
+  },
+  {
+    "mould": "61485",
+    "position": [
+      0,
+      0,
+      4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Tan",
+    "parent": "Pivot_NodeYaw",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CommonHeadMount"
+  },
+  {
+    "mould": "30565",
+    "position": [
+      3.0,
+      0.0,
+      5.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "Pivot_NodePitch",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BrokenRingSegment"
+  },
+  {
+    "mould": "6091",
+    "position": [
+      3.0,
+      0.0,
+      6.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "Pivot_NodePitch",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CrownArmour"
+  },
+  {
+    "mould": "6141",
+    "position": [
+      3.0,
+      1.0,
+      5.8
+    ],
+    "rotation": [
+      90,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "Pivot_NodePitch",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "GroundPulseAperture"
+  },
+  {
+    "mould": "30565",
+    "position": [
+      -1.4999999999999996,
+      2.598076211353316,
+      5.4
+    ],
+    "rotation": [
+      0,
+      0,
+      120
+    ],
+    "colour": "Black",
+    "parent": "Pivot_NodePitch",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BrokenRingSegment"
+  },
+  {
+    "mould": "6091",
+    "position": [
+      -1.4999999999999996,
+      2.598076211353316,
+      6.6
+    ],
+    "rotation": [
+      0,
+      0,
+      120
+    ],
+    "colour": "Black",
+    "parent": "Pivot_NodePitch",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CrownArmour"
+  },
+  {
+    "mould": "6141",
+    "position": [
+      -1.4999999999999996,
+      3.598076211353316,
+      5.8
+    ],
+    "rotation": [
+      90,
+      0,
+      120
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "Pivot_NodePitch",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "GroundPulseAperture"
+  },
+  {
+    "mould": "30565",
+    "position": [
+      -1.5000000000000013,
+      -2.598076211353315,
+      5.4
+    ],
+    "rotation": [
+      0,
+      0,
+      240
+    ],
+    "colour": "Black",
+    "parent": "Pivot_NodePitch",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BrokenRingSegment"
+  },
+  {
+    "mould": "6091",
+    "position": [
+      -1.5000000000000013,
+      -2.598076211353315,
+      6.6
+    ],
+    "rotation": [
+      0,
+      0,
+      240
+    ],
+    "colour": "Black",
+    "parent": "Pivot_NodePitch",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CrownArmour"
+  },
+  {
+    "mould": "6141",
+    "position": [
+      -1.5000000000000013,
+      -1.5980762113533151,
+      5.8
+    ],
+    "rotation": [
+      90,
+      0,
+      240
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "Pivot_NodePitch",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "GroundPulseAperture"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -2.0,
+      -2.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      -2.0,
+      2.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      2.0,
+      -2.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3031",
+    "position": [
+      2.0,
+      2.0,
+      0.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "DeckPlate"
+  },
+  {
+    "mould": "3298",
+    "position": [
+      -4,
+      0,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedContact"
+  },
+  {
+    "mould": "2412b",
+    "position": [
+      -4,
+      0,
+      1.7
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Accent",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ContactInset"
+  },
+  {
+    "mould": "3298",
+    "position": [
+      4,
+      0,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      -90
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedContact"
+  },
+  {
+    "mould": "2412b",
+    "position": [
+      4,
+      0,
+      1.7
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Accent",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ContactInset"
+  },
+  {
+    "mould": "3298",
+    "position": [
+      0,
+      -4,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedContact"
+  },
+  {
+    "mould": "2412b",
+    "position": [
+      0,
+      -4,
+      1.7
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Accent",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ContactInset"
+  },
+  {
+    "mould": "3298",
+    "position": [
+      0,
+      4,
+      2.4
+    ],
+    "rotation": [
+      0,
+      0,
+      180
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedContact"
+  },
+  {
+    "mould": "2412b",
+    "position": [
+      0,
+      4,
+      1.7
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Accent",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ContactInset"
+  },
+  {
+    "mould": "3701",
+    "position": [
+      1.5,
+      0.0,
+      5
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Tan",
+    "parent": "Pivot_NodePitch",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "RadialCrownSupport"
+  },
+  {
+    "mould": "3701",
+    "position": [
+      -0.7499999999999998,
+      1.299038105676658,
+      5
+    ],
+    "rotation": [
+      0,
+      0,
+      120
+    ],
+    "colour": "Tan",
+    "parent": "Pivot_NodePitch",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "RadialCrownSupport"
+  },
+  {
+    "mould": "3701",
+    "position": [
+      -0.7500000000000007,
+      -1.2990381056766576,
+      5
+    ],
+    "rotation": [
+      0,
+      0,
+      240
+    ],
+    "colour": "Tan",
+    "parent": "Pivot_NodePitch",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.5
+    ],
+    "semantic": "RadialCrownSupport"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -2.8333333333333335,
+      -1.0,
+      1.75
+    ],
+    "rotation": [
+      0,
+      33.690067525979785,
+      0.0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -2.5,
+      -1.0,
+      2.25
+    ],
+    "rotation": [
+      0,
+      33.690067525979785,
+      0.0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -2.1666666666666665,
+      -1.0,
+      2.75
+    ],
+    "rotation": [
+      0,
+      33.690067525979785,
+      0.0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -1.6666666666666667,
+      -0.8333333333333334,
+      3.1666666666666665
+    ],
+    "rotation": [
+      0,
+      65.90515744788931,
+      26.56505117707799
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -1.0,
+      -0.5,
+      3.5
+    ],
+    "rotation": [
+      0,
+      65.90515744788931,
+      26.56505117707799
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "3062b",
+    "position": [
+      -0.33333333333333326,
+      -0.16666666666666663,
+      3.8333333333333335
+    ],
+    "rotation": [
+      0,
+      65.90515744788931,
+      26.56505117707799
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "ArticulatedConduit"
+  },
+  {
+    "mould": "48092",
+    "position": [
+      3.0,
+      0.0,
+      6.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "Pivot_NodePitch",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "GroundPulseCurvedCrown"
+  },
+  {
+    "mould": "48092",
+    "position": [
+      -1.4999999999999996,
+      2.598076211353316,
+      6.6
+    ],
+    "rotation": [
+      0,
+      0,
+      120
+    ],
+    "colour": "Black",
+    "parent": "Pivot_NodePitch",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "GroundPulseCurvedCrown"
+  },
+  {
+    "mould": "48092",
+    "position": [
+      -1.5000000000000013,
+      -2.598076211353315,
+      6.6
+    ],
+    "rotation": [
+      0,
+      0,
+      240
+    ],
+    "colour": "Black",
+    "parent": "Pivot_NodePitch",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "GroundPulseCurvedCrown"
+  }
+]

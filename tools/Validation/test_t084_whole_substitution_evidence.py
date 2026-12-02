@@ -74,7 +74,7 @@ class WholeSubstitutionEvidence(unittest.TestCase):
         with self.assertRaises(ValueError):r.materialized_allocations(bad)
         cache=guide.current();self.assertLess(cache['composite_allocation_extensions'][0]['max_ring_centreline_distance'],.005)
 
-    def test_mixed_cheese_keeps_two_kinds_of_proof_and_hose_conflict_stays_open(self):
+    def test_mixed_cheese_proofs_and_later_integral_hose_closure_preserved(self):
         coverage=r.whole_target_coverage(self.e,self.data,self.human)
         self.assertEqual(len(coverage['identity:0020']),39)
         old=next(p for p in self.e['partial_part_correspondences'] if p['case_id']=='identity:0020')
@@ -84,7 +84,14 @@ class WholeSubstitutionEvidence(unittest.TestCase):
         self.assertEqual(new['canonical_part'],'30584c01')
         self.assertNotIn('7316:part:unknown',coverage['identity:0020'])
         q=w.read(w.OUT/'queue-reduction.json');hose=next(p for p in q['part_cases'] if p['id']=='identity:0046')
-        self.assertNotIn(hose['priority'],{'MACHINE_RESOLVED_CORRESPONDENCE','MACHINE_RESOLVED_TARGET_CORRESPONDENCE'})
+        frozen=w.read(w.OUT/'partial-hose-pass/before-queue-reduction.json')
+        prior=next(p for p in frozen['part_cases'] if p['id']=='identity:0046')
+        self.assertNotIn(prior['priority'],{'MACHINE_RESOLVED_CORRESPONDENCE','MACHINE_RESOLVED_TARGET_CORRESPONDENCE'})
+        self.assertEqual(hose['priority'],'MACHINE_RESOLVED_TARGET_CORRESPONDENCE')
+        self.assertEqual(len(coverage['identity:0046']),16)
+        r.validate_shared_integral_allocations(self.e)
+        gate=next(g for g in r.validated_production_gates(self.e) if g['id']=='PRODUCTION_FLEX_POSE_OPEN_7316_78c13')
+        self.assertEqual(gate['fit_pose'],'OPEN');self.assertFalse(gate['production_authorized'])
 
     def test_history_and_all_57_answers_preserved(self):
         old=w.read(pump.FOLDER/'before-decisions.json')

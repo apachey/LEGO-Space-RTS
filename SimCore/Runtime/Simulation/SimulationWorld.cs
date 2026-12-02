@@ -12,6 +12,8 @@ public sealed class SimulationWorld
     public SpatialGrid Spatial { get; } = new();
     public FogState Fog { get; internal set; }
     public CommandBuffer Commands { get; } = new();
+    /// <summary>Optional movement evidence sink. Absent from authoritative snapshots/hashes.</summary>
+    public System.Action<MovementDecisionSample>? MovementTrace { get; set; }
     public int DeadlockDiagnostics { get; internal set; }
     public int StuckRecoveryDiagnostics { get; internal set; }
     public int OscillationDiagnostics { get; internal set; }

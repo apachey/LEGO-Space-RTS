@@ -1,0 +1,66 @@
+{
+  "schema": "t087-director-acceptance.v1",
+  "status": "T087 PRESENTATION ACCEPTED",
+  "key": "7302:unit.martians.worker_robot",
+  "presentationVersion": "f383f015ce3871a9ee3ff6faed8f3ef22aaa5d3dc8ec155e30a412b257d908ea",
+  "presentationRevision": "7302-walk-v6",
+  "presentationBuild": "407755cb-3bab-4f43-8003-dc14f03c1dd8",
+  "sourceSha256": {
+    "GodotClient/Scripts/Presentation/T087ProductionView.cs": "83e57d9f1b268018bd243dc4157fded1171666832ca58053b7a9a26268494619",
+    "GodotClient/Scripts/Presentation/UnitViewManager.cs": "497e7587ec44a6f91da94680ecb85df8992584306ae9ebcbffd6509a846055e5",
+    "GodotClient/Scripts/Client/T087BatchReview.cs": "3810539de1e2c1dd4cbd62693fe1e24b4f251673f94757524b6a733005fad60f",
+    "GodotClient/Scripts/Client/T087BatchChecks.cs": "6624c7f7017fe25c5ae07ce1eb4429eb739a3e0f0f2da1db2b3b47237253aa88",
+    "GodotClient/Scripts/Client/RtsCompositionRoot.cs": "a2a21236c996e8e68cde6c20adb302e0f24f93f6a38b336f62ef77f022856419",
+    "GodotClient/Scripts/Presentation/PresentationAnimationDriver.cs": "9f381745fd6b9aa20f354d09f590e17ef1411adee13d8dc2c7e29d3bc2621716",
+    "GodotClient/Assets/T084Batch/t087-bindings.json": "507fd7c044b0d7f5a3784ce5a1aae9491da49609dc9aced0ddb38f373e5eb59d",
+    "GodotClient/Scripts/Presentation/T087MotionPrimitives.cs": "402b0b736df7cc400eb04a6dee381b2eb824fa69df31d853568cafcd246b54d1",
+    "GodotClient/Assets/T084Batch/t087-review-scope.json": "723cb8305dc76762341acdaf1794c6960faadbda8d9b20967d94037f4633680b"
+  },
+  "exportAssemblySha256": "ba47469770fd73acf0dd8478c6712bd77b5205fce331f6ba38973e7f75120146",
+  "geometryAcceptance": "UNCHANGED",
+  "receipt": {
+    "scope": "T087:7302:unit.martians.worker_robot",
+    "presentationRevision": "7302-walk-v6",
+    "presentationBuild": "407755cb-3bab-4f43-8003-dc14f03c1dd8",
+    "geometrySha256": "c30f3e726633c838a30756886d18974ecd78ee78ec6c7af6f2189ccf69292dcd",
+    "bindingSha256": "507FD7C044B0D7F5A3784CE5A1AAE9491DA49609DC9ACED0DDB38F373E5EB59D",
+    "decision": "ACCEPT",
+    "comment": "",
+    "utc": "2026-10-12T17:14:54.8579270Z",
+    "zoom": 24,
+    "lampPreview": 0,
+    "toolPreview": false,
+    "geometryAcceptance": "UNCHANGED"
+  },
+  "journalSha256": "0db73c1a42c4cdd0021ad26cdb79f96214ff1f66d2388a4e4cd4b6362b887a3b",
+  "journalSnapshot": "Artifacts/T087-Acceptance-Finalization-2026-10-12/director-review-original.jsonl",
+  "recordedUtc": "2026-10-12T17:22:52.529339+00:00",
+  "additionalChatAuthority": {
+    "source": "Explicit human messages in this current Codex chat, following delivery of7302-walk-v6",
+    "originalApprovalVerbatim": "клас. чому ти так завжди не можеш?",
+    "explicitRatificationVerbatim": "The new AT-ST-inspired mechanical walk is approved.",
+    "originalMessageTimestamp": "NOT EXPOSED; do not infer from recording time",
+    "scope": "7302 presentation only; static geometry/gameplay/T083 unchanged"
+  },
+  "covers": [
+    "alternating planted and swinging feet",
+    "actual forward stepping instead of body sliding",
+    "weight transfer",
+    "smooth acceleration and stopping",
+    "turning and subtle idle motion"
+  ],
+  "previousProblem": {
+    "scope": "T087:7302:unit.martians.worker_robot",
+    "presentationRevision": "director-followup-v4",
+    "presentationBuild": "afa48309-9c6d-419d-9718-915b7331ae4d",
+    "geometrySha256": "c30f3e726633c838a30756886d18974ecd78ee78ec6c7af6f2189ccf69292dcd",
+    "bindingSha256": "581D6C48D50D2E1EFCA703EFE90446130A7DCB7D8FF708ECF5B6E2EBFC964FF1",
+    "decision": "PROBLEM",
+    "comment": "він повинен рухатись саме ногами, зараз як метелик — це неправильно",
+    "utc": "2026-10-12T12:10:29.7565800Z",
+    "zoom": 24,
+    "lampPreview": 1,
+    "toolPreview": false,
+    "geometryAcceptance": "UNCHANGED"
+  }
+}

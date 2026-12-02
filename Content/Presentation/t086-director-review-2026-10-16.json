@@ -1,0 +1,245 @@
+{
+  "schema": "t086.version-bound-director-review-intake.v1",
+  "dateLocal": "2026-10-16",
+  "authority": "Actual human Godot journal plus user confirmation. No geometry redesign or gameplay approval inferred.",
+  "sourceJournal": "Artifacts/T086-Source-First-Wave-2026-10-14/director-review.jsonl",
+  "sourceJournalSha256": "94700436c3218630f910f8cbbc8fbbbb8c39dc51a21451e54b1236bc1bfb6cd8",
+  "sourceJournalSnapshot": "Artifacts/T086-Review-Intake-2026-10-16/director-review-original.jsonl",
+  "sourceJournalLines": 7,
+  "newRawHumanReceiptCreated": false,
+  "rawJournalRewritten": false,
+  "completeGeometryAcceptances": 1,
+  "diagnosticAppearanceApprovalsByExplicitComment": 2,
+  "geometryProblems": 2,
+  "entries": [
+    {
+      "stableId": "building.rock_raiders.hq",
+      "assetVersion": "61dd6651611441ddc67b6f7fe7e1a9ba17b2638fe752117403bb7b8ead27f696",
+      "glbSha256": "c1ae04f53c30d01f7ee24856ea0105dc9cd63a55da22c047d322545f28e681b8",
+      "reviewVersion": "f26a02009a7691c2c7a6bfced121a6539b62dbc7d1ea1eb1396e8cd254a7b73a",
+      "aspect": "GEOMETRY",
+      "directorVerdict": "PROBLEM",
+      "appearanceApproved": false,
+      "sourceReceiptLines": [
+        1
+      ],
+      "sourceReceipts": [
+        {
+          "aspect": "GEOMETRY",
+          "assetVersion": "61dd6651611441ddc67b6f7fe7e1a9ba17b2638fe752117403bb7b8ead27f696",
+          "comment": "а чи точно зроблено по набору?",
+          "decision": "PROBLEM",
+          "glbSha256": "c1ae04f53c30d01f7ee24856ea0105dc9cd63a55da22c047d322545f28e681b8",
+          "lod": "Close",
+          "mode": "idle",
+          "origin": "HUMAN_GODOT_INSTRUCTION_REVIEW",
+          "renderer": "forward_plus",
+          "reviewVersion": "f26a02009a7691c2c7a6bfced121a6539b62dbc7d1ea1eb1396e8cd254a7b73a",
+          "spanWorld": 30.0564057183266,
+          "stableId": "building.rock_raiders.hq",
+          "utc": "2026-10-16T11:11:54"
+        }
+      ],
+      "acceptanceScope": "SOURCE_CORRESPONDENCE_QUESTION",
+      "animationAccepted": false,
+      "normalGameIntegrationAuthorized": false,
+      "technicalClassificationUnchanged": "COMPLETE_BUILDING",
+      "technicalReadyUnchanged": true,
+      "unresolvedTechnicalGate": null
+    },
+    {
+      "stableId": "building.mar.settlement_station",
+      "assetVersion": "fb0c5a70fe325974071e832a1d6ac0db4facdc57662fe9d04193ac376c87c1aa",
+      "glbSha256": "31b044868221e9a47c5baf65ce386bfb63b101433d1609c90564d1523388cf00",
+      "reviewVersion": "f26a02009a7691c2c7a6bfced121a6539b62dbc7d1ea1eb1396e8cd254a7b73a",
+      "aspect": "GEOMETRY",
+      "directorVerdict": "PROBLEM",
+      "appearanceApproved": false,
+      "sourceReceiptLines": [
+        2
+      ],
+      "sourceReceipts": [
+        {
+          "aspect": "GEOMETRY",
+          "assetVersion": "fb0c5a70fe325974071e832a1d6ac0db4facdc57662fe9d04193ac376c87c1aa",
+          "comment": "покращити дизайн",
+          "decision": "PROBLEM",
+          "glbSha256": "31b044868221e9a47c5baf65ce386bfb63b101433d1609c90564d1523388cf00",
+          "lod": "Close",
+          "mode": "work",
+          "origin": "HUMAN_GODOT_INSTRUCTION_REVIEW",
+          "renderer": "forward_plus",
+          "reviewVersion": "f26a02009a7691c2c7a6bfced121a6539b62dbc7d1ea1eb1396e8cd254a7b73a",
+          "spanWorld": 24.2879994571209,
+          "stableId": "building.mar.settlement_station",
+          "utc": "2026-10-16T11:13:57"
+        }
+      ],
+      "acceptanceScope": "DESIGN_DIRECTION_NEEDED_BEFORE_REVISION",
+      "animationAccepted": false,
+      "normalGameIntegrationAuthorized": false,
+      "technicalClassificationUnchanged": "COMPLETE_BUILDING",
+      "technicalReadyUnchanged": true,
+      "unresolvedTechnicalGate": null
+    },
+    {
+      "stableId": "building.mar.pressure_generator",
+      "assetVersion": "32e9baffcecb23ec9ad3f5f2a3ebf83d2359e7d0a0050d898aca9d1c74a80f75",
+      "glbSha256": "6633cf260efb214e38cf3020c1b254d6bba12c7489450ed65679fc487c07eab4",
+      "reviewVersion": "f26a02009a7691c2c7a6bfced121a6539b62dbc7d1ea1eb1396e8cd254a7b73a",
+      "aspect": "GEOMETRY",
+      "directorVerdict": "APPEARANCE_APPROVED_BY_COMMENT",
+      "appearanceApproved": true,
+      "sourceReceiptLines": [
+        3
+      ],
+      "sourceReceipts": [
+        {
+          "aspect": "GEOMETRY",
+          "assetVersion": "32e9baffcecb23ec9ad3f5f2a3ebf83d2359e7d0a0050d898aca9d1c74a80f75",
+          "comment": "приймаю",
+          "decision": "COMMENT",
+          "glbSha256": "6633cf260efb214e38cf3020c1b254d6bba12c7489450ed65679fc487c07eab4",
+          "lod": "Close",
+          "mode": "work",
+          "origin": "HUMAN_GODOT_INSTRUCTION_REVIEW",
+          "renderer": "forward_plus",
+          "reviewVersion": "f26a02009a7691c2c7a6bfced121a6539b62dbc7d1ea1eb1396e8cd254a7b73a",
+          "spanWorld": 9.50267980456352,
+          "stableId": "building.mar.pressure_generator",
+          "utc": "2026-10-16T11:14:14"
+        }
+      ],
+      "acceptanceScope": "SOURCE_BLOCKED_UNCHANGED",
+      "animationAccepted": false,
+      "normalGameIntegrationAuthorized": false,
+      "technicalClassificationUnchanged": "SOURCE_BLOCKED",
+      "technicalReadyUnchanged": false,
+      "unresolvedTechnicalGate": "No new independent pump factory-registration/soft-interface witness; shortcut repeats the old components."
+    },
+    {
+      "stableId": "building.mar.aero_tube_link",
+      "assetVersion": "36e6c8f6b4f8c8db6cba02bd93a73ddaa9e2a66592f37f14e7766d3b65825966",
+      "glbSha256": "fc9406b91e89b84919d91cfc460822a0d81d3e30cc8d2d8ecde6fcb41e16f070",
+      "reviewVersion": "f26a02009a7691c2c7a6bfced121a6539b62dbc7d1ea1eb1396e8cd254a7b73a",
+      "aspect": "GEOMETRY",
+      "directorVerdict": "APPEARANCE_APPROVED_BY_COMMENT",
+      "appearanceApproved": true,
+      "sourceReceiptLines": [
+        4
+      ],
+      "sourceReceipts": [
+        {
+          "aspect": "GEOMETRY",
+          "assetVersion": "36e6c8f6b4f8c8db6cba02bd93a73ddaa9e2a66592f37f14e7766d3b65825966",
+          "comment": "приймаю",
+          "decision": "COMMENT",
+          "glbSha256": "fc9406b91e89b84919d91cfc460822a0d81d3e30cc8d2d8ecde6fcb41e16f070",
+          "lod": "Close",
+          "mode": "work",
+          "origin": "HUMAN_GODOT_INSTRUCTION_REVIEW",
+          "renderer": "forward_plus",
+          "reviewVersion": "f26a02009a7691c2c7a6bfced121a6539b62dbc7d1ea1eb1396e8cd254a7b73a",
+          "spanWorld": 20.0983200144768,
+          "stableId": "building.mar.aero_tube_link",
+          "utc": "2026-10-16T11:14:23"
+        }
+      ],
+      "acceptanceScope": "PASSENGER_FIT_BLOCKER_UNCHANGED",
+      "animationAccepted": false,
+      "normalGameIntegrationAuthorized": false,
+      "technicalClassificationUnchanged": "SOURCE_BLOCKED",
+      "technicalReadyUnchanged": false,
+      "unresolvedTechnicalGate": "Native23221 and real30585a resolve CAD hose/cuff proxies for a straight connection, but fail the canonical passenger accommodation gate. Need source-supported appropriately sized hollow transport construction/ports."
+    },
+    {
+      "stableId": "building.rock_raiders.vehicle_service_bay",
+      "assetVersion": "ed5e85e3813ed04c074bf67e72f5f05c30dbb6ab0b88f2ed7f9b687fe52718ed",
+      "glbSha256": "a50d6e65c99039613eb04971ddafc8901530ae999c16802dc5ec40c03f89f2f8",
+      "reviewVersion": "f26a02009a7691c2c7a6bfced121a6539b62dbc7d1ea1eb1396e8cd254a7b73a",
+      "aspect": "GEOMETRY",
+      "directorVerdict": "ACCEPT",
+      "appearanceApproved": true,
+      "sourceReceiptLines": [
+        5,
+        6,
+        7
+      ],
+      "sourceReceipts": [
+        {
+          "aspect": "GEOMETRY",
+          "assetVersion": "ed5e85e3813ed04c074bf67e72f5f05c30dbb6ab0b88f2ed7f9b687fe52718ed",
+          "comment": "",
+          "decision": "ACCEPT",
+          "glbSha256": "a50d6e65c99039613eb04971ddafc8901530ae999c16802dc5ec40c03f89f2f8",
+          "lod": "Close",
+          "mode": "work",
+          "origin": "HUMAN_GODOT_INSTRUCTION_REVIEW",
+          "renderer": "forward_plus",
+          "reviewVersion": "f26a02009a7691c2c7a6bfced121a6539b62dbc7d1ea1eb1396e8cd254a7b73a",
+          "spanWorld": 30.36,
+          "stableId": "building.rock_raiders.vehicle_service_bay",
+          "utc": "2026-10-16T11:14:33"
+        },
+        {
+          "aspect": "GEOMETRY",
+          "assetVersion": "ed5e85e3813ed04c074bf67e72f5f05c30dbb6ab0b88f2ed7f9b687fe52718ed",
+          "comment": "",
+          "decision": "ACCEPT",
+          "glbSha256": "a50d6e65c99039613eb04971ddafc8901530ae999c16802dc5ec40c03f89f2f8",
+          "lod": "Close",
+          "mode": "work",
+          "origin": "HUMAN_GODOT_INSTRUCTION_REVIEW",
+          "renderer": "forward_plus",
+          "reviewVersion": "f26a02009a7691c2c7a6bfced121a6539b62dbc7d1ea1eb1396e8cd254a7b73a",
+          "spanWorld": 30.36,
+          "stableId": "building.rock_raiders.vehicle_service_bay",
+          "utc": "2026-10-16T11:14:35"
+        },
+        {
+          "aspect": "GEOMETRY",
+          "assetVersion": "ed5e85e3813ed04c074bf67e72f5f05c30dbb6ab0b88f2ed7f9b687fe52718ed",
+          "comment": "",
+          "decision": "COMMENT",
+          "glbSha256": "a50d6e65c99039613eb04971ddafc8901530ae999c16802dc5ec40c03f89f2f8",
+          "lod": "Close",
+          "mode": "work",
+          "origin": "HUMAN_GODOT_INSTRUCTION_REVIEW",
+          "renderer": "forward_plus",
+          "reviewVersion": "f26a02009a7691c2c7a6bfced121a6539b62dbc7d1ea1eb1396e8cd254a7b73a",
+          "spanWorld": 30.36,
+          "stableId": "building.rock_raiders.vehicle_service_bay",
+          "utc": "2026-10-16T11:14:37"
+        }
+      ],
+      "acceptanceScope": "GEOMETRY_ACCEPTED_ONLY",
+      "animationAccepted": false,
+      "normalGameIntegrationAuthorized": false,
+      "technicalClassificationUnchanged": "COMPLETE_BUILDING",
+      "technicalReadyUnchanged": true,
+      "unresolvedTechnicalGate": null
+    }
+  ],
+  "hqSourceAnswer": {
+    "officialSet": "4990",
+    "exactSetReconstruction": false,
+    "parts": 334,
+    "constructionEvidenceCounts": {
+      "INSTRUCTION_EXACT_ASSEMBLY": 257,
+      "INSTRUCTION_DERIVED_ADAPTATION": 1,
+      "CUSTOM_LEGO_COMPATIBLE_CONNECTING_ASSEMBLY": 76
+    },
+    "assembly": "Artifacts/T086-Modular-Engineering-2026-10-15/BuildFinalR6/building.rock_raiders.hq/assembly.json",
+    "assemblySha256": "afa58e7fa0ab9ab4c3dce5071acda1f78c688f0a6b6c7bccc2de614343a76002",
+    "explanation": "Modular4990 adaptation:257 exact module parts,1 derived relocation,76 custom genuine-part connecting/facility parts. Not an exact official-set reconstruction."
+  },
+  "allowedEdits": [
+    "Content/Presentation/t086-director-review-2026-10-16.json",
+    "Docs/Development/PROJECT_STATE.md",
+    "Docs/Development/M85InfrastructureDesign/instruction-sources.json",
+    "Docs/Development/T084_ISSUES.md",
+    "Docs/Development/T086_REVIEW_INTAKE_2026-10-16.md",
+    "Docs/Development/Archive/PROJECT_STATE_2026-10-16_pre_review_intake.md"
+  ],
+  "scope": "Review intake, provenance answer and current documentation only. Geometry, recipes, renderer, readiness gates, canon and gameplay unchanged."
+}

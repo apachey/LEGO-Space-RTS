@@ -1,0 +1,353 @@
+{
+  "stableId": "building.rock_raiders.ore_processing_plant",
+  "variant": "ground",
+  "fileId": "building.rock_raiders.ore_processing_plant",
+  "decorations": 4,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Рудопереробний завод",
+  "faction": "RockRaiders",
+  "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+  "sourceClassification": "COMPOSITE-ADAPTATION",
+  "sourceSets": [
+    "4990"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "4990",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4129017.pdf",
+          "pageCount": 43,
+          "sha256": "eccfc7b81cc9799637011e45b143d87cac6a23ebe49d2fec4f0a42b322f66dae"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-7",
+          "evidence": "Small work vehicles, crystal handling and compact workstation modules."
+        },
+        {
+          "pages": "8-10",
+          "evidence": "Tall illuminated machinery/power tower with open service access."
+        },
+        {
+          "pages": "11-19",
+          "evidence": "Long articulated crane/tool boom mounted to the tower and used for rock handling."
+        },
+        {
+          "pages": "20-29",
+          "evidence": "Open vehicle-width gantry/workshop with sloped supports, lamps and overhead rails."
+        },
+        {
+          "pages": "30-34",
+          "evidence": "Conveyor/processing module attaches to the gantry and completes a visible material route."
+        },
+        {
+          "pages": "35-40",
+          "evidence": "Modules connect across an irregular rock worksite base rather than a sealed building shell."
+        },
+        {
+          "pages": "41-43",
+          "evidence": "Final product photography supplies overall skyline, module spacing and worksite context."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p41-43",
+        "rear": "PARTIAL p35-43",
+        "leftRight": "VERIFIED p35-43",
+        "top": "VERIFIED p35-40",
+        "threeQuarter": "VERIFIED p1 and p41-43",
+        "undersideInterior": "VERIFIED p2-40 staged module and base construction",
+        "mechanism": "VERIFIED p11-19 crane/tool boom; PARTIAL p20-34 gantry/conveyor service path"
+      },
+      "findings": [
+        "HQ identity comes from a loose network of independently readable work modules on an uneven base, not from a single enclosed headquarters block.",
+        "Tower, articulated crane, open vehicle gantry and conveyor/processing path establish the reusable infrastructure grammar.",
+        "Entrances and service lanes remain physically open and minifigure/vehicle scaled."
+      ],
+      "openGaps": [
+        "The manual supports modular industrial functions but does not assign the game's exact Ore Plant, Power Station, Service Bay or Workshop boundaries; those remain explicit canonical adaptations."
+      ]
+    }
+  ],
+  "designVersion": "34f103d9d7325489f1555eea3ed06ef3a671267700ba95007ce7d007acdd2856",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "bc3280ea878774f44e4a9b633e8d76a1d1b5de59c192d37f39ca2b8ead4f7ffc",
+  "sourceBlend": "ArtSource/M85/building.rock_raiders.ore_processing_plant/building.rock_raiders.ore_processing_plant.blend",
+  "parts": 240,
+  "moulds": [
+    "2412b",
+    "3001",
+    "3003",
+    "3008",
+    "3020",
+    "3031",
+    "3034",
+    "3039",
+    "3062b",
+    "3068b",
+    "3070b",
+    "3298",
+    "3702",
+    "3941",
+    "3960",
+    "4032a",
+    "4070",
+    "4476",
+    "6141"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 240128,
+      "drawSurfaces": 18,
+      "parts": 240,
+      "coincidentFacesRemoved": 9444,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 169800,
+      "drawSurfaces": 18,
+      "parts": 240,
+      "coincidentFacesRemoved": 1588,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 69170,
+      "drawSurfaces": 14,
+      "parts": 238,
+      "coincidentFacesRemoved": 809,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 4
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -5.279999732971191,
+        -4.799999713897705,
+        0.0
+      ],
+      "max": [
+        5.440000057220459,
+        4.159999847412109,
+        3.9039998054504395
+      ]
+    },
+    "Combat": {
+      "min": [
+        -5.279999732971191,
+        -4.799999713897705,
+        0.0
+      ],
+      "max": [
+        5.440000057220459,
+        4.159999847412109,
+        3.9039998054504395
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -5.2920732498168945,
+        -4.799999713897705,
+        0.0
+      ],
+      "max": [
+        5.440000057220459,
+        4.159999847412109,
+        3.9039998054504395
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "111111",
+    "111111",
+    "111111",
+    "111111",
+    "111111",
+    "111111"
+  ],
+  "productionExit": null,
+  "root": "Asset_OreProcessingPlant",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_Crusher": {
+      "position": [
+        -8,
+        0,
+        9
+      ],
+      "axis": "X",
+      "mode": "oscillate",
+      "amplitude": 8,
+      "period": 1.4,
+      "parent": "fixed"
+    },
+    "Pivot_IntakeGate": {
+      "position": [
+        -8,
+        10,
+        2
+      ],
+      "axis": "X",
+      "mode": "oscillate",
+      "amplitude": 20,
+      "period": 7,
+      "parent": "fixed"
+    },
+    "Pivot_Conveyor": {
+      "position": [
+        9,
+        2,
+        1.6
+      ],
+      "axis": "X",
+      "mode": "spin",
+      "amplitude": 180,
+      "period": 2,
+      "parent": "fixed"
+    }
+  },
+  "sockets": {
+    "Socket_OreReceive": [
+      -8,
+      12,
+      1.6
+    ],
+    "Socket_OreOutput": [
+      17,
+      2,
+      2.4
+    ],
+    "Socket_ProcessDust": [
+      -8,
+      -1,
+      5
+    ],
+    "Socket_Lamp": [
+      -2,
+      -5.25,
+      7.7
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      13.5
+    ],
+    "Socket_AudioCrusher": [
+      -8,
+      0,
+      9
+    ]
+  },
+  "notes": [
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ResearchSystem.cs",
+      "fields": "ResearchJob.TotalTicks/RemainingTicks; completed research IDs",
+      "use": "Object-specific research display; no invented unlock.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Ecs/Components.cs",
+      "fields": "ResourceReceiver.AcceptedType/PendingHauledAmount; ResourceBank.Type/ProcessedAmount; ResourceCarrier.Type/Amount",
+      "use": "Delivery/process cue only when legal receiver event/state exists; content role alone does not prove runtime receiver registration.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Стрічка й щока стоять; сервісна лампа та разова перевірка заслінки створюють живий, але не фальшиво робочий стан.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Стрічка й щока стоять; сервісна лампа та разова перевірка заслінки створюють живий, але не фальшиво робочий стан.",
+    "working": "Нерухома щока та рухома щока на верхній осі утворюють клин. Захищений ексцентрик через шатун змикає нижню щілину; дрібні декоративні шматки падають на конвеєр. Стрічка огинає два барабани, напрям руху від бункера до вихідного лотка. Retsch підтверджує принцип щоки/ексцентрика; LEGO-адаптація не задає розмір фракції чи вихід ресурсу.",
+    "disabled": "При відсутності живлення механізми плавно припиняють декоративний цикл; pending Ore залишається даними SimCore. Повторний запуск не дублює доставку.",
+    "damaged": "Видимо перекошений верхній кожух і нерухома щока повідомляють пошкодження; знищення розкриває бункер та інертні уламки Ore.",
+    "destroyed": "Видимо перекошений верхній кожух і нерухома щока повідомляють пошкодження; знищення розкриває бункер та інертні уламки Ore."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.rock_raiders.ore_processing_plant",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_rock_raiders_ore_processing_plant.png",
+      "sha256": "f1e7857909bb9b689c70e5038b4e69eb9a0c93584543c7eaf1bb38107a142aa8",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C10",
+      "name": "Ore Processing Plant",
+      "faction": "RockRaiders",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Головний кінцевий пункт фізичного підвезення Ore; переробка вже визначена економікою.",
+  "constraints": "Декоративні порції не створюють ресурсів, черги машин або нової логістики. Окремі щоки та захисний кожух мають бути геометрією.",
+  "mechanismDescription": "Нерухома щока та рухома щока на верхній осі утворюють клин. Захищений ексцентрик через шатун змикає нижню щілину; дрібні декоративні шматки падають на конвеєр. Стрічка огинає два барабани, напрям руху від бункера до вихідного лотка. Retsch підтверджує принцип щоки/ексцентрика; LEGO-адаптація не задає розмір фракції чи вихід ресурсу.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {},
+  "assetVersion": "6f7f2d62c610d325600b50357bf764508eab6d240e4563e15eb9cf7e9d9c35e5",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.rock_raiders.ore_processing_plant/building.rock_raiders.ore_processing_plant.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "6f7f2d62c610d325600b50357bf764508eab6d240e4563e15eb9cf7e9d9c35e5",
+    "limitations": []
+  }
+}

@@ -104,6 +104,7 @@ public sealed class ContactApproachSystem : ISimSystem
     private static readonly Fix32 RetargetDistance = Fix32.FromRatio(1, 4);
     private static readonly Fix32 ArrivalDistance = Fix32.FromRatio(2, 5);
     private readonly List<EntityId> _contactAttackers = new(32);
+    private readonly List<EntityId> _slotNeighbors = new(32);
     private readonly Dictionary<uint, ushort> _reservedByTarget = new();
 
     public void Step(SimulationWorld world)
@@ -127,7 +128,7 @@ public sealed class ContactApproachSystem : ISimSystem
             ushort bit = checked((ushort)(1 << targeting.ApproachSlotIndex));
             world.Content.TryGetWeapon(world.Entities.Weapon.Get(source).WeaponProfile, out WeaponDefinition retainedWeapon);
             FixVec2 candidate = CombatGeometry.ContactSlot(world, source, targeting.CurrentTarget, retainedWeapon, targeting.ApproachSlotIndex);
-            if ((used & bit) != 0 || !IsPassable(world, source, candidate)) { targeting.HasApproachSlot = false; continue; }
+            if ((used & bit) != 0 || !IsSlotAvailable(world, source, candidate)) { targeting.HasApproachSlot = false; continue; }
             _reservedByTarget[targeting.CurrentTarget.Value] = checked((ushort)(used | bit));
         }
 
@@ -165,7 +166,7 @@ public sealed class ContactApproachSystem : ISimSystem
         {
             ushort bit = checked((ushort)(1 << slot)); if ((used & bit) != 0) continue;
             FixVec2 candidate = CombatGeometry.ContactSlot(world, source, target, weapon, slot);
-            if (!IsPassable(world, source, candidate)) continue;
+            if (!IsSlotAvailable(world, source, candidate)) continue;
             Fix32 distance = FixVec2.DistanceSquared(sourceTransform.Position, candidate);
             if (best < 0 || distance < bestDistance) { best = slot; bestDistance = distance; }
         }
@@ -176,9 +177,26 @@ public sealed class ContactApproachSystem : ISimSystem
     }
 
     private static bool IsPassable(SimulationWorld world, EntityId source, FixVec2 candidate)
+        => world.Pathfinder.IsPassable(MapGrid.BuildToNav(candidate), world.Entities.Navigation.Get(source).Footprint);
+
+    private bool IsSlotAvailable(SimulationWorld world, EntityId source, FixVec2 candidate)
     {
         NavigationAgent nav = world.Entities.Navigation.Get(source);
-        return world.Pathfinder.IsPassable(MapGrid.BuildToNav(candidate), nav.Footprint);
+        if (!world.Pathfinder.IsPassable(MapGrid.BuildToNav(candidate), nav.Footprint)) return false;
+        Ownership owner = world.Entities.Ownership.Get(source);
+        EntityId target = world.Entities.Targeting.Get(source).CurrentTarget;
+        world.Spatial.Query(candidate, 4, _slotNeighbors);
+        foreach (EntityId other in _slotNeighbors)
+        {
+            if (other == source || other == target || !world.Entities.Movement.Has(other) ||
+                !world.Entities.Navigation.TryGet(other, out NavigationAgent otherNav) || otherNav.HasTarget || otherNav.Layer == MovementLayer.TrueAir ||
+                !world.Entities.Transform.TryGet(other, out SimTransform transform)) continue;
+            bool friendly = world.Entities.Ownership.TryGet(other, out Ownership otherOwner) && otherOwner.PlayerSlot == owner.PlayerSlot;
+            if (!friendly && !EntityVisibility.IsVisible(world, owner.PlayerSlot, other)) continue;
+            Fix32 minimum = FootprintRules.CollisionRadiusBuild(nav.Footprint) + FootprintRules.CollisionRadiusBuild(otherNav.Footprint);
+            if (FixVec2.Distance(candidate, transform.Position) < minimum) return false;
+        }
+        return true;
     }
 
     private static void UpdateContactPursuit(SimulationWorld world, EntityId source, WeaponDefinition weapon, FixVec2 slot)
@@ -187,6 +205,10 @@ public sealed class ContactApproachSystem : ISimSystem
         SimTransform transform = world.Entities.Transform.Get(source);
         EnsurePursuitOrigin(ref targeting, transform.Position);
         bool inRange = CombatGeometry.ContactGap(world, source, targeting.CurrentTarget) <= weapon.Range;
+        // Slots distribute the approach, not a requirement to walk past an
+        // already legal firing/contact position behind stationary attackers.
+        if (inRange)
+        { StopCombatMove(world, source, ref targeting); return; }
         if (FixVec2.Distance(transform.Position, targeting.PursuitOrigin) >= DirectChaseLeash && !inRange)
         {
             StopCombatMove(world, source, ref targeting); TargetingSystem.ClearTarget(world, source); return;

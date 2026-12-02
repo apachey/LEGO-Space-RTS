@@ -1,0 +1,1474 @@
+{
+  "schema": "t086.functional-architecture.v1",
+  "facets": [
+    "assemblyValidity",
+    "architecturalCompleteness",
+    "functionalCredibility",
+    "referenceFidelity"
+  ],
+  "policy": "All four facets must PASS for a new COMPLETE BUILDING. A VALID MODULE is not a completed canonical building. Exact accepted Eagle remains protected. Explicit2026-10-15 modular-engineering authorization supersedes instruction-only joint restrictions for the three named facilities.",
+  "assets": [
+    {
+      "stableId": "building.rock_raiders.hq",
+      "nameUa": "Штаб Rock Raiders",
+      "canonicalRole": "Command / expansion",
+      "assetVersion": "61dd6651611441ddc67b6f7fe7e1a9ba17b2638fe752117403bb7b8ead27f696",
+      "glbSha256": "c1ae04f53c30d01f7ee24856ea0105dc9cd63a55da22c047d322545f28e681b8",
+      "recognizableFeatures": "Connected command/operations workface and recognizable tower/crane worksite",
+      "necessarySpaceOrMachinery": "Crew occupation/release area, accessible resource receiver and clear Crew exit",
+      "sourceProvides": [
+        {
+          "sourceKey": "4990",
+          "pdfPages": [
+            8,
+            17
+          ],
+          "module": "Command tower and articulated rock-handling crane"
+        },
+        {
+          "sourceKey": "4990",
+          "pdfPages": [
+            18,
+            34
+          ],
+          "module": "Open A-frame gantry, overhead rail and rail cabin"
+        }
+      ],
+      "missing": "",
+      "classification": "COMPLETE_BUILDING",
+      "gateClass": "BLOCKING_LATER",
+      "directorAccepted": false,
+      "provenance": "Explicit2026-10-15 director modular-engineering authorization + native part/source correspondence + offline fit + actual Godot renderer engineering self-review; never a human ACCEPT.",
+      "sourceConstructionGap": "Named facility gaps supplied by the explicitly authorized genuine-part modular construction; no official whole-building reconstruction claimed.",
+      "assemblyValidity": "PASS",
+      "architecturalCompleteness": "PASS",
+      "functionalCredibility": "PASS",
+      "referenceFidelity": "PASS",
+      "reasonUa": "Штаб з’єднано: вежа, кран і портал4990, приймальний жолоб, критий робочий майданчик Crew, сходи й наземний вихід. Завершений кандидат; вашого прийняття ще немає.",
+      "geometryAcceptEnabled": true,
+      "currentCandidate": "MODULAR_ENGINEERING_COMPLETE_PENDING_DIRECTOR_REVIEW",
+      "normalGameIntegrationAuthorized": false,
+      "fourFacetFindings": {
+        "architecture": "Retained tower/crane/rail worksite physically joined by common foundation and supported Crew access; receiver and Crew release present.",
+        "function": "Ground receiving chute, sheltered operational workface, clutched native stair and bonded stairs to command balcony; canonical Tiny exit unchanged.",
+        "reference": "Uneven4990 skyline, tower/crane/gantry identity retained; new structural facilities follow source palette and native parts."
+      },
+      "constructionEvidenceCounts": {
+        "INSTRUCTION_EXACT_ASSEMBLY": 257,
+        "INSTRUCTION_DERIVED_ADAPTATION": 1,
+        "CUSTOM_LEGO_COMPATIBLE_CONNECTING_ASSEMBLY": 76
+      },
+      "evidenceSha256": {
+        "Artifacts/T086-Modular-Engineering-2026-10-15/BuildFinalR6/building.rock_raiders.hq/assembly.json": "afa58e7fa0ab9ab4c3dce5071acda1f78c688f0a6b6c7bccc2de614343a76002",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/BuildFinalR6/building.rock_raiders.hq/physical-audit.json": "e943c85c5e4060cba8423a3f5c0a5b630325f7d243492650857d5f58c280e218",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/accepted-unit-triangle-fit.json": "f7eed4ed573ea0a111f0d7c2de29be252f658bc0615c8929e61bae4c534d937c",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/deep-geometry-final.json": "b08118b62d9c859c450b340564db8efc8f6ef5fdb0a6508a210fe78d850beebf",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/deterministic-final.json": "7c9fcef78e2e5b26dfab446e92a46a767bf25fa4cf934f30aacb99e2a1164fa1",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/source-closure.json": "56dafff3a7df883b4f056350519762e612915cc705c220c40ccdead56375d103",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/engineering-renderer-captures.json": "a41dabb94a6b9f95316349704cb838cea49bc60de34b973e8b0b28729a7c0e9f"
+      },
+      "rendererFiles": {
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.hq-45.png": "6095cc684468ceee5f84d3b9e79ba1ac06e84703eb06122c64f700e69da96a5c",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.hq-135.png": "aeb090d90d0f6380041a76158843bbb982badb5560d902d0fdee40e23648117b",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.hq-225.png": "d87d121c1191d979b0614615869f71a596a008195b3a51ea104ab83ef83d10e6",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.hq-315.png": "5c931bbbd36768b4011f4287b61e89f489c8f42b5012f2d85d44ee898b82fc4f",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.hq-distance24.png": "b7d48acb35a79f47016a326304006a716420822c88a4a14d233e3c0abb3acf73",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.hq-distance44.png": "82409fac2a410ff109aafc7fbf7dac4961af56f87bda21b69e270f565918346a",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.hq-distance72.png": "318fde328b9e39bbd5f53fc8eb2bf7dc156c0f804d828e9c35896e63640c3f9f"
+      },
+      "physicalManufacturingCertification": false,
+      "knownLimitations": [
+        "Director visual/function judgement pending; static presentation only.",
+        "Normal M7 outline remains unchanged and can darken dense studded surfaces; access diagnostic disables only the screen outline for inspection.",
+        "No new SimCore job/events, animation acceptance, wide Tube route or normal-game integration."
+      ]
+    },
+    {
+      "stableId": "building.rock_raiders.ore_processing_plant",
+      "nameUa": "Рудопереробний завод",
+      "canonicalRole": "Ore processing",
+      "assetVersion": "fab5d3796bb634310eaf06b259e6704247da47e7a299516b1356b9b5208d08e6",
+      "glbSha256": "",
+      "recognizableFeatures": "Receiving hopper, supported processing machinery and connected output path",
+      "necessarySpaceOrMachinery": "Vehicle unloading pocket; material path from input through processor to output",
+      "sourceProvides": [
+        {
+          "sourceKey": "4990",
+          "pdfPages": [
+            6,
+            9
+          ],
+          "module": "Receiving consoles and small four-pillar tower"
+        },
+        {
+          "sourceKey": "42055-A",
+          "pdfPages": [
+            225,
+            245
+          ],
+          "module": "Complete outbound conveyor, steps225-248"
+        },
+        {
+          "sourceKey": "42055-B2",
+          "pdfPages": [
+            12,
+            26
+          ],
+          "module": "Aggregate sorting grate, steps492-509"
+        },
+        {
+          "sourceKey": "42055-B2",
+          "pdfPages": [
+            80,
+            99
+          ],
+          "module": "Hopper enclosure, steps577-604"
+        }
+      ],
+      "missing": "Missing instructed hopper -> crusher -> sorting-conveyor transfer and supports within 37.5 x37.5 studs. 4990 rail cabin is not a conveyor. Cross-module fit/connectivity unproved.",
+      "classification": "SOURCE_BLOCKED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Separate42055 conveyor, hopper and sorter do not supply a complete compatible compact receiving/processing line; old jaw linkage is physically blocked.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.rock_raiders.power_station",
+      "nameUa": "Електростанція",
+      "canonicalRole": "Energy",
+      "assetVersion": "b74c2b2a3b0c9fe3bac52286591e65f52bda5a7e5baf3a7ff15c8893712b71d7",
+      "glbSha256": "",
+      "recognizableFeatures": "Complete planted generator with supported energy machinery and service face",
+      "necessarySpaceOrMachinery": "Identifiable energy-producing assembly, cooling/connection fittings; no invented fuel",
+      "sourceProvides": [
+        {
+          "sourceKey": "4990",
+          "pdfPages": [
+            6,
+            9
+          ],
+          "module": "Console and tower structure"
+        },
+        {
+          "sourceKey": "8964-1",
+          "pdfPages": [
+            25,
+            43
+          ],
+          "module": "Axle transmission, equipment deck and exhaust/tool fittings"
+        }
+      ],
+      "missing": "Missing an instructed complete compact stationary engine/generator housing, not permission for invented panels or crystal consumption.",
+      "classification": "SOURCE_BLOCKED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "4990 console/tower and8964 transmission do not constitute the required stationary generator/cooling enclosure.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.rock_raiders.vehicle_service_bay",
+      "nameUa": "Майданчик обслуговування машин",
+      "canonicalRole": "Light production / repair",
+      "assetVersion": "ed5e85e3813ed04c074bf67e72f5f05c30dbb6ab0b88f2ed7f9b687fe52718ed",
+      "glbSha256": "a50d6e65c99039613eb04971ddafc8901530ae999c16802dc5ec40c03f89f2f8",
+      "recognizableFeatures": "Open maintenance floor, bridge/gantry and purposeful service equipment",
+      "necessarySpaceOrMachinery": "Ingress, working volume and unobstructed egress for Hover Scout, Rapid Rider and Medium Loader Dozer",
+      "sourceProvides": [
+        {
+          "sourceKey": "4990",
+          "pdfPages": [
+            18,
+            34
+          ],
+          "module": "Open gantry, twin roof rails and cabin"
+        },
+        {
+          "sourceKey": "4990",
+          "pdfPages": [
+            10,
+            17
+          ],
+          "module": "Articulated crane"
+        }
+      ],
+      "missing": "",
+      "classification": "COMPLETE_BUILDING",
+      "gateClass": "BLOCKING_LATER",
+      "directorAccepted": false,
+      "provenance": "Explicit2026-10-15 director modular-engineering authorization + native part/source correspondence + offline fit + actual Godot renderer engineering self-review; never a human ACCEPT.",
+      "sourceConstructionGap": "Named facility gaps supplied by the explicitly authorized genuine-part modular construction; no official whole-building reconstruction claimed.",
+      "assemblyValidity": "PASS",
+      "architecturalCompleteness": "PASS",
+      "functionalCredibility": "PASS",
+      "referenceFidelity": "PASS",
+      "reasonUa": "Сервісний бокс: проїзд8,96, висота5,248, пандуси, закріплені верстаки й справжні інструменти. Rapid Rider/Hover Scout у прийнятому масштабі проходять. Loader Dozer показано лише габаритним контуром. Завершений кандидат; вашого прийняття ще немає.",
+      "geometryAcceptEnabled": true,
+      "currentCandidate": "MODULAR_ENGINEERING_COMPLETE_PENDING_DIRECTOR_REVIEW",
+      "normalGameIntegrationAuthorized": false,
+      "fourFacetFindings": {
+        "architecture": "Four genuine source-family piers on bonded plinths, repeated native twin rails, parked source cab, common joined operating floor and independent service benches.",
+        "function": "8.96world clear floor width /5.248 headroom; canonical exit x=-1 and6x6 Medium footprint retained. Native Rapid/Hover triangle tests PASS.4950 full scene height diagnostic only.",
+        "reference": "Open4990 service gantry and turquoise/grey/yellow service identity retained; no invented stretched supports."
+      },
+      "constructionEvidenceCounts": {
+        "INSTRUCTION_DERIVED_ADAPTATION": 40,
+        "CUSTOM_LEGO_COMPATIBLE_CONNECTING_ASSEMBLY": 336,
+        "INSTRUCTION_EXACT_ASSEMBLY": 26
+      },
+      "evidenceSha256": {
+        "Artifacts/T086-Modular-Engineering-2026-10-15/BuildFinalR6/building.rock_raiders.vehicle_service_bay/assembly.json": "3d172e3fb6e2cb3d7c69f9a00ff361add31acbacde6954cf5124a143c8001ab1",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/BuildFinalR6/building.rock_raiders.vehicle_service_bay/physical-audit.json": "a36dbd3919c1f94c8ac3a1d9685d1fcc5f0807426dc9d2044c144b2a3042e73a",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/accepted-unit-triangle-fit.json": "f7eed4ed573ea0a111f0d7c2de29be252f658bc0615c8929e61bae4c534d937c",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/deep-geometry-final.json": "b08118b62d9c859c450b340564db8efc8f6ef5fdb0a6508a210fe78d850beebf",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/deterministic-final.json": "7c9fcef78e2e5b26dfab446e92a46a767bf25fa4cf934f30aacb99e2a1164fa1",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/source-closure.json": "56dafff3a7df883b4f056350519762e612915cc705c220c40ccdead56375d103",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/engineering-renderer-captures.json": "a41dabb94a6b9f95316349704cb838cea49bc60de34b973e8b0b28729a7c0e9f"
+      },
+      "rendererFiles": {
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-45.png": "f11810b6e0d054e4a8727eb9c0bab87a3637500bf7ccb58b411ab577e956d12b",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-135.png": "1ea0859c57e57e0f45435f90c74101b7a4cf229f16587aa812e7ddfd331e7e19",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-225.png": "f423ca3e49920ed74c40e213631a474f37ad9e1df59a7be0338e9e237c34d99f",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-315.png": "9dff1650a3c7ee73d9935fc85b375d16d1633e0aa30303d4d35284bf5f1532e3",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-distance24.png": "8bdf67ce07e8cf1fb2bd175bd0ebae8a84b84258fe4ddb28221efaa051779739",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-distance44.png": "92ed3dc6e001c341649ff002a4d41f34977c4656a315375d8af6ce5ca5ad5d54",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-distance72.png": "07a2232a6701b82171ee0b4f3d106d121ce93513496455930ee6432d486618f9",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-fit1-45.png": "3dedb5ef08cbd002a65be8ef981af34b4cabb2919f0d43807e2fdfdce5992eec",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-fit1-135.png": "8a7b79e22c0542b2b5ce96c1f64f5a452d95495fac5dfb17a69e516c2ebf44e6",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-fit1-225.png": "f968487818dca471ffcab7802cba2c1f66c7730c15e71ba0b15db70858c66e6c",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-fit2-45.png": "c91290c4c20cd0ae6decc5ce3019920710f1a65f31723f25b8252f7c5ef862a7",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-fit2-135.png": "5f9758a617d1411f228bae766bb943c20760d20e766934f9043a077f5d92f17e",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-fit2-225.png": "486439381101b862f21b2f7f3bbafd7312e5156baf1049b3fd57c8f5b205cec4",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-variant1-135.png": "ac4af3eccb1b10db5db3f758f655d2d956729f8dc7f84023ce2a593abbe951ba",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-variant1-225.png": "13d7e8b871b1e9feed760d6820241c1e1b68ee9e4329a675fd59c6a4367eebde",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-variant2-135.png": "f401ed324bde9a545174a7e5ca4c52cb15788e64b85bb8f897f1844161981ab5",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.rock_raiders.vehicle_service_bay-variant2-225.png": "37afa1aee5f86c01e43c3dfa114c4114f3f7d748ad5ffd7137696f08153f40b4"
+      },
+      "physicalManufacturingCertification": false,
+      "knownLimitations": [
+        "Director visual/function judgement pending; static presentation only.",
+        "Normal M7 outline remains unchanged and can darken dense studded surfaces; access diagnostic disables only the screen outline for inspection.",
+        "No new SimCore job/events, animation acceptance, wide Tube route or normal-game integration."
+      ]
+    },
+    {
+      "stableId": "building.rock_raiders.engineering_workshop",
+      "nameUa": "Інженерна майстерня",
+      "canonicalRole": "Heavy production / technology",
+      "assetVersion": "240b2320932e88a6f4d210e163ff6194848d61964b15f92aaf38ea0d678eadd5",
+      "glbSha256": "",
+      "recognizableFeatures": "Whole heavy assembly yard, supported lift and module/tool storage",
+      "necessarySpaceOrMachinery": "Huge-unit accommodation and full heavy production exit, including Tunnel Transport",
+      "sourceProvides": [
+        {
+          "sourceKey": "4990",
+          "pdfPages": [
+            18,
+            34
+          ],
+          "module": "Heavy open gantry and service carriage"
+        },
+        {
+          "sourceKey": "8964-2",
+          "pdfPages": [
+            2,
+            13
+          ],
+          "module": "Winch crane"
+        },
+        {
+          "sourceKey": "4940",
+          "pdfPages": [
+            13,
+            24
+          ],
+          "module": "Documented drill tool/cockpit assembly"
+        }
+      ],
+      "missing": "Heavy unit clearance and gantry/winch interface remain production gates.",
+      "classification": "NOT_RECONSTRUCTED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Gantry, winch and drill are separate modules; a documented Huge-yard support/bridge arrangement and tool interfaces are missing.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.rock_raiders.crystal_vault",
+      "nameUa": "Сховище кристалів",
+      "canonicalRole": "Crystal storage / advanced technology",
+      "assetVersion": "1dc61a7b3975a2c9ba4991978864911c9a73ffab5e54dea3a3e644b29a0aba8a",
+      "glbSha256": "a2aec755a0745c92c88b7b0d1f10e23c6212202d92c105d7289cc1e1e24f9755",
+      "recognizableFeatures": "Protected crystal chamber inside segmented reinforced frame",
+      "necessarySpaceOrMachinery": "Actual storage volume, crystal seating and guarded transfer access",
+      "sourceProvides": [
+        {
+          "sourceKey": "8964-2",
+          "pdfPages": [
+            14,
+            26
+          ],
+          "module": "Four-column cage with inset frame and internal supports"
+        },
+        {
+          "sourceKey": "4970",
+          "pdfPages": [
+            14,
+            24
+          ],
+          "module": "Cargo walls and large container"
+        },
+        {
+          "sourceKey": "4990",
+          "pdfPages": [
+            6,
+            7
+          ],
+          "module": "Crystal receiving console"
+        }
+      ],
+      "missing": "Only Crystal receiving/storage; no energy generation or invented withdrawal economy. Final chamber/entrance fit must be checked.",
+      "classification": "COMPLETE_BUILDING",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Earlier source-only gaps supplied by explicitly delegated native-part modular construction. Exact donor modules, derived techniques and custom joints are distinguished. No exact whole-set claim or native Tube passenger-fit waiver.",
+      "assemblyValidity": "PASS",
+      "architecturalCompleteness": "PASS",
+      "functionalCredibility": "PASS",
+      "referenceFidelity": "PASS",
+      "geometryAcceptEnabled": true,
+      "currentCandidate": "DESIGNER_CONTINUATION_ENGINEERED_PENDING_DIRECTOR",
+      "reasonUa": "Сховище кристалів: відкритий силовий каркас, три захищені яруси з реальними кристалами, парні затискачі й лівий передавальний лоток. Кількість видимих кристалів не змінює місткість гри. Очікує вашого огляду.",
+      "facetEvidence": {
+        "assemblyValidity": "143 native unscaled parts.8964-2 instructed four-girder cage/load-path adapted; genuine floor courses, retained crystal mould30385 and registered paired3937/3938 hinge clamps. Native upright custom clutch rows checked against the actual half-integer foundation lattice; no remaining failures.",
+        "architecturalCompleteness": "Cross-bonded24x24 grounded foundation, full native58827 girders, crossed top beams, three meaningful crystal storage seats, narrow protective windows and left tray.",
+        "functionalCredibility": "Tray and bottom cassette share an actual level receiving plane; upper protected storage seats fill the frame. Separate control lamp; stored crystals are non-emissive. No capacity/economy change.",
+        "referenceFidelity": "Rock Raiders turquoise/gray/yellow storage/handling vocabulary with explicitly sourced real Lime8964 girders. Open industrial cage, visible crystals, clamps and small hatch; no unrelated vehicle/drill substitute."
+      },
+      "evidence": {
+        "physical": "Artifacts/T086-Designer-Continuation-2026-10-16/BuildGridFinal/building.rock_raiders.crystal_vault/physical-audit.json",
+        "renderer": "Artifacts/T086-Designer-Continuation-2026-10-16/ReviewGridFinal/designer-renderer-captures.json",
+        "selfReview": "Artifacts/T086-Designer-Continuation-2026-10-16/visual-self-review.json"
+      },
+      "limitation": "Engineering judgement from native source/geometry/contact/render evidence; no real-world assembly/tolerance certificate or human final acceptance. Static candidate, no normal-game integration.",
+      "ordinaryStudGrid": {
+        "checkedOrdinaryUprightParts": 142,
+        "failures": [],
+        "scope": "Common half-integer native stud lattice; donor modules, articulated panels and axle/bearing bores require separate native-interface evidence."
+      }
+    },
+    {
+      "stableId": "building.rock_raiders.crusher_barrier",
+      "nameUa": "Бар’єр-подрібнювач",
+      "canonicalRole": "Anti-ground defense",
+      "assetVersion": "80e7ae65e096996bb15f52b2147222bafb981feffef658e1911feec4d695f39d",
+      "glbSha256": "",
+      "recognizableFeatures": "Planted transverse barrier and supported contact blade",
+      "necessarySpaceOrMachinery": "Credible ground contact/displacement tool and load path; no detached vehicle bucket",
+      "sourceProvides": [
+        {
+          "sourceKey": "4950",
+          "pdfPages": [
+            3,
+            11
+          ],
+          "module": "Loader chassis attachments and articulated bucket"
+        }
+      ],
+      "missing": "3x1 mask: bucket overhang and bracket clearance must be measured; no new turret.",
+      "classification": "NOT_RECONSTRUCTED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "4950 articulated bucket supplies a valid handling tool, but not the complete planted barrier/blade support arrangement.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.rock_raiders.cutter_mast",
+      "nameUa": "Щогла різального променя",
+      "canonicalRole": "Anti-air defense",
+      "assetVersion": "91b3af633518b5cac7400906ac88808191dbd7d2608bfc41ac2e60ca930946f3",
+      "glbSha256": "",
+      "recognizableFeatures": "Planted narrow tower with elevated aiming/tool head",
+      "necessarySpaceOrMachinery": "Supported anti-air head, plausible aim clearance and separate work lamp",
+      "sourceProvides": [
+        {
+          "sourceKey": "4990",
+          "pdfPages": [
+            8,
+            9
+          ],
+          "module": "Four-pillar machinery tower"
+        },
+        {
+          "sourceKey": "4910",
+          "pdfPages": [
+            1,
+            2
+          ],
+          "module": "Compact hover-machine tool fittings"
+        }
+      ],
+      "missing": "Missing instructed compact tower/head bearing and elevated cutter mounting within 2x2 mask.",
+      "classification": "SOURCE_BLOCKED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "4990 tower and4910 fittings lack a documented supported anti-air tool/U-head and complete grounded mast.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.ast.mb01_eagle_command_base",
+      "nameUa": "Командна база MB-01 Eagle",
+      "canonicalRole": "Command / expansion",
+      "assetVersion": "cf0a1ada511fe81c104461f8b7caf57f3c053f509cfadbd9edfcf76306f2ff64",
+      "glbSha256": "4475b9d2d2a9843277e6ba8ff696d22bb7ab360838cf2846950ce7af26b17f15",
+      "recognizableFeatures": "Accepted open command gantry, transfer station and ground bay",
+      "necessarySpaceOrMachinery": "Protected connection-v2 command/transfer worksite, separate Crew and Mono Jet exit",
+      "sourceProvides": [
+        {
+          "sourceKey": "7690-1",
+          "pdfPages": [
+            52,
+            76
+          ],
+          "module": "A-frame, upper deck and operator structure"
+        },
+        {
+          "sourceKey": "7690-2",
+          "pdfPages": [
+            3,
+            30
+          ],
+          "module": "Rails, command antenna, outriggers and transfer equipment"
+        }
+      ],
+      "missing": "None reopened: preserve the exact accepted geometry and approval scope.",
+      "classification": "DIRECTOR_ACCEPTED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": true,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Protected exact accepted version; no new gap asserted.",
+      "assemblyValidity": "ACCEPTED_BASELINE",
+      "architecturalCompleteness": "ACCEPTED_BASELINE",
+      "functionalCredibility": "ACCEPTED_BASELINE",
+      "referenceFidelity": "ACCEPTED_BASELINE",
+      "geometryAcceptEnabled": true,
+      "currentCandidate": "EXACT_ACCEPTED_GEOMETRY"
+    },
+    {
+      "stableId": "building.ast.field_systems_garage",
+      "nameUa": "Гараж польових систем",
+      "canonicalRole": "Field production",
+      "assetVersion": "1dbf52d5afeac7fcdc0b4b36f3767372461531ef582d43e11dd5fe0e6d42d69c",
+      "glbSha256": "",
+      "recognizableFeatures": "Whole low open production portal, side racks and work floor",
+      "necessarySpaceOrMachinery": "Accommodation and exit for Rover, T3-Trike and Solar Explorer; no wing-only donor",
+      "sourceProvides": [
+        {
+          "sourceKey": "7690-1",
+          "pdfPages": [
+            52,
+            76
+          ],
+          "module": "White open A-frame and deck"
+        },
+        {
+          "sourceKey": "7315",
+          "pdfPages": [
+            8,
+            17
+          ],
+          "module": "Modular explorer pod interfaces"
+        },
+        {
+          "sourceKey": "7312",
+          "pdfPages": [
+            6,
+            8
+          ],
+          "module": "Pinned field outrigger modules"
+        }
+      ],
+      "missing": "Confirm mixed Field chassis clearance, interfaces and canonical exit.",
+      "classification": "NOT_RECONSTRUCTED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "7690 A-frame and7315 pods/outriggers lack a documented whole garage sized for the Field roster and connected racks.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.ast.mission_vehicle_bay",
+      "nameUa": "Складальний майданчик місій",
+      "canonicalRole": "Mission ground production",
+      "assetVersion": "4349dab9d149b81b3bb89cad50831f5786871dcb52ffb77f3bb884cea6883c1a",
+      "glbSha256": "",
+      "recognizableFeatures": "Whole paired assembly rails and rear supported lift",
+      "necessarySpaceOrMachinery": "Usable Mission chassis assembly volume and unobstructed Huge front exit",
+      "sourceProvides": [
+        {
+          "sourceKey": "7690-1",
+          "pdfPages": [
+            52,
+            76
+          ],
+          "module": "White open support frame"
+        },
+        {
+          "sourceKey": "7645-2",
+          "pdfPages": [
+            14,
+            20
+          ],
+          "module": "Removable load deck"
+        },
+        {
+          "sourceKey": "7699-2",
+          "pdfPages": [
+            2,
+            15
+          ],
+          "module": "Cargo/storage platform subassemblies"
+        }
+      ],
+      "missing": "Heavy canonical exit and loaded-deck support interfaces require verification, not vehicle source imports.",
+      "classification": "NOT_RECONSTRUCTED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Support frame and vehicle cargo decks do not supply a documented whole paired-rail Huge production facility/lift.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.ast.flight_operations_pad",
+      "nameUa": "Платформа польотних операцій",
+      "canonicalRole": "Aircraft production",
+      "assetVersion": "47a178ff80c5e29303894061f97aca9750b2b02e04db71c9d835dce58dacd32f",
+      "glbSha256": "",
+      "recognizableFeatures": "Complete wide landing/assembly deck with grounded supports",
+      "necessarySpaceOrMachinery": "Usable aircraft accommodation, lift/service access and clear aircraft release",
+      "sourceProvides": [
+        {
+          "sourceKey": "7644-2",
+          "pdfPages": [
+            17,
+            22
+          ],
+          "module": "Rack frame with four stanchions"
+        },
+        {
+          "sourceKey": "7690-2",
+          "pdfPages": [
+            13,
+            18
+          ],
+          "module": "Command dish and support bracket"
+        },
+        {
+          "sourceKey": "7315",
+          "pdfPages": [
+            18,
+            23
+          ],
+          "module": "Panel/wing support structure"
+        }
+      ],
+      "missing": "Pad surface, grounded rack attachment and canonical front deployment lane must be validated.",
+      "classification": "NOT_RECONSTRUCTED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Rack, dish and spacecraft wing structures do not form an instructed aircraft-supporting deck/release facility.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.ast.service_refit_hub",
+      "nameUa": "Центр ремонту й переоснащення",
+      "canonicalRole": "Technology / refit",
+      "assetVersion": "5cb1384da4c04a61b63a5e156b1f85cca3531ea15ac78b66bec990497b2d500b",
+      "glbSha256": "",
+      "recognizableFeatures": "Open service ring with documented Field/Mission docking/tool modules",
+      "necessarySpaceOrMachinery": "Accessible servicing volume, ingress and actual module/tool attachment interfaces",
+      "sourceProvides": [
+        {
+          "sourceKey": "7315",
+          "pdfPages": [
+            8,
+            17
+          ],
+          "module": "Pod frame and modular rounded compartment"
+        },
+        {
+          "sourceKey": "7690-2",
+          "pdfPages": [
+            8,
+            18
+          ],
+          "module": "Transfer carriers and command fittings"
+        }
+      ],
+      "missing": "Missing a documented service-ring foundation/connection layout and dual Field/Mission docking clearance.",
+      "classification": "SOURCE_BLOCKED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "7315 spacecraft compartment and7690 transfer carrier lack whole service-ring/docking/tool interfaces.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.ast.solar_energy_array",
+      "nameUa": "Сонячна енергетична батарея",
+      "canonicalRole": "Energy",
+      "assetVersion": "ffd1d9f20e36614e07775b0af02cc0a1b90ad894786ab326a475e8bf03c81727",
+      "glbSha256": "4906b10eed8cbe634b8ef8c7994407894c801f00f8ff3f3d98069dcc749c7242",
+      "recognizableFeatures": "Connected low field of identifiable solar collectors and support rails",
+      "necessarySpaceOrMachinery": "Stationary solar collection area and controller; spacecraft wings alone are insufficient",
+      "sourceProvides": [
+        {
+          "sourceKey": "7315",
+          "pdfPages": [
+            18,
+            23
+          ],
+          "module": "Broad panel structures with pinned wing attachments"
+        }
+      ],
+      "missing": "The source shows wing/panel geometry, not an authenticated photovoltaic print. Do not fabricate official decoration.",
+      "classification": "COMPLETE_BUILDING",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Earlier source-only gaps supplied by explicitly delegated native-part modular construction. Exact donor modules, derived techniques and custom joints are distinguished. No exact whole-set claim or native Tube passenger-fit waiver.",
+      "assemblyValidity": "PASS",
+      "architecturalCompleteness": "PASS",
+      "functionalCredibility": "PASS",
+      "referenceFidelity": "PASS",
+      "geometryAcceptEnabled": true,
+      "currentCandidate": "DESIGNER_CONTINUATION_ENGINEERED_PENDING_DIRECTOR",
+      "reasonUa": "Сонячна установка: шість прямокутних панелей, два спільні ряди опор і шарнірів, проміжок обслуговування та пульт. Статичний нахил12°. Очікує вашого огляду.",
+      "facetEvidence": {
+        "assemblyValidity": "154 native unscaled parts; twelve registered3937/3938 hinges. Common12degree rigid panel frame measured in part-local axes:148 normal plate/tile clutches, not body penetration. Native upright custom clutch rows checked against the actual half-integer foundation lattice; no remaining failures.",
+        "architecturalCompleteness": "Six distinct8x8 rectangles in two rows of three; continuous foundation and clutched upper rail per row, central controller and service gap.",
+        "functionalCredibility": "Fixed presentation pose, genuine support and accessible controller. No invented illumination/output behavior or mechanically unlinked moving row.",
+        "referenceFidelity": "Accepted six-flat-rectangle composition takes precedence over7315 spacecraft wings.7315 modular/articulated panel grammar is adapted, not called an exact solar set. Smooth genuine tile cells, no official photovoltaic print claim."
+      },
+      "evidence": {
+        "physical": "Artifacts/T086-Designer-Continuation-2026-10-16/BuildGridFinal/building.ast.solar_energy_array/physical-audit.json",
+        "renderer": "Artifacts/T086-Designer-Continuation-2026-10-16/ReviewGridFinal/designer-renderer-captures.json",
+        "selfReview": "Artifacts/T086-Designer-Continuation-2026-10-16/visual-self-review.json"
+      },
+      "limitation": "Engineering judgement from native source/geometry/contact/render evidence; no real-world assembly/tolerance certificate or human final acceptance. Static candidate, no normal-game integration.",
+      "ordinaryStudGrid": {
+        "checkedOrdinaryUprightParts": 43,
+        "failures": [],
+        "scope": "Common half-integer native stud lattice; donor modules, articulated panels and axle/bearing bores require separate native-interface evidence."
+      }
+    },
+    {
+      "stableId": "building.ast.frontier_extraction_station",
+      "nameUa": "Прикордонна видобувна станція",
+      "canonicalRole": "Resource processing",
+      "assetVersion": "b905c282207e4325b1588673585a5168b34152dd563c7d7baee5e524fe129e76",
+      "glbSha256": "",
+      "recognizableFeatures": "Whole receiving station, transfer mast and sealed-container rack",
+      "necessarySpaceOrMachinery": "Open material intake and continuous receiver-to-storage connection; launchers are not hoppers",
+      "sourceProvides": [
+        {
+          "sourceKey": "7691",
+          "pdfPages": [
+            4,
+            26
+          ],
+          "module": "Complete human material receiving station, canister and hose"
+        }
+      ],
+      "missing": "7648/57702 production remains blocked; no blocked drill assembly is needed or imported.",
+      "classification": "NOT_RECONSTRUCTED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "7691 offers a weapon-launching station and hose/canister motifs. Its local CAD uses a pulley-chain hose and brick-built canister proxy; documented material hopper and verified genuine sealed-container/interface are missing.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.ast.modular_sentinel_defense",
+      "nameUa": "Модульна оборонна установка Sentinel",
+      "canonicalRole": "Configurable ground / air defense",
+      "assetVersion": "bed79b35a03af680be57024b280257fe8d04ba29a0afbbae291a0519b9744be2",
+      "glbSha256": "",
+      "recognizableFeatures": "Planted common stabilizer mount and distinct interchangeable defense heads",
+      "necessarySpaceOrMachinery": "Actual supported ground/air tool apertures and aiming clearance; sensor dish alone is insufficient",
+      "sourceProvides": [
+        {
+          "sourceKey": "7690-2",
+          "pdfPages": [
+            13,
+            18
+          ],
+          "module": "Dish bracket and command sensor"
+        },
+        {
+          "sourceKey": "7695",
+          "pdfPages": [
+            3,
+            13
+          ],
+          "module": "Mission craft weapons/fittings"
+        }
+      ],
+      "missing": "Missing instructed compact pedestal and verified replaceable Ground/AA head modules in 2x2 mask.",
+      "classification": "SOURCE_BLOCKED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Source sensor bracket and ship weapons lack the complete common stabilizer/base and interchangeable defense heads.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.ali.etx_command_core",
+      "nameUa": "Командне ядро ETX",
+      "canonicalRole": "Command / expansion",
+      "assetVersion": "3c707baa0c8f06ecce811984000a0ead776eefe7b91ab7552b71262f98a0ee4a",
+      "glbSha256": "",
+      "recognizableFeatures": "Whole planted shell cradle, operational landmark and forward opening",
+      "necessarySpaceOrMachinery": "Servitor occupation/release bay, receiving interface and distinct command workface",
+      "sourceProvides": [
+        {
+          "sourceKey": "7691",
+          "pdfPages": [
+            28,
+            49
+          ],
+          "module": "Central carrier collar, channel and curved shell"
+        },
+        {
+          "sourceKey": "7646",
+          "pdfPages": [
+            29,
+            50
+          ],
+          "module": "Central transforming carrier and limb hinges"
+        }
+      ],
+      "missing": "Missing an instructed protected core enclosure connected to the command cradle and open crew exit.",
+      "classification": "SOURCE_BLOCKED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Carrier collars and transforming limbs lack whole planted command/worker/receiving facility.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.ali.resonance_core",
+      "nameUa": "Резонансне ядро",
+      "canonicalRole": "Crystal Charge",
+      "assetVersion": "e54bf0f17ce05116e8c85fdd60bbf62835ed89c387f22b160670bc3366bf2f07",
+      "glbSha256": "",
+      "recognizableFeatures": "Whole crystal chamber, supported retention clamps and separate charge rings",
+      "necessarySpaceOrMachinery": "Readable existing crystal seats and credible commit/withdraw access; no aircraft collar alone",
+      "sourceProvides": [
+        {
+          "sourceKey": "7691",
+          "pdfPages": [
+            38,
+            49
+          ],
+          "module": "Central collar and lime conduit"
+        },
+        {
+          "sourceKey": "7646",
+          "pdfPages": [
+            51,
+            68
+          ],
+          "module": "Curved limbs and actual three-leg landing configuration"
+        },
+        {
+          "sourceKey": "8964-2",
+          "pdfPages": [
+            14,
+            26
+          ],
+          "module": "Four-column machinery cage, considered as an alternate"
+        }
+      ],
+      "missing": "Missing instructed compact faceted crystal containment plus concentric restraint/charge-ring and receiving interface within 25x25 studs; do not turn 8964 drill cage or Crystal King torso into a substitute core.",
+      "classification": "SOURCE_BLOCKED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Collar/landing limbs and blocked cage do not provide six source-supported crystal seats, retaining geometry and correct latch spacing.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.ali.etx_fabricator",
+      "nameUa": "Фабрикатор ETX",
+      "canonicalRole": "Light production",
+      "assetVersion": "dc830ff6e0d09fc1c53771ea4771099887210242c6199d623a0a36badaa2a9fd",
+      "glbSha256": "",
+      "recognizableFeatures": "Complete paired low shell facility around open assembly channel",
+      "necessarySpaceOrMachinery": "Servitor/Skimmer/Jet working volume, feed interface and clear production release",
+      "sourceProvides": [
+        {
+          "sourceKey": "7691",
+          "pdfPages": [
+            28,
+            49
+          ],
+          "module": "Armoured collar and forward spine/channel"
+        },
+        {
+          "sourceKey": "7690-1",
+          "pdfPages": [
+            5,
+            15
+          ],
+          "module": "Small alien curved hull subassembly"
+        }
+      ],
+      "missing": "Missing instructed fabrication/handling module and its support/connection to the launch channel.",
+      "classification": "SOURCE_BLOCKED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Carrier/hull modules lack whole planted production channel, feed interfaces and compatible paired arms.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.ali.reconfiguration_dock",
+      "nameUa": "Док переконфігурації",
+      "canonicalRole": "Advanced production / transformation",
+      "assetVersion": "3752338036a6b6ed850fa2301c37dc331036e41e155b9fe55e885e6ccf6fe4c4",
+      "glbSha256": "",
+      "recognizableFeatures": "Complete supported opposed shell towers and suspended cradle",
+      "necessarySpaceOrMachinery": "Advanced-unit accommodation, module handling and Huge straight exit",
+      "sourceProvides": [
+        {
+          "sourceKey": "7646",
+          "pdfPages": [
+            51,
+            68
+          ],
+          "module": "Opposed articulated curved shells and landing conversion"
+        },
+        {
+          "sourceKey": "7693",
+          "pdfPages": [
+            17,
+            51
+          ],
+          "module": "Disc carrier support/collar modules"
+        }
+      ],
+      "missing": "Large unit fit, floor supports and unobstructed deployment exit need measured validation.",
+      "classification": "NOT_RECONSTRUCTED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Transforming ship shells do not provide a documented grounded two-tower cradle and Huge service/production clearance.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.ali.power_coupler",
+      "nameUa": "Енергетичний сполучник",
+      "canonicalRole": "Energy",
+      "assetVersion": "fd8f5f1e515dd6ebe4dfa819a53e338189fa644ed837886c7f9fab4ff723505e",
+      "glbSha256": "",
+      "recognizableFeatures": "Whole planted opposed arcs around conductor and supported connection base",
+      "necessarySpaceOrMachinery": "Identifiable energy coupling assembly; no crystal-charge substitution or detached ship wings",
+      "sourceProvides": [
+        {
+          "sourceKey": "7692",
+          "pdfPages": [
+            14,
+            23
+          ],
+          "module": "Opposed curved alien shell/wing subassemblies"
+        },
+        {
+          "sourceKey": "5617",
+          "pdfPages": [
+            1,
+            1
+          ],
+          "module": "Compact black spine and lime connector"
+        }
+      ],
+      "missing": "Grounding, core interface and 4x4 mask require build validation. Energy output remains independent of Resonance Charge.",
+      "classification": "NOT_RECONSTRUCTED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Opposed spacecraft wings and small attack hull do not prove an independent complete stationary energy-coupling facility.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.ali.etx_defense_node",
+      "nameUa": "Оборонний вузол ETX",
+      "canonicalRole": "Reconfigurable defense",
+      "assetVersion": "4cfc669ed18d19081d83fb6dedf3cf7386d684ee60f678ca0198786fb27f28d1",
+      "glbSha256": "",
+      "recognizableFeatures": "One planted mount and complete distinct Ground/Air heads",
+      "necessarySpaceOrMachinery": "Supported tool apertures and mechanical exchange interface; no parked attack craft",
+      "sourceProvides": [
+        {
+          "sourceKey": "5617",
+          "pdfPages": [
+            1,
+            1
+          ],
+          "module": "Small alien attack hull"
+        },
+        {
+          "sourceKey": "7692",
+          "pdfPages": [
+            14,
+            23
+          ],
+          "module": "Curved shell and cannon fittings"
+        },
+        {
+          "sourceKey": "7697",
+          "pdfPages": [
+            5,
+            15
+          ],
+          "module": "Crescent hull assembly"
+        }
+      ],
+      "missing": "Missing an instructed grounded pitch bearing and compatible two-configuration mount within 2x2 mask.",
+      "classification": "SOURCE_BLOCKED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Small attack hull and cannon fittings do not provide planted common mount and complete Ground/Air exchange heads.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.mar.aero_tube_hangar",
+      "nameUa": "Ангар Aero Tube",
+      "canonicalRole": "Command / major station",
+      "assetVersion": "e6d42539645aaf7cb7eb99ce01ae4898877d7275727e540105ae6730b6379e2c",
+      "glbSha256": "",
+      "recognizableFeatures": "Whole unequal open towers, central Tube ramp and supported receivers",
+      "necessarySpaceOrMachinery": "Worker occupation/release area, Aero Skiff assembly deck and physically open network ports",
+      "sourceProvides": [
+        {
+          "sourceKey": "7317",
+          "pdfPages": [
+            9,
+            36
+          ],
+          "module": "Main hangar rails, open structure, control station and Tube receivers"
+        },
+        {
+          "sourceKey": "7317",
+          "pdfPages": [
+            66,
+            70
+          ],
+          "module": "Pump and complete Tube connections"
+        }
+      ],
+      "missing": "Compact station/tube placement and canonical HQ exit need verification; tubes are presentation of authored network topology.",
+      "classification": "NOT_RECONSTRUCTED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "7317 main frame exists, but digital receiver/sled/tube proxy assemblies prevent certifying the whole open traversable facility.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.mar.settlement_station",
+      "nameUa": "Поселенська станція",
+      "canonicalRole": "Expansion / network node",
+      "assetVersion": "6209e5a62d256f10bf935f1deaee54be089cabfbf1bfe3f28225b0abf853a4ef",
+      "glbSha256": "7a384215c9ce3c59ccec895fdafa1cff6831c2499660aee2a54a23258b60a6ff",
+      "recognizableFeatures": "Whole raised platform, dominant junction and connected local working/occupation area",
+      "necessarySpaceOrMachinery": "Believable sheltered or occupied settlement volume with access, resource receive, Worker bay/exit and real Tube ports; no invented biology or housing economy",
+      "sourceProvides": [
+        {
+          "sourceKey": "7317",
+          "pdfPages": [
+            41,
+            48
+          ],
+          "module": "Independent four-leg control platform and receiver dish"
+        },
+        {
+          "sourceKey": "7317",
+          "pdfPages": [
+            49,
+            54
+          ],
+          "module": "Tube loop support frames"
+        }
+      ],
+      "missing": "",
+      "classification": "COMPLETE_BUILDING",
+      "gateClass": "BLOCKING_LATER",
+      "directorAccepted": false,
+      "provenance": "Explicit2026-10-15 director modular-engineering authorization + native part/source correspondence + offline fit + actual Godot renderer engineering self-review; never a human ACCEPT.",
+      "sourceConstructionGap": "Earlier source-only gaps supplied by explicitly delegated native-part modular construction. Exact donor modules, derived techniques and custom joints are distinguished. No exact whole-set claim or native Tube passenger-fit waiver.",
+      "assemblyValidity": "PASS",
+      "architecturalCompleteness": "PASS",
+      "functionalCredibility": "PASS",
+      "referenceFidelity": "PASS",
+      "reasonUa": "Поселенська станція: чотири засклені робочі модулі, низький командний місток, приймальна полиця й відкритий чотирибічний зал Worker. Незмінений Worker проходить. Нова геометрія очікує вашого огляду.",
+      "geometryAcceptEnabled": true,
+      "currentCandidate": "DESIGNER_CONTINUATION_ENGINEERED_PENDING_DIRECTOR",
+      "normalGameIntegrationAuthorized": false,
+      "fourFacetFindings": {
+        "architecture": "27-part7317 command/dish platform retained whole on a supported lower pavilion, joined side alcoves, glazed windbreaks, working/receiving counters and four access ramps.",
+        "function": "Actual7302 triangles fit front/rear and left/right routes. Local shelves/controls and production/release floor are visible. Broad external Tube route remains separate; native small30585 fittings are labelled utility only.",
+        "reference": "7317 four-leg/dish silhouette and tan/purple Martian structures retained; occupied work volumes avoid human biology/housing gameplay."
+      },
+      "constructionEvidenceCounts": {
+        "INSTRUCTION_EXACT_ASSEMBLY": 27,
+        "CUSTOM_LEGO_COMPATIBLE_CONNECTING_ASSEMBLY": 321
+      },
+      "evidenceSha256": {
+        "Artifacts/T086-Modular-Engineering-2026-10-15/BuildFinalR6/building.mar.settlement_station/assembly.json": "8548d6c286fcf8279b47c610be7f7d84e2e059fc2cd6a084785fb38e526a7346",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/BuildFinalR6/building.mar.settlement_station/physical-audit.json": "1049142a73d93209650a0058497bd7a82b021e347b1f068f98e74fb705a4b26f",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/accepted-unit-triangle-fit.json": "f7eed4ed573ea0a111f0d7c2de29be252f658bc0615c8929e61bae4c534d937c",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/deep-geometry-final.json": "b08118b62d9c859c450b340564db8efc8f6ef5fdb0a6508a210fe78d850beebf",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/deterministic-final.json": "7c9fcef78e2e5b26dfab446e92a46a767bf25fa4cf934f30aacb99e2a1164fa1",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/source-closure.json": "56dafff3a7df883b4f056350519762e612915cc705c220c40ccdead56375d103",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/engineering-renderer-captures.json": "a41dabb94a6b9f95316349704cb838cea49bc60de34b973e8b0b28729a7c0e9f"
+      },
+      "rendererFiles": {
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.mar.settlement_station-45.png": "36caa025210c61e2c51a2298b9989cbac364aac409104ec096ecf42585ebaa99",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.mar.settlement_station-135.png": "991513c82e5c95f5d892f582195963e8381afd5b96aa10c55f14dabd68e74ab9",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.mar.settlement_station-225.png": "f2b3aae6c6edd38d7cb09ab6c04f35d27a72a48d9c55045922ee7a4c3d6deaf0",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.mar.settlement_station-315.png": "fdff400e01776b7374884082bda38d424bf471c2c4f7e9eacff5410221c0b467",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.mar.settlement_station-distance24.png": "bdaa708e57e79e708e3b39435ddfc375f11add6ae94922241288801cac658853",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.mar.settlement_station-distance44.png": "21dbed8422102490d5cd7dbc5d888d2be8ecbb9d3131b90c83c0acbd060ce125",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.mar.settlement_station-distance72.png": "8ee08c02131b22c5c0d4f8cafe952ccfd227f91554bc4d7138b18c3238f01540",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.mar.settlement_station-fit1-45.png": "3e5a37d9a39aa40c2e1978d013dbc26e46b4fe180144ad16682521eea515c2dd",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.mar.settlement_station-fit1-135.png": "7d879ab4416afc351d7ddd4c5d3fc55d8229be75f20e0d4efce6c34106d6455e",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.mar.settlement_station-fit1-225.png": "3a807f5bc57310f67c03e6e505276e1488532294ec39a5406a69410ddb61bf7f",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.mar.settlement_station-fit2-45.png": "f15e7a99dc5add9c0bd0b9a62181b392afeaad0815d63ac2f16d20524f079ad2",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.mar.settlement_station-fit2-135.png": "1074462a0d3286d804caa5fb0b30d99f92587d36ad5b62ff82ab1e8ad77cbfe5",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.mar.settlement_station-fit2-225.png": "26f12725fcd23df0c8c1d397aa5a5a737d1cc49f4693ea56bddf2289322f20a1",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.mar.settlement_station-variant1-135.png": "ca83dee536eacfe20fbb0bb900d343c08692cb408e95dc5b70310b3ce975fafd",
+        "Artifacts/T086-Modular-Engineering-2026-10-15/ReviewFinalR6/EngineeringRenders/building.mar.settlement_station-variant1-225.png": "0f862500cf6d6519e9d97c6c43159f34af7df0299ade492acb1f0f1c4522353f"
+      },
+      "physicalManufacturingCertification": false,
+      "knownLimitations": [
+        "Director visual/function judgement pending; static presentation only.",
+        "Normal M7 outline remains unchanged and can darken dense studded surfaces; access diagnostic disables only the screen outline for inspection.",
+        "No new SimCore job/events, animation acceptance, wide Tube route or normal-game integration."
+      ],
+      "facetEvidence": {
+        "assemblyValidity": "7317 original deck/console/collar module retained; four source4476 load paths relocated into genuine occupied pods. Tall8L mast and8wide umbrella omitted; real2L axle/four-wide command dish. Native upright custom clutch rows checked against the actual half-integer foundation lattice; no remaining failures.",
+        "architecturalCompleteness": "Four native faceted/windowed8x8 working pods share a bonded40x32 foundation and narrow crossed bridge. Receiving/reserve/production/auxiliary workfaces are distinct; no new housing rule.",
+        "functionalCredibility": "14 actual accepted7302 poses on canonical x=-1world front/rear and90degree side routes; ramps/smooth floor kept clear. External23221 Tube remains separately blocked.",
+        "referenceFidelity": "Life-on-Mars Tan/SandPurple/slopes/control module; low four-part settlement working junction, not a bare platform. Latest director explicitly delegates this layout revision."
+      },
+      "evidence": {
+        "physical": "Artifacts/T086-Designer-Continuation-2026-10-16/BuildGridFinal/building.mar.settlement_station/physical-audit.json",
+        "renderer": "Artifacts/T086-Designer-Continuation-2026-10-16/ReviewGridFinal/designer-renderer-captures.json",
+        "selfReview": "Artifacts/T086-Designer-Continuation-2026-10-16/visual-self-review.json"
+      },
+      "limitation": "Engineering judgement from native source/geometry/contact/render evidence; no real-world assembly/tolerance certificate or human final acceptance. Static candidate, no normal-game integration.",
+      "ordinaryStudGrid": {
+        "checkedOrdinaryUprightParts": 390,
+        "failures": [],
+        "scope": "Common half-integer native stud lattice; donor modules, articulated panels and axle/bearing bores require separate native-interface evidence."
+      }
+    },
+    {
+      "stableId": "building.mar.mechanical_workshop",
+      "nameUa": "Механічна майстерня",
+      "canonicalRole": "Production / support",
+      "assetVersion": "eb0784632e1c1ce67d157bb64c3340163fdf4455f24e6c4eb217261e72f0c1af",
+      "glbSha256": "",
+      "recognizableFeatures": "Whole walker-scale floor, supported unequal tools/crane and side racks",
+      "necessarySpaceOrMachinery": "Working volume and Huge exit for all six canonical ground vehicles; arm-only donor insufficient",
+      "sourceProvides": [
+        {
+          "sourceKey": "7317",
+          "pdfPages": [
+            9,
+            24
+          ],
+          "module": "Open hangar frame and working platform"
+        },
+        {
+          "sourceKey": "7316",
+          "pdfPages": [
+            22,
+            33
+          ],
+          "module": "Searcher articulated claw assembly"
+        }
+      ],
+      "missing": "Arm-to-frame attachment and walker clearance require part-level confirmation; no copied blocked unit assembly.",
+      "classification": "NOT_RECONSTRUCTED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "7317 frame and7316 claw do not provide complete walker-scale floor, two source-supported tool interfaces and Huge exit.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.mar.pressure_generator",
+      "nameUa": "Генератор тиску",
+      "canonicalRole": "Energy / pneumatic pressure",
+      "assetVersion": "32e9baffcecb23ec9ad3f5f2a3ebf83d2359e7d0a0050d898aca9d1c74a80f75",
+      "glbSha256": "6633cf260efb214e38cf3020c1b254d6bba12c7489450ed65679fc487c07eab4",
+      "recognizableFeatures": "Whole planted three-tier pressure unit, native casing and real inlet",
+      "necessarySpaceOrMachinery": "Connected functional pump/bellows/inlet assembly; arbitrary crank or rotating drum forbidden",
+      "sourceProvides": [
+        {
+          "sourceKey": "7317",
+          "pdfPages": [
+            66,
+            67
+          ],
+          "module": "Complete three-tier pneumatic pump and base"
+        }
+      ],
+      "missing": "Complete30587c01 shortcut repeats the same four identity-matrix factory parts; it adds no new soft-bellows/inlet witness.145 contact pairs and Needs Work mould registration remain unclassified. Prior bounded attempts preserved; no third speculative offset/rebuild.",
+      "classification": "SOURCE_BLOCKED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "No new independent pump factory-registration/soft-interface witness; shortcut repeats the old components.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "PARTIAL",
+      "functionalCredibility": "PARTIAL",
+      "referenceFidelity": "PARTIAL",
+      "reasonUa": "SOURCE BLOCKED: потрібен незалежний точний свідок посадки сильфона та приймача. Повторення тих самих деталей не усуває проблему.",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "ACTUAL_DIAGNOSTIC_GEOMETRY"
+    },
+    {
+      "stableId": "building.mar.routing_laboratory",
+      "nameUa": "Лабораторія маршрутів",
+      "canonicalRole": "Technology / network support",
+      "assetVersion": "ef0c57be7b5dfee8567714127ee7943c39c868a157bb282abf5b870f60738a60",
+      "glbSha256": "ee4058f706ad7e5d0a02d93d69d2483310ca044171b2885dc7c957ef35eb6658",
+      "recognizableFeatures": "Whole eccentric working platform and supported routing demonstration drum",
+      "necessarySpaceOrMachinery": "Accessible research workface and demonstrator connections; does not become an extra Station",
+      "sourceProvides": [
+        {
+          "sourceKey": "7317",
+          "pdfPages": [
+            41,
+            48
+          ],
+          "module": "Control platform and receiver"
+        },
+        {
+          "sourceKey": "7317",
+          "pdfPages": [
+            49,
+            60
+          ],
+          "module": "Loop supports and connections"
+        }
+      ],
+      "missing": "Missing instructed multi-way selector/support stack if the proposed physical switching mechanism is retained; loop supports alone are not switches.",
+      "classification": "COMPLETE_BUILDING",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Earlier source-only gaps supplied by explicitly delegated native-part modular construction. Exact donor modules, derived techniques and custom joints are distinguished. No exact whole-set claim or native Tube passenger-fit waiver.",
+      "assemblyValidity": "PASS",
+      "architecturalCompleteness": "PASS",
+      "functionalCredibility": "PASS",
+      "referenceFidelity": "PASS",
+      "geometryAcceptEnabled": true,
+      "currentCandidate": "DESIGNER_CONTINUATION_ENGINEERED_PENDING_DIRECTOR",
+      "reasonUa": "Лабораторія маршрутизації: справжня піднята платформа7317 зі сходами, великий низький барабан на штатному поворотному вузлі та три демонстраційні горловини. Це дослідне обладнання, не додаткова станція перевезення. Очікує вашого огляду.",
+      "facetEvidence": {
+        "assemblyValidity": "Native7317 four-leg platform/control is retained internally; actual30134 stair meets the native landing. Same-origin3403/3404 bearing and eight actual48092 quarter bricks create the large drum. Native upright custom clutch rows checked against the actual half-integer foundation lattice; no remaining failures.",
+        "architecturalCompleteness": "Raised research workface at right, low indexed drum at left, three short demo inlets, common planted support.",
+        "functionalCredibility": "Research demonstrator only; static indexed rest pose. No cargo routing, station endpoint, persistent planner, new research event or Tube capacity rule.",
+        "referenceFidelity": "7317 instructed module and SandPurple/Tan fittings; asymmetrical T085 research apparatus rather than generic factory or pneumatic pump."
+      },
+      "evidence": {
+        "physical": "Artifacts/T086-Designer-Continuation-2026-10-16/BuildGridFinal/building.mar.routing_laboratory/physical-audit.json",
+        "renderer": "Artifacts/T086-Designer-Continuation-2026-10-16/ReviewGridFinal/designer-renderer-captures.json",
+        "selfReview": "Artifacts/T086-Designer-Continuation-2026-10-16/visual-self-review.json"
+      },
+      "limitation": "Engineering judgement from native source/geometry/contact/render evidence; no real-world assembly/tolerance certificate or human final acceptance. Static candidate, no normal-game integration.",
+      "ordinaryStudGrid": {
+        "checkedOrdinaryUprightParts": 50,
+        "failures": [],
+        "scope": "Common half-integer native stud lattice; donor modules, articulated panels and axle/bearing bores require separate native-interface evidence."
+      }
+    },
+    {
+      "stableId": "building.mar.excavation_plant",
+      "nameUa": "Видобувний завод",
+      "canonicalRole": "Resource processing",
+      "assetVersion": "1895e2eefde8c3e00e0114b9df68425e42f673f6cf7a9bcd3acacf42aa8ada7f",
+      "glbSha256": "",
+      "recognizableFeatures": "Whole planted claw/hopper/output-berth facility",
+      "necessarySpaceOrMachinery": "Continuous resource intake/processing/output path; no parked Searcher or detached claw",
+      "sourceProvides": [
+        {
+          "sourceKey": "7316",
+          "pdfPages": [
+            22,
+            33
+          ],
+          "module": "Articulated crane/claw and carrier structure"
+        },
+        {
+          "sourceKey": "7316",
+          "pdfPages": [
+            34,
+            53
+          ],
+          "module": "Station-type support frames and Tube loops"
+        },
+        {
+          "sourceKey": "42055-A",
+          "pdfPages": [
+            225,
+            245
+          ],
+          "module": "Documented conveyor alternative"
+        }
+      ],
+      "missing": "Missing instructed coherent crane intake -> process/receiver -> output connections at Martian scale.",
+      "classification": "SOURCE_BLOCKED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Searcher claw/frame and conveyor alternatives lack whole planted hopper-to-output process and compatible interfaces.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.mar.deflector_arm",
+      "nameUa": "Відхиляльна рука",
+      "canonicalRole": "Anti-ground displacement",
+      "assetVersion": "a2d07cf6d1cb2a22210714380ed71f6fae66b37ba52faa34d86e27ec4f238390",
+      "glbSha256": "",
+      "recognizableFeatures": "Planted load-bearing shoulder, articulated arm and broad paddle",
+      "necessarySpaceOrMachinery": "Coherent ground pushing tool and recovery clearance; gripping claw is not the approved paddle",
+      "sourceProvides": [
+        {
+          "sourceKey": "7316",
+          "pdfPages": [
+            28,
+            30
+          ],
+          "module": "Long articulated crane with claw"
+        },
+        {
+          "sourceKey": "7317",
+          "pdfPages": [
+            41,
+            44
+          ],
+          "module": "Compact four-leg planted platform"
+        }
+      ],
+      "missing": "Verify mounting load path and bounded contact sweep within source joint ranges; overhang is not gameplay reach authority.",
+      "classification": "NOT_RECONSTRUCTED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "7316 documented gripping claw is not the T085 broad pushing paddle; planted shoulder/paddle mounting method still lacks instruction evidence.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.mar.aero_guard_tower",
+      "nameUa": "Вежа Aero Guard",
+      "canonicalRole": "Anti-air defense",
+      "assetVersion": "9193d65bb9862d121a3de95f9ad6dd49b5a1c3ec3647cec84f27487a86f8b8e9",
+      "glbSha256": "",
+      "recognizableFeatures": "Whole planted open mast and upper tracking/tool equipment",
+      "necessarySpaceOrMachinery": "Elevated anti-air function, supported aim path and separate lower Tube detail",
+      "sourceProvides": [
+        {
+          "sourceKey": "7314",
+          "pdfPages": [
+            26,
+            29
+          ],
+          "module": "Recon-Mech torso stack, shoulder fittings and top equipment"
+        },
+        {
+          "sourceKey": "7317",
+          "pdfPages": [
+            41,
+            44
+          ],
+          "module": "Four-leg support platform"
+        }
+      ],
+      "missing": "Narrow 2x2 footprint: equipment overhang and pivot clearance remain required checks.",
+      "classification": "NOT_RECONSTRUCTED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Mech torso and control platform lack complete planted high mast and documented supported anti-air tool/aiming geometry.",
+      "assemblyValidity": "NOT_VERIFIED",
+      "architecturalCompleteness": "NOT_VERIFIED",
+      "functionalCredibility": "NOT_VERIFIED",
+      "referenceFidelity": "NOT_VERIFIED",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "NO_INSTRUCTION_BASED_GEOMETRY; legacy experiments excluded"
+    },
+    {
+      "stableId": "building.mar.aero_tube_link",
+      "nameUa": "Лінія Aero Tube",
+      "canonicalRole": "Network connection",
+      "assetVersion": "36e6c8f6b4f8c8db6cba02bd93a73ddaa9e2a66592f37f14e7766d3b65825966",
+      "glbSha256": "fc9406b91e89b84919d91cfc460822a0d81d3e30cc8d2d8ecde6fcb41e16f070",
+      "recognizableFeatures": "Whole supported transparent route with real open collars at both ends",
+      "necessarySpaceOrMachinery": "Continuous traversable interior along existing authored route; 1x1 mask is not route length",
+      "sourceProvides": [
+        {
+          "sourceKey": "7317",
+          "pdfPages": [
+            41,
+            48
+          ],
+          "module": "Tube receiver and coupler structures"
+        },
+        {
+          "sourceKey": "7317",
+          "pdfPages": [
+            68,
+            70
+          ],
+          "module": "Explicit Tube connections and transit demonstration"
+        }
+      ],
+      "missing": "Complete native LEGO connection is structurally coherent, but its roughly.96world outer width cannot accommodate accepted7302 Worker Robot (4.105world wide,2.311world high) or demonstrate its required transit. No documented compatible wider hollow route/ports or instructed robot transit configuration exists in this bounded source. Do not scale real moulds, shrink the accepted robot or change Tube eligibility.",
+      "classification": "SOURCE_BLOCKED",
+      "gateClass": "BLOCKING_NOW",
+      "directorAccepted": false,
+      "provenance": "T082 packet + T085 registry proposal/contentBuilding; targeted existing-source audit, not a canon amendment",
+      "sourceConstructionGap": "Native23221 and real30585a resolve CAD hose/cuff proxies for a straight connection, but fail the canonical passenger accommodation gate. Need source-supported appropriately sized hollow transport construction/ports.",
+      "assemblyValidity": "VALID_MODULE",
+      "architecturalCompleteness": "PASS",
+      "functionalCredibility": "FAIL",
+      "referenceFidelity": "PASS",
+      "reasonUa": "SOURCE BLOCKED · повна LEGO-лінія7317, але не готовий ігровий Link: труба приблизно0,96 завширшки, прийнятий Worker Robot4,11×2,31. Транзит не вміщається. ACCEPT недоступний.",
+      "geometryAcceptEnabled": false,
+      "currentCandidate": "ACTUAL_DIAGNOSTIC_GEOMETRY"
+    }
+  ],
+  "newCompleteBuildings": 6,
+  "directorAcceptedInfrastructure": 1,
+  "unsupportedClaims": [
+    "No new housing gameplay, alien biology or rooms requirement added to canon",
+    "No legacy geometry repair or full31-object geometric PASS claimed"
+  ],
+  "designerContinuation": "Explicit2026-10-16 director delegates independent appearance/layout judgement for recognizable buildable facilities; no human ACCEPT inferred."
+}

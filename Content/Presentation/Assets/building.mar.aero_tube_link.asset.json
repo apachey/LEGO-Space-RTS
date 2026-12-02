@@ -1,0 +1,366 @@
+{
+  "stableId": "building.mar.aero_tube_link",
+  "variant": "ground",
+  "fileId": "building.mar.aero_tube_link",
+  "decorations": 0,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Лінія Aero Tube",
+  "faction": "Martians",
+  "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+  "sourceClassification": "OFFICIAL-ADAPTED",
+  "sourceSets": [
+    "7317",
+    "3750"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7317",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4160159.pdf",
+          "pageCount": 72,
+          "sha256": "a1335dde068f98300c23d84e7a0a3d0e7a84d23146125dfcd5a30d03d8a30e17"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-8",
+          "evidence": "Compact two-leg utility walker with open rider, long probe and claw; supporting station equipment evidence."
+        },
+        {
+          "pages": "9-40",
+          "evidence": "Large open Aero Tube Hangar with elevated frame, central ribbed Tube/ramp, ring coupler, handling crane, work platforms and rock load."
+        },
+        {
+          "pages": "41-48",
+          "evidence": "Two related raised four-leg control/service stations with antenna or dish equipment."
+        },
+        {
+          "pages": "49-62",
+          "evidence": "Separate red and blue Tube docking arches with visible supports, end stops and open approach paths."
+        },
+        {
+          "pages": "63-67",
+          "evidence": "Three hypersleds, route signs, coupler/branch pieces and the stacked three-chamber pressure unit."
+        },
+        {
+          "pages": "68-70",
+          "evidence": "Complete physical network assembly and play routing: long transparent/flexible Tubes connect hangar, endpoints, junction and pressure unit."
+        },
+        {
+          "pages": "71",
+          "evidence": "Cross-set lineup; no additional 7317 construction evidence."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p35-40 and p68-70",
+        "rear": "PARTIAL p28-40 and p68-70",
+        "leftRight": "VERIFIED p9-70",
+        "top": "VERIFIED p9-70",
+        "threeQuarter": "VERIFIED p1, p35-40 and p68-70",
+        "undersideInterior": "VERIFIED p9-67 staged open structures and Tube modules",
+        "mechanism": "VERIFIED p68-70 physical Tube/sled network; PARTIAL crane, routing and pressure action"
+      },
+      "findings": [
+        "The source is a decentralized transport system rather than one sealed headquarters: open hangar, endpoint stations, colored docking arches, sleds, couplers, pressure unit and long Tubes remain separate readable modules.",
+        "The main Hangar is an elevated irregular frame organized around a real central Tube/ramp and circular coupler, with platforms and a crane left visibly open.",
+        "The pressure source is a distinct stacked three-chamber black unit, and the final pages make the Tubes continuous physical travel paths between stations rather than decorative cables."
+      ],
+      "openGaps": [
+        "The game's Hangar, Settlement Station, Pressure Generator, Routing Laboratory and Link must divide the shared source modules explicitly; the manual does not define canonical building boundaries, throughput rules or automatic route selection."
+      ]
+    },
+    {
+      "setId": "3750",
+      "evidenceState": "ARCHIVAL_GAP",
+      "instructionPdfs": [],
+      "constructionRanges": [],
+      "viewCoverage": {
+        "front": "PARTIAL archival product imagery",
+        "rear": "MISSING",
+        "leftRight": "PARTIAL archival product imagery",
+        "top": "PARTIAL archival product imagery",
+        "threeQuarter": "PARTIAL archival product imagery",
+        "undersideInterior": "MISSING",
+        "mechanism": "MISSING"
+      },
+      "findings": [
+        "Canon and archival inventory establish Life on Mars accessories as a hypersled and Aero Tube connection source, but not a modelable coupler interior or verified sled route."
+      ],
+      "openGaps": [
+        "Locate official or clearly labeled archival construction evidence before the 3750 coupler and hypersled details become production geometry."
+      ]
+    }
+  ],
+  "designVersion": "2587137c47c6fcdcca384c4e4af4f0012a8f1b0056db2527e538c261ac792801",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "6623b157093bfcbbd346fd69eeb94baea4f8651a6e066ffcb65b40751cc42fb6",
+  "sourceBlend": "ArtSource/M85/building.mar.aero_tube_link/building.mar.aero_tube_link.blend",
+  "parts": 75,
+  "moulds": [
+    "2449",
+    "3003",
+    "3020",
+    "3031",
+    "3039",
+    "3702",
+    "6059"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 79864,
+      "drawSurfaces": 10,
+      "parts": 75,
+      "coincidentFacesRemoved": 6136,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 57446,
+      "drawSurfaces": 10,
+      "parts": 75,
+      "coincidentFacesRemoved": 1239,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 22488,
+      "drawSurfaces": 10,
+      "parts": 75,
+      "coincidentFacesRemoved": 511,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -1.5999999046325684,
+        -5.247999668121338,
+        -0.1279999017715454
+      ],
+      "max": [
+        1.5999999046325684,
+        5.247999668121338,
+        2.5920000076293945
+      ]
+    },
+    "Combat": {
+      "min": [
+        -1.5999999046325684,
+        -5.247999668121338,
+        -0.1279999017715454
+      ],
+      "max": [
+        1.5999999046325684,
+        5.247999668121338,
+        2.5920000076293945
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -1.5999999046325684,
+        -5.247999668121338,
+        -0.13001394271850586
+      ],
+      "max": [
+        1.5999999046325684,
+        5.247999668121338,
+        2.5920000076293945
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "1"
+  ],
+  "productionExit": null,
+  "root": "Asset_AeroTubeLink",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_CouplerStart": {
+      "position": [
+        0,
+        -14.4,
+        4
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 7,
+      "period": 8,
+      "parent": "fixed"
+    },
+    "Pivot_CouplerEnd": {
+      "position": [
+        0,
+        14.4,
+        4
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 7,
+      "period": 8,
+      "parent": "fixed"
+    },
+    "Pivot_SledGuide": {
+      "position": [
+        0,
+        0,
+        4
+      ],
+      "axis": "Y",
+      "mode": "translate",
+      "amplitude": 6,
+      "period": 8,
+      "parent": "fixed"
+    }
+  },
+  "sockets": {
+    "Socket_LinkStart": [
+      0,
+      -14.4,
+      4
+    ],
+    "Socket_LinkEnd": [
+      0,
+      14.4,
+      4
+    ],
+    "Socket_TubePath": [
+      0,
+      0,
+      4
+    ],
+    "Socket_DamageVfx": [
+      0,
+      0,
+      4
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      9.4
+    ],
+    "Socket_AudioPressure": [
+      0,
+      -14.4,
+      4
+    ],
+    "Socket_Lamp": [
+      0,
+      -1.5,
+      2
+    ]
+  },
+  "notes": [
+    "Isolated straight 28.8-stud route fixture with collars registered to actual tube ends. Definition mask 1x1 is preserved and does not determine route length; no new route solver.",
+    "Clear straight route built from canonical corner-panel moulds and independently authored collars. Exact historic flexible ribbed tube is an optional fidelity limitation, not a blocked-unit dependency.",
+    "8 exact coincident helper placements consolidated into single physical parts before export.",
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/TubeGraphSystem.cs",
+      "fields": "TubeStation.ConnectionLimit/ConnectionCount; TubeLink.EndpointA/EndpointB/IsOperational; world.TubeRoutes",
+      "use": "Consume route endpoints/cells; no new routing solver.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/TubeTransferSystem.cs",
+      "fields": "TubeTransfer.State/TotalTravelTicks/RemainingTicks/CurrentEdgeIndex; IsEligibleContentType",
+      "use": "Approaching/Queued/Loading/Travelling/Unloading/ExitBlocked/Returning/ArrivalRecovery. Passenger truth differs from cosmetic pooled-resource traffic.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Порожня активна Tube має статичну direction arrow і рідкий regulator check на end collar; не безкінечні порожні sled.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Порожня активна Tube має статичну direction arrow і рідкий regulator check на end collar; не безкінечні порожні sled.",
+    "working": "Construction з’єднує supports/spans по legal route; end collars затискаються навколо власної осі. Real passenger sled cue рухається за CurrentEdgeIndex/RemainingTicks, а не render speed. BrokenRoute Returning/ArrivalRecovery показують повернення/очікування, не завершене прибуття. Resource traffic — обмежений cosmetic cue pooled state, без strategic packets.",
+    "disabled": "IsOperational=false вимикає flow, лишає continuous pipe видно. ExitBlocked тримає cue біля Station; disconnected cue не проходить через зруйнований span.",
+    "damaged": "Пошкодження vent у точному hit span тільки за відомим event/location; без нього на end coupling. Destruction робить severed gap без фізичного route rerouting чи нових collision cells.",
+    "destroyed": "Пошкодження vent у точному hit span тільки за відомим event/location; без нього на end coupling. Destruction робить severed gap без фізичного route rerouting чи нових collision cells."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.mar.aero_tube_link",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_martians_aero_tube_link.png",
+      "sha256": "f54b002f700e7f69817c89aacdf30055dafd6d7d8974f636baae984ff6e4d5df",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C66",
+      "name": "Aero Tube Link",
+      "faction": "Martians",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Деструктивний route між двома eligible Stations; Tube-eligible unit transit та resource-pool connectivity.",
+  "constraints": "Показувати тільки TubeTransferSystem.IsEligibleContentType; не всю Martian армію. Шлях, endpoint, footprint і topology лишаються authored SimCore.",
+  "mechanismDescription": "Construction з’єднує supports/spans по legal route; end collars затискаються навколо власної осі. Real passenger sled cue рухається за CurrentEdgeIndex/RemainingTicks, а не render speed. BrokenRoute Returning/ArrivalRecovery показують повернення/очікування, не завершене прибуття. Resource traffic — обмежений cosmetic cue pooled state, без strategic packets.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {},
+  "assetVersion": "090b59052421b8ce28278ba76f324ce57c8e84e7c270df8324567ffebc3c3a1e",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.mar.aero_tube_link/building.mar.aero_tube_link.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "090b59052421b8ce28278ba76f324ce57c8e84e7c270df8324567ffebc3c3a1e",
+    "limitations": []
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "stableId": "building.ast.solar_energy_array",
+  "variant": "ground",
+  "fileId": "building.ast.solar_energy_array",
+  "decorations": 436,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Сонячна енергетична батарея",
+  "faction": "Astronauts",
+  "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+  "sourceClassification": "OFFICIAL-ADAPTED",
+  "sourceSets": [
+    "7315"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7315",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4130810.pdf",
+          "pageCount": 28,
+          "sha256": "8e449655497bc9875a47be8e15b923f06bac057833be11743a51d5df0cb2f8cc"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-7",
+          "evidence": "Detachable forward cockpit craft with low exploration nose and broad side plates."
+        },
+        {
+          "pages": "8-17",
+          "evidence": "Long modular habitation/cargo body under one curved honeycomb canopy plus separate small support pod."
+        },
+        {
+          "pages": "18-23",
+          "evidence": "Compact rear service section with circular frame, dome and paired small fins attached to the long body."
+        },
+        {
+          "pages": "24-26",
+          "evidence": "Cross-set alternate models and extended modular combinations; not direct production geometry."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p1 and p22-23",
+        "rear": "PARTIAL p18-23",
+        "leftRight": "VERIFIED p2-23",
+        "top": "VERIFIED p2-23",
+        "threeQuarter": "VERIFIED p1 and p22-26",
+        "undersideInterior": "VERIFIED p2-21 staged construction",
+        "mechanism": "PARTIAL p18-23 separable solar/service module; deployment not demonstrated"
+      },
+      "findings": [
+        "Solar Explorer identity comes from one long low non-wheeled modular carrier rather than from the separate small four-wheel rover.",
+        "The central habitat/cargo box is covered by one large curved honeycomb canopy; the compact rear section is organized around a circular frame, dome and paired small fins.",
+        "Detachable cockpit craft, habitat/cargo body, support pod and rear service section remain independently readable modules."
+      ],
+      "openGaps": [
+        "The manual supports separable modules but not the game's deployed Forward Service state; stabilizers, access route and deployment motion remain explicit adaptation work."
+      ]
+    }
+  ],
+  "designVersion": "7785193aecbd01f7b68b9fe7b719ebb93f5d3e4bdcf8827121e25ed675fe6f65",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "6f8c163eddeb9839720a835b429517ba9c6eb49b75ddea7ca0b50d91d2b3c534",
+  "sourceBlend": "ArtSource/M85/building.ast.solar_energy_array/building.ast.solar_energy_array.blend",
+  "parts": 226,
+  "moulds": [
+    "2412b",
+    "2449",
+    "3001",
+    "3003",
+    "3020",
+    "3031",
+    "3036",
+    "3039",
+    "3062b",
+    "3068b",
+    "3070b",
+    "3702",
+    "3937",
+    "3938"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 188342,
+      "drawSurfaces": 19,
+      "parts": 226,
+      "coincidentFacesRemoved": 1024,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 130218,
+      "drawSurfaces": 19,
+      "parts": 226,
+      "coincidentFacesRemoved": 279,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 51588,
+      "drawSurfaces": 13,
+      "parts": 224,
+      "coincidentFacesRemoved": 95,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 6
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -4.480000019073486,
+        -2.559999942779541,
+        -0.5119999647140503
+      ],
+      "max": [
+        5.119999885559082,
+        2.559999942779541,
+        1.215999960899353
+      ]
+    },
+    "Combat": {
+      "min": [
+        -4.480000019073486,
+        -2.559999942779541,
+        -0.5119999647140503
+      ],
+      "max": [
+        5.119999885559082,
+        2.559999942779541,
+        1.215999960899353
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -4.480000019073486,
+        -2.559999942779541,
+        -0.5140140056610107
+      ],
+      "max": [
+        5.119999885559082,
+        2.559999942779541,
+        1.215999960899353
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "111111",
+    "111111",
+    "111111",
+    "111111",
+    "111111"
+  ],
+  "productionExit": null,
+  "root": "Asset_SolarEnergyArray",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_PanelLeft": {
+      "position": [
+        0,
+        -5,
+        3
+      ],
+      "axis": "X",
+      "mode": "oscillate",
+      "amplitude": 5,
+      "period": 16,
+      "parent": "fixed"
+    },
+    "Pivot_PanelRight": {
+      "position": [
+        0,
+        5,
+        3
+      ],
+      "axis": "X",
+      "mode": "oscillate",
+      "amplitude": 5,
+      "period": 16,
+      "parent": "fixed"
+    }
+  },
+  "sockets": {
+    "Socket_Energy": [
+      14,
+      0,
+      1
+    ],
+    "Socket_PanelLeft": [
+      0,
+      -5,
+      3
+    ],
+    "Socket_PanelRight": [
+      0,
+      5,
+      3
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      5.6
+    ],
+    "Socket_AudioOperations": [
+      0,
+      -5,
+      3
+    ],
+    "Socket_Lamp": [
+      0,
+      -7.5,
+      2
+    ]
+  },
+  "notes": [
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    }
+  ],
+  "states": {
+    "idle": "Рідкісна мала корекція tilt й пауза; жодного пульсування panel surface. Стабільність широких шести прямокутників важливіша за великий sweep.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Рідкісна мала корекція tilt й пауза; жодного пульсування panel surface. Стабільність широких шести прямокутників важливіша за великий sweep.",
+    "working": "Дві rails нахиляються навколо довгої осі, короткі підкоси/актуатори спираються на ground beam. Осі зберігають суміжність трьох панелей; нахил повільний і невеликий. Construction розгортає rows, але не додає deploy command.",
+    "disabled": "Brownout решти бази не вимикає цей producer. Panels залишаються розкладеними; окремо показувати власне authoritative damage/disabled.",
+    "damaged": "Одна панель помітно провисає, загальна кількість шість не змінюється до destruction. При знищенні row frames роз’єднуються на великі плитки.",
+    "destroyed": "Одна панель помітно провисає, загальна кількість шість не змінюється до destruction. При знищенні row frames роз’єднуються на великі плитки."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.ast.solar_energy_array",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_astronauts_solar_energy_array_composed_rev2.png",
+      "sha256": "647d7cdac0e6edf5ba512a982e734d977d9e0cf273d663ffade368a6c73986d6",
+      "status": "DIRECTOR_ACCEPTED_APPEARANCE_FOR_COMPARATIVE_REVIEW",
+      "origin": "completed_composition_review.json",
+      "code": "C35",
+      "name": "Solar Energy Array",
+      "faction": "Astronauts",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Генерація Energy; сонце, обертання й нахил не змінюють канонічний output.",
+  "constraints": "Не повертатися до кривих wings попередньої пропозиції. Cell pattern — surface atlas, frame/hinge — геометрія; шість panels видно на всіх LOD.",
+  "mechanismDescription": "Дві rails нахиляються навколо довгої осі, короткі підкоси/актуатори спираються на ground beam. Осі зберігають суміжність трьох панелей; нахил повільний і невеликий. Construction розгортає rows, але не додає deploy command.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {},
+  "assetVersion": "d8a0fd8ffa7ec43c33c9b8bd7c3948f79b17f294ed3f3ac989ff2accc703d228",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.ast.solar_energy_array/building.ast.solar_energy_array.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "d8a0fd8ffa7ec43c33c9b8bd7c3948f79b17f294ed3f3ac989ff2accc703d228",
+    "limitations": []
+  }
+}

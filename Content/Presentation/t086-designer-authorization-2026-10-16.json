@@ -1,0 +1,41 @@
+{
+  "dateLocal": "2026-10-16",
+  "authority": "Explicit director follow-up: independently inspect and improve Settlement until recognizable, LEGO-designer-like, genuine-part buildable and compliant; continue other buildings.",
+  "exactVisualQuote": "зараз це платформа з парасолькою на стелі",
+  "targets": [
+    "building.mar.settlement_station",
+    "building.mar.routing_laboratory",
+    "building.ast.solar_energy_array",
+    "building.rock_raiders.crystal_vault"
+  ],
+  "continuedProductionAuthorized": true,
+  "independentLayoutAndAppearanceJudgementAuthorized": true,
+  "fourQualityGatesRetained": true,
+  "finalDirectorAcceptanceNotInferred": true,
+  "normalGameIntegrationAuthorized": false,
+  "canonChangesAuthorized": false,
+  "allowedFiles": [
+    "tools/t086_production/designer_assemblies.py",
+    "tools/t086_production/export.py",
+    "tools/t086_production/stage_designer.py",
+    "tools/t086_production/audit_designer.py",
+    "tools/Validation/test_t086_designer_continuation.py",
+    "GodotClient/InfrastructureReview/ProductionBatch/review.gd",
+    "GodotClient/InfrastructureReview/ProductionBatch/manifest.json",
+    "GodotClient/InfrastructureReview/ProductionBatch/functional-audit.json",
+    "Docs/Development/PROJECT_STATE.md",
+    "Docs/Development/T084_ISSUES.md",
+    "Docs/Development/TECH_DECISION_LOG.md",
+    "Docs/Development/M85InfrastructureDesign/instruction-sources.json",
+    "Docs/Development/M85InfrastructureDesign/INSTRUCTION_SOURCES.md",
+    "Content/Presentation/t086-designer-authorization-2026-10-16.json",
+    "Builds/macOS/Review T086 Instruction Infrastructure.command",
+    "tools/Validation/validate_t086_designer_continuation.py",
+    "tools/Validation/test_t086_modular_engineering.py",
+    "Docs/Development/T086_DESIGNER_CONTINUATION_2026-10-16.md",
+    "tools/t086_production/stud_grid.py"
+  ],
+  "verificationProfile": "targeted assets + actual renderer/fit/parts/source QA + matching regressions",
+  "scopeBoundary": "Four meaningful models in this batch. Existing accepted Eagle/Bay and appearance-approved diagnostic pump/Tube remain immutable; no new gameplay/state/network subsystem.",
+  "historicalRegressionFixtureCorrection": "R6 tests bind frozen exact R6 manifest; the newly authorized Settlement is covered against live current geometry, never compared with old triangle receipts."
+}

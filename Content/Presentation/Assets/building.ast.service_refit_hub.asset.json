@@ -1,0 +1,431 @@
+{
+  "stableId": "building.ast.service_refit_hub",
+  "variant": "ground",
+  "fileId": "building.ast.service_refit_hub",
+  "decorations": 8,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Центр ремонту й переоснащення",
+  "faction": "Astronauts",
+  "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+  "sourceClassification": "COMPOSITE-ADAPTATION",
+  "sourceSets": [
+    "7315",
+    "7690"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7315",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4130810.pdf",
+          "pageCount": 28,
+          "sha256": "8e449655497bc9875a47be8e15b923f06bac057833be11743a51d5df0cb2f8cc"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-7",
+          "evidence": "Detachable forward cockpit craft with low exploration nose and broad side plates."
+        },
+        {
+          "pages": "8-17",
+          "evidence": "Long modular habitation/cargo body under one curved honeycomb canopy plus separate small support pod."
+        },
+        {
+          "pages": "18-23",
+          "evidence": "Compact rear service section with circular frame, dome and paired small fins attached to the long body."
+        },
+        {
+          "pages": "24-26",
+          "evidence": "Cross-set alternate models and extended modular combinations; not direct production geometry."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p1 and p22-23",
+        "rear": "PARTIAL p18-23",
+        "leftRight": "VERIFIED p2-23",
+        "top": "VERIFIED p2-23",
+        "threeQuarter": "VERIFIED p1 and p22-26",
+        "undersideInterior": "VERIFIED p2-21 staged construction",
+        "mechanism": "PARTIAL p18-23 separable solar/service module; deployment not demonstrated"
+      },
+      "findings": [
+        "Solar Explorer identity comes from one long low non-wheeled modular carrier rather than from the separate small four-wheel rover.",
+        "The central habitat/cargo box is covered by one large curved honeycomb canopy; the compact rear section is organized around a circular frame, dome and paired small fins.",
+        "Detachable cockpit craft, habitat/cargo body, support pod and rear service section remain independently readable modules."
+      ],
+      "openGaps": [
+        "The manual supports separable modules but not the game's deployed Forward Service state; stabilizers, access route and deployment motion remain explicit adaptation work."
+      ]
+    },
+    {
+      "setId": "7690",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523177.pdf",
+          "pageCount": 76,
+          "sha256": "42fe89e0b0996a36104423ba2b62964456f09933285ce8c1d692aaa441d6e700"
+        },
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523179.pdf",
+          "pageCount": 76,
+          "sha256": "f9ae107d1a5b5258c0b9390734fc5ed02a20e58c969cb527423e6090becedcd3"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "book 1, 3-15",
+          "evidence": "Alien scout craft; supporting opposition evidence."
+        },
+        {
+          "pages": "book 1, 16-49",
+          "evidence": "Compact astronaut drilling/transfer station, pressure tank, hoses and material routes."
+        },
+        {
+          "pages": "book 1, 50-75; book 2, 2-31",
+          "evidence": "Tall open A-frame service gantry, crane/transfer boom and elevated mission modules."
+        },
+        {
+          "pages": "book 2, 32-68",
+          "evidence": "Long white/orange shuttle assembled and suspended within the gantry."
+        },
+        {
+          "pages": "book 2, 69-72",
+          "evidence": "Final base-wide views and explicit crane/transfer interaction."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED book 2 p23-72",
+        "rear": "VERIFIED book 2 p26-72",
+        "leftRight": "VERIFIED both books",
+        "top": "VERIFIED book 2 p17-72",
+        "threeQuarter": "VERIFIED covers and book 2 p29-72",
+        "undersideInterior": "VERIFIED staged open gantry and shuttle construction",
+        "mechanism": "VERIFIED book 1 p47-49 and book 2 p23-31 transfer hoses/crane; PARTIAL shuttle service cycle"
+      },
+      "findings": [
+        "MB-01 is an open mission complex dominated by a tall white A-frame gantry rather than an enclosed headquarters block.",
+        "A separate drilling/transfer station, pressure tank and routed hoses make resources and service physically legible.",
+        "The long shuttle hangs inside the gantry with visible overhead and side access, establishing a reusable Command Base, refit and flight-service grammar."
+      ],
+      "openGaps": [
+        "The source combines command, extraction and shuttle service in one playset; the game's Command Base, Refit Hub and Sentinel adaptations still need explicit boundaries between shared modules."
+      ]
+    }
+  ],
+  "designVersion": "292b100a3cba8537ebb0b8558600f1d33f8449d365854de6b1ea8458133fb964",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "4b46e3f5498141722e5c5c8ca133afa86c4d905a71bf6ba551a546f640b97ecf",
+  "sourceBlend": "ArtSource/M85/building.ast.service_refit_hub/building.ast.service_refit_hub.blend",
+  "parts": 276,
+  "moulds": [
+    "2412b",
+    "2449",
+    "3001",
+    "3003",
+    "3005",
+    "3020",
+    "3031",
+    "3034",
+    "3039",
+    "3062b",
+    "3068b",
+    "3070b",
+    "32062",
+    "3700",
+    "3702",
+    "3713",
+    "3894",
+    "3937",
+    "3938",
+    "3941",
+    "3957a",
+    "3960",
+    "4032a",
+    "4070",
+    "4589",
+    "4864b",
+    "6141"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 257794,
+      "drawSurfaces": 28,
+      "parts": 276,
+      "coincidentFacesRemoved": 4946,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 181512,
+      "drawSurfaces": 28,
+      "parts": 276,
+      "coincidentFacesRemoved": 1358,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 72868,
+      "drawSurfaces": 22,
+      "parts": 268,
+      "coincidentFacesRemoved": 763,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 2
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -5.439999580383301,
+        -5.759999752044678,
+        -0.1119999811053276
+      ],
+      "max": [
+        7.005969047546387,
+        4.480000019073486,
+        3.8399999141693115
+      ]
+    },
+    "Combat": {
+      "min": [
+        -5.439999580383301,
+        -5.759999752044678,
+        -0.1119999811053276
+      ],
+      "max": [
+        7.005969047546387,
+        4.480000019073486,
+        3.8396787643432617
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -5.439999580383301,
+        -5.759999752044678,
+        -0.11540644615888596
+      ],
+      "max": [
+        7.005969047546387,
+        4.480000019073486,
+        3.8371355533599854
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "1111111",
+    "1111111",
+    "1111111",
+    "1111111",
+    "1111111",
+    "1111111",
+    "1111111"
+  ],
+  "productionExit": null,
+  "root": "Asset_ServiceRefitHub",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_RefitTable": {
+      "position": [
+        0,
+        0,
+        1.2
+      ],
+      "axis": "Z",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 8,
+      "parent": "fixed"
+    },
+    "Pivot_RefitArmLeft": {
+      "position": [
+        -14,
+        0,
+        8
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_RefitArmLeftElbow": {
+      "position": [
+        -7.106345728914544,
+        0,
+        9.215537243668512
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 6,
+      "parent": "Pivot_RefitArmLeft"
+    },
+    "Pivot_RefitArmRight": {
+      "position": [
+        14,
+        -5,
+        9
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_RefitArmRightElbow": {
+      "position": [
+        20.893654271085456,
+        -5,
+        10.215537243668512
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 6,
+      "parent": "Pivot_RefitArmRight"
+    }
+  },
+  "sockets": {
+    "Socket_Lamp": [
+      15,
+      6.75,
+      3.7
+    ],
+    "Socket_Refit": [
+      0,
+      0,
+      2
+    ],
+    "Socket_ModuleStage": [
+      0,
+      -15,
+      4
+    ],
+    "Socket_Service": [
+      0,
+      -2,
+      1
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      12.215537243668512
+    ],
+    "Socket_AudioOperations": [
+      0,
+      0,
+      1.2
+    ]
+  },
+  "notes": [
+    "8 exact coincident helper placements consolidated into single physical parts before export.",
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ResearchSystem.cs",
+      "fields": "ResearchJob.TotalTicks/RemainingTicks; completed research IDs",
+      "use": "Object-specific research display; no invented unlock.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/MissionRefitSystem.cs",
+      "fields": "MissionRefitJob.OldConfiguration/NewConfiguration/RemainingTicks; MissionRefitState.CurrentConfiguration",
+      "use": "Only existing T3 refit, not generic module-change API.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Одна рука перевіряє власний connector, jig коротко індексується без машини. Field і Mission акценти лишаються розділеними.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Одна рука перевіряє власний connector, jig коротко індексується без машини. Field і Mission акценти лишаються розділеними.",
+    "working": "Індексований стіл розвертає лише декоративний assembly jig. Справжній unit Transform не обертається без simulation state. Руки знімають старий візуальний модуль у rack, підносять новий і затискають interface; перехід Escort/Survey споживає MissionRefitJob, а не змінює accepted T3 mesh.",
+    "disabled": "Service-сигнал показує недоступність provider; не показувати завершений refit до authoritative completion. Поточний таймер не визначає новий downtime.",
+    "damaged": "Відмовляє rack/одна рука як художня ознака; destruction розкриває кільце, інертні модулі падають поруч.",
+    "destroyed": "Відмовляє rack/одна рука як художня ознака; destruction розкриває кільце, інертні модулі падають поруч."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.ast.service_refit_hub",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_astronauts_service_refit_hub.png",
+      "sha256": "aa514e67600930c36dc4ce81b81356174b1ba61144768a1b13996fce2420548e",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C34",
+      "name": "Service & Refit Hub",
+      "faction": "Astronauts",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Forward Service, repair, Mission Refit і технології. Модулі змінюються лише для чинних supported configurations.",
+  "constraints": "Не переносити unit root для красивого повороту стола. Sentinel module swap canon є design requirement, не доведений універсальний MissionRefitSystem API.",
+  "mechanismDescription": "Індексований стіл розвертає лише декоративний assembly jig. Справжній unit Transform не обертається без simulation state. Руки знімають старий візуальний модуль у rack, підносять новий і затискають interface; перехід Escort/Survey споживає MissionRefitJob, а не змінює accepted T3 mesh.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {},
+  "assetVersion": "153460c1145d4a2f5db91fc20ec30e8f79cc0d5a3c6d9ba2a8cd7bf2e4e20cc0",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.ast.service_refit_hub/building.ast.service_refit_hub.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "153460c1145d4a2f5db91fc20ec30e8f79cc0d5a3c6d9ba2a8cd7bf2e4e20cc0",
+    "limitations": []
+  }
+}

@@ -1,0 +1,503 @@
+{
+  "stableId": "building.ast.flight_operations_pad",
+  "variant": "ground",
+  "fileId": "building.ast.flight_operations_pad",
+  "decorations": 8,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Платформа польотних операцій",
+  "faction": "Astronauts",
+  "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+  "sourceClassification": "COMPOSITE-ADAPTATION",
+  "sourceSets": [
+    "5619",
+    "7644",
+    "7692",
+    "7695"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "5619",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4533843.pdf",
+          "pageCount": 2,
+          "sha256": "999423185f3a461dd01f03dcd7fb158a9a689a16385f0a98eb3ec75bd6836de9"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "1",
+          "evidence": "Complete five-step Crystal Hawk build and final operator-scale three-quarter view."
+        },
+        {
+          "pages": "2",
+          "evidence": "Promotional reverse page; no additional construction evidence."
+        }
+      ],
+      "viewCoverage": {
+        "front": "PARTIAL p1 final view",
+        "rear": "PARTIAL p1 construction sequence",
+        "leftRight": "PARTIAL p1 mirrored wing build",
+        "top": "VERIFIED p1 staged wing placement",
+        "threeQuarter": "VERIFIED p1 cover and final step",
+        "undersideInterior": "PARTIAL p1 exposed plate sequence",
+        "mechanism": "MISSING static micro-build only"
+      },
+      "findings": [
+        "The fighter is an extremely compact open-seat craft built around a narrow black central spine.",
+        "Two broad white swept wings and paired cyan nose emitters carry more silhouette weight than the tiny cockpit.",
+        "Orange grille accents repeat at the wing roots and above the rear seat."
+      ],
+      "openGaps": [
+        "Acquire a clean orthogonal rear or underside image before fixing propulsion and landing details for the Mission Fighter family."
+      ]
+    },
+    {
+      "setId": "7644",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4534843.pdf",
+          "pageCount": 76,
+          "sha256": "5e9084dc02bf236686ff4e67067d3c84033958b6e8b34d277e1ef724fe912de6"
+        },
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4537579.pdf",
+          "pageCount": 84,
+          "sha256": "8489535ac98a4233b7a9ce143591b3759e44b0745b6a5cbc72dd4c5cdcff7572"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "book 1, 3-35",
+          "evidence": "Alien scout craft and separate mission payload pods; supporting opposition evidence."
+        },
+        {
+          "pages": "book 1, 36-75; book 2, 2-24",
+          "evidence": "Tall modular service/launch tower and platform completed across both books."
+        },
+        {
+          "pages": "book 2, 26-60",
+          "evidence": "MX-81 central aircraft hull, broad wing plane, cockpit and twin orange engine masses."
+        },
+        {
+          "pages": "book 2, 61-73",
+          "evidence": "Long side booms, detachable operational craft/pods and final multi-module aircraft assembly."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED book 2 p52-76",
+        "rear": "VERIFIED book 2 p60-76",
+        "leftRight": "VERIFIED book 2 p26-76",
+        "top": "VERIFIED book 2 p26-73",
+        "threeQuarter": "VERIFIED covers and book 2 p73-76",
+        "undersideInterior": "VERIFIED book 2 p26-60 staged airframe",
+        "mechanism": "PARTIAL book 2 p61-73 detachable side modules and launch/service tower; flight operation not animated"
+      },
+      "findings": [
+        "MX-81 is a very wide flying operations platform with a dense central command hull and long thin span.",
+        "Twin orange engine/pod masses sit forward of a layered white-and-black wing plane.",
+        "Small independently readable support craft and equipment pods attach along the broad carrier frame rather than disappearing inside a solid fuselage."
+      ],
+      "openGaps": [
+        "The manuals prove modular carried craft and support architecture but not the game's exact scan, transport or in-flight service functions; their attachment and launch states require an asset-specific contract."
+      ]
+    },
+    {
+      "setId": "7692",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4524070.pdf",
+          "pageCount": 76,
+          "sha256": "4b504dd8e144df114b6d558cbc10e123d3398c9bb0304f6ad832ff3ee863e345"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-12",
+          "evidence": "Separate compact six-wheel reconnaissance payload rover."
+        },
+        {
+          "pages": "13-23",
+          "evidence": "Alien attack craft; supporting opposition evidence."
+        },
+        {
+          "pages": "24-40",
+          "evidence": "Dropship cockpit, central keel and open cargo interface."
+        },
+        {
+          "pages": "41-61",
+          "evidence": "Long tail/wing frame and suspended-load structure."
+        },
+        {
+          "pages": "62-69",
+          "evidence": "Landing pads, side equipment cylinders and final payload-clearance geometry."
+        },
+        {
+          "pages": "70-71",
+          "evidence": "Explicit lift/release of the independent rover beneath the fuselage."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p62-71",
+        "rear": "VERIFIED p65-71",
+        "leftRight": "VERIFIED p24-71",
+        "top": "VERIFIED p24-69",
+        "threeQuarter": "VERIFIED p1 and p69-71",
+        "undersideInterior": "VERIFIED p24-70 open cargo cradle",
+        "mechanism": "VERIFIED p70-71 payload lift/release and landing-pad motion"
+      },
+      "findings": [
+        "MX-71 is a long narrow lifting aircraft organized around an open underside cargo cradle.",
+        "The six-wheel rover remains visibly independent below the fuselage and defines the transport function at a glance.",
+        "Tall landing pads and long side/tail booms preserve payload clearance rather than reading as decorative aircraft fins.",
+        "The completed page-69 aircraft has four short cyan forward emitters in two mirrored pairs: an inner pair beside the nose and a lower, wider-spaced outer pair. The rear engines, orange side cylinders and payload tool are not additional guns."
+      ],
+      "openGaps": [
+        "The production transport must support several canonical payload types while retaining the source's visible external-carry identity and clear loading contacts."
+      ]
+    },
+    {
+      "setId": "7695",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4517774.pdf",
+          "pageCount": 24,
+          "sha256": "3cc714938fac7127e521e4f9f2e0c9c51b4522d6a65090c7dd6e5c721e06c498"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-13",
+          "evidence": "Complete MX-11 Astro Fighter build: flat wing plate, orange canopy nose, tail/antenna and pilot scale."
+        },
+        {
+          "pages": "14-24",
+          "evidence": "Inventory and promotional pages; no additional construction evidence."
+        }
+      ],
+      "viewCoverage": {
+        "front": "PARTIAL p9-13",
+        "rear": "PARTIAL p10-13",
+        "leftRight": "VERIFIED p2-13",
+        "top": "VERIFIED p2-13",
+        "threeQuarter": "VERIFIED p1 and p11-13",
+        "undersideInterior": "VERIFIED p2-9 staged plate build",
+        "mechanism": "MISSING static micro-fighter"
+      },
+      "findings": [
+        "MX-11 is a thin white delta-wing craft with a sharp orange canopy/nose at its center.",
+        "The entire fighter stays close to one plate thickness, separating it from bulkier mission aircraft.",
+        "A small dark rear equipment block and antenna provide the only raised mass behind the pilot."
+      ],
+      "openGaps": [
+        "Clean underside and propulsion views are still required before consolidating MX-11 with the Crystal Hawk into one Mission Fighter family."
+      ]
+    }
+  ],
+  "designVersion": "0f483104c93c0acdb33d441421ad7a7cd20223aee2f06439a0881c3a0634c1cd",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "823a4f97168ffd16dc9fa25611f49b443fd65d89df2ba071b16052d9ddfd2ee3",
+  "sourceBlend": "ArtSource/M85/building.ast.flight_operations_pad/building.ast.flight_operations_pad.blend",
+  "parts": 258,
+  "moulds": [
+    "2412b",
+    "3001",
+    "3003",
+    "3020",
+    "3031",
+    "3039",
+    "3062b",
+    "3068b",
+    "3070b",
+    "32062",
+    "3700",
+    "3713",
+    "3894",
+    "3937",
+    "3938",
+    "3941",
+    "3960",
+    "4032a",
+    "4589"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 252466,
+      "drawSurfaces": 26,
+      "parts": 258,
+      "coincidentFacesRemoved": 892,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 175545,
+      "drawSurfaces": 26,
+      "parts": 258,
+      "coincidentFacesRemoved": 427,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 70082,
+      "drawSurfaces": 21,
+      "parts": 250,
+      "coincidentFacesRemoved": 306,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 2
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -7.679999828338623,
+        -5.759999752044678,
+        -0.7461628913879395
+      ],
+      "max": [
+        7.975692272186279,
+        5.119999885559082,
+        2.495999813079834
+      ]
+    },
+    "Combat": {
+      "min": [
+        -7.679999828338623,
+        -5.759999752044678,
+        -0.7461628913879395
+      ],
+      "max": [
+        7.975692272186279,
+        5.119999885559082,
+        2.495999813079834
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -7.679999828338623,
+        -5.759999752044678,
+        -0.7461628913879395
+      ],
+      "max": [
+        7.975692272186279,
+        5.119999885559082,
+        2.495999813079834
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "1111111111",
+    "1111111111",
+    "1111111111",
+    "1111111111",
+    "1111111111",
+    "1111111111",
+    "1111111111",
+    "1111111111"
+  ],
+  "productionExit": {
+    "width": 5,
+    "depth": 5,
+    "largestFootprint": "Huge"
+  },
+  "root": "Asset_FlightOperationsPad",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_ServiceArmLeft": {
+      "position": [
+        -19,
+        -3,
+        3
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_ServiceArmLeftElbow": {
+      "position": [
+        -14.07596123493896,
+        -3,
+        3.8682408883346517
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 6,
+      "parent": "Pivot_ServiceArmLeft"
+    },
+    "Pivot_ServiceArmRight": {
+      "position": [
+        19,
+        -3,
+        3
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_ServiceArmRightElbow": {
+      "position": [
+        23.92403876506104,
+        -3,
+        3.8682408883346517
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 6,
+      "parent": "Pivot_ServiceArmRight"
+    },
+    "Pivot_Beacon": {
+      "position": [
+        -18,
+        -14,
+        7.6
+      ],
+      "axis": "Z",
+      "mode": "spin",
+      "amplitude": 180,
+      "period": 8,
+      "parent": "fixed"
+    }
+  },
+  "sockets": {
+    "Socket_Landing": [
+      0,
+      0,
+      1
+    ],
+    "Socket_Service": [
+      -19,
+      -3,
+      3
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      9.6
+    ],
+    "Socket_ProductionExit": [
+      -3.125,
+      25.0,
+      0
+    ],
+    "Socket_AudioOperations": [
+      -19,
+      -3,
+      3
+    ],
+    "Socket_Lamp": [
+      0,
+      -12.0,
+      2
+    ]
+  },
+  "notes": [
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ProductionSystem.cs",
+      "fields": "Production.Count/SpawnBlocked; ProductionQueueItem.TotalTicks/RemainingTicks/RapidFabricationUsed",
+      "use": "Object-specific assembly/release; no extra production time.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Beacon scan з паузами й спокійні edge lamps; руки складені на крайових racks, центральний простір чистий.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Beacon scan з паузами й спокійні edge lamps; руки складені на крайових racks, центральний простір чистий.",
+    "working": "Руки підходять до службових interfaces craft silhouette із боків, піднімають nozzle на малому hinge й від’єднуються до release. Beacon повільно повертається на власній осі. Візуальна launch anticipation стискається/переривається, якщо authoritative spawn вже настав.",
+    "disabled": "Руки не подають service pulses; deck/маркування лишаються читаними без світіння. Brownout ніколи не затримує вже дозволений зліт.",
+    "damaged": "Пошкоджується beacon чи крайова рука; destruction низького deck не створює нової ями/terrain obstruction.",
+    "destroyed": "Пошкоджується beacon чи крайова рука; destruction низького deck не створює нової ями/terrain obstruction."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.ast.flight_operations_pad",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_astronauts_flight_operations_pad.png",
+      "sha256": "2ce7de7a6757d125da3806550a0f0fd6c7244c684d39201473c5db2f860ca47e",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C33",
+      "name": "Flight Operations Pad",
+      "faction": "Astronauts",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Випуск Mission Fighter, MX-71 та MX-81; аерокосмічне обслуговування в межах чинних provider rules.",
+  "constraints": "Не класифікувати Mono Jet як літак. Headroom великого aircraft — T086 model-fit gate.",
+  "mechanismDescription": "Руки підходять до службових interfaces craft silhouette із боків, піднімають nozzle на малому hinge й від’єднуються до release. Beacon повільно повертається на власній осі. Візуальна launch anticipation стискається/переривається, якщо authoritative spawn вже настав.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {},
+  "assetVersion": "9d316abb0f680601248db132414fd6ca48789de4c0a81485110235db4e154efe",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.ast.flight_operations_pad/building.ast.flight_operations_pad.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "9d316abb0f680601248db132414fd6ca48789de4c0a81485110235db4e154efe",
+    "limitations": []
+  }
+}

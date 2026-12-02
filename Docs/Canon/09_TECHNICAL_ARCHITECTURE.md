@@ -1422,6 +1422,14 @@ No terrain-detail knowledge beyond permitted map-baseline presentation.
 
 The authoritative server sends enemy live state only while legally visible.
 
+Director-approved clarification (2026-10-19, bounded T075 implementation): a
+structure is legally visible when at least one occupied cell of its rotated
+footprint is currently visible. Its own occluding footprint must not make its
+hidden centre the sole visibility test. This applies equally to human and AI
+knowledge, presentation, command validation and targeting. The structure still
+blocks line of sight to terrain and entities behind it; no fog cells are revealed
+by this entity-visibility rule.
+
 ## LAST KNOWN
 
 Client stores last legally received:

@@ -1,0 +1,382 @@
+{
+  "stableId": "building.mar.settlement_station",
+  "variant": "ground",
+  "fileId": "building.mar.settlement_station",
+  "decorations": 8,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Поселенська станція",
+  "faction": "Martians",
+  "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+  "sourceClassification": "COMPOSITE-ADAPTATION",
+  "sourceSets": [
+    "7317"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7317",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4160159.pdf",
+          "pageCount": 72,
+          "sha256": "a1335dde068f98300c23d84e7a0a3d0e7a84d23146125dfcd5a30d03d8a30e17"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-8",
+          "evidence": "Compact two-leg utility walker with open rider, long probe and claw; supporting station equipment evidence."
+        },
+        {
+          "pages": "9-40",
+          "evidence": "Large open Aero Tube Hangar with elevated frame, central ribbed Tube/ramp, ring coupler, handling crane, work platforms and rock load."
+        },
+        {
+          "pages": "41-48",
+          "evidence": "Two related raised four-leg control/service stations with antenna or dish equipment."
+        },
+        {
+          "pages": "49-62",
+          "evidence": "Separate red and blue Tube docking arches with visible supports, end stops and open approach paths."
+        },
+        {
+          "pages": "63-67",
+          "evidence": "Three hypersleds, route signs, coupler/branch pieces and the stacked three-chamber pressure unit."
+        },
+        {
+          "pages": "68-70",
+          "evidence": "Complete physical network assembly and play routing: long transparent/flexible Tubes connect hangar, endpoints, junction and pressure unit."
+        },
+        {
+          "pages": "71",
+          "evidence": "Cross-set lineup; no additional 7317 construction evidence."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p35-40 and p68-70",
+        "rear": "PARTIAL p28-40 and p68-70",
+        "leftRight": "VERIFIED p9-70",
+        "top": "VERIFIED p9-70",
+        "threeQuarter": "VERIFIED p1, p35-40 and p68-70",
+        "undersideInterior": "VERIFIED p9-67 staged open structures and Tube modules",
+        "mechanism": "VERIFIED p68-70 physical Tube/sled network; PARTIAL crane, routing and pressure action"
+      },
+      "findings": [
+        "The source is a decentralized transport system rather than one sealed headquarters: open hangar, endpoint stations, colored docking arches, sleds, couplers, pressure unit and long Tubes remain separate readable modules.",
+        "The main Hangar is an elevated irregular frame organized around a real central Tube/ramp and circular coupler, with platforms and a crane left visibly open.",
+        "The pressure source is a distinct stacked three-chamber black unit, and the final pages make the Tubes continuous physical travel paths between stations rather than decorative cables."
+      ],
+      "openGaps": [
+        "The game's Hangar, Settlement Station, Pressure Generator, Routing Laboratory and Link must divide the shared source modules explicitly; the manual does not define canonical building boundaries, throughput rules or automatic route selection."
+      ]
+    }
+  ],
+  "designVersion": "8217b521a045c620ee846e6762c1817003dcfd304fb525a122d25b05fed266eb",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "e7488aecbb7a9289fd61ef5b4c7d8771b2d3b224214d828aa1b1a0764d40c327",
+  "sourceBlend": "ArtSource/M85/building.mar.settlement_station/building.mar.settlement_station.blend",
+  "parts": 264,
+  "moulds": [
+    "2412b",
+    "2418a",
+    "3001",
+    "3003",
+    "3005",
+    "3020",
+    "3031",
+    "3035",
+    "3039",
+    "3062b",
+    "3068b",
+    "3070b",
+    "3702",
+    "3957a",
+    "3960",
+    "4476",
+    "4864b",
+    "4873",
+    "6019",
+    "6059"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 288421,
+      "drawSurfaces": 15,
+      "parts": 264,
+      "coincidentFacesRemoved": 7637,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 197918,
+      "drawSurfaces": 15,
+      "parts": 264,
+      "coincidentFacesRemoved": 1426,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 77981,
+      "drawSurfaces": 11,
+      "parts": 260,
+      "coincidentFacesRemoved": 746,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 4
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -6.079999923706055,
+        -5.439999580383301,
+        -0.19200000166893005
+      ],
+      "max": [
+        5.119999885559082,
+        4.480000019073486,
+        5.631999969482422
+      ]
+    },
+    "Combat": {
+      "min": [
+        -6.079999923706055,
+        -5.439999580383301,
+        -0.19200000166893005
+      ],
+      "max": [
+        5.119999885559082,
+        4.480000019073486,
+        5.631679058074951
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -6.079999923706055,
+        -5.439999580383301,
+        -0.19200000166893005
+      ],
+      "max": [
+        5.119999885559082,
+        4.480000019073486,
+        5.629135608673096
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "1111111",
+    "1111111",
+    "1111111",
+    "1111111",
+    "1111111",
+    "1111111",
+    "1111111"
+  ],
+  "productionExit": {
+    "width": 2,
+    "depth": 2,
+    "largestFootprint": "Tiny"
+  },
+  "root": "Asset_SettlementStation",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_JunctionVane": {
+      "position": [
+        0,
+        -1,
+        7
+      ],
+      "axis": "Z",
+      "mode": "oscillate",
+      "amplitude": 40,
+      "period": 8,
+      "parent": "fixed"
+    },
+    "Pivot_WorkerGate": {
+      "position": [
+        -6,
+        13,
+        2
+      ],
+      "axis": "X",
+      "mode": "oscillate",
+      "amplitude": 20,
+      "period": 8,
+      "parent": "fixed"
+    }
+  },
+  "sockets": {
+    "Socket_TubeExit": [
+      0,
+      6.6,
+      4.4
+    ],
+    "Socket_ResourceReceive": [
+      -15,
+      13,
+      1
+    ],
+    "Socket_Link01": [
+      -12,
+      -6,
+      4.4
+    ],
+    "Socket_Link02": [
+      12,
+      -6,
+      4.4
+    ],
+    "Socket_Link03": [
+      -12,
+      6,
+      4.4
+    ],
+    "Socket_Link04": [
+      12,
+      6,
+      4.4
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      16
+    ],
+    "Socket_ProductionExit": [
+      -3.125,
+      21.875,
+      0
+    ],
+    "Socket_AudioOperations": [
+      0,
+      -1,
+      7
+    ],
+    "Socket_Lamp": [
+      0,
+      -10.5,
+      2
+    ]
+  },
+  "notes": [
+    "20 exact coincident helper placements consolidated into single physical parts before export.",
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ProductionSystem.cs",
+      "fields": "Production.Count/SpawnBlocked; ProductionQueueItem.TotalTicks/RemainingTicks/RapidFabricationUsed",
+      "use": "Object-specific assembly/release; no extra production time.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Ecs/Components.cs",
+      "fields": "ResourceReceiver.AcceptedType/PendingHauledAmount; ResourceBank.Type/ProcessedAmount; ResourceCarrier.Type/Amount",
+      "use": "Delivery/process cue only when legal receiver event/state exists; content role alone does not prove runtime receiver registration.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/TubeGraphSystem.cs",
+      "fields": "TubeStation.ConnectionLimit/ConnectionCount; TubeLink.EndpointA/EndpointB/IsOperational; world.TubeRoutes",
+      "use": "Consume route endpoints/cells; no new routing solver.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/TubeTransferSystem.cs",
+      "fields": "TubeTransfer.State/TotalTravelTicks/RemainingTicks/CurrentEdgeIndex; IsEligibleContentType",
+      "use": "Approaching/Queued/Loading/Travelling/Unloading/ExitBlocked/Returning/ArrivalRecovery. Passenger truth differs from cosmetic pooled-resource traffic.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Мала pointer-корекція над local console, порожній gate перевіряє короткий хід. Станція не мертва без мережі, але не симулює transit.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Мала pointer-корекція над local console, порожній gate перевіряє короткий хід. Станція не мертва без мережі, але не симулює transit.",
+    "working": "Indexed junction vane показує активний маршрут, не переобчислює його. WorkerGate висувається вздовж бокової guide; окремий Tube throat gate працює на authoritative transfer. У disconnected стані зберігається local receiving та worker exit.",
+    "disabled": "Isolation показує open uncoupled collars, а не зруйнований корпус. Blocked Tube exit показує stationary berth cue.",
+    "damaged": "Падає одна зовнішня shelf; destruction platform осідає на four supports і junction роз’єднується.",
+    "destroyed": "Падає одна зовнішня shelf; destruction platform осідає на four supports і junction роз’єднується."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.mar.settlement_station",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_martians_settlement_station.png",
+      "sha256": "bbf04175c69479a850005f832290914397bc576c4419483540bff906a21ad709",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C59",
+      "name": "Settlement Station",
+      "faction": "Martians",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Незалежне expansion settlement, Worker production, local resource pool; потім Station network.",
+  "constraints": "3 baseline / 4 researched connections; station functionality не залежить від декоративного multiway switch.",
+  "mechanismDescription": "Indexed junction vane показує активний маршрут, не переобчислює його. WorkerGate висувається вздовж бокової guide; окремий Tube throat gate працює на authoritative transfer. У disconnected стані зберігається local receiving та worker exit.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {},
+  "assetVersion": "bdfb37a64a36ca834bf7c056acd7a64c19a91ed250d01ace673f3567ece5fb75",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.mar.settlement_station/building.mar.settlement_station.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "bdfb37a64a36ca834bf7c056acd7a64c19a91ed250d01ace673f3567ece5fb75",
+    "limitations": []
+  }
+}

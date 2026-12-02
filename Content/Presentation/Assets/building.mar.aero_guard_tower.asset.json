@@ -1,0 +1,393 @@
+{
+  "stableId": "building.mar.aero_guard_tower",
+  "variant": "ground",
+  "fileId": "building.mar.aero_guard_tower",
+  "decorations": 0,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Вежа Aero Guard",
+  "faction": "Martians",
+  "constructionApproach": "ORIGINAL_LEGO_CONSTRUCTION",
+  "sourceClassification": "NEW GAME CONTENT",
+  "sourceSets": [
+    "7314",
+    "7317"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7314",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4130809.pdf",
+          "pageCount": 36,
+          "sha256": "abf11efeeee9e07076b6592c1aa726e786491eb99efc1bd55330f35991540ea9"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-16",
+          "evidence": "Broad red/gray upper craft with open central cockpit, long asymmetric drill/lance and claw arms, wrist hoses and rear equipment."
+        },
+        {
+          "pages": "17-25",
+          "evidence": "Separate two-leg lower chassis with broad feet; upper craft docks above it to form the Recon-Mech."
+        },
+        {
+          "pages": "26-28",
+          "evidence": "Tall rear pressure tank attaches behind the cockpit and between the upper modules."
+        },
+        {
+          "pages": "29-33",
+          "evidence": "Final photography and explicit hand-separated flight conversion: lower body detaches, rotates and reconnects behind the upper craft."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p25-33",
+        "rear": "VERIFIED p25-33",
+        "leftRight": "VERIFIED p2-33",
+        "top": "VERIFIED p2-33",
+        "threeQuarter": "VERIFIED p1 and p25-33",
+        "undersideInterior": "VERIFIED p2-28 staged modules",
+        "mechanism": "VERIFIED p30-33 mech-to-flight reconfiguration and articulated arms; gait, detection and anti-air cycle remain missing"
+      },
+      "findings": [
+        "Recon-Mech is a tall biped carrying a broad aircraft-like upper body, not a narrow sensor tower with weaponry as a minor detail.",
+        "Its two arms are strongly asymmetric: one ends in a long drill/lance and the other in a large black claw, with visible hoses feeding both sides.",
+        "The tall rear pressure tank and detachable lower body remain recognizable when the legs are reattached behind the cockpit for the flight configuration."
+      ],
+      "openGaps": [
+        "The source proves modular flight conversion but not a continuous transform, walking gait, scanner grammar or anti-air tracking path; those canonical functions need a source-respecting production contract."
+      ]
+    },
+    {
+      "setId": "7317",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4160159.pdf",
+          "pageCount": 72,
+          "sha256": "a1335dde068f98300c23d84e7a0a3d0e7a84d23146125dfcd5a30d03d8a30e17"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-8",
+          "evidence": "Compact two-leg utility walker with open rider, long probe and claw; supporting station equipment evidence."
+        },
+        {
+          "pages": "9-40",
+          "evidence": "Large open Aero Tube Hangar with elevated frame, central ribbed Tube/ramp, ring coupler, handling crane, work platforms and rock load."
+        },
+        {
+          "pages": "41-48",
+          "evidence": "Two related raised four-leg control/service stations with antenna or dish equipment."
+        },
+        {
+          "pages": "49-62",
+          "evidence": "Separate red and blue Tube docking arches with visible supports, end stops and open approach paths."
+        },
+        {
+          "pages": "63-67",
+          "evidence": "Three hypersleds, route signs, coupler/branch pieces and the stacked three-chamber pressure unit."
+        },
+        {
+          "pages": "68-70",
+          "evidence": "Complete physical network assembly and play routing: long transparent/flexible Tubes connect hangar, endpoints, junction and pressure unit."
+        },
+        {
+          "pages": "71",
+          "evidence": "Cross-set lineup; no additional 7317 construction evidence."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p35-40 and p68-70",
+        "rear": "PARTIAL p28-40 and p68-70",
+        "leftRight": "VERIFIED p9-70",
+        "top": "VERIFIED p9-70",
+        "threeQuarter": "VERIFIED p1, p35-40 and p68-70",
+        "undersideInterior": "VERIFIED p9-67 staged open structures and Tube modules",
+        "mechanism": "VERIFIED p68-70 physical Tube/sled network; PARTIAL crane, routing and pressure action"
+      },
+      "findings": [
+        "The source is a decentralized transport system rather than one sealed headquarters: open hangar, endpoint stations, colored docking arches, sleds, couplers, pressure unit and long Tubes remain separate readable modules.",
+        "The main Hangar is an elevated irregular frame organized around a real central Tube/ramp and circular coupler, with platforms and a crane left visibly open.",
+        "The pressure source is a distinct stacked three-chamber black unit, and the final pages make the Tubes continuous physical travel paths between stations rather than decorative cables."
+      ],
+      "openGaps": [
+        "The game's Hangar, Settlement Station, Pressure Generator, Routing Laboratory and Link must divide the shared source modules explicitly; the manual does not define canonical building boundaries, throughput rules or automatic route selection."
+      ]
+    }
+  ],
+  "designVersion": "4f68f75fa1270c0477331bd556835a00dd176d14ff3f5fa0090953a5cd6c1eeb",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "69723e4e7bc2f79024c3da1a5c3f9ee4a6c18259c5d9a9745e89f18019d7be47",
+  "sourceBlend": "ArtSource/M85/building.mar.aero_guard_tower/building.mar.aero_guard_tower.blend",
+  "parts": 47,
+  "moulds": [
+    "2412b",
+    "2449",
+    "3001",
+    "3020",
+    "3031",
+    "3039",
+    "30517",
+    "3062b",
+    "3702",
+    "3894",
+    "3941",
+    "3960",
+    "4070",
+    "6141"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 38514,
+      "drawSurfaces": 11,
+      "parts": 47,
+      "coincidentFacesRemoved": 2688,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 27270,
+      "drawSurfaces": 11,
+      "parts": 47,
+      "coincidentFacesRemoved": 336,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 14045,
+      "drawSurfaces": 11,
+      "parts": 47,
+      "coincidentFacesRemoved": 168,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -1.5999999046325684,
+        -1.2799999713897705,
+        0.0
+      ],
+      "max": [
+        1.2799999713897705,
+        1.6640000343322754,
+        4.480008125305176
+      ]
+    },
+    "Combat": {
+      "min": [
+        -1.5999999046325684,
+        -1.2799999713897705,
+        0.0
+      ],
+      "max": [
+        1.2799999713897705,
+        1.6640000343322754,
+        4.480008125305176
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -1.6034064292907715,
+        -1.2799999713897705,
+        0.0
+      ],
+      "max": [
+        1.2799999713897705,
+        1.6640000343322754,
+        4.480008125305176
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "11",
+    "11"
+  ],
+  "productionExit": null,
+  "root": "Asset_AeroGuardTower",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_AeroTrackerYaw": {
+      "position": [
+        0,
+        0,
+        12
+      ],
+      "axis": "Z",
+      "mode": "oscillate",
+      "amplitude": 35,
+      "period": 8,
+      "parent": "fixed"
+    },
+    "Pivot_AeroTrackerPitch": {
+      "position": [
+        0,
+        0,
+        13
+      ],
+      "axis": "X",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 8,
+      "parent": "Pivot_AeroTrackerYaw"
+    },
+    "Pivot_SensorDish": {
+      "position": [
+        -3,
+        0,
+        8
+      ],
+      "axis": "Z",
+      "mode": "oscillate",
+      "amplitude": 35,
+      "period": 10,
+      "parent": "fixed"
+    }
+  },
+  "sockets": {
+    "Socket_MuzzleLeft": [
+      -2,
+      5,
+      13
+    ],
+    "Socket_MuzzleRight": [
+      2,
+      5,
+      13
+    ],
+    "Socket_Detector": [
+      -3,
+      0,
+      8
+    ],
+    "Socket_Network": [
+      0,
+      -3,
+      1
+    ],
+    "Socket_Lamp": [
+      3,
+      0.75,
+      7.7
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      15
+    ],
+    "Socket_AudioWeapon": [
+      0,
+      0,
+      12
+    ]
+  },
+  "notes": [
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Ecs/Components.cs",
+      "fields": "WeaponState.FireSequence/LastFiredTarget/WeaponProfile; Stability where applicable",
+      "use": "Existing state types are not proof of building weapon registration. Infrastructure fire/target/eligibility binding needs later audit; idle fallback now.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Dish повільно sweep-ить; arms mostly parked угору. При target acquisition scan й aim стають різними рухами, жодного синхронного бобу всієї tower.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Dish повільно sweep-ить; arms mostly parked угору. При target acquisition scan й aim стають різними рухами, жодного синхронного бобу всієї tower.",
+    "working": "Upper yaw bearing несе спільну pitch-axis парних arms, окремий SensorDish pivot робить offset scan. Один authoritative firing event може мати paired cosmetic flashes, але не другий cooldown. Hose loop закінчується під yaw-bearing через proposed protected rotary interface.",
+    "disabled": "Active tracking/fire cues припинені, dish зупиняється. Network display може показувати isolation, не вигадану втрату power від декоративної Tube.",
+    "damaged": "Dish відколюється раніше mast; destruction open tower складається довгими articulated sections.",
+    "destroyed": "Dish відколюється раніше mast; destruction open tower складається довгими articulated sections."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.mar.aero_guard_tower",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_martians_aero_guard_tower.png",
+      "sha256": "dc6647b438dd240875e6ceb11dfd02a03d966cea5f68a7fb0bfaaf0e0e2cedb7",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C65",
+      "name": "Aero Guard Tower",
+      "faction": "Martians",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Висока mechanical anti-air оборона; network reinforcement поза нею залишається Station/Tube функцією.",
+  "constraints": "Tower не TubeStation. Elevated sensor/art не змінюють visionRadius=0 current content. Weapon runtime coverage ще не доведена.",
+  "mechanismDescription": "Upper yaw bearing несе спільну pitch-axis парних arms, окремий SensorDish pivot робить offset scan. Один authoritative firing event може мати paired cosmetic flashes, але не другий cooldown. Hose loop закінчується під yaw-bearing через proposed protected rotary interface.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {
+    "Socket_MuzzleLeft": "Pivot_AeroTrackerPitch",
+    "Socket_MuzzleRight": "Pivot_AeroTrackerPitch",
+    "Socket_Detector": "Pivot_SensorDish"
+  },
+  "assetVersion": "fcb008d8efce244c3ad0fa05c5c6187098779d448ca12472d4a05c0cd9715c84",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.mar.aero_guard_tower/building.mar.aero_guard_tower.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "fcb008d8efce244c3ad0fa05c5c6187098779d448ca12472d4a05c0cd9715c84",
+    "limitations": []
+  }
+}

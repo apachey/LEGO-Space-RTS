@@ -1,0 +1,804 @@
+{
+  "stableId": "building.ali.etx_defense_node",
+  "variant": "ground",
+  "fileId": "building.ali.etx_defense_node",
+  "decorations": 0,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Оборонний вузол ETX",
+  "faction": "Aliens",
+  "constructionApproach": "ORIGINAL_LEGO_CONSTRUCTION",
+  "sourceClassification": "NEW GAME CONTENT",
+  "sourceSets": [
+    "5617",
+    "7692",
+    "7697"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "5617",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4525566.pdf",
+          "pageCount": 2,
+          "sha256": "0f38e4ad2fd865fb472cfe06d6b244b37f9d3d284aad78769543430abd830547"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "1",
+          "evidence": "Complete five-step Alien Jet build with exposed pilot, swept black deck and paired flexible lime arches."
+        },
+        {
+          "pages": "2",
+          "evidence": "Promotional reverse page; no additional construction evidence."
+        }
+      ],
+      "viewCoverage": {
+        "front": "PARTIAL p1 cover and final step",
+        "rear": "PARTIAL p1 staged build",
+        "leftRight": "PARTIAL p1 construction sequence",
+        "top": "VERIFIED p1 steps 3-5",
+        "threeQuarter": "VERIFIED p1 cover and final step",
+        "undersideInterior": "PARTIAL p1 bare plate sequence",
+        "mechanism": "PARTIAL p1 flexible lime arches; no authored flight or weapon motion"
+      },
+      "findings": [
+        "Alien Jet is an extremely small open craft built around a broad swept black plate rather than an enclosed fuselage.",
+        "Two tall flexible lime arches rise over the exposed pilot and dominate the profile from the front and side.",
+        "Two short lateral arms end in one small yellow-green emitter each; the compact rear block supports the open pilot without becoming a canopy."
+      ],
+      "openGaps": [
+        "The source establishes two lateral emitters but does not independently establish their gameplay firing relationship; authoritative weapon behavior remains unchanged by this visual audit."
+      ]
+    },
+    {
+      "setId": "7692",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4524070.pdf",
+          "pageCount": 76,
+          "sha256": "4b504dd8e144df114b6d558cbc10e123d3398c9bb0304f6ad832ff3ee863e345"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-12",
+          "evidence": "Astronaut payload rover; supporting opposition evidence."
+        },
+        {
+          "pages": "13-23",
+          "evidence": "Complete narrow Alien attack craft with tall paired curved blades, open center, lime conduits and triple rear emitter cluster."
+        },
+        {
+          "pages": "24-71",
+          "evidence": "Astronaut dropship and visible cargo release; supporting opposition evidence."
+        }
+      ],
+      "viewCoverage": {
+        "front": "PARTIAL p20-23",
+        "rear": "VERIFIED p20-23",
+        "leftRight": "VERIFIED p13-23",
+        "top": "VERIFIED p13-23",
+        "threeQuarter": "VERIFIED cover and p20-23",
+        "undersideInterior": "VERIFIED p13-20 staged open frame",
+        "mechanism": "PARTIAL p20-23 hose and projectile mounts; no hover or deployment sequence"
+      },
+      "findings": [
+        "This small craft is unusually narrow and tall, with two near-vertical curved black blades enclosing a large central slot.",
+        "Three lime rear emitters form a compact triangular cluster while a separate side weapon and flexible conduit remain exposed.",
+        "Its vertical blade read is distinct from both the flat 5617 Jet and the broad crescent craft of 7690/7697."
+      ],
+      "openGaps": [
+        "The composite Razor Skimmer and Defense Node must decide whether this vertical twin-blade source becomes a variant, a deployed hardpoint motif or is excluded from the shared hero silhouette."
+      ]
+    },
+    {
+      "setId": "7697",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4515381.pdf",
+          "pageCount": 76,
+          "sha256": "4c2066be74288f4f459c9e277ad189d5b6248b16188f574b1213a27d7e84398e"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "3-15",
+          "evidence": "Complete low Alien ambush craft with three curved black lobes, exposed pilot, arched lime conduits and distributed emitters."
+        },
+        {
+          "pages": "16-68",
+          "evidence": "Astronaut MT-51 Claw-Tank; supporting opposition evidence."
+        }
+      ],
+      "viewCoverage": {
+        "front": "PARTIAL p12-15",
+        "rear": "PARTIAL p12-15",
+        "leftRight": "VERIFIED p3-15",
+        "top": "VERIFIED p3-15",
+        "threeQuarter": "VERIFIED cover and p12-15",
+        "undersideInterior": "VERIFIED p3-12 staged frame",
+        "mechanism": "PARTIAL p12-15 flexible conduits and projectile mounts; no flight or ambush sequence"
+      },
+      "findings": [
+        "The ambush craft forms a low broken ring from three rounded black lobes around an open operator cavity.",
+        "Two lime conduits arch over the exposed pilot, and the widest outer lobe carries separated yellow emitters rather than one central nose gun.",
+        "Its flat three-lobe footprint distinguishes it from 7692's tall twin-blade craft and 7645's long spear form."
+      ],
+      "openGaps": [
+        "The composite Razor/Defense family must determine which lobe, emitter and open-pilot features remain shared identity and which stay source-specific variants."
+      ]
+    }
+  ],
+  "designVersion": "28c31bec475101c3e2360062c8da1c83826122574e17e31f16168802085cb86d",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "ffae98b4b69ad80df88ae84bff195a04aa1144e73a1062f13a5396312ce7179f",
+  "sourceBlend": "ArtSource/M85/building.ali.etx_defense_node/building.ali.etx_defense_node.blend",
+  "parts": 40,
+  "moulds": [
+    "2412b",
+    "3003",
+    "3031",
+    "3039",
+    "30565",
+    "3062b",
+    "3298",
+    "3701",
+    "48092",
+    "6091",
+    "6141",
+    "61485"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 29770,
+      "drawSurfaces": 9,
+      "parts": 40,
+      "coincidentFacesRemoved": 0,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 19906,
+      "drawSurfaces": 9,
+      "parts": 40,
+      "coincidentFacesRemoved": 4,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 9563,
+      "drawSurfaces": 9,
+      "parts": 40,
+      "coincidentFacesRemoved": 4,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -1.7599995136260986,
+        -2.0799999237060547,
+        0.0
+      ],
+      "max": [
+        2.240000009536743,
+        2.111356258392334,
+        2.175999879837036
+      ]
+    },
+    "Combat": {
+      "min": [
+        -1.7599995136260986,
+        -2.0799999237060547,
+        0.0
+      ],
+      "max": [
+        2.240000009536743,
+        2.111356258392334,
+        2.175999879837036
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -1.7599995136260986,
+        -2.090240001678467,
+        0.0
+      ],
+      "max": [
+        2.240000009536743,
+        2.111356258392334,
+        2.175999879837036
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "11",
+    "11"
+  ],
+  "productionExit": null,
+  "root": "Asset_EtxDefenseNode",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_NodeYaw": {
+      "position": [
+        0,
+        0,
+        4.4
+      ],
+      "axis": "Z",
+      "mode": "oscillate",
+      "amplitude": 30,
+      "period": 8,
+      "parent": "fixed"
+    },
+    "Pivot_NodePitch": {
+      "position": [
+        0,
+        0,
+        5
+      ],
+      "axis": "X",
+      "mode": "oscillate",
+      "amplitude": 8,
+      "period": 8,
+      "parent": "Pivot_NodeYaw"
+    }
+  },
+  "sockets": {
+    "Socket_Muzzle": [
+      0,
+      4,
+      5.8
+    ],
+    "Socket_Sensor": [
+      0,
+      0,
+      6.8
+    ],
+    "Socket_Surge": [
+      0,
+      0,
+      4
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      8.6
+    ],
+    "Socket_AudioWeapon": [
+      0,
+      0,
+      4.4
+    ],
+    "Socket_Lamp": [
+      0,
+      -3.0,
+      2
+    ]
+  },
+  "notes": [
+    "Ground Pulse shown by default; separate Air Lance configuration shares this planted foundation.",
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/DefenseNodeSystem.cs",
+      "fields": "DefenseNodeState.CurrentMode/TargetMode/IsReconfiguring/RemainingTicks/LastHostileCombatTick/ShuntRemainingTicks",
+      "use": "Current/target head, combat-pressure pause, existing Shunt.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Ecs/Components.cs",
+      "fields": "WeaponState.FireSequence/LastFiredTarget/WeaponProfile; Stability where applicable",
+      "use": "Existing state types are not proof of building weapon registration. Infrastructure fire/target/eligibility binding needs later audit; idle fallback now.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Ground робить малий горизонтальний scan; Air — стриману elevation calibration. Charge-channel cue окремий від власної маленької readiness lamp.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Ground робить малий горизонтальний scan; Air — стриману elevation calibration. Charge-channel cue окремий від власної маленької readiness lamp.",
+    "working": "Yaw bearing несе pitch head; reconfigure гасить directional charge, розмикає центральний latch, shell sections переводяться в target posture й замикаються. Якщо combat pressure призупинив RemainingTicks — відображення теж стоїть. Три visual apertures не створюють три authoritative shots.",
+    "disabled": "Power pause гасить firing cues. Combat-pressure refusal лишає current mode; PROBLEM у review не є gameplay disabled.",
+    "damaged": "Спершу відколюється зовнішній lobe/blade, destruction відкриває common cradle. Жодного відлітання в повноцінний craft.",
+    "destroyed": "Спершу відколюється зовнішній lobe/blade, destruction відкриває common cradle. Жодного відлітання в повноцінний craft."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.ali.etx_defense_node",
+      "file": "ArtSource/M85/Preproduction/AlienCompletedAppearanceV1/ground_pulse_appearance.png",
+      "sha256": "c980932a8af360892eab7eb45aa25ea6932850ba3d9ea5f4aa5a9ed1dda4372b",
+      "status": "DIRECTOR_ACCEPTED_APPEARANCE_FOR_COMPARATIVE_REVIEW",
+      "configuration": "ground_pulse",
+      "origin": "completed_appearance_manifest.json",
+      "code": "C49",
+      "name": "ETX Defense Node",
+      "faction": "Aliens",
+      "priorityPending": false,
+      "alternate": {
+        "stableId": "building.ali.etx_defense_node",
+        "file": "ArtSource/M85/Preproduction/AlienCompletedAppearanceV1/air_lance_appearance.png",
+        "sha256": "0feae82a044f62af8c3245fca9325c29f014968ab817eafa5dce4b0d0f3419cd",
+        "status": "DIRECTOR_ACCEPTED_APPEARANCE_FOR_COMPARATIVE_REVIEW",
+        "configuration": "air_lance",
+        "origin": "completed_appearance_manifest.json"
+      },
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    },
+    {
+      "file": "ArtSource/M85/Preproduction/AlienCompletedAppearanceV1/air_lance_appearance.png",
+      "sha256": "0feae82a044f62af8c3245fca9325c29f014968ab817eafa5dce4b0d0f3419cd",
+      "role": "Accepted T082 comparative Air Lance appearance; not completed production mesh",
+      "name": "Air Lance"
+    }
+  ],
+  "purpose": "Фіксована Ground Pulse / Air Lance defense. Slow reconfigure з combat-pressure блокуванням залишається SimCore-owned.",
+  "constraints": "Зберегти accepted T082 variant distinction і однакову rooted base. Current snapshot buildings не передає weapon/configuration: потрібен окремий presentation binding review до T087, без SimCore edits зараз.",
+  "mechanismDescription": "Yaw bearing несе pitch head; reconfigure гасить directional charge, розмикає центральний latch, shell sections переводяться в target posture й замикаються. Якщо combat pressure призупинив RemainingTicks — відображення теж стоїть. Три visual apertures не створюють три authoritative shots.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {
+    "Socket_Muzzle": "Pivot_NodePitch"
+  },
+  "assetVersion": "104b984d4c02ac6a01efb52b95e1afb6eafc1c1eb0c8b57aa261f841aadf8dab",
+  "alternateConfiguration": {
+    "stableId": "building.ali.etx_defense_node",
+    "variant": "air",
+    "fileId": "building.ali.etx_defense_node.air",
+    "decorations": 0,
+    "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+    "nameUa": "Оборонний вузол ETX",
+    "faction": "Aliens",
+    "constructionApproach": "ORIGINAL_LEGO_CONSTRUCTION",
+    "sourceClassification": "NEW GAME CONTENT",
+    "sourceSets": [
+      "5617",
+      "7692",
+      "7697"
+    ],
+    "sourceEvidence": [
+      {
+        "setId": "5617",
+        "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+        "instructionPdfs": [
+          {
+            "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4525566.pdf",
+            "pageCount": 2,
+            "sha256": "0f38e4ad2fd865fb472cfe06d6b244b37f9d3d284aad78769543430abd830547"
+          }
+        ],
+        "constructionRanges": [
+          {
+            "pages": "1",
+            "evidence": "Complete five-step Alien Jet build with exposed pilot, swept black deck and paired flexible lime arches."
+          },
+          {
+            "pages": "2",
+            "evidence": "Promotional reverse page; no additional construction evidence."
+          }
+        ],
+        "viewCoverage": {
+          "front": "PARTIAL p1 cover and final step",
+          "rear": "PARTIAL p1 staged build",
+          "leftRight": "PARTIAL p1 construction sequence",
+          "top": "VERIFIED p1 steps 3-5",
+          "threeQuarter": "VERIFIED p1 cover and final step",
+          "undersideInterior": "PARTIAL p1 bare plate sequence",
+          "mechanism": "PARTIAL p1 flexible lime arches; no authored flight or weapon motion"
+        },
+        "findings": [
+          "Alien Jet is an extremely small open craft built around a broad swept black plate rather than an enclosed fuselage.",
+          "Two tall flexible lime arches rise over the exposed pilot and dominate the profile from the front and side.",
+          "Two short lateral arms end in one small yellow-green emitter each; the compact rear block supports the open pilot without becoming a canopy."
+        ],
+        "openGaps": [
+          "The source establishes two lateral emitters but does not independently establish their gameplay firing relationship; authoritative weapon behavior remains unchanged by this visual audit."
+        ]
+      },
+      {
+        "setId": "7692",
+        "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+        "instructionPdfs": [
+          {
+            "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4524070.pdf",
+            "pageCount": 76,
+            "sha256": "4b504dd8e144df114b6d558cbc10e123d3398c9bb0304f6ad832ff3ee863e345"
+          }
+        ],
+        "constructionRanges": [
+          {
+            "pages": "3-12",
+            "evidence": "Astronaut payload rover; supporting opposition evidence."
+          },
+          {
+            "pages": "13-23",
+            "evidence": "Complete narrow Alien attack craft with tall paired curved blades, open center, lime conduits and triple rear emitter cluster."
+          },
+          {
+            "pages": "24-71",
+            "evidence": "Astronaut dropship and visible cargo release; supporting opposition evidence."
+          }
+        ],
+        "viewCoverage": {
+          "front": "PARTIAL p20-23",
+          "rear": "VERIFIED p20-23",
+          "leftRight": "VERIFIED p13-23",
+          "top": "VERIFIED p13-23",
+          "threeQuarter": "VERIFIED cover and p20-23",
+          "undersideInterior": "VERIFIED p13-20 staged open frame",
+          "mechanism": "PARTIAL p20-23 hose and projectile mounts; no hover or deployment sequence"
+        },
+        "findings": [
+          "This small craft is unusually narrow and tall, with two near-vertical curved black blades enclosing a large central slot.",
+          "Three lime rear emitters form a compact triangular cluster while a separate side weapon and flexible conduit remain exposed.",
+          "Its vertical blade read is distinct from both the flat 5617 Jet and the broad crescent craft of 7690/7697."
+        ],
+        "openGaps": [
+          "The composite Razor Skimmer and Defense Node must decide whether this vertical twin-blade source becomes a variant, a deployed hardpoint motif or is excluded from the shared hero silhouette."
+        ]
+      },
+      {
+        "setId": "7697",
+        "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+        "instructionPdfs": [
+          {
+            "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4515381.pdf",
+            "pageCount": 76,
+            "sha256": "4c2066be74288f4f459c9e277ad189d5b6248b16188f574b1213a27d7e84398e"
+          }
+        ],
+        "constructionRanges": [
+          {
+            "pages": "3-15",
+            "evidence": "Complete low Alien ambush craft with three curved black lobes, exposed pilot, arched lime conduits and distributed emitters."
+          },
+          {
+            "pages": "16-68",
+            "evidence": "Astronaut MT-51 Claw-Tank; supporting opposition evidence."
+          }
+        ],
+        "viewCoverage": {
+          "front": "PARTIAL p12-15",
+          "rear": "PARTIAL p12-15",
+          "leftRight": "VERIFIED p3-15",
+          "top": "VERIFIED p3-15",
+          "threeQuarter": "VERIFIED cover and p12-15",
+          "undersideInterior": "VERIFIED p3-12 staged frame",
+          "mechanism": "PARTIAL p12-15 flexible conduits and projectile mounts; no flight or ambush sequence"
+        },
+        "findings": [
+          "The ambush craft forms a low broken ring from three rounded black lobes around an open operator cavity.",
+          "Two lime conduits arch over the exposed pilot, and the widest outer lobe carries separated yellow emitters rather than one central nose gun.",
+          "Its flat three-lobe footprint distinguishes it from 7692's tall twin-blade craft and 7645's long spear form."
+        ],
+        "openGaps": [
+          "The composite Razor/Defense family must determine which lobe, emitter and open-pilot features remain shared identity and which stay source-specific variants."
+        ]
+      }
+    ],
+    "designVersion": "28c31bec475101c3e2360062c8da1c83826122574e17e31f16168802085cb86d",
+    "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+    "directorAccepted": false,
+    "globalIntegrationAuthorized": false,
+    "glbSha256": "8eaa8321ebc1e7f62f18e49a70a7707f63920445c872f85d4339ac38e7eab8f4",
+    "sourceBlend": "/Users/pavlosidash/Developer/Lego-Space-RTS/Artifacts/T086-Infrastructure-2026-10-12/Build/building.ali.etx_defense_node.air/building.ali.etx_defense_node.air.blend",
+    "parts": 41,
+    "moulds": [
+      "2412b",
+      "3003",
+      "3031",
+      "3039",
+      "3062b",
+      "3298",
+      "3894",
+      "6091",
+      "6141",
+      "61485",
+      "61678"
+    ],
+    "lods": {
+      "Close": {
+        "triangles": 26128,
+        "drawSurfaces": 10,
+        "parts": 41,
+        "coincidentFacesRemoved": 0,
+        "collapsedReductionSliversRemoved": 0,
+        "duplicateIndexedFacesRemovedBeforeExport": 0
+      },
+      "Combat": {
+        "triangles": 17322,
+        "drawSurfaces": 10,
+        "parts": 41,
+        "coincidentFacesRemoved": 4,
+        "collapsedReductionSliversRemoved": 0,
+        "duplicateIndexedFacesRemovedBeforeExport": 0
+      },
+      "Strategic": {
+        "triangles": 7644,
+        "drawSurfaces": 10,
+        "parts": 41,
+        "coincidentFacesRemoved": 4,
+        "collapsedReductionSliversRemoved": 0,
+        "duplicateIndexedFacesRemovedBeforeExport": 0
+      }
+    },
+    "boundsBlender": {
+      "Close": {
+        "min": [
+          -1.5999999046325684,
+          -2.0799999237060547,
+          0.0
+        ],
+        "max": [
+          1.5999999046325684,
+          2.0799999237060547,
+          3.200000047683716
+        ]
+      },
+      "Combat": {
+        "min": [
+          -1.5999999046325684,
+          -2.0799999237060547,
+          0.0
+        ],
+        "max": [
+          1.5999999046325684,
+          2.0799999237060547,
+          3.200000047683716
+        ]
+      },
+      "Strategic": {
+        "min": [
+          -1.5999999046325684,
+          -2.090240001678467,
+          0.0
+        ],
+        "max": [
+          1.5999999046325684,
+          2.090240001678467,
+          3.200000047683716
+        ]
+      }
+    },
+    "studWorldUnits": 0.32,
+    "footprintMask": [
+      "11",
+      "11"
+    ],
+    "productionExit": null,
+    "root": "Asset_EtxDefenseNode",
+    "coordinateContract": {
+      "sourceUp": "+Z",
+      "sourceForward": "+Y",
+      "godotUp": "+Y",
+      "godotForward": "-Z",
+      "rootOrigin": "authoritative-footprint-centre",
+      "rootScale": [
+        1,
+        1,
+        1
+      ],
+      "cellWorldUnits": 2
+    },
+    "mechanisms": {
+      "Pivot_NodeYaw": {
+        "position": [
+          0,
+          0,
+          4.4
+        ],
+        "axis": "Z",
+        "mode": "oscillate",
+        "amplitude": 30,
+        "period": 8,
+        "parent": "fixed"
+      },
+      "Pivot_NodePitch": {
+        "position": [
+          0,
+          0,
+          5
+        ],
+        "axis": "X",
+        "mode": "oscillate",
+        "amplitude": 8,
+        "period": 8,
+        "parent": "Pivot_NodeYaw"
+      }
+    },
+    "sockets": {
+      "Socket_Muzzle": [
+        0,
+        1,
+        8.4
+      ],
+      "Socket_Sensor": [
+        0,
+        0,
+        6.8
+      ],
+      "Socket_Surge": [
+        0,
+        0,
+        4
+      ],
+      "Socket_Selection": [
+        0,
+        0,
+        0
+      ],
+      "Socket_Health": [
+        0,
+        0,
+        11
+      ],
+      "Socket_AudioWeapon": [
+        0,
+        0,
+        4.4
+      ],
+      "Socket_Lamp": [
+        0,
+        -3.0,
+        2
+      ]
+    },
+    "notes": [
+      "Ground Pulse shown by default; separate Air Lance configuration shares this planted foundation.",
+      "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+    ],
+    "eventBindings": [
+      {
+        "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+        "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+        "fields": [
+          "ContentType",
+          "Owner",
+          "Position",
+          "Orientation",
+          "BuildingWidth",
+          "BuildingHeight",
+          "IsConstructionSite",
+          "ConstructionProgressBasisPoints",
+          "IsEnergyConsumer",
+          "IsPowered",
+          "HasHealth",
+          "CurrentHitPointsRaw",
+          "MaximumHitPointsRaw",
+          "LastDamageTick",
+          "IsDestroyed",
+          "DestructionProgressBasisPoints",
+          "NonBlockingDebrisTicks",
+          "PersistentDebris"
+        ],
+        "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+      },
+      {
+        "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+        "source": "SimCore/Runtime/Simulation/DefenseNodeSystem.cs",
+        "fields": "DefenseNodeState.CurrentMode/TargetMode/IsReconfiguring/RemainingTicks/LastHostileCombatTick/ShuntRemainingTicks",
+        "use": "Current/target head, combat-pressure pause, existing Shunt.",
+        "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+      },
+      {
+        "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+        "source": "SimCore/Runtime/Ecs/Components.cs",
+        "fields": "WeaponState.FireSequence/LastFiredTarget/WeaponProfile; Stability where applicable",
+        "use": "Existing state types are not proof of building weapon registration. Infrastructure fire/target/eligibility binding needs later audit; idle fallback now.",
+        "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+      }
+    ],
+    "states": {
+      "idle": "Ground робить малий горизонтальний scan; Air — стриману elevation calibration. Charge-channel cue окремий від власної маленької readiness lamp.",
+      "active": "Готовність / власна операційність показана окремим службовим сигналом. Ground робить малий горизонтальний scan; Air — стриману elevation calibration. Charge-channel cue окремий від власної маленької readiness lamp.",
+      "working": "Yaw bearing несе pitch head; reconfigure гасить directional charge, розмикає центральний latch, shell sections переводяться в target posture й замикаються. Якщо combat pressure призупинив RemainingTicks — відображення теж стоїть. Три visual apertures не створюють три authoritative shots.",
+      "disabled": "Power pause гасить firing cues. Combat-pressure refusal лишає current mode; PROBLEM у review не є gameplay disabled.",
+      "damaged": "Спершу відколюється зовнішній lobe/blade, destruction відкриває common cradle. Жодного відлітання в повноцінний craft.",
+      "destroyed": "Спершу відколюється зовнішній lobe/blade, destruction відкриває common cradle. Жодного відлітання в повноцінний craft."
+    },
+    "visualReferences": [
+      {
+        "stableId": "building.ali.etx_defense_node",
+        "file": "ArtSource/M85/Preproduction/AlienCompletedAppearanceV1/ground_pulse_appearance.png",
+        "sha256": "c980932a8af360892eab7eb45aa25ea6932850ba3d9ea5f4aa5a9ed1dda4372b",
+        "status": "DIRECTOR_ACCEPTED_APPEARANCE_FOR_COMPARATIVE_REVIEW",
+        "configuration": "ground_pulse",
+        "origin": "completed_appearance_manifest.json",
+        "code": "C49",
+        "name": "ETX Defense Node",
+        "faction": "Aliens",
+        "priorityPending": false,
+        "alternate": {
+          "stableId": "building.ali.etx_defense_node",
+          "file": "ArtSource/M85/Preproduction/AlienCompletedAppearanceV1/air_lance_appearance.png",
+          "sha256": "0feae82a044f62af8c3245fca9325c29f014968ab817eafa5dce4b0d0f3419cd",
+          "status": "DIRECTOR_ACCEPTED_APPEARANCE_FOR_COMPARATIVE_REVIEW",
+          "configuration": "air_lance",
+          "origin": "completed_appearance_manifest.json"
+        },
+        "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+      },
+      {
+        "file": "ArtSource/M85/Preproduction/AlienCompletedAppearanceV1/air_lance_appearance.png",
+        "sha256": "0feae82a044f62af8c3245fca9325c29f014968ab817eafa5dce4b0d0f3419cd",
+        "role": "Accepted T082 comparative Air Lance appearance; not completed production mesh",
+        "name": "Air Lance"
+      }
+    ],
+    "purpose": "Фіксована Ground Pulse / Air Lance defense. Slow reconfigure з combat-pressure блокуванням залишається SimCore-owned.",
+    "constraints": "Зберегти accepted T082 variant distinction і однакову rooted base. Current snapshot buildings не передає weapon/configuration: потрібен окремий presentation binding review до T087, без SimCore edits зараз.",
+    "mechanismDescription": "Yaw bearing несе pitch head; reconfigure гасить directional charge, розмикає центральний latch, shell sections переводяться в target posture й замикаються. Якщо combat pressure призупинив RemainingTicks — відображення теж стоїть. Три visual apertures не створюють три authoritative shots.",
+    "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+    "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+    "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+    "socketParents": {
+      "Socket_Muzzle": "Pivot_NodePitch"
+    },
+    "glb": "res://Models/building.ali.etx_defense_node.air.glb"
+  },
+  "runtimeGlb": "GodotClient/Assets/M85/building.ali.etx_defense_node/building.ali.etx_defense_node.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "104b984d4c02ac6a01efb52b95e1afb6eafc1c1eb0c8b57aa261f841aadf8dab",
+    "limitations": []
+  }
+}

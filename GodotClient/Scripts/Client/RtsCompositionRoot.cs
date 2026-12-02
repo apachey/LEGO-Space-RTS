@@ -20,8 +20,38 @@ public partial class RtsCompositionRoot : Node3D
     {
         Engine.MaxFps = 60;
         string[] commandLineArgs = OS.GetCmdlineUserArgs();
+        if(commandLineArgs.Contains("--t087-batch-review"))
+        {
+            if(commandLineArgs.Contains("--t087-background-capture"))
+            {
+                // Real GPU render into an offscreen viewport; the main window
+                // stays minimized/unfocusable. Human review keeps its normal window.
+                GetWindow().SetFlag(Window.Flags.NoFocus,true);
+                GetWindow().Mode=Window.ModeEnum.Minimized;
+                SubViewport capture=new() {Size=new Vector2I(1280,720),OwnWorld3D=true,
+                    RenderTargetUpdateMode=SubViewport.UpdateMode.Always};
+                AddChild(capture);capture.AddChild(new T087BatchReview());
+            }
+            else AddChild(new T087BatchReview());
+            return;
+        }
+        if (commandLineArgs.Contains("--t087-review"))
+        {
+            AddChild(new T087HoverScoutReview());
+            return;
+        }
         T084PreparedGame |= commandLineArgs.Contains("--t084-game");
         GD.Print($"T084 LAUNCH: engineReview={OS.GetCmdlineArgs().Contains("--t084-review")} userReview={commandLineArgs.Contains("--t084-review")} userGame={commandLineArgs.Contains("--t084-game")} preparedGame={T084PreparedGame}");
+        if (commandLineArgs.Contains("--t084-batch-review"))
+        {
+            AddChild(new T084BatchReview());
+            return;
+        }
+        if (commandLineArgs.Contains("--t084-limb-diagnostic"))
+        {
+            AddChild(new T084LimbDiagnostic());
+            return;
+        }
         if (commandLineArgs.Contains("--t084-review") && !T084PreparedGame)
         {
             AddChild(new T084HoverScoutReview());
@@ -107,7 +137,7 @@ public partial class RtsCompositionRoot : Node3D
             camera.FrameGroundPointAtViewport(scout.Position.ToWorld(.5f), new Vector2(.5f,.43f), 24);
             if (commandLineArgs.Contains("--t084-smoke")) camera.SetProcess(false);
             selection.SetSelection(new[] {scout.EntityId});
-            T084GameSmoke smoke = new(); AddChild(smoke); smoke.Configure(views, scout.EntityId);
+            T084GameSmoke smoke = new(); AddChild(smoke); smoke.Configure(views, scout.EntityId, bridge);
         }
 
         if (commandLineArgs.Contains("--smoke") || commandLineArgs.Contains("--capture-smoke"))

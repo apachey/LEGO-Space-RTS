@@ -1,0 +1,1542 @@
+{
+  "stableId": "building.rock_raiders.ore_processing_plant",
+  "variant": "ground",
+  "fileId": "building.rock_raiders.ore_processing_plant",
+  "decorations": 0,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Рудопереробний завод",
+  "faction": "RockRaiders",
+  "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+  "sourceClassification": "COMPOSITE-ADAPTATION",
+  "sourceSets": [
+    "4990"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "4990",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4129017.pdf",
+          "pageCount": 43,
+          "sha256": "eccfc7b81cc9799637011e45b143d87cac6a23ebe49d2fec4f0a42b322f66dae"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-7",
+          "evidence": "Small work vehicles, crystal handling and compact workstation modules."
+        },
+        {
+          "pages": "8-10",
+          "evidence": "Tall illuminated machinery/power tower with open service access."
+        },
+        {
+          "pages": "11-19",
+          "evidence": "Long articulated crane/tool boom mounted to the tower and used for rock handling."
+        },
+        {
+          "pages": "20-29",
+          "evidence": "Open vehicle-width gantry/workshop with sloped supports, lamps and overhead rails."
+        },
+        {
+          "pages": "30-34",
+          "evidence": "Conveyor/processing module attaches to the gantry and completes a visible material route."
+        },
+        {
+          "pages": "35-40",
+          "evidence": "Modules connect across an irregular rock worksite base rather than a sealed building shell."
+        },
+        {
+          "pages": "41-43",
+          "evidence": "Final product photography supplies overall skyline, module spacing and worksite context."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p41-43",
+        "rear": "PARTIAL p35-43",
+        "leftRight": "VERIFIED p35-43",
+        "top": "VERIFIED p35-40",
+        "threeQuarter": "VERIFIED p1 and p41-43",
+        "undersideInterior": "VERIFIED p2-40 staged module and base construction",
+        "mechanism": "VERIFIED p11-19 crane/tool boom; PARTIAL p20-34 gantry/conveyor service path"
+      },
+      "findings": [
+        "HQ identity comes from a loose network of independently readable work modules on an uneven base, not from a single enclosed headquarters block.",
+        "Tower, articulated crane, open vehicle gantry and conveyor/processing path establish the reusable infrastructure grammar.",
+        "Entrances and service lanes remain physically open and minifigure/vehicle scaled."
+      ],
+      "openGaps": [
+        "The manual supports modular industrial functions but does not assign the game's exact Ore Plant, Power Station, Service Bay or Workshop boundaries; those remain explicit canonical adaptations."
+      ]
+    }
+  ],
+  "designVersion": "34f103d9d7325489f1555eea3ed06ef3a671267700ba95007ce7d007acdd2856",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "59527c64e3ba57ae968cf63e0c7c0d9ffc0a9ef1002fad440993a173945e70d6",
+  "sourceBlend": "/Users/pavlosidash/Developer/Lego-Space-RTS/Artifacts/T086-Methodology-Rework-2026-10-13/BuildArchitectureV3/building.rock_raiders.ore_processing_plant/building.rock_raiders.ore_processing_plant.blend",
+  "parts": 208,
+  "moulds": [
+    "2412b",
+    "2431",
+    "3001",
+    "3003",
+    "3020",
+    "30213",
+    "3022",
+    "3023b",
+    "3030",
+    "3032",
+    "3035",
+    "3036",
+    "3039",
+    "3069b",
+    "32316",
+    "32524",
+    "3701",
+    "3702",
+    "3703",
+    "3706",
+    "3708",
+    "3957a",
+    "4185a",
+    "4519",
+    "57518",
+    "57519",
+    "6141"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 252013,
+      "drawSurfaces": 65,
+      "parts": 208,
+      "coincidentFacesRemoved": 957,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 170434,
+      "drawSurfaces": 65,
+      "parts": 208,
+      "coincidentFacesRemoved": 187,
+      "collapsedReductionSliversRemoved": 25,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 68068,
+      "drawSurfaces": 65,
+      "parts": 208,
+      "coincidentFacesRemoved": 137,
+      "collapsedReductionSliversRemoved": 6,
+      "duplicateIndexedFacesRemovedBeforeExport": 3
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -5.440000057220459,
+        -3.5199999809265137,
+        0.0
+      ],
+      "max": [
+        3.8399999141693115,
+        3.6505308151245117,
+        4.223999977111816
+      ]
+    },
+    "Combat": {
+      "min": [
+        -5.440000057220459,
+        -3.5199999809265137,
+        0.0
+      ],
+      "max": [
+        3.8399999141693115,
+        3.6505308151245117,
+        4.223679065704346
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -5.440000057220459,
+        -3.5199999809265137,
+        0.0
+      ],
+      "max": [
+        3.8399999141693115,
+        3.6505308151245117,
+        4.22113561630249
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "111111",
+    "111111",
+    "111111",
+    "111111",
+    "111111",
+    "111111"
+  ],
+  "productionExit": null,
+  "root": "Asset_OreProcessingPlant",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_FeedLink0": {
+      "position": [
+        -9,
+        -0.732304210080394,
+        11.939107441454734
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 0,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": 0
+    },
+    "Pivot_FeedLink1": {
+      "position": [
+        -9,
+        0.9637919822324581,
+        10.879268912988325
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 1,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": 0
+    },
+    "Pivot_FeedLink2": {
+      "position": [
+        -9,
+        2.6598881745453102,
+        9.819430384521915
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 2,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": 0
+    },
+    "Pivot_FeedLink3": {
+      "position": [
+        -9,
+        4.355984366858162,
+        8.759591856055506
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 3,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": 0
+    },
+    "Pivot_FeedLink4": {
+      "position": [
+        -9,
+        6.0520805591710145,
+        7.699753327589097
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 4,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": 0
+    },
+    "Pivot_FeedLink5": {
+      "position": [
+        -9,
+        7.748176751483865,
+        6.6399147991226855
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 5,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": 0
+    },
+    "Pivot_FeedLink6": {
+      "position": [
+        -9,
+        9.444260201363955,
+        5.580055943960668
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 6,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": -0.004337751629008455
+    },
+    "Pivot_FeedLink7": {
+      "position": [
+        -9,
+        10.570095029697589,
+        3.9889540456141637
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 7,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": -0.7886514771192046
+    },
+    "Pivot_FeedLink8": {
+      "position": [
+        -9,
+        10.243185105952943,
+        2.067434018820755
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 8,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": -1.5729652026094008
+    },
+    "Pivot_FeedLink9": {
+      "position": [
+        -9,
+        8.6545287439103,
+        0.9381509387419362
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 9,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": -2.3572789280995967
+    },
+    "Pivot_FeedLink10": {
+      "position": [
+        -9,
+        6.732304210080394,
+        1.2608925585452644
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 10,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": -3.141592653589793
+    },
+    "Pivot_FeedLink11": {
+      "position": [
+        -9,
+        5.0362080177675415,
+        2.320731087011674
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 11,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": -3.141592653589793
+    },
+    "Pivot_FeedLink12": {
+      "position": [
+        -9,
+        3.3401118254546898,
+        3.3805696154780835
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 12,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": -3.141592653589793
+    },
+    "Pivot_FeedLink13": {
+      "position": [
+        -9,
+        1.644015633141838,
+        4.440408143944493
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 13,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": -3.141592653589793
+    },
+    "Pivot_FeedLink14": {
+      "position": [
+        -9,
+        -0.05208055917101406,
+        5.500246672410903
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 14,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": -3.141592653589793
+    },
+    "Pivot_FeedLink15": {
+      "position": [
+        -9,
+        -1.7481767514838658,
+        6.560085200877314
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 15,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": -3.141592653589793
+    },
+    "Pivot_FeedLink16": {
+      "position": [
+        -9,
+        -3.4442602013639547,
+        7.619944056039332
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 16,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": -3.1459304052188015
+    },
+    "Pivot_FeedLink17": {
+      "position": [
+        -9,
+        -4.570095029697589,
+        9.211045954385835
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 17,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": -3.9302441307089975
+    },
+    "Pivot_FeedLink18": {
+      "position": [
+        -9,
+        -4.243185105952943,
+        11.132565981179244
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 18,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": -4.714557856199194
+    },
+    "Pivot_FeedLink19": {
+      "position": [
+        -9,
+        -2.654528743910299,
+        12.261849061258063
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 19,
+      "centre": [
+        -9,
+        3,
+        6.6
+      ],
+      "tilt": -32,
+      "axisTravel": "Y",
+      "length": 11.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 20,
+      "restTangent": -5.498871581689389
+    },
+    "Pivot_FeedDrum-1": {
+      "position": [
+        -9,
+        -2.0835983338750665,
+        9.776584796255849
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Drum angular displacement matches closed track travel",
+      "kind": "drum",
+      "belt": "Feed",
+      "radius": 2.55
+    },
+    "Pivot_FeedDrum1": {
+      "position": [
+        -9,
+        8.083598333875067,
+        3.4234152037441503
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Drum angular displacement matches closed track travel",
+      "kind": "drum",
+      "belt": "Feed",
+      "radius": 2.55
+    },
+    "Pivot_FeedOre": {
+      "position": [
+        -9,
+        3,
+        10.149999999999999
+      ],
+      "axis": "Y",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Inert decorative Ore travels only after delivery fixture"
+    },
+    "Pivot_Jaw": {
+      "position": [
+        -9,
+        -4,
+        12
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Only bounded delivered-Ore processing presentation"
+    },
+    "Pivot_Crank": {
+      "position": [
+        -14,
+        3,
+        7
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Torque shaft for the same jaw cycle"
+    },
+    "Pivot_ConnectingRod": {
+      "position": [
+        -14,
+        3.5,
+        7
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Rigid closure with the crank pin and jaw lower pin"
+    },
+    "Pivot_OutputLink0": {
+      "position": [
+        -4.994469366673014,
+        0,
+        5.949999999999999
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 0,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": 0
+    },
+    "Pivot_OutputLink1": {
+      "position": [
+        -2.994469366673014,
+        0,
+        5.949999999999999
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 1,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": 0
+    },
+    "Pivot_OutputLink2": {
+      "position": [
+        -0.9944693666730142,
+        0,
+        5.949999999999999
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 2,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": 0
+    },
+    "Pivot_OutputLink3": {
+      "position": [
+        1.0055306333269858,
+        0,
+        5.949999999999999
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 3,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": 0
+    },
+    "Pivot_OutputLink4": {
+      "position": [
+        3.005530633326986,
+        0,
+        5.949999999999999
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 4,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": 0
+    },
+    "Pivot_OutputLink5": {
+      "position": [
+        5.005530598638722,
+        0,
+        5.949976009523894
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 5,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": -0.004337751629008455
+    },
+    "Pivot_OutputLink6": {
+      "position": [
+        6.803448228685492,
+        0,
+        5.1972466377189415
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 6,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": -0.7886514771192046
+    },
+    "Pivot_OutputLink7": {
+      "position": [
+        7.544463369046934,
+        0,
+        3.3944693710090506
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 7,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": -1.5729652026094008
+    },
+    "Pivot_OutputLink8": {
+      "position": [
+        6.795635224676252,
+        0,
+        1.5949233944335055
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 8,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": -2.3572789280995967
+    },
+    "Pivot_OutputLink9": {
+      "position": [
+        4.994469366673014,
+        0,
+        0.8500000000000001
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 9,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": -3.141592653589793
+    },
+    "Pivot_OutputLink10": {
+      "position": [
+        2.994469366673014,
+        0,
+        0.8500000000000001
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 10,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": -3.141592653589793
+    },
+    "Pivot_OutputLink11": {
+      "position": [
+        0.9944693666730142,
+        0,
+        0.8500000000000001
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 11,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": -3.141592653589793
+    },
+    "Pivot_OutputLink12": {
+      "position": [
+        -1.0055306333269858,
+        0,
+        0.8500000000000001
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 12,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": -3.141592653589793
+    },
+    "Pivot_OutputLink13": {
+      "position": [
+        -3.005530633326986,
+        0,
+        0.8500000000000001
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 13,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": -3.141592653589793
+    },
+    "Pivot_OutputLink14": {
+      "position": [
+        -5.005530598638722,
+        0,
+        0.8500239904761062
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 14,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": -3.1459304052188015
+    },
+    "Pivot_OutputLink15": {
+      "position": [
+        -6.803448228685492,
+        0,
+        1.6027533622810586
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 15,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": -3.9302441307089975
+    },
+    "Pivot_OutputLink16": {
+      "position": [
+        -7.544463369046934,
+        0,
+        3.4055306289909493
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 16,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": -4.714557856199194
+    },
+    "Pivot_OutputLink17": {
+      "position": [
+        -6.795635224676252,
+        0,
+        5.205076605566495
+      ],
+      "axis": "X",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Closed track phase from the same Ore processing fixture",
+      "kind": "belt-link",
+      "index": 17,
+      "centre": [
+        0,
+        0,
+        3.4
+      ],
+      "tilt": 0,
+      "axisTravel": "X",
+      "length": 9.988938733346028,
+      "radius": 2.55,
+      "pitch": 2,
+      "links": 18,
+      "restTangent": -5.498871581689389
+    },
+    "Pivot_OutputDrum-1": {
+      "position": [
+        -4.994469366673014,
+        0,
+        3.4
+      ],
+      "axis": "Y",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Drum angular displacement matches closed track travel",
+      "kind": "drum",
+      "belt": "Output",
+      "radius": 2.55
+    },
+    "Pivot_OutputDrum1": {
+      "position": [
+        4.994469366673014,
+        0,
+        3.4
+      ],
+      "axis": "Y",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Drum angular displacement matches closed track travel",
+      "kind": "drum",
+      "belt": "Output",
+      "radius": 2.55
+    },
+    "Pivot_OutputOre": {
+      "position": [
+        0,
+        0,
+        6.949999999999999
+      ],
+      "axis": "Y",
+      "mode": "causal",
+      "amplitude": 0,
+      "period": 0,
+      "parent": "fixed",
+      "driver": "Inert decorative Ore travels only after delivery fixture"
+    }
+  },
+  "sockets": {
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      -9,
+      -4,
+      14
+    ],
+    "Socket_OreReceive": [
+      -9,
+      10,
+      1.2
+    ],
+    "Socket_OreOutput": [
+      10,
+      0,
+      2
+    ],
+    "Socket_ProcessDust": [
+      -9,
+      -5,
+      7
+    ],
+    "Socket_Lamp": [
+      -13,
+      9,
+      3.2
+    ],
+    "Socket_AudioCrusher": [
+      -9,
+      -4,
+      9
+    ]
+  },
+  "notes": [
+    "Industrial adapted LEGO architecture, source4990 industrial grammar + independent jaw-drive design. Original machinery, not an exact official crusher.",
+    "No autonomous deliveries invented: this isolated preview supplies explicit presentation-only Ore delivery fixtures; no bank/queue/timer changes.",
+    "Jaw coupling is analytically closed in the presentation boundary; the belt is a closed actual LEGO link path, no conveyor strip reciprocation."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ResearchSystem.cs",
+      "fields": "ResearchJob.TotalTicks/RemainingTicks; completed research IDs",
+      "use": "Object-specific research display; no invented unlock.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Ecs/Components.cs",
+      "fields": "ResourceReceiver.AcceptedType/PendingHauledAmount; ResourceBank.Type/ProcessedAmount; ResourceCarrier.Type/Amount",
+      "use": "Delivery/process cue only when legal receiver event/state exists; content role alone does not prove runtime receiver registration.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Стрічка й щока стоять; сервісна лампа та разова перевірка заслінки створюють живий, але не фальшиво робочий стан.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Стрічка й щока стоять; сервісна лампа та разова перевірка заслінки створюють живий, але не фальшиво робочий стан.",
+    "working": "Нерухома щока та рухома щока на верхній осі утворюють клин. Захищений ексцентрик через шатун змикає нижню щілину; дрібні декоративні шматки падають на конвеєр. Стрічка огинає два барабани, напрям руху від бункера до вихідного лотка. Retsch підтверджує принцип щоки/ексцентрика; LEGO-адаптація не задає розмір фракції чи вихід ресурсу.",
+    "disabled": "При відсутності живлення механізми плавно припиняють декоративний цикл; pending Ore залишається даними SimCore. Повторний запуск не дублює доставку.",
+    "damaged": "Видимо перекошений верхній кожух і нерухома щока повідомляють пошкодження; знищення розкриває бункер та інертні уламки Ore.",
+    "destroyed": "Видимо перекошений верхній кожух і нерухома щока повідомляють пошкодження; знищення розкриває бункер та інертні уламки Ore."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.rock_raiders.ore_processing_plant",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_rock_raiders_ore_processing_plant.png",
+      "sha256": "f1e7857909bb9b689c70e5038b4e69eb9a0c93584543c7eaf1bb38107a142aa8",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C10",
+      "name": "Ore Processing Plant",
+      "faction": "RockRaiders",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Головний кінцевий пункт фізичного підвезення Ore; переробка вже визначена економікою.",
+  "constraints": "Декоративні порції не створюють ресурсів, черги машин або нової логістики. Окремі щоки та захисний кожух мають бути геометрією.",
+  "mechanismDescription": "Нерухома щока та рухома щока на верхній осі утворюють клин. Захищений ексцентрик через шатун змикає нижню щілину; дрібні декоративні шматки падають на конвеєр. Стрічка огинає два барабани, напрям руху від бункера до вихідного лотка. Retsch підтверджує принцип щоки/ексцентрика; LEGO-адаптація не задає розмір фракції чи вихід ресурсу.",
+  "generatorSha256": "3227145c1f4b939e7b9644ed755b956dd95715dbffe2e2e557e59eea3e76d8c3",
+  "assembliesSha256": "e25a5df5ebb9cd80868ce084d219db256c41db8cf14e58fe9266699c96ef7e8f",
+  "geometrySource": "Pinned LDraw2026-08 moulds with retained per-file licences;58947 uses separately hash-locked installed LEGO Digital Designer CCAL2.0 shape. No accepted or blocked unit assemblies imported.",
+  "socketParents": {},
+  "subassemblies": [
+    {
+      "name": "RaisedCrusherBed",
+      "purpose": "Heavy four-legged inclined processing tower; braced load path beneath jaws and intake."
+    },
+    {
+      "name": "IntakeHopper",
+      "purpose": "Wide flared front mouth; sloped floor directs delivered Ore into the actual jaw chamber."
+    },
+    {
+      "name": "InclinedFeedConveyor",
+      "purpose": "Closed linked belt lifts decorative delivered Ore from hopper toward upper jaws."
+    },
+    {
+      "name": "JawAndEccentricDrive",
+      "purpose": "Fixed rear jaw, top-hinged moving jaw, eccentric wheel, connecting rod and bolted motor sidecar."
+    },
+    {
+      "name": "OutputSortingConveyor",
+      "purpose": "Short right-hand discharge carries only inert presentation fragments into the bank-explanation chute."
+    },
+    {
+      "name": "ServiceWalkway",
+      "purpose": "Raised right-side access to jaw bearings and controls, away from receiving lane."
+    }
+  ],
+  "connections": [
+    {
+      "assembly": "RaisedCrusherBed",
+      "connection": "Bonded plate/brick courses; four bonded brick piers and perforated transverse beams carry the upper housing, Technic pin holes carry the jaw shaft."
+    },
+    {
+      "assembly": "IntakeHopper",
+      "connection": "Hopper bottom sits on connected foundation; sidewalls use full bricks/slope bricks, not a hollow colour box."
+    },
+    {
+      "assembly": "InclinedFeedConveyor",
+      "connection": "Twin axle bearings, paired load-carrying Technic beams and pin-connected track links; donor machinery motifs4990, not an entire donor."
+    },
+    {
+      "assembly": "JawAndEccentricDrive",
+      "connection": "Top shaft supported by both bearing walls; rigid four-bar linkage connects physical crank pin to lower jaw pin. No arbitrary whole-body motion."
+    },
+    {
+      "assembly": "OutputSortingConveyor",
+      "connection": "Closed horizontal linked track, bearing supports and open end chute; does not add resource outputs or truck queues."
+    },
+    {
+      "assembly": "ServiceWalkway",
+      "connection": "Bonded columns carry walkway; ladder and rails terminate on platform, never through the machine."
+    }
+  ],
+  "mechanicalScenario": {
+    "kind": "ore-delivery",
+    "jawRestRadians": 0.6232474998772756,
+    "rodRestRadians": 3.109568064966127,
+    "J": [
+      -9,
+      -4,
+      12
+    ],
+    "C": [
+      -14,
+      3,
+      7
+    ],
+    "jawLengthStuds": 6,
+    "rodLengthStuds": 4,
+    "eccentricRadiusStuds": 0.5,
+    "idle": "Shaft/belts still; work lights indicate readiness.",
+    "work": "One delivered-Ore fixture: spin-up, feed, three jaw cycles, output clearing, coast to rest.",
+    "disabled": "Drive progress freezes; geometric linkage stays attached; pending Ore remains authority-owned."
+  },
+  "exemplarVersion": "architecture-v3",
+  "experimentalPredecessorPreserved": true
+}

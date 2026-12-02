@@ -123,7 +123,9 @@ public partial class UnitViewManager : Node3D
             view.GlobalPosition = (c.Snap ? b : a.Lerp(b, alpha)) + Vector3.Up * TransformationElevation(c);
             float yawA = p.Orientation.Raw * (360f / 65536f), yawB = c.Orientation.Raw * (360f / 65536f);
             float renderedYaw = c.Snap ? yawB : Mathf.RadToDeg(Mathf.LerpAngle(Mathf.DegToRad(yawA), Mathf.DegToRad(yawB), alpha));
-            view.RotationDegrees = new Vector3(0f, renderedYaw, 0f);
+            view.RotationDegrees = new Vector3(0f, c.ContentType == HoverScoutProductionView.ContentType
+                ? HoverScoutProductionView.GameplayYawDegrees(renderedYaw) : UseBatchProduction(c)
+                    ? T087ProductionView.GameplayYawDegrees(T087ProductionView.For(c.ContentType),renderedYaw) : renderedYaw, 0f);
             bool selected = ContainsSelection(c.EntityId), hovered = _selection.Hovered == c.EntityId;
             UpdateAnimation(view, p, c, selected || hovered, (float)delta);
             if (c.SelectableKind == SelectableKind.Building) UpdateBuildingView(view, c);
@@ -248,6 +250,14 @@ public partial class UnitViewManager : Node3D
         return false;
     }
 
+    // 7694 is the accepted Survey appearance. MissionRefit is currently local-world
+    // data, not a replicated presentation field: never display it for Escort or
+    // infer a remote configuration. Retain the existing fallback in those cases.
+    private bool UseBatchProduction(PresentationEntity entity) => T087ProductionView.Supports(entity.ContentType) &&
+        (T087ProductionView.For(entity.ContentType).Number!="7694" ||
+         (_bridge is not null && _bridge.World.Entities.MissionRefitState.TryGet(entity.EntityId,out MissionRefitState state) &&
+          state.CurrentConfiguration==MissionConfiguration.T3Survey));
+
     private void UpdateAnimation(MeshInstance3D view, PresentationEntity previous, PresentationEntity current,
         bool important, float delta)
     {
@@ -264,7 +274,22 @@ public partial class UnitViewManager : Node3D
         if (view.GetNodeOrNull<HoverScoutProductionView>("HoverScoutProduction") is { } production)
         {
             float zoom = camera is RtsCameraController rts ? rts.ZoomCells : 44f;
+            production.ApplyAnimationFrame(frame);
             production.UpdateFromState(current, delta, zoom);
+        }
+        if(view.GetNodeOrNull<T087ProductionView>("T087Production") is { } batch)
+        {
+            batch.Visible=UseBatchProduction(current);
+            view.Mesh=batch.Visible?null:view.GetMeta("T087FallbackMesh").AsGodotObject() as Mesh;
+            Vector3 nextScale=batch.Visible?Vector3.One:BaseVisualScale(current);
+            if(view.Scale!=nextScale)
+            {
+                Vector3 ratio=view.Scale/nextScale;
+                foreach(Node3D anchor in view.GetChildren().OfType<Node3D>().Where(n=>n!=batch))
+                {anchor.Position*=ratio;anchor.Scale*=ratio;}
+            }
+            view.Scale=nextScale;
+            batch.Present(current,frame,delta,camera is RtsCameraController rtsCamera?rtsCamera.ZoomCells:44f);
         }
     }
 
@@ -275,7 +300,8 @@ public partial class UnitViewManager : Node3D
             !_eventDeduplicator.TryAccept(_bridge.Current.Tick.Value, entity.EntityId.Value,
                 entity.WeaponFireSequence, PresentationEventFamily.WeaponFire, out _)) return;
 
-        Vector3 forward = -view.GlobalBasis.Z.Normalized();
+        Vector3 forward = view.GetNodeOrNull<T087ProductionView>("T087Production") is {Visible:true} batch
+            ? T087ProductionView.WorldForward(batch.Profile,view.GlobalBasis) : -view.GlobalBasis.Z.Normalized();
         Vector3 source = view.GlobalPosition + Vector3.Up * Math.Max(0.45f, view.Scale.Y * 0.42f) +
             forward * Math.Max(0.5f, Math.Max(view.Scale.X, view.Scale.Z) * 0.42f);
         if (view.GetNodeOrNull<HoverScoutProductionView>("HoverScoutProduction") is { } production)
@@ -352,7 +378,7 @@ public partial class UnitViewManager : Node3D
         float delta)
     {
         if (destructionStarted) _destructionDriver.Begin(entity.EntityId.Value);
-        Vector3 baseScale = entity.ContentType == HoverScoutProductionView.ContentType ? Vector3.One : BaseVisualScale(entity);
+        Vector3 baseScale = entity.ContentType == HoverScoutProductionView.ContentType || UseBatchProduction(entity) ? Vector3.One : BaseVisualScale(entity);
         PresentationDestructionFrame frame = _destructionDriver.Update(entity.EntityId.Value, true,
             baseScale, delta, _destructionTuning);
         view.Scale = baseScale;
@@ -438,6 +464,7 @@ public partial class UnitViewManager : Node3D
         float labelHeightWorld;
         PrimitiveMesh mesh;
         bool productionHover = entity.ContentType == HoverScoutProductionView.ContentType;
+        bool productionBatch=T087ProductionView.Supports(entity.ContentType), showBatch=UseBatchProduction(entity);
         if (entity.SelectableKind == SelectableKind.Building && entity.BuildingWidth > 0 && entity.BuildingHeight > 0)
         {
             mesh = new BoxMesh { Size = new Vector3(1f, 1f, 1f) };
@@ -486,12 +513,12 @@ public partial class UnitViewManager : Node3D
                 break;
         }
 
-        if (productionHover) { visualScale = Vector3.One; labelHeightWorld = 1.95f; }
+        if (productionHover || showBatch) { visualScale = Vector3.One; labelHeightWorld = 1.95f; }
 
         MeshInstance3D view = new()
         {
             Name = $"SimEntity_{entity.EntityId.Value}_{entity.Footprint}",
-            Mesh = productionHover ? null : mesh,
+            Mesh = productionHover || showBatch ? null : mesh,
             Scale = visualScale
         };
 
@@ -620,6 +647,12 @@ public partial class UnitViewManager : Node3D
         // Existing actor anchors are centred at y=.5; the authored asset root
         // is ground-centred, so translate it down without rescaling it.
         if (productionHover) view.AddChild(new HoverScoutProductionView { Position = new Vector3(0f, -.5f, 0f) });
+        if(productionBatch)
+        {
+            view.SetMeta("T087FallbackMesh",mesh);
+            T087ProductionView batch=new() {Position=new Vector3(0,-.5f,0),Visible=showBatch};
+            batch.Configure(T087ProductionView.For(entity.ContentType));view.AddChild(batch);
+        }
         return view;
     }
 
@@ -776,7 +809,8 @@ public partial class UnitViewManager : Node3D
         if (bar is null) return;
         bar.GlobalPosition = view.GetNodeOrNull<HoverScoutProductionView>("HoverScoutProduction") is { } production
             ? production.HealthSocket.GlobalPosition
-            : view.GlobalPosition + Vector3.Up * HealthBarHeightWorld(entity);
+            : view.GetNodeOrNull<T087ProductionView>("T087Production") is {Visible:true} batch
+                ? batch.HealthSocket.GlobalPosition : view.GlobalPosition + Vector3.Up * HealthBarHeightWorld(entity);
         bar.GlobalRotation = Vector3.Zero;
         bar.Scale = Vector3.One;
         bar.Visible = entity.HasHealth && visible;

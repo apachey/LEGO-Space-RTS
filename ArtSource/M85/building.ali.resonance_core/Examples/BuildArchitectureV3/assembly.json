@@ -1,0 +1,8881 @@
+[
+  {
+    "mould": "6177",
+    "position": [
+      0,
+      0,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Round8StudLoadBase"
+  },
+  {
+    "mould": "58846",
+    "position": [
+      0,
+      0,
+      1.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      4,
+      4,
+      0
+    ],
+    "semantic": "BroadRoundTaperedFoundationQuarter"
+  },
+  {
+    "mould": "58846",
+    "position": [
+      0,
+      0,
+      1.2
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      4,
+      4,
+      0
+    ],
+    "semantic": "BroadRoundTaperedFoundationQuarter"
+  },
+  {
+    "mould": "58846",
+    "position": [
+      0,
+      0,
+      1.2
+    ],
+    "rotation": [
+      0,
+      0,
+      180
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      4,
+      4,
+      0
+    ],
+    "semantic": "BroadRoundTaperedFoundationQuarter"
+  },
+  {
+    "mould": "58846",
+    "position": [
+      0,
+      0,
+      1.2
+    ],
+    "rotation": [
+      0,
+      0,
+      270
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      4,
+      4,
+      0
+    ],
+    "semantic": "BroadRoundTaperedFoundationQuarter"
+  },
+  {
+    "mould": "3032",
+    "position": [
+      5.656854249492381,
+      5.65685424949238,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      45
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RadialFootFoundation"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      7.0710678118654755,
+      7.071067811865475,
+      1.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "OuterFootGroundPier"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      7.0710678118654755,
+      7.071067811865475,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      -45
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ArmoredFootSlope"
+  },
+  {
+    "mould": "3701",
+    "position": [
+      5.656854249492381,
+      5.65685424949238,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      45
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ActualLowerClawBearingBlock"
+  },
+  {
+    "mould": "3032",
+    "position": [
+      -5.65685424949238,
+      5.656854249492381,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      135
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RadialFootFoundation"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -7.071067811865475,
+      7.0710678118654755,
+      1.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "OuterFootGroundPier"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -7.071067811865475,
+      7.0710678118654755,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      45
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ArmoredFootSlope"
+  },
+  {
+    "mould": "3701",
+    "position": [
+      -5.65685424949238,
+      5.656854249492381,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      135
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ActualLowerClawBearingBlock"
+  },
+  {
+    "mould": "3032",
+    "position": [
+      -5.6568542494923815,
+      -5.65685424949238,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      225
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RadialFootFoundation"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -7.071067811865477,
+      -7.071067811865475,
+      1.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "OuterFootGroundPier"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -7.071067811865477,
+      -7.071067811865475,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      135
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ArmoredFootSlope"
+  },
+  {
+    "mould": "3701",
+    "position": [
+      -5.6568542494923815,
+      -5.65685424949238,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      225
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ActualLowerClawBearingBlock"
+  },
+  {
+    "mould": "3032",
+    "position": [
+      5.656854249492379,
+      -5.6568542494923815,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      315
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RadialFootFoundation"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      7.071067811865474,
+      -7.071067811865477,
+      1.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "OuterFootGroundPier"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      7.071067811865474,
+      -7.071067811865477,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      225
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ArmoredFootSlope"
+  },
+  {
+    "mould": "3701",
+    "position": [
+      5.656854249492379,
+      -5.6568542494923815,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      315
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ActualLowerClawBearingBlock"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      5.055813485483815,
+      4.136574669941303,
+      5.362277660168379
+    ],
+    "rotation": [
+      0,
+      -64.6230664748477,
+      225
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "3894",
+    "position": [
+      2.934493141924172,
+      2.01525432638166,
+      10.52455532033676
+    ],
+    "rotation": [
+      0,
+      -53.13010235415598,
+      225
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      4.136574669941303,
+      5.055813485483815,
+      5.362277660168379
+    ],
+    "rotation": [
+      0,
+      -64.6230664748477,
+      225
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "3894",
+    "position": [
+      2.0152543263816605,
+      2.9344931419241718,
+      10.52455532033676
+    ],
+    "rotation": [
+      0,
+      -53.13010235415598,
+      225
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "4519",
+    "position": [
+      5.656854249492381,
+      5.65685424949238,
+      2.2
+    ],
+    "rotation": [
+      0,
+      0,
+      135
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealTransverseClawAxle"
+  },
+  {
+    "mould": "3713",
+    "position": [
+      4.772970773009196,
+      6.540737725975564,
+      2.2
+    ],
+    "rotation": [
+      0,
+      0,
+      45
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ClawAxleRetainer"
+  },
+  {
+    "mould": "4519",
+    "position": [
+      3.5355339059327378,
+      3.5355339059327373,
+      8.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      135
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealTransverseClawAxle"
+  },
+  {
+    "mould": "3713",
+    "position": [
+      2.6516504294495533,
+      4.419417382415922,
+      8.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      45
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ClawAxleRetainer"
+  },
+  {
+    "mould": "4519",
+    "position": [
+      1.4142135623730951,
+      1.414213562373095,
+      12.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      135
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealTransverseClawAxle"
+  },
+  {
+    "mould": "3713",
+    "position": [
+      0.5303300858899108,
+      2.2980970388562794,
+      12.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      45
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ClawAxleRetainer"
+  },
+  {
+    "mould": "50950",
+    "position": [
+      4.59619407771256,
+      4.596194077712559,
+      5.36
+    ],
+    "rotation": [
+      0,
+      -65,
+      225
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LowerClawArmor"
+  },
+  {
+    "mould": "41748",
+    "position": [
+      2.4748737341529163,
+      2.474873734152916,
+      10.52
+    ],
+    "rotation": [
+      0,
+      -54,
+      225
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "UpperClawArmor"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      1.4142135623730951,
+      1.414213562373095,
+      12.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      135
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CassetteContactClamp"
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.949747468305834,
+      6.363961030678928,
+      1.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.922833784601422,
+        -0.385198398229038
+      ],
+      [
+        -0.9087190908968172,
+        -0.16078497392929966,
+        -0.385198398229038
+      ],
+      [
+        -0.41740821007697265,
+        0.3500371382536016,
+        0.8385966777918733
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.822377539742083,
+      6.236591102115177,
+      1.6552864670289793
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.907936573694975,
+        -0.4191075973387135
+      ],
+      [
+        -0.8870858450875967,
+        -0.19346194793342464,
+        -0.4191075973387135
+      ],
+      [
+        -0.46160448811208965,
+        0.3717844171678449,
+        0.805417682762144
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.692378826010599,
+      6.106592388383693,
+      1.9079805882810539
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9116770933806552,
+        -0.41090738300132845
+      ],
+      [
+        -0.8926674388473138,
+        -0.18520250056836973,
+        -0.41090738300132845
+      ],
+      [
+        -0.45071592341715355,
+        0.3668036411872481,
+        0.8138244560038727
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.567322260180098,
+      5.981535822553192,
+      2.1655967604042603
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9202081386060109,
+        -0.3914294082504032
+      ],
+      [
+        -0.9050192961618645,
+        -0.16650252830339393,
+        -0.3914294082504032
+      ],
+      [
+        -0.4253705132877492,
+        0.354251167551835,
+        0.8328061219236316
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.45014347606773,
+      5.864357038440823,
+      2.430498938778287
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9321105384644132,
+        -0.3621739141401293
+      ],
+      [
+        -0.9214265712894347,
+        -0.14072359304045098,
+        -0.3621739141401293
+      ],
+      [
+        -0.3885525366302428,
+        0.3337166679166134,
+        0.8588714175200131
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.342842027440845,
+      5.7570555898139375,
+      2.7036220212300663
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.946424550608591,
+        -0.322925022265737
+      ],
+      [
+        -0.9399888188855625,
+        -0.11018371188518927,
+        -0.322925022265737
+      ],
+      [
+        -0.3412052466919656,
+        0.3035459102681641,
+        0.8896284954908688
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.247314726275042,
+      5.661528288648136,
+      2.985344809972686
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9568052963508812,
+        -0.29072947025525675
+      ],
+      [
+        -0.9527184904313598,
+        -0.08833941993973408,
+        -0.29072947025525675
+      ],
+      [
+        -0.3038543697072512,
+        0.2769833420254971,
+        0.9115660975761415
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.164423862300092,
+      5.578637424673186,
+      3.2749799307866687
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9691219569081773,
+        -0.2465818984403865
+      ],
+      [
+        -0.9670889669426794,
+        -0.0627399185469348,
+        -0.2465818984403865
+      ],
+      [
+        -0.2544384601779792,
+        0.23846663342947808,
+        0.937227152147797
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.089750474469248,
+      5.503964036842342,
+      3.5690803020342576
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9735249351460586,
+        -0.2285808405113213
+      ],
+      [
+        -0.9720444009966598,
+        -0.05367012057171716,
+        -0.2285808405113213
+      ],
+      [
+        -0.23479710920504274,
+        0.22219072619414035,
+        0.9463094624393628
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.019935093691761,
+      5.434148656064856,
+      3.8655668212302112
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9762110645160906,
+        -0.21682241008798278
+      ],
+      [
+        -0.97502250766718,
+        -0.04815757496014991,
+        -0.21682241008798278
+      ],
+      [
+        -0.22210607722978637,
+        0.21140673000242663,
+        0.9518277601369259
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      3.9530705976404086,
+      5.367284160013502,
+      4.163414694772483
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9777348550866178,
+        -0.20984411630720198
+      ],
+      [
+        -0.9766970293101822,
+        -0.04503731550498811,
+        -0.2098441163072464
+      ],
+      [
+        -0.21462272232143778,
+        0.20495412501546453,
+        0.9549507284161212
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      3.887845483528721,
+      5.302059045901815,
+      4.4619903225598545
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9783691043187713,
+        -0.2068668550408337
+      ],
+      [
+        -0.9773908705863216,
+        -0.04374003177899027,
+        -0.2068668550408337
+      ],
+      [
+        -0.21144050249304736,
+        0.20218977554381484,
+        0.9562490306248836
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      3.823214532092359,
+      5.237428094465454,
+      4.760824607218392
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9783905026750354,
+        -0.2067656264355646
+      ],
+      [
+        -0.9774142473563924,
+        -0.043696278897222704,
+        -0.20676562643552018
+      ],
+      [
+        -0.2113324136632546,
+        0.20209566914169036,
+        0.9562928167927622
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      3.758157891082221,
+      5.172371453455315,
+      5.059473792855829
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.977846127426267,
+        -0.2093249891375917
+      ],
+      [
+        -0.9768188897763072,
+        -0.04480965854288444,
+        -0.2093249891375917
+      ],
+      [
+        -0.21406741128948795,
+        0.2044726034918199,
+        0.9551785685645874
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      3.691667056765687,
+      5.105880619138782,
+      5.35748906803715
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9764309464923051,
+        -0.21583004131061376
+      ],
+      [
+        -0.975264801937215,
+        -0.04770701594359879,
+        -0.21583004131056935
+      ],
+      [
+        -0.22103973874026556,
+        0.21049144249089666,
+        0.9522787336361853
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      3.6224894047465077,
+      5.036702967119602,
+      5.654274873345501
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9738946590174318,
+        -0.22700042541220078
+      ],
+      [
+        -0.9724563190167582,
+        -0.05291043816721748,
+        -0.22700042541222298
+      ],
+      [
+        -0.23308519387635324,
+        0.22074799811158696,
+        0.9470700152181725
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      3.5488338579788583,
+      4.963047420351953,
+      5.9488889681828825
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9697234131491581,
+        -0.24420585986078872
+      ],
+      [
+        -0.9677713762740162,
+        -0.06149846562606275,
+        -0.2442058598607665
+      ],
+      [
+        -0.2518304256135393,
+        0.23633544109165502,
+        0.9384705621484973
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      3.4694944252766873,
+      4.883707987649782,
+      6.240540316605877
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9657613654154169,
+        -0.25943204326171737
+      ],
+      [
+        -0.9632435640106786,
+        -0.0696911136448275,
+        -0.25943204326171737
+      ],
+      [
+        -0.26862955234300984,
+        0.2498962459699892,
+        0.9302634196065654
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      3.3861918303549383,
+      4.800405392728033,
+      6.5299796613534
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9628931148838559,
+        -0.26988302893895644
+      ],
+      [
+        -0.9599172741783452,
+        -0.07564375337553138,
+        -0.26988302893897864
+      ],
+      [
+        -0.28028347567064277,
+        0.2590653814860785,
+        0.924297734164407
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      3.299961957679361,
+      4.714175520052454,
+      6.817701462084301
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.959590137386338,
+        -0.281401436085299
+      ],
+      [
+        -0.956035272510728,
+        -0.08252144863280694,
+        -0.2814014360853212
+      ],
+      [
+        -0.29325169686693736,
+        0.269029698632719,
+        0.9174020184947547
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      3.211454426486268,
+      4.6256679888593615,
+      7.104037504588818
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9579465447330597,
+        -0.2869467153218382
+      ],
+      [
+        -0.95408262615165,
+        -0.08595303974600833,
+        -0.2869467153218382
+      ],
+      [
+        -0.29954355689210027,
+        0.27377087571984926,
+        0.9139601551118167
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      3.121241387449149,
+      4.535454949822244,
+      7.389307443136145
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9567084386887641,
+        -0.29104804301301707
+      ],
+      [
+        -0.9526024014271901,
+        -0.08854208859890493,
+        -0.29104804301299486
+      ],
+      [
+        -0.30421812042537905,
+        0.2772530647048842,
+        0.9113627561605745
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      3.0298087699512037,
+      4.444022332324298,
+      7.673800251062358
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9558830180424839,
+        -0.29374760563788843
+      ],
+      [
+        -0.9516110829492842,
+        -0.09027010019981746,
+        -0.29374760563791064
+      ],
+      [
+        -0.30730497361430803,
+        0.2795334771148303,
+        0.9096288739722382
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      2.9377324237472937,
+      4.351945986120389,
+      7.957877923154071
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9555806606571261,
+        -0.29472970833984546
+      ],
+      [
+        -0.9512470539148946,
+        -0.09090347320168857,
+        -0.29472970833986767
+      ],
+      [
+        -0.30842996355450547,
+        0.28036076675947413,
+        0.9089932882281399
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      2.8463678412624205,
+      4.2605814036355145,
+      8.242413062871695
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9584986944050576,
+        -0.28509691829937417
+      ],
+      [
+        -0.9547401659116456,
+        -0.08479954464023261,
+        -0.2850969182993964
+      ],
+      [
+        -0.2974411128189973,
+        0.27219347907804337,
+        0.9151172025223804
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      2.8284271247461903,
+      4.242640687119285,
+      8.3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        -0.0,
+        0.9584986944050577,
+        0.2850969182993734
+      ],
+      [
+        0.9547401659116554,
+        -0.08479954464022331,
+        0.28509691829936595
+      ],
+      [
+        0.2974411128189655,
+        0.2721934790780454,
+        -0.91511720252239
+      ]
+    ]
+  },
+  {
+    "mould": "3702",
+    "position": [
+      -4.136574669941303,
+      5.055813485483815,
+      5.362277660168379
+    ],
+    "rotation": [
+      0,
+      -64.6230664748477,
+      315
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "3894",
+    "position": [
+      -2.01525432638166,
+      2.934493141924172,
+      10.52455532033676
+    ],
+    "rotation": [
+      0,
+      -53.13010235415598,
+      315
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      -5.055813485483815,
+      4.136574669941303,
+      5.362277660168379
+    ],
+    "rotation": [
+      0,
+      -64.6230664748477,
+      315
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "3894",
+    "position": [
+      -2.9344931419241718,
+      2.0152543263816605,
+      10.52455532033676
+    ],
+    "rotation": [
+      0,
+      -53.13010235415598,
+      315
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "4519",
+    "position": [
+      -5.65685424949238,
+      5.656854249492381,
+      2.2
+    ],
+    "rotation": [
+      0,
+      0,
+      225
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealTransverseClawAxle"
+  },
+  {
+    "mould": "3713",
+    "position": [
+      -6.540737725975564,
+      4.772970773009196,
+      2.2
+    ],
+    "rotation": [
+      0,
+      0,
+      135
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ClawAxleRetainer"
+  },
+  {
+    "mould": "4519",
+    "position": [
+      -3.5355339059327373,
+      3.5355339059327378,
+      8.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      225
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealTransverseClawAxle"
+  },
+  {
+    "mould": "3713",
+    "position": [
+      -4.419417382415922,
+      2.6516504294495533,
+      8.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      135
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ClawAxleRetainer"
+  },
+  {
+    "mould": "4519",
+    "position": [
+      -1.414213562373095,
+      1.4142135623730951,
+      12.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      225
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealTransverseClawAxle"
+  },
+  {
+    "mould": "3713",
+    "position": [
+      -2.2980970388562794,
+      0.5303300858899108,
+      12.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      135
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ClawAxleRetainer"
+  },
+  {
+    "mould": "50950",
+    "position": [
+      -4.596194077712559,
+      4.59619407771256,
+      5.36
+    ],
+    "rotation": [
+      0,
+      -65,
+      315
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LowerClawArmor"
+  },
+  {
+    "mould": "41748",
+    "position": [
+      -2.474873734152916,
+      2.4748737341529163,
+      10.52
+    ],
+    "rotation": [
+      0,
+      -54,
+      315
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "UpperClawArmor"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -1.414213562373095,
+      1.4142135623730951,
+      12.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      225
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CassetteContactClamp"
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -6.363961030678928,
+      4.949747468305834,
+      1.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.922833784601422,
+        0.385198398229038
+      ],
+      [
+        -0.9087190908968172,
+        0.16078497392929966,
+        -0.385198398229038
+      ],
+      [
+        -0.41740821007697265,
+        -0.3500371382536016,
+        0.8385966777918733
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -6.236591102115177,
+      4.822377539742083,
+      1.6552864670289793
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.907936573694975,
+        0.4191075973387135
+      ],
+      [
+        -0.8870858450875967,
+        0.19346194793342464,
+        -0.4191075973387135
+      ],
+      [
+        -0.46160448811208965,
+        -0.3717844171678449,
+        0.805417682762144
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -6.106592388383693,
+      4.692378826010599,
+      1.9079805882810539
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9116770933806552,
+        0.41090738300132845
+      ],
+      [
+        -0.8926674388473138,
+        0.18520250056836973,
+        -0.41090738300132845
+      ],
+      [
+        -0.45071592341715355,
+        -0.3668036411872481,
+        0.8138244560038727
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.981535822553192,
+      4.567322260180098,
+      2.1655967604042603
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9202081386060109,
+        0.3914294082504032
+      ],
+      [
+        -0.9050192961618645,
+        0.16650252830339393,
+        -0.3914294082504032
+      ],
+      [
+        -0.4253705132877492,
+        -0.354251167551835,
+        0.8328061219236316
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.864357038440823,
+      4.45014347606773,
+      2.430498938778287
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9321105384644132,
+        0.3621739141401293
+      ],
+      [
+        -0.9214265712894347,
+        0.14072359304045098,
+        -0.3621739141401293
+      ],
+      [
+        -0.3885525366302428,
+        -0.3337166679166134,
+        0.8588714175200131
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.7570555898139375,
+      4.342842027440845,
+      2.7036220212300663
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.946424550608591,
+        0.322925022265737
+      ],
+      [
+        -0.9399888188855625,
+        0.11018371188518927,
+        -0.322925022265737
+      ],
+      [
+        -0.3412052466919656,
+        -0.3035459102681641,
+        0.8896284954908688
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.661528288648136,
+      4.247314726275042,
+      2.985344809972686
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9568052963508812,
+        0.29072947025525675
+      ],
+      [
+        -0.9527184904313598,
+        0.08833941993973408,
+        -0.29072947025525675
+      ],
+      [
+        -0.3038543697072512,
+        -0.2769833420254971,
+        0.9115660975761415
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.578637424673186,
+      4.164423862300092,
+      3.2749799307866687
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9691219569081773,
+        0.2465818984403865
+      ],
+      [
+        -0.9670889669426794,
+        0.0627399185469348,
+        -0.2465818984403865
+      ],
+      [
+        -0.2544384601779792,
+        -0.23846663342947808,
+        0.937227152147797
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.503964036842342,
+      4.089750474469248,
+      3.5690803020342576
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9735249351460586,
+        0.2285808405113213
+      ],
+      [
+        -0.9720444009966598,
+        0.05367012057171716,
+        -0.2285808405113213
+      ],
+      [
+        -0.23479710920504274,
+        -0.22219072619414035,
+        0.9463094624393628
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.434148656064856,
+      4.019935093691761,
+      3.8655668212302112
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9762110645160906,
+        0.21682241008798278
+      ],
+      [
+        -0.97502250766718,
+        0.04815757496014991,
+        -0.21682241008798278
+      ],
+      [
+        -0.22210607722978637,
+        -0.21140673000242663,
+        0.9518277601369259
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.367284160013502,
+      3.9530705976404086,
+      4.163414694772483
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9777348550866083,
+        0.2098441163072464
+      ],
+      [
+        -0.9766970293101918,
+        0.045037315504988545,
+        -0.20984411630720198
+      ],
+      [
+        -0.21462272232139445,
+        -0.2049541250155099,
+        0.9549507284161212
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.302059045901815,
+      3.887845483528721,
+      4.4619903225598545
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9783691043187713,
+        0.2068668550408337
+      ],
+      [
+        -0.9773908705863216,
+        0.04374003177899027,
+        -0.2068668550408337
+      ],
+      [
+        -0.21144050249304736,
+        -0.20218977554381484,
+        0.9562490306248836
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.237428094465454,
+      3.823214532092359,
+      4.760824607218392
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9783905026750448,
+        0.20676562643552018
+      ],
+      [
+        -0.9774142473563829,
+        0.04369627889722228,
+        -0.2067656264355646
+      ],
+      [
+        -0.21133241366329794,
+        -0.202095669141645,
+        0.9562928167927622
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.172371453455315,
+      3.758157891082221,
+      5.059473792855829
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.977846127426267,
+        0.2093249891375917
+      ],
+      [
+        -0.9768188897763072,
+        0.04480965854288444,
+        -0.2093249891375917
+      ],
+      [
+        -0.21406741128948795,
+        -0.2044726034918199,
+        0.9551785685645874
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.105880619138782,
+      3.691667056765687,
+      5.35748906803715
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9764309464923149,
+        0.21583004131056935
+      ],
+      [
+        -0.9752648019372051,
+        0.0477070159435983,
+        -0.21583004131061376
+      ],
+      [
+        -0.2210397387403088,
+        -0.21049144249085122,
+        0.9522787336361853
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.036702967119602,
+      3.6224894047465077,
+      5.654274873345501
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9738946590174267,
+        0.22700042541222298
+      ],
+      [
+        -0.9724563190167633,
+        0.05291043816721776,
+        -0.22700042541220078
+      ],
+      [
+        -0.23308519387633167,
+        -0.2207479981116097,
+        0.9470700152181725
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.963047420351953,
+      3.5488338579788583,
+      5.9488889681828825
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9697234131491638,
+        0.2442058598607665
+      ],
+      [
+        -0.9677713762740108,
+        0.0614984656260624,
+        -0.24420585986078872
+      ],
+      [
+        -0.2518304256135607,
+        -0.2363354410916322,
+        0.9384705621484973
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.883707987649782,
+      3.4694944252766873,
+      6.240540316605877
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9657613654154169,
+        0.25943204326171737
+      ],
+      [
+        -0.9632435640106786,
+        0.0696911136448275,
+        -0.25943204326171737
+      ],
+      [
+        -0.26862955234300984,
+        -0.2498962459699892,
+        0.9302634196065654
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.800405392728033,
+      3.3861918303549383,
+      6.5299796613534
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9628931148838497,
+        0.26988302893897864
+      ],
+      [
+        -0.9599172741783514,
+        0.07564375337553188,
+        -0.26988302893895644
+      ],
+      [
+        -0.28028347567062156,
+        -0.2590653814861015,
+        0.924297734164407
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.714175520052454,
+      3.299961957679361,
+      6.817701462084301
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9595901373863316,
+        0.2814014360853212
+      ],
+      [
+        -0.9560352725107344,
+        0.0825214486328075,
+        -0.281401436085299
+      ],
+      [
+        -0.29325169686691616,
+        -0.26902969863274206,
+        0.9174020184947547
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.6256679888593615,
+      3.211454426486268,
+      7.104037504588818
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9579465447330597,
+        0.2869467153218382
+      ],
+      [
+        -0.95408262615165,
+        0.08595303974600833,
+        -0.2869467153218382
+      ],
+      [
+        -0.29954355689210027,
+        -0.27377087571984926,
+        0.9139601551118167
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.535454949822244,
+      3.121241387449149,
+      7.389307443136145
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.956708438688771,
+        0.29104804301299486
+      ],
+      [
+        -0.9526024014271834,
+        0.0885420885989043,
+        -0.29104804301301707
+      ],
+      [
+        -0.30421812042540014,
+        -0.2772530647048611,
+        0.9113627561605745
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.444022332324298,
+      3.0298087699512037,
+      7.673800251062358
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.955883018042477,
+        0.29374760563791064
+      ],
+      [
+        -0.951611082949291,
+        0.09027010019981811,
+        -0.29374760563788843
+      ],
+      [
+        -0.307304973614287,
+        -0.2795334771148534,
+        0.9096288739722382
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.351945986120389,
+      2.9377324237472937,
+      7.957877923154071
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9555806606571193,
+        0.29472970833986767
+      ],
+      [
+        -0.9512470539149015,
+        0.09090347320168923,
+        -0.29472970833984546
+      ],
+      [
+        -0.3084299635544845,
+        -0.2803607667594973,
+        0.9089932882281399
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.2605814036355145,
+      2.8463678412624205,
+      8.242413062871695
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9584986944050511,
+        0.2850969182993964
+      ],
+      [
+        -0.9547401659116522,
+        0.0847995446402332,
+        -0.28509691829937417
+      ],
+      [
+        -0.2974411128189762,
+        -0.27219347907806646,
+        0.9151172025223804
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.242640687119285,
+      2.8284271247461903,
+      8.3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        -0.0,
+        0.9584986944050601,
+        -0.28509691829936595
+      ],
+      [
+        0.9547401659116533,
+        0.08479954464022313,
+        0.2850969182993734
+      ],
+      [
+        0.2974411128189726,
+        -0.2721934790780377,
+        -0.91511720252239
+      ]
+    ]
+  },
+  {
+    "mould": "3702",
+    "position": [
+      -5.055813485483816,
+      -4.136574669941303,
+      5.362277660168379
+    ],
+    "rotation": [
+      0,
+      -64.6230664748477,
+      405
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "3894",
+    "position": [
+      -2.9344931419241727,
+      -2.01525432638166,
+      10.52455532033676
+    ],
+    "rotation": [
+      0,
+      -53.13010235415598,
+      405
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      -4.136574669941305,
+      -5.055813485483815,
+      5.362277660168379
+    ],
+    "rotation": [
+      0,
+      -64.6230664748477,
+      405
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "3894",
+    "position": [
+      -2.015254326381661,
+      -2.9344931419241718,
+      10.52455532033676
+    ],
+    "rotation": [
+      0,
+      -53.13010235415598,
+      405
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "4519",
+    "position": [
+      -5.6568542494923815,
+      -5.65685424949238,
+      2.2
+    ],
+    "rotation": [
+      0,
+      0,
+      315
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealTransverseClawAxle"
+  },
+  {
+    "mould": "3713",
+    "position": [
+      -4.772970773009197,
+      -6.540737725975564,
+      2.2
+    ],
+    "rotation": [
+      0,
+      0,
+      225
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ClawAxleRetainer"
+  },
+  {
+    "mould": "4519",
+    "position": [
+      -3.5355339059327386,
+      -3.5355339059327373,
+      8.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      315
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealTransverseClawAxle"
+  },
+  {
+    "mould": "3713",
+    "position": [
+      -2.651650429449554,
+      -4.419417382415922,
+      8.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      225
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ClawAxleRetainer"
+  },
+  {
+    "mould": "4519",
+    "position": [
+      -1.4142135623730954,
+      -1.414213562373095,
+      12.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      315
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealTransverseClawAxle"
+  },
+  {
+    "mould": "3713",
+    "position": [
+      -0.530330085889911,
+      -2.2980970388562794,
+      12.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      225
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ClawAxleRetainer"
+  },
+  {
+    "mould": "50950",
+    "position": [
+      -4.59619407771256,
+      -4.596194077712559,
+      5.36
+    ],
+    "rotation": [
+      0,
+      -65,
+      405
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LowerClawArmor"
+  },
+  {
+    "mould": "41748",
+    "position": [
+      -2.474873734152917,
+      -2.474873734152916,
+      10.52
+    ],
+    "rotation": [
+      0,
+      -54,
+      405
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "UpperClawArmor"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      -1.4142135623730954,
+      -1.414213562373095,
+      12.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      315
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CassetteContactClamp"
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.949747468305834,
+      -6.363961030678928,
+      1.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.922833784601422,
+        0.385198398229038
+      ],
+      [
+        -0.9087190908968172,
+        -0.16078497392929966,
+        0.385198398229038
+      ],
+      [
+        0.41740821007697265,
+        -0.3500371382536016,
+        0.8385966777918733
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.822377539742083,
+      -6.236591102115177,
+      1.6552864670289793
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.907936573694975,
+        0.4191075973387135
+      ],
+      [
+        -0.8870858450875967,
+        -0.19346194793342464,
+        0.4191075973387135
+      ],
+      [
+        0.46160448811208965,
+        -0.3717844171678449,
+        0.805417682762144
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.692378826010599,
+      -6.106592388383693,
+      1.9079805882810539
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9116770933806552,
+        0.41090738300132845
+      ],
+      [
+        -0.8926674388473138,
+        -0.18520250056836973,
+        0.41090738300132845
+      ],
+      [
+        0.45071592341715355,
+        -0.3668036411872481,
+        0.8138244560038727
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.567322260180098,
+      -5.981535822553192,
+      2.1655967604042603
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9202081386060109,
+        0.3914294082504032
+      ],
+      [
+        -0.9050192961618645,
+        -0.16650252830339393,
+        0.3914294082504032
+      ],
+      [
+        0.4253705132877492,
+        -0.354251167551835,
+        0.8328061219236316
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.45014347606773,
+      -5.864357038440823,
+      2.430498938778287
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9321105384644132,
+        0.3621739141401293
+      ],
+      [
+        -0.9214265712894347,
+        -0.14072359304045098,
+        0.3621739141401293
+      ],
+      [
+        0.3885525366302428,
+        -0.3337166679166134,
+        0.8588714175200131
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.342842027440845,
+      -5.7570555898139375,
+      2.7036220212300663
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.946424550608591,
+        0.322925022265737
+      ],
+      [
+        -0.9399888188855625,
+        -0.11018371188518927,
+        0.322925022265737
+      ],
+      [
+        0.3412052466919656,
+        -0.3035459102681641,
+        0.8896284954908688
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.247314726275042,
+      -5.661528288648136,
+      2.985344809972686
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9568052963508812,
+        0.29072947025525675
+      ],
+      [
+        -0.9527184904313598,
+        -0.08833941993973408,
+        0.29072947025525675
+      ],
+      [
+        0.3038543697072512,
+        -0.2769833420254971,
+        0.9115660975761415
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.164423862300092,
+      -5.578637424673186,
+      3.2749799307866687
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9691219569081773,
+        0.2465818984403865
+      ],
+      [
+        -0.9670889669426794,
+        -0.0627399185469348,
+        0.2465818984403865
+      ],
+      [
+        0.2544384601779792,
+        -0.23846663342947808,
+        0.937227152147797
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.089750474469248,
+      -5.503964036842342,
+      3.5690803020342576
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9735249351460586,
+        0.2285808405113213
+      ],
+      [
+        -0.9720444009966598,
+        -0.05367012057171716,
+        0.2285808405113213
+      ],
+      [
+        0.23479710920504274,
+        -0.22219072619414035,
+        0.9463094624393628
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.019935093691761,
+      -5.434148656064856,
+      3.8655668212302112
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9762110645160906,
+        0.21682241008798278
+      ],
+      [
+        -0.97502250766718,
+        -0.04815757496014991,
+        0.21682241008798278
+      ],
+      [
+        0.22210607722978637,
+        -0.21140673000242663,
+        0.9518277601369259
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -3.953070597640408,
+      -5.367284160013502,
+      4.163414694772483
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9777348550866128,
+        0.20984411630722516
+      ],
+      [
+        -0.9766970293101918,
+        -0.04503731550498399,
+        0.20984411630720295
+      ],
+      [
+        0.21462272232139445,
+        -0.20495412501548918,
+        0.9549507284161256
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -3.887845483528721,
+      -5.302059045901815,
+      4.461990322559854
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9783691043187649,
+        0.20686685504086375
+      ],
+      [
+        -0.9773908705863196,
+        -0.043740031778998566,
+        0.20686685504084154
+      ],
+      [
+        0.2114405024930568,
+        -0.2021897755438438,
+        0.9562490306248753
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -3.823214532092359,
+      -5.237428094465454,
+      4.760824607218392
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9783905026750371,
+        0.2067656264355558
+      ],
+      [
+        -0.9774142473563944,
+        -0.04369627889721891,
+        0.20676562643551138
+      ],
+      [
+        0.2113324136632452,
+        -0.20209566914168217,
+        0.9562928167927659
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -3.758157891082221,
+      -5.172371453455316,
+      5.059473792855828
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.977846127426265,
+        0.20932498913760056
+      ],
+      [
+        -0.976818889776305,
+        -0.04480965854288832,
+        0.20932498913760056
+      ],
+      [
+        0.21406741128949744,
+        -0.20447260349182808,
+        0.9551785685645834
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -3.6916670567656875,
+      -5.105880619138782,
+      5.357489068037149
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9764309464923051,
+        0.21583004131061376
+      ],
+      [
+        -0.975264801937215,
+        -0.04770701594359879,
+        0.21583004131056935
+      ],
+      [
+        0.22103973874026556,
+        -0.21049144249089666,
+        0.9522787336361853
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -3.622489404746508,
+      -5.036702967119603,
+      5.654274873345499
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9738946590174318,
+        0.22700042541220078
+      ],
+      [
+        -0.9724563190167582,
+        -0.05291043816721748,
+        0.22700042541222298
+      ],
+      [
+        0.23308519387635324,
+        -0.22074799811158696,
+        0.9470700152181725
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -3.5488338579788588,
+      -4.963047420351954,
+      5.948888968182881
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9697234131491581,
+        0.24420585986078872
+      ],
+      [
+        -0.9677713762740162,
+        -0.06149846562606275,
+        0.2442058598607665
+      ],
+      [
+        0.2518304256135393,
+        -0.23633544109165502,
+        0.9384705621484973
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -3.4694944252766877,
+      -4.883707987649782,
+      6.240540316605875
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9657613654154169,
+        0.25943204326171737
+      ],
+      [
+        -0.9632435640106786,
+        -0.0696911136448275,
+        0.25943204326171737
+      ],
+      [
+        0.26862955234300984,
+        -0.2498962459699892,
+        0.9302634196065654
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -3.3861918303549388,
+      -4.800405392728033,
+      6.529979661353398
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9628931148838609,
+        0.2698830289389391
+      ],
+      [
+        -0.9599172741783576,
+        -0.07564375337551506,
+        0.2698830289389391
+      ],
+      [
+        0.2802834756706003,
+        -0.2590653814860652,
+        0.9242977341644237
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -3.299961957679361,
+      -4.714175520052455,
+      6.817701462084299
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9595901373863337,
+        0.281401436085314
+      ],
+      [
+        -0.9560352725107369,
+        -0.08252144863280308,
+        0.2814014360852918
+      ],
+      [
+        0.293251696866908,
+        -0.2690296986327359,
+        0.9174020184947591
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -3.2114544264862688,
+      -4.625667988859362,
+      7.104037504588816
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9579465447330585,
+        0.28694671532184185
+      ],
+      [
+        -0.9540826261516632,
+        -0.08595303974599734,
+        0.28694671532179744
+      ],
+      [
+        0.29954355689205814,
+        -0.27377087571985653,
+        0.9139601551118283
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -3.12124138744915,
+      -4.535454949822244,
+      7.389307443136143
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9567084386887705,
+        0.29104804301299675
+      ],
+      [
+        -0.9526024014271901,
+        -0.08854208859889873,
+        0.29104804301299675
+      ],
+      [
+        0.304218120425379,
+        -0.2772530647048648,
+        0.9113627561605806
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -3.0298087699512046,
+      -4.444022332324299,
+      7.6738002510623575
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9558830180424874,
+        0.29374760563787655
+      ],
+      [
+        -0.9516110829492885,
+        -0.09027010019980981,
+        0.29374760563789876
+      ],
+      [
+        0.30730497361429443,
+        -0.27953347711482024,
+        0.9096288739722459
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -2.937732423747295,
+      -4.3519459861203895,
+      7.95787792315407
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9555806606571223,
+        0.29472970833985773
+      ],
+      [
+        -0.9512470539149127,
+        -0.09090347320167595,
+        0.2947297083398133
+      ],
+      [
+        0.30842996355444985,
+        -0.2803607667594911,
+        0.9089932882281535
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -2.8463678412624214,
+      -4.2605814036355145,
+      8.242413062871695
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9584986944050576,
+        0.28509691829937417
+      ],
+      [
+        -0.9547401659116456,
+        -0.08479954464023261,
+        0.2850969182993964
+      ],
+      [
+        0.2974411128189973,
+        -0.27219347907804337,
+        0.9151172025223804
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -2.828427124746191,
+      -4.242640687119285,
+      8.3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9584986944050584,
+        -0.28509691829937167
+      ],
+      [
+        0.9547401659116554,
+        -0.08479954464022281,
+        -0.2850969182993661
+      ],
+      [
+        -0.2974411128189655,
+        -0.2721934790780438,
+        -0.9151172025223906
+      ]
+    ]
+  },
+  {
+    "mould": "3702",
+    "position": [
+      4.136574669941302,
+      -5.055813485483816,
+      5.362277660168379
+    ],
+    "rotation": [
+      0,
+      -64.6230664748477,
+      495
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "3894",
+    "position": [
+      2.01525432638166,
+      -2.9344931419241727,
+      10.52455532033676
+    ],
+    "rotation": [
+      0,
+      -53.13010235415598,
+      495
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "3702",
+    "position": [
+      5.055813485483814,
+      -4.136574669941305,
+      5.362277660168379
+    ],
+    "rotation": [
+      0,
+      -64.6230664748477,
+      495
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "3894",
+    "position": [
+      2.9344931419241718,
+      -2.015254326381661,
+      10.52455532033676
+    ],
+    "rotation": [
+      0,
+      -53.13010235415598,
+      495
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      -0.6
+    ],
+    "semantic": "PairedContainmentBone"
+  },
+  {
+    "mould": "4519",
+    "position": [
+      5.656854249492379,
+      -5.6568542494923815,
+      2.2
+    ],
+    "rotation": [
+      0,
+      0,
+      405
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealTransverseClawAxle"
+  },
+  {
+    "mould": "3713",
+    "position": [
+      6.540737725975563,
+      -4.772970773009197,
+      2.2
+    ],
+    "rotation": [
+      0,
+      0,
+      315
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ClawAxleRetainer"
+  },
+  {
+    "mould": "4519",
+    "position": [
+      3.535533905932737,
+      -3.5355339059327386,
+      8.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      405
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealTransverseClawAxle"
+  },
+  {
+    "mould": "3713",
+    "position": [
+      4.419417382415921,
+      -2.651650429449554,
+      8.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      315
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ClawAxleRetainer"
+  },
+  {
+    "mould": "4519",
+    "position": [
+      1.4142135623730947,
+      -1.4142135623730954,
+      12.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      405
+    ],
+    "colour": "LightBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealTransverseClawAxle"
+  },
+  {
+    "mould": "3713",
+    "position": [
+      2.2980970388562794,
+      -0.5303300858899112,
+      12.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      315
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ClawAxleRetainer"
+  },
+  {
+    "mould": "50950",
+    "position": [
+      4.596194077712558,
+      -4.59619407771256,
+      5.36
+    ],
+    "rotation": [
+      0,
+      -65,
+      495
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "LowerClawArmor"
+  },
+  {
+    "mould": "41748",
+    "position": [
+      2.474873734152916,
+      -2.474873734152917,
+      10.52
+    ],
+    "rotation": [
+      0,
+      -54,
+      495
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "UpperClawArmor"
+  },
+  {
+    "mould": "4873",
+    "position": [
+      1.4142135623730947,
+      -1.4142135623730954,
+      12.52455532033676
+    ],
+    "rotation": [
+      0,
+      0,
+      405
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CassetteContactClamp"
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      6.363961030678927,
+      -4.9497474683058345,
+      1.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.922833784601422,
+        -0.385198398229038
+      ],
+      [
+        -0.9087190908968172,
+        0.16078497392929966,
+        0.385198398229038
+      ],
+      [
+        0.41740821007697265,
+        0.3500371382536016,
+        0.8385966777918733
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      6.2365911021151765,
+      -4.822377539742084,
+      1.6552864670289793
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.907936573694975,
+        -0.4191075973387135
+      ],
+      [
+        -0.8870858450875967,
+        0.19346194793342464,
+        0.4191075973387135
+      ],
+      [
+        0.46160448811208965,
+        0.3717844171678449,
+        0.805417682762144
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      6.106592388383693,
+      -4.6923788260106,
+      1.9079805882810543
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9116770933806717,
+        -0.41090738300129154
+      ],
+      [
+        -0.8926674388473138,
+        0.18520250056835308,
+        0.41090738300133595
+      ],
+      [
+        0.4507159234171535,
+        0.36680364118721515,
+        0.8138244560038875
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.981535822553193,
+      -4.567322260180099,
+      2.1655967604042607
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9202081386060269,
+        -0.39142940825036554
+      ],
+      [
+        -0.9050192961618646,
+        0.16650252830337792,
+        0.39142940825040995
+      ],
+      [
+        0.4253705132877492,
+        0.35425116755180097,
+        0.832806121923646
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.864357038440824,
+      -4.450143476067731,
+      2.430498938778288
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9321105384644155,
+        -0.36217391414012345
+      ],
+      [
+        -0.9214265712894177,
+        0.14072359304046342,
+        0.36217391414016786
+      ],
+      [
+        0.38855253663028333,
+        0.33371666791660193,
+        0.8588714175199992
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.757055589813939,
+      -4.342842027440847,
+      2.703622021230068
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9464245506085887,
+        -0.3229250222657433
+      ],
+      [
+        -0.9399888188855599,
+        0.11018371188519388,
+        0.3229250222657433
+      ],
+      [
+        0.34120524669197316,
+        0.3035459102681692,
+        0.889628495490864
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.661528288648136,
+      -4.247314726275043,
+      2.9853448099726863
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9568052963508812,
+        -0.29072947025525675
+      ],
+      [
+        -0.9527184904313598,
+        0.08833941993973408,
+        0.29072947025525675
+      ],
+      [
+        0.3038543697072512,
+        0.2769833420254971,
+        0.9115660975761415
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.578637424673186,
+      -4.164423862300093,
+      3.2749799307866696
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9691219569081773,
+        -0.2465818984403865
+      ],
+      [
+        -0.9670889669426794,
+        0.0627399185469348,
+        0.2465818984403865
+      ],
+      [
+        0.2544384601779792,
+        0.23846663342947808,
+        0.937227152147797
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.503964036842342,
+      -4.089750474469249,
+      3.5690803020342585
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9735249351460586,
+        -0.2285808405113213
+      ],
+      [
+        -0.9720444009966598,
+        0.05367012057171716,
+        0.2285808405113213
+      ],
+      [
+        0.23479710920504274,
+        0.22219072619414035,
+        0.9463094624393628
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.434148656064855,
+      -4.019935093691761,
+      3.8655668212302117
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9762110645160906,
+        -0.21682241008798278
+      ],
+      [
+        -0.97502250766718,
+        0.04815757496014991,
+        0.21682241008798278
+      ],
+      [
+        0.22210607722978637,
+        0.21140673000242663,
+        0.9518277601369259
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.367284160013502,
+      -3.953070597640408,
+      4.1634146947724835
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9777348550866083,
+        -0.2098441163072464
+      ],
+      [
+        -0.9766970293101918,
+        0.045037315504988545,
+        0.20984411630720198
+      ],
+      [
+        0.21462272232139445,
+        0.2049541250155099,
+        0.9549507284161212
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.302059045901815,
+      -3.887845483528721,
+      4.4619903225598545
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9783691043187697,
+        -0.20686685504084154
+      ],
+      [
+        -0.9773908705863149,
+        0.04374003177899836,
+        0.20686685504086375
+      ],
+      [
+        0.21144050249307847,
+        0.20218977554382112,
+        0.9562490306248753
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.237428094465452,
+      -3.8232145320923587,
+      4.760824607218392
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9783905026750448,
+        -0.20676562643552018
+      ],
+      [
+        -0.9774142473563829,
+        0.04369627889722228,
+        0.2067656264355646
+      ],
+      [
+        0.21133241366329794,
+        0.202095669141645,
+        0.9562928167927622
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.172371453455314,
+      -3.75815789108222,
+      5.059473792855829
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9778461274262761,
+        -0.20932498913754927
+      ],
+      [
+        -0.976818889776307,
+        0.04480965854287535,
+        0.20932498913759368
+      ],
+      [
+        0.21406741128948792,
+        0.2044726034917784,
+        0.9551785685645964
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.105880619138781,
+      -3.691667056765686,
+      5.35748906803715
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9764309464923147,
+        -0.2158300413105704
+      ],
+      [
+        -0.97526480193721,
+        0.047707015943593875,
+        0.2158300413105926
+      ],
+      [
+        0.2210397387402872,
+        0.2104914424908533,
+        0.9522787336361899
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.036702967119601,
+      -3.6224894047465064,
+      5.6542748733455
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9738946590174272,
+        -0.2270004254122219
+      ],
+      [
+        -0.9724563190167582,
+        0.05291043816722241,
+        0.2270004254122219
+      ],
+      [
+        0.23308519387635324,
+        0.2207479981116075,
+        0.9470700152181679
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.963047420351952,
+      -3.548833857978858,
+      5.948888968182882
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9697234131491634,
+        -0.24420585986076784
+      ],
+      [
+        -0.9677713762740163,
+        0.061498465626057514,
+        0.24420585986076784
+      ],
+      [
+        0.25183042561353935,
+        0.23633544109163485,
+        0.9384705621485023
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.883707987649781,
+      -3.4694944252766877,
+      6.240540316605876
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9657613654154169,
+        -0.25943204326171737
+      ],
+      [
+        -0.9632435640106786,
+        0.0696911136448275,
+        0.25943204326171737
+      ],
+      [
+        0.26862955234300984,
+        0.2498962459699892,
+        0.9302634196065654
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.800405392728033,
+      -3.3861918303549383,
+      6.5299796613534
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9628931148838497,
+        -0.26988302893897864
+      ],
+      [
+        -0.9599172741783514,
+        0.07564375337553188,
+        0.26988302893895644
+      ],
+      [
+        0.28028347567062156,
+        0.2590653814861015,
+        0.924297734164407
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.714175520052455,
+      -3.2999619576793604,
+      6.817701462084301
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9595901373863316,
+        -0.2814014360853212
+      ],
+      [
+        -0.9560352725107344,
+        0.0825214486328075,
+        0.281401436085299
+      ],
+      [
+        0.29325169686691616,
+        0.26902969863274206,
+        0.9174020184947547
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.6256679888593615,
+      -3.211454426486268,
+      7.104037504588819
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9579465447330556,
+        -0.2869467153218517
+      ],
+      [
+        -0.9540826261516524,
+        0.08595303974601014,
+        0.28694671532182947
+      ],
+      [
+        0.29954355689209244,
+        0.27377087571986286,
+        0.9139601551118152
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.535454949822243,
+      -3.1212413874491496,
+      7.389307443136145
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.956708438688771,
+        -0.29104804301299486
+      ],
+      [
+        -0.9526024014271834,
+        0.0885420885989043,
+        0.29104804301301707
+      ],
+      [
+        0.30421812042540014,
+        0.2772530647048611,
+        0.9113627561605745
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.444022332324298,
+      -3.029808769951204,
+      7.673800251062358
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9558830180424902,
+        -0.29374760563786817
+      ],
+      [
+        -0.9516110829492843,
+        0.09027010019981126,
+        0.2937476056379126
+      ],
+      [
+        0.3073049736143081,
+        0.279533477114811,
+        0.9096288739722442
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.351945986120389,
+      -2.9377324237472946,
+      7.957877923154072
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9555806606571318,
+        -0.2947297083398271
+      ],
+      [
+        -0.9512470539149015,
+        0.0909034732016767,
+        0.2947297083398493
+      ],
+      [
+        0.30842996355448443,
+        0.2803607667594587,
+        0.9089932882281517
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.260581403635515,
+      -2.8463678412624214,
+      8.242413062871695
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9584986944050511,
+        -0.2850969182993964
+      ],
+      [
+        -0.9547401659116522,
+        0.0847995446402332,
+        0.28509691829937417
+      ],
+      [
+        0.2974411128189762,
+        0.27219347907806646,
+        0.9151172025223804
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.242640687119285,
+      -2.828427124746191,
+      8.3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RestrainedLivingConduit_Adaptation",
+    "basis": [
+      [
+        0.0,
+        0.9584986944050561,
+        0.2850969182993796
+      ],
+      [
+        0.9547401659116533,
+        0.08479954464022717,
+        -0.28509691829937217
+      ],
+      [
+        -0.29744111281897256,
+        0.27219347907805075,
+        -0.9151172025223863
+      ]
+    ]
+  },
+  {
+    "mould": "3031",
+    "position": [
+      0,
+      0,
+      2.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CassetteFixedPlatform"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -1,
+      -1,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -1,
+      1,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      1,
+      -1,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      1,
+      1,
+      3.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -1,
+      -1,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -1,
+      1,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      1,
+      -1,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      1,
+      1,
+      4.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -1,
+      -1,
+      5.6000000000000005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -1,
+      1,
+      5.6000000000000005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      1,
+      -1,
+      5.6000000000000005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      1,
+      1,
+      5.6000000000000005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -1,
+      -1,
+      6.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -1,
+      1,
+      6.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      1,
+      -1,
+      6.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      1,
+      1,
+      6.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -1,
+      -1,
+      8.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      -1,
+      1,
+      8.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      1,
+      -1,
+      8.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3003",
+    "position": [
+      1,
+      1,
+      8.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BondedBlackContainmentMonolith"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -1,
+      -1,
+      9.2
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ContainmentFacetedShoulder"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      -1,
+      1,
+      9.2
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ContainmentFacetedShoulder"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      1,
+      -1,
+      9.2
+    ],
+    "rotation": [
+      0,
+      0,
+      -90
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ContainmentFacetedShoulder"
+  },
+  {
+    "mould": "3039",
+    "position": [
+      1,
+      1,
+      9.2
+    ],
+    "rotation": [
+      0,
+      0,
+      -90
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ContainmentFacetedShoulder"
+  },
+  {
+    "mould": "3678b",
+    "position": [
+      -1,
+      0,
+      11.6
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BlackMonolithUpperTaper"
+  },
+  {
+    "mould": "3678b",
+    "position": [
+      1,
+      0,
+      11.6
+    ],
+    "rotation": [
+      0,
+      0,
+      -90
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BlackMonolithUpperTaper"
+  },
+  {
+    "mould": "30213",
+    "position": [
+      0,
+      0,
+      11.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "BlackFacetedMonolithCrown"
+  },
+  {
+    "mould": "3021",
+    "position": [
+      0,
+      4,
+      2.2
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "Black",
+    "parent": "Pivot_CommitDrawer",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ThreeStudCassetteTray"
+  },
+  {
+    "mould": "4032a",
+    "position": [
+      0,
+      3.5,
+      2.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "Pivot_CommitDrawer",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot0TraySeat"
+  },
+  {
+    "mould": "3034",
+    "position": [
+      -1.5,
+      5,
+      1.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RailFoundation"
+  },
+  {
+    "mould": "2653",
+    "position": [
+      -1.5,
+      3,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealGroovedGuideRail"
+  },
+  {
+    "mould": "2653",
+    "position": [
+      -1.5,
+      7,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealGroovedGuideRail"
+  },
+  {
+    "mould": "3034",
+    "position": [
+      1.5,
+      5,
+      1.8
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RailFoundation"
+  },
+  {
+    "mould": "2653",
+    "position": [
+      1.5,
+      3,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealGroovedGuideRail"
+  },
+  {
+    "mould": "2653",
+    "position": [
+      1.5,
+      7,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      90
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Neutral",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "RealGroovedGuideRail"
+  },
+  {
+    "mould": "3069b",
+    "position": [
+      0,
+      5.1,
+      2.2
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "Pivot_CommitDrawer",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "IntakeGrabFace"
+  },
+  {
+    "mould": "30385",
+    "position": [
+      2.143131898507868e-16,
+      3.5,
+      2.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "Pivot_SlotCrystal0",
+    "role": "Crystal",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CommitSlot0Crystal"
+  },
+  {
+    "mould": "3937",
+    "position": [
+      3.061616997868383e-16,
+      5.0,
+      3.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "Pivot_CommitDrawer",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ActualSlotHingeBase"
+  },
+  {
+    "mould": "3938",
+    "position": [
+      3.061616997868383e-16,
+      5.0,
+      3.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "Pivot_SlotLatch0",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HingedCassetteRetainingLeaf"
+  },
+  {
+    "mould": "6141",
+    "position": [
+      2.143131898507868e-16,
+      3.5,
+      1.9
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "fixed",
+    "role": "Signal",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot0ChargeStatus"
+  },
+  {
+    "mould": "4032a",
+    "position": [
+      -3.0310889132455356,
+      1.7499999999999998,
+      1.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot1Seat"
+  },
+  {
+    "mould": "3941",
+    "position": [
+      -3.0310889132455356,
+      1.7499999999999998,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot1CassetteWell"
+  },
+  {
+    "mould": "30385",
+    "position": [
+      -3.0310889132455356,
+      1.7499999999999998,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "Pivot_SlotCrystal1",
+    "role": "Crystal",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CommitSlot1Crystal"
+  },
+  {
+    "mould": "3005",
+    "position": [
+      -4.330127018922194,
+      2.4999999999999996,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CassetteLatchPedestal"
+  },
+  {
+    "mould": "3937",
+    "position": [
+      -4.330127018922194,
+      2.4999999999999996,
+      4
+    ],
+    "rotation": [
+      0,
+      0,
+      60
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ActualSlotHingeBase"
+  },
+  {
+    "mould": "3938",
+    "position": [
+      -4.330127018922194,
+      2.4999999999999996,
+      4
+    ],
+    "rotation": [
+      0,
+      0,
+      60
+    ],
+    "colour": "Black",
+    "parent": "Pivot_SlotLatch1",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HingedCassetteRetainingLeaf"
+  },
+  {
+    "mould": "6141",
+    "position": [
+      -3.0310889132455356,
+      1.7499999999999998,
+      1.9
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "fixed",
+    "role": "Signal",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot1ChargeStatus"
+  },
+  {
+    "mould": "4032a",
+    "position": [
+      -3.031088913245535,
+      -1.7500000000000004,
+      1.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot2Seat"
+  },
+  {
+    "mould": "3941",
+    "position": [
+      -3.031088913245535,
+      -1.7500000000000004,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot2CassetteWell"
+  },
+  {
+    "mould": "30385",
+    "position": [
+      -3.031088913245535,
+      -1.7500000000000004,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "Pivot_SlotCrystal2",
+    "role": "Crystal",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CommitSlot2Crystal"
+  },
+  {
+    "mould": "3005",
+    "position": [
+      -4.330127018922193,
+      -2.5000000000000004,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CassetteLatchPedestal"
+  },
+  {
+    "mould": "3937",
+    "position": [
+      -4.330127018922193,
+      -2.5000000000000004,
+      4
+    ],
+    "rotation": [
+      0,
+      0,
+      120
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ActualSlotHingeBase"
+  },
+  {
+    "mould": "3938",
+    "position": [
+      -4.330127018922193,
+      -2.5000000000000004,
+      4
+    ],
+    "rotation": [
+      0,
+      0,
+      120
+    ],
+    "colour": "Black",
+    "parent": "Pivot_SlotLatch2",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HingedCassetteRetainingLeaf"
+  },
+  {
+    "mould": "6141",
+    "position": [
+      -3.031088913245535,
+      -1.7500000000000004,
+      1.9
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "fixed",
+    "role": "Signal",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot2ChargeStatus"
+  },
+  {
+    "mould": "4032a",
+    "position": [
+      -6.429395695523604e-16,
+      -3.5,
+      1.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot3Seat"
+  },
+  {
+    "mould": "3941",
+    "position": [
+      -6.429395695523604e-16,
+      -3.5,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot3CassetteWell"
+  },
+  {
+    "mould": "30385",
+    "position": [
+      -6.429395695523604e-16,
+      -3.5,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "Pivot_SlotCrystal3",
+    "role": "Crystal",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CommitSlot3Crystal"
+  },
+  {
+    "mould": "3005",
+    "position": [
+      -9.184850993605148e-16,
+      -5.0,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CassetteLatchPedestal"
+  },
+  {
+    "mould": "3937",
+    "position": [
+      -9.184850993605148e-16,
+      -5.0,
+      4
+    ],
+    "rotation": [
+      0,
+      0,
+      180
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ActualSlotHingeBase"
+  },
+  {
+    "mould": "3938",
+    "position": [
+      -9.184850993605148e-16,
+      -5.0,
+      4
+    ],
+    "rotation": [
+      0,
+      0,
+      180
+    ],
+    "colour": "Black",
+    "parent": "Pivot_SlotLatch3",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HingedCassetteRetainingLeaf"
+  },
+  {
+    "mould": "6141",
+    "position": [
+      -6.429395695523604e-16,
+      -3.5,
+      1.9
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "fixed",
+    "role": "Signal",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot3ChargeStatus"
+  },
+  {
+    "mould": "4032a",
+    "position": [
+      3.0310889132455343,
+      -1.7500000000000016,
+      1.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot4Seat"
+  },
+  {
+    "mould": "3941",
+    "position": [
+      3.0310889132455343,
+      -1.7500000000000016,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot4CassetteWell"
+  },
+  {
+    "mould": "30385",
+    "position": [
+      3.0310889132455343,
+      -1.7500000000000016,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "Pivot_SlotCrystal4",
+    "role": "Crystal",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CommitSlot4Crystal"
+  },
+  {
+    "mould": "3005",
+    "position": [
+      4.330127018922192,
+      -2.500000000000002,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CassetteLatchPedestal"
+  },
+  {
+    "mould": "3937",
+    "position": [
+      4.330127018922192,
+      -2.500000000000002,
+      4
+    ],
+    "rotation": [
+      0,
+      0,
+      240
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ActualSlotHingeBase"
+  },
+  {
+    "mould": "3938",
+    "position": [
+      4.330127018922192,
+      -2.500000000000002,
+      4
+    ],
+    "rotation": [
+      0,
+      0,
+      240
+    ],
+    "colour": "Black",
+    "parent": "Pivot_SlotLatch4",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HingedCassetteRetainingLeaf"
+  },
+  {
+    "mould": "6141",
+    "position": [
+      3.0310889132455343,
+      -1.7500000000000016,
+      1.9
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "fixed",
+    "role": "Signal",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot4ChargeStatus"
+  },
+  {
+    "mould": "4032a",
+    "position": [
+      3.031088913245535,
+      1.75,
+      1.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "DarkBluishGray",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot5Seat"
+  },
+  {
+    "mould": "3941",
+    "position": [
+      3.031088913245535,
+      1.75,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot5CassetteWell"
+  },
+  {
+    "mould": "30385",
+    "position": [
+      3.031088913245535,
+      1.75,
+      3
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "Pivot_SlotCrystal5",
+    "role": "Crystal",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CommitSlot5Crystal"
+  },
+  {
+    "mould": "3005",
+    "position": [
+      4.330127018922193,
+      2.5,
+      2.8
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "CassetteLatchPedestal"
+  },
+  {
+    "mould": "3937",
+    "position": [
+      4.330127018922193,
+      2.5,
+      4
+    ],
+    "rotation": [
+      0,
+      0,
+      300
+    ],
+    "colour": "Black",
+    "parent": "fixed",
+    "role": "Body",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "ActualSlotHingeBase"
+  },
+  {
+    "mould": "3938",
+    "position": [
+      4.330127018922193,
+      2.5,
+      4
+    ],
+    "rotation": [
+      0,
+      0,
+      300
+    ],
+    "colour": "Black",
+    "parent": "Pivot_SlotLatch5",
+    "role": "Tool",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "HingedCassetteRetainingLeaf"
+  },
+  {
+    "mould": "6141",
+    "position": [
+      3.031088913245535,
+      1.75,
+      1.9
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "fixed",
+    "role": "Signal",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "Slot5ChargeStatus"
+  },
+  {
+    "mould": "6141",
+    "position": [
+      4.242640687119286,
+      4.242640687119285,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "fixed",
+    "role": "Lamp",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SeparateChargeStatusLamp"
+  },
+  {
+    "mould": "6141",
+    "position": [
+      -4.242640687119285,
+      4.242640687119286,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "fixed",
+    "role": "Lamp",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SeparateChargeStatusLamp"
+  },
+  {
+    "mould": "6141",
+    "position": [
+      -4.242640687119286,
+      -4.242640687119285,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "fixed",
+    "role": "Lamp",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SeparateChargeStatusLamp"
+  },
+  {
+    "mould": "6141",
+    "position": [
+      4.242640687119284,
+      -4.242640687119286,
+      1.6
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "TransNeonGreen",
+    "parent": "fixed",
+    "role": "Lamp",
+    "importance": "Hero",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "SeparateChargeStatusLamp"
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -8.0,
+      -2.0,
+      1.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        -0.008655712179409154,
+        0.021633405391550637,
+        0.999728500352887
+      ],
+      [
+        0.0,
+        0.9997659529635062,
+        -0.021634215839095357
+      ],
+      [
+        -0.9999625386216562,
+        -0.00018725954553042412,
+        -0.00865368633562482
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -7.688283515863395,
+      -2.0193807307669926,
+      0.9922477076932029
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        -0.03402892159547455,
+        0.08471702577566598,
+        0.9958238087326362
+      ],
+      [
+        0.0,
+        0.9964008757552554,
+        -0.08476611819683608
+      ],
+      [
+        -0.9994208485393173,
+        -0.0028844995900728634,
+        -0.03390644727873776
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -7.377043470443209,
+      -2.045395490596835,
+      0.9818418037612661
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        -0.031512620789126464,
+        0.07849919831884454,
+        0.9964159927431411
+      ],
+      [
+        0.0,
+        0.9969111046188255,
+        -0.07853820400081114
+      ],
+      [
+        -0.9995033540368939,
+        -0.0024749446401366166,
+        -0.03141528160032223
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -7.065304489447818,
+      -2.0654223874802775,
+      0.973831045007889
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        -0.01957820489403586,
+        0.04887761864664891,
+        0.9986128740851281
+      ],
+      [
+        0.0,
+        0.9988043163291417,
+        -0.04888698888534559
+      ],
+      [
+        -0.9998083285775965,
+        -0.0009571194850497497,
+        -0.019554795554139345
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -6.752976238561427,
+      -2.0738375314415487,
+      0.9704649874233805
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.001500534216373818,
+        -0.003751304922617861,
+        0.9999918380209126
+      ],
+      [
+        0.0,
+        0.9999929638150922,
+        0.003751309145849579
+      ],
+      [
+        -0.999998874197899,
+        -5.628967729543334e-06,
+        0.0015005236583376111
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -6.4407134743259356,
+      -2.0644788144216104,
+      0.9742084742313559
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.022785652280284136,
+        -0.05685716774762407,
+        0.998122275337987
+      ],
+      [
+        0.0,
+        0.99838148180541,
+        0.05687193321871281
+      ],
+      [
+        -0.999740373322075,
+        -0.0012958640948291307,
+        0.022748773287492894
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -6.130975141254622,
+      -2.0273738953927762,
+      0.9890504418428895
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.067140070722416,
+        -0.16516099655644936,
+        0.9839786868219602
+      ],
+      [
+        0.0,
+        0.9862039972750396,
+        0.16553451530944707
+      ],
+      [
+        -0.9977435596902589,
+        -0.01111399906487713,
+        0.0662138061237755
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.830484482806903,
+      -1.9490997756557484,
+      1.0203600897377005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.13155471134386382,
+        -0.3097083495493085,
+        0.9416868354939851
+      ],
+      [
+        0.0,
+        0.9499428731202542,
+        0.312423651166228
+      ],
+      [
+        -0.9913089114515379,
+        -0.041100803246169125,
+        0.12496946046649565
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.542543719474832,
+      -1.8366707086672538,
+      1.0653317165330984
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.17526410224585362,
+        -0.395114418626167,
+        0.9017577782629108
+      ],
+      [
+        0.0,
+        0.9159351216754781,
+        0.40132636703975394
+      ],
+      [
+        -0.9845214545473121,
+        -0.07033810542681242,
+        0.16053054681589934
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -5.263764581297914,
+      -1.7056570215872817,
+      1.1177371913650873
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.0,
+        0.4713727475544721,
+        0.8819340864616515
+      ],
+      [
+        -0.3713906763540996,
+        -0.8188552421768297,
+        0.4376586088228698
+      ],
+      [
+        0.9284766908852609,
+        -0.3275420968707277,
+        0.17506344352914568
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.991208774698938,
+      -1.563755066009292,
+      1.1744979735962833
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.0,
+        0.5022696540273341,
+        0.8647110469071515
+      ],
+      [
+        -0.37139067635411516,
+        -0.8028640514042763,
+        0.466345666303381
+      ],
+      [
+        0.9284766908852548,
+        -0.32114562056172197,
+        0.18653826652135905
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.723277250809995,
+      -1.4144330065461501,
+      1.23422679738154
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.0,
+        0.5240260751842709,
+        0.8517022205718199
+      ],
+      [
+        -0.37139067635409645,
+        -0.7907856593761531,
+        0.4865459962246834
+      ],
+      [
+        0.9284766908852623,
+        -0.316314263750454,
+        0.19461839848986892
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.4580734625268486,
+      -1.2609621855610733,
+      1.2956151257755706
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.0,
+        0.532626506906214,
+        0.8463504026943478
+      ],
+      [
+        -0.3713906763541037,
+        -0.7858166212230547,
+        0.49453129661005635
+      ],
+      [
+        0.9284766908852593,
+        -0.31432664848922187,
+        0.19781251864402252
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.193544180279144,
+      -1.1064883036456001,
+      1.3574046785417602
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.0,
+        0.5272091068971699,
+        0.849735580992516
+      ],
+      [
+        -0.37139067635409645,
+        -0.788959680367397,
+        0.48950136697645874
+      ],
+      [
+        0.9284766908852623,
+        -0.3155838721469516,
+        0.19580054679057904
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      -4.0,
+      -1.0,
+      1.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.0,
+        0.4898131913132219,
+        -0.8718274127460992
+      ],
+      [
+        0.3713906763540957,
+        -0.8094714312095581,
+        -0.4547801310224503
+      ],
+      [
+        -0.9284766908852625,
+        -0.3237885724838151,
+        -0.18191205240897554
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      8.0,
+      -2.0,
+      1.0
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        -0.008655712179409154,
+        -0.021633405391550637,
+        -0.999728500352887
+      ],
+      [
+        0.0,
+        0.9997659529635062,
+        -0.021634215839095357
+      ],
+      [
+        0.9999625386216562,
+        -0.00018725954553042412,
+        -0.00865368633562482
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      7.688283515863395,
+      -2.0193807307669926,
+      0.9922477076932029
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        -0.03402892159547455,
+        -0.08471702577566598,
+        -0.9958238087326362
+      ],
+      [
+        0.0,
+        0.9964008757552554,
+        -0.08476611819683608
+      ],
+      [
+        0.9994208485393173,
+        -0.0028844995900728634,
+        -0.03390644727873776
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      7.377043470443209,
+      -2.045395490596835,
+      0.9818418037612661
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        -0.031512620789126464,
+        -0.07849919831884454,
+        -0.9964159927431411
+      ],
+      [
+        0.0,
+        0.9969111046188255,
+        -0.07853820400081114
+      ],
+      [
+        0.9995033540368939,
+        -0.0024749446401366166,
+        -0.03141528160032223
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      7.065304489447818,
+      -2.0654223874802775,
+      0.973831045007889
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        -0.01957820489403586,
+        -0.04887761864664891,
+        -0.9986128740851281
+      ],
+      [
+        0.0,
+        0.9988043163291417,
+        -0.04888698888534559
+      ],
+      [
+        0.9998083285775965,
+        -0.0009571194850497497,
+        -0.019554795554139345
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      6.752976238561427,
+      -2.0738375314415487,
+      0.9704649874233805
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.001500534216373818,
+        0.003751304922617861,
+        -0.9999918380209126
+      ],
+      [
+        -0.0,
+        0.9999929638150922,
+        0.003751309145849579
+      ],
+      [
+        0.999998874197899,
+        -5.628967729543334e-06,
+        0.0015005236583376111
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      6.4407134743259356,
+      -2.0644788144216104,
+      0.9742084742313559
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.022785652280284136,
+        0.05685716774762407,
+        -0.998122275337987
+      ],
+      [
+        -0.0,
+        0.99838148180541,
+        0.05687193321871281
+      ],
+      [
+        0.999740373322075,
+        -0.0012958640948291307,
+        0.022748773287492894
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      6.130975141254622,
+      -2.0273738953927762,
+      0.9890504418428895
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.067140070722416,
+        0.16516099655644936,
+        -0.9839786868219602
+      ],
+      [
+        -0.0,
+        0.9862039972750396,
+        0.16553451530944707
+      ],
+      [
+        0.9977435596902589,
+        -0.01111399906487713,
+        0.0662138061237755
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.830484482806903,
+      -1.9490997756557484,
+      1.0203600897377005
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.13155471134386382,
+        0.3097083495493085,
+        -0.9416868354939851
+      ],
+      [
+        -0.0,
+        0.9499428731202542,
+        0.312423651166228
+      ],
+      [
+        0.9913089114515379,
+        -0.041100803246169125,
+        0.12496946046649565
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.542543719474832,
+      -1.8366707086672538,
+      1.0653317165330984
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.17526410224585362,
+        0.395114418626167,
+        -0.9017577782629108
+      ],
+      [
+        -0.0,
+        0.9159351216754781,
+        0.40132636703975394
+      ],
+      [
+        0.9845214545473121,
+        -0.07033810542681242,
+        0.16053054681589934
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      5.263764581297914,
+      -1.7056570215872817,
+      1.1177371913650873
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.0,
+        0.4713727475544721,
+        -0.8819340864616515
+      ],
+      [
+        -0.3713906763540996,
+        0.8188552421768297,
+        0.4376586088228698
+      ],
+      [
+        0.9284766908852609,
+        0.3275420968707277,
+        0.17506344352914568
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.991208774698938,
+      -1.563755066009292,
+      1.1744979735962833
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.0,
+        0.5022696540273341,
+        -0.8647110469071515
+      ],
+      [
+        -0.37139067635411516,
+        0.8028640514042763,
+        0.466345666303381
+      ],
+      [
+        0.9284766908852548,
+        0.32114562056172197,
+        0.18653826652135905
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.723277250809995,
+      -1.4144330065461501,
+      1.23422679738154
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.0,
+        0.5240260751842709,
+        -0.8517022205718199
+      ],
+      [
+        -0.37139067635409645,
+        0.7907856593761531,
+        0.4865459962246834
+      ],
+      [
+        0.9284766908852623,
+        0.316314263750454,
+        0.19461839848986892
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.4580734625268486,
+      -1.2609621855610733,
+      1.2956151257755706
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.0,
+        0.532626506906214,
+        -0.8463504026943478
+      ],
+      [
+        -0.3713906763541037,
+        0.7858166212230547,
+        0.49453129661005635
+      ],
+      [
+        0.9284766908852593,
+        0.31432664848922187,
+        0.19781251864402252
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.193544180279144,
+      -1.1064883036456001,
+      1.3574046785417602
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.0,
+        0.5272091068971699,
+        -0.849735580992516
+      ],
+      [
+        -0.37139067635409645,
+        0.788959680367397,
+        0.48950136697645874
+      ],
+      [
+        0.9284766908852623,
+        0.3155838721469516,
+        0.19580054679057904
+      ]
+    ]
+  },
+  {
+    "mould": "71944k02",
+    "position": [
+      4.0,
+      -1.0,
+      1.4
+    ],
+    "rotation": [
+      0,
+      0,
+      0
+    ],
+    "colour": "Lime",
+    "parent": "fixed",
+    "role": "Conduit",
+    "importance": "Support",
+    "datum": [
+      0,
+      0,
+      0
+    ],
+    "semantic": "FixedEnergyConduit",
+    "basis": [
+      [
+        0.0,
+        0.4898131913132219,
+        0.8718274127460992
+      ],
+      [
+        0.3713906763540957,
+        0.8094714312095581,
+        -0.4547801310224503
+      ],
+      [
+        -0.9284766908852625,
+        0.3237885724838151,
+        -0.18191205240897554
+      ]
+    ]
+  }
+]

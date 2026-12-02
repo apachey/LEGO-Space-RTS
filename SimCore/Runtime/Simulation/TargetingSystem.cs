@@ -105,8 +105,7 @@ public sealed class TargetingSystem : ISimSystem
         TargetClassMask targetClass = (TargetClassMask)(1 << (int)targetable.Class);
         if ((targeting.LegalLayers & layer) == 0 || (targeting.LegalClasses & targetClass) == 0) return false;
         if (!requireVisible) return true;
-        int x = transform.Position.X.FloorToInt(), y = transform.Position.Y.FloorToInt();
-        return (uint)x < (uint)FogState.Width && (uint)y < (uint)FogState.Height && world.Fog.IsVisible(sourceOwner.PlayerSlot, x, y);
+        return EntityVisibility.IsVisible(world, sourceOwner.PlayerSlot, target);
     }
 
     private static int PriorityRank(TargetPriorityProfile profile, Targetable target) => profile switch

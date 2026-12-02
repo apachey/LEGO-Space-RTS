@@ -626,13 +626,114 @@ def build(mapping_path, official):
         result['evidence_files'].update(family['input_sha256'])
         result['evidence_files'].update(family['evidence_files'])
         result['evidence_files'][str(family_file)] = w.sha(family_file)
-    for family_file in [identity_file, identity_print_file, identity_joiner_file, identity_pin_file, identity_split_file, identity_tile_file]:
+    from t084_installation_identity_evidence import FILE as installation_file, SOCKET_FILE as socket_file
+    from t084_joiner_slot_evidence import FILE as joiner_slot_file
+    from t084_socket_family_evidence import FILE as socket_family_file
+    from t084_pin_station_evidence import FILE as pin_station_file
+    for family_file in [identity_file, identity_print_file, identity_joiner_file, identity_pin_file, identity_split_file, identity_tile_file, installation_file, socket_file, joiner_slot_file, socket_family_file, pin_station_file]:
         family = identity_evidence(family_file)
         if family:
             result['instruction_correspondence_extensions'] = merge_instruction_extensions(result.get('instruction_correspondence_extensions', []), family['instruction_correspondence_extensions'])
             result['evidence_files'].update(family['input_sha256'])
             result['evidence_files'].update(family['evidence_files'])
             result['evidence_files'][str(family_file)] = w.sha(family_file)
+    from t084_visor_correspondence_evidence import FILE as visor_file
+    visor = identity_evidence(visor_file)
+    if visor:
+        result['composite_allocations'] = merge_records(result.get('composite_allocations', []), visor['composite_allocations'], 'id')
+        result['instruction_correspondence_extensions'] = merge_instruction_extensions(result.get('instruction_correspondence_extensions', []), visor['instruction_correspondence_extensions'])
+        result['production_gates'] = merge_records(result.get('production_gates', []), visor['production_gates'], 'id')
+        validated_production_gates(result)
+        result['evidence_files'].update(visor['input_sha256'])
+        result['evidence_files'].update(visor['evidence_files'])
+        result['evidence_files'][str(visor_file)] = w.sha(visor_file)
+    from t084_partial_hose_evidence import FILE as installed_hose_file
+    installed_hose = identity_evidence(installed_hose_file)
+    if installed_hose:
+        result['composite_allocations'] = merge_records(result.get('composite_allocations', []), installed_hose['composite_allocations'], 'id')
+        result['instruction_correspondence_extensions'] = merge_instruction_extensions(result.get('instruction_correspondence_extensions', []), installed_hose['instruction_correspondence_extensions'])
+        result['production_gates'] = merge_records(result.get('production_gates', []), installed_hose['production_gates'], 'id')
+        validate_shared_integral_allocations(result)
+        validated_production_gates(result)
+        result['evidence_files'].update(installed_hose['input_sha256'])
+        result['evidence_files'].update(installed_hose['evidence_files'])
+        result['evidence_files'][str(installed_hose_file)] = w.sha(installed_hose_file)
+    from t084_partial_installation_evidence import FILE as partial_installation_file
+    partial_installation = identity_evidence(partial_installation_file)
+    if partial_installation:
+        result['composite_allocations'] = merge_records(result.get('composite_allocations', []), partial_installation['composite_allocations'], 'id')
+        result['instruction_correspondence_extensions'] = merge_instruction_extensions(result.get('instruction_correspondence_extensions', []), partial_installation['instruction_correspondence_extensions'])
+        result['production_gates'] = merge_records(result.get('production_gates', []), partial_installation['production_gates'], 'id')
+        validated_production_gates(result)
+        result['evidence_files'].update(partial_installation['input_sha256'])
+        result['evidence_files'].update(partial_installation['evidence_files'])
+        result['evidence_files'][str(partial_installation_file)] = w.sha(partial_installation_file)
+    from t084_commander_arm_evidence import FILE as commander_arm_file
+    commander_arms = identity_evidence(commander_arm_file)
+    if commander_arms:
+        result['composite_allocations'] = merge_records(result.get('composite_allocations', []), commander_arms['composite_allocations'], 'id')
+        result['instruction_correspondence_extensions'] = merge_instruction_extensions(result.get('instruction_correspondence_extensions', []), commander_arms['instruction_correspondence_extensions'])
+        result['evidence_files'].update(commander_arms['input_sha256'])
+        result['evidence_files'].update(commander_arms['evidence_files'])
+        result['evidence_files'][str(commander_arm_file)] = w.sha(commander_arm_file)
+    from t084_grabber_pair_evidence import FILE as grabber_file, validate_allocations as validate_grabber_pairs
+    grabbers = identity_evidence(grabber_file)
+    if grabbers:
+        result['composite_allocations'] = merge_records(result.get('composite_allocations', []), grabbers['composite_allocations'], 'id')
+        validate_grabber_pairs(result)
+        result['instruction_correspondence_extensions'] = merge_instruction_extensions(result.get('instruction_correspondence_extensions', []), grabbers['instruction_correspondence_extensions'])
+        result['production_gates'] = merge_records(result.get('production_gates', []), grabbers['production_gates'], 'id')
+        validated_production_gates(result)
+        result['evidence_files'].update(grabbers['input_sha256'])
+        result['evidence_files'].update(grabbers['evidence_files'])
+        result['evidence_files'][str(grabber_file)] = w.sha(grabber_file)
+    from t084_remaining_identity_evidence import FILE as remaining_identity_file
+    installed_families = identity_evidence(remaining_identity_file)
+    if installed_families:
+        result['composite_allocations'] = merge_records(result.get('composite_allocations', []), installed_families['composite_allocations'], 'id')
+        result['instruction_correspondence_extensions'] = merge_instruction_extensions(result.get('instruction_correspondence_extensions', []), installed_families['instruction_correspondence_extensions'])
+        result['production_gates'] = merge_records(result.get('production_gates', []), installed_families['production_gates'], 'id')
+        validated_production_gates(result)
+        result['evidence_files'].update(installed_families['input_sha256'])
+        result['evidence_files'].update(installed_families['evidence_files'])
+        result['evidence_files'][str(remaining_identity_file)] = w.sha(remaining_identity_file)
+    from t084_installed_alternate_evidence import FILE as alternate_file
+    installed_alternates = identity_evidence(alternate_file)
+    if installed_alternates:
+        result['composite_allocations'] = merge_records(result.get('composite_allocations', []), installed_alternates['composite_allocations'], 'id')
+        result['instruction_correspondence_extensions'] = merge_instruction_extensions(result.get('instruction_correspondence_extensions', []), installed_alternates['instruction_correspondence_extensions'])
+        result['production_gates'] = merge_records(result.get('production_gates', []), installed_alternates['production_gates'], 'id')
+        validated_production_gates(result)
+        result['evidence_files'].update(installed_alternates['input_sha256'])
+        result['evidence_files'].update(installed_alternates['evidence_files'])
+        result['evidence_files'][str(alternate_file)] = w.sha(alternate_file)
+    from t084_grabber_band_evidence import FILE as band_file
+    claw_band = identity_evidence(band_file)
+    if claw_band:
+        result['assembly_resolutions'] = merge_records(result['assembly_resolutions'], claw_band['assembly_resolutions'], 'assembly_id')
+        result['composite_allocations'] = merge_records(result.get('composite_allocations', []), claw_band['composite_allocations'], 'id')
+        result['instruction_correspondence_extensions'] = merge_instruction_extensions(result.get('instruction_correspondence_extensions', []), claw_band['instruction_correspondence_extensions'])
+        result['production_gates'] = merge_records(result.get('production_gates', []), claw_band['production_gates'], 'id')
+        validated_production_gates(result)
+        result['evidence_files'].update(claw_band['input_sha256'])
+        result['evidence_files'].update(claw_band['evidence_files'])
+        result['evidence_files'][str(band_file)] = w.sha(band_file)
+    from t084_surplus_template_evidence import FILE as template_file
+    templates = identity_evidence(template_file)
+    if templates:
+        result['assembly_resolutions'] = merge_records(result['assembly_resolutions'], templates['assembly_resolutions'], 'assembly_id')
+        result['evidence_files'].update(templates['input_sha256'])
+        result['evidence_files'].update(templates['evidence_files'])
+        result['evidence_files'][str(template_file)] = w.sha(template_file)
+    from t084_dependency_cluster_evidence import FILE as cluster_file, validate_allocations as validate_cluster_allocations
+    cluster = identity_evidence(cluster_file)
+    if cluster:
+        validate_cluster_allocations(cluster)
+        result['composite_allocations'] = merge_records(result.get('composite_allocations', []), cluster['composite_allocations'], 'id')
+        result['instruction_correspondence_extensions'] = merge_instruction_extensions(result.get('instruction_correspondence_extensions', []), cluster['instruction_correspondence_extensions'])
+        result['evidence_files'].update(cluster['input_sha256'])
+        result['evidence_files'].update(cluster['evidence_files'])
+        result['evidence_files'][str(cluster_file)] = w.sha(cluster_file)
     w.write(DECISIONS, result)
     print(json.dumps({"part_correspondence_resolutions": len(result['part_resolutions']), "assembly_resolutions": len(assemblies),
                       "rules": dict(Counter(p["rule"] for p in result['part_resolutions']))}))
@@ -712,6 +813,77 @@ def materialized_allocations(evidence):
     return list(allocations.values())
 
 
+def validate_shared_integral_allocations(evidence):
+    """Only the two evidenced 7316 hoses may span preserved artifact groups."""
+    shared = [a for a in evidence.get('composite_allocations', [])
+              if a.get('scope_status') == 'SHARED_INTEGRAL_ALLOCATION']
+    if not shared:
+        return
+    from t084_partial_hose_evidence import RUNS, TARGET, RULE
+    import t084_reduce_review_queue as reduce
+    data, human = w.read(w.OUT/'review-data.json'), w.read(w.OUT/'review-overrides.v1.json')
+    raw = {p['source_part']:p for m in w.read(w.ENRICH)['models'].values() for p in m['parts']}
+    owners = reduce.effective_part_targets(raw, data, human, [], evidence)
+    expected = {frozenset(f'7316:part:{n}' for n in run[:2]):
+                {f'7316:part:{n}' for n in range(run[8],run[9]+1)} for run in RUNS}
+    seen = set()
+    for a in shared:
+        included = a['included_endpoint_source_parts']; excluded = a['excluded_diagnostic_source_parts']
+        ends = frozenset(included); members = set(a['source_parts'])
+        if (ends not in expected or ends in seen or set(excluded)!=expected[ends]
+            or len(included)!=2 or len(excluded)!=17 or len(a['source_parts'])!=19
+            or members != ends | set(excluded) or a['set']!='7316'
+            or a['canonical_part']!='78c13' or a['canonical_color_id']!='135'
+            or a['rule']!=RULE or a['production_target']!=TARGET
+            or a['production_authorized'] is not False
+            or any(owners[p]!=TARGET for p in included)
+            or any(owners[p] is not None for p in excluded)
+            or human['assembly_decisions']['7316:source-assembly:1']['choice']!='SECONDARY_UNIT'
+            or any(human['assembly_decisions']['7316:source-assembly:'+n]['choice']!='SOURCE_ARTIFACT' for n in ['9','14'])
+            or not a.get('scope_resolution') or not a.get('verified_native_signature')):
+            raise ValueError('integral hose allocation must retain evidenced endpoints, artifacts and accepted ownership')
+        seen.add(ends)
+    if seen != set(expected):
+        raise ValueError('integral hose allocation must cover both exact inventory slots')
+
+
+def manifest_allocation_scope(allocation, included_ids):
+    if set(allocation['source_parts']) <= included_ids:
+        return 'OWNED_BY_TARGET'
+    if (allocation.get('scope_status')=='SHARED_INTEGRAL_ALLOCATION'
+        and set(allocation['included_endpoint_source_parts']) <= included_ids
+        and not set(allocation['excluded_diagnostic_source_parts']) & included_ids):
+        return 'SHARED_INTEGRAL_ALLOCATION'
+    return 'UNRESOLVED_SPLIT_SCOPE'
+
+
+def validated_production_gates(evidence):
+    """Later gates preserve source contributors and never confer production use."""
+    allocations = materialized_allocations(evidence)
+    gates = evidence.get('production_gates', [])
+    if len({g['id'] for g in gates}) != len(gates):
+        raise ValueError('duplicate production gate')
+    for gate in gates:
+        flex_slots = {('7316','78c13'):None, ('4950','30104'):{'4950:part:180'},
+                      ('4970','30104'):{'4970:part:231'}}
+        flex_key = (gate['set'],gate['canonical_part'])
+        members = {p for a in allocations if a['set']==gate['set'] and
+                   a['canonical_part']==gate['canonical_part'] for p in a['source_parts']}
+        if (gate['classification']!='BLOCKING_LATER' or gate['status']!='OPEN'
+            or gate['production_authorized'] is not False or not members
+            or set(gate['source_parts'])!=members or len(gate['source_parts'])!=len(members)
+            or (gate.get('kind','GEOMETRY')=='GEOMETRY' and gate['canonical_mesh_available'] is not False)
+            or gate.get('kind','GEOMETRY') not in {'GEOMETRY','FLEX_POSE'}
+            or (gate.get('kind')=='FLEX_POSE' and (gate['canonical_mesh_available'] is not True
+                or not gate.get('mesh_authority') or flex_key not in flex_slots
+                or gate['id']!='PRODUCTION_FLEX_POSE_OPEN_'+gate['set']+'_'+gate['canonical_part']
+                or (flex_slots.get(flex_key) is not None and set(gate['source_parts'])!=flex_slots[flex_key])))
+            or gate['fit_pose']!='OPEN'
+            or gate['appearance']!='OPEN' or not gate['required_evidence']):
+            raise ValueError('production geometry gate must retain exact correspondence and open acceptance requirements')
+    return gates
+
+
 def validated_whole_progress(evidence, part_rows, overrides):
     """Whole allocations complement immutable older partial proofs, not answers."""
     allocations = {a['id']:a for a in materialized_allocations(evidence)}
@@ -746,8 +918,8 @@ def validated_whole_progress(evidence, part_rows, overrides):
 def whole_target_coverage(evidence, data, overrides):
     """Coverage only; unresolved off-target contributors remain in research."""
     rows = {p['id']:p for p in data['part_cases']}
-    result = {}
-    partial = {p['case_id']:set(p['source_parts']) for p in evidence.get('partial_part_correspondences', [])}
+    partial = {p['case_id']:set(p['source_parts']) for p in validated_partial_progress(evidence, rows, overrides)}
+    result = {cid:set(members) for cid,members in partial.items()}
     for record in validated_whole_progress(evidence, rows, overrides):
         result[record['case_id']] = set(record['source_parts']) | partial.get(record['case_id'],set())
     for record in validated_instruction_progress(evidence, rows, overrides):
@@ -756,8 +928,33 @@ def whole_target_coverage(evidence, data, overrides):
     return result
 
 
+def validated_partial_progress(evidence, rows, overrides):
+    """Use the same partial-proof requirements for application and coverage."""
+    full_ids = {record['case_id'] for record in evidence['part_resolutions']}
+    allocations = {a['id']:a for a in materialized_allocations(evidence)}
+    for record in evidence.get('partial_part_correspondences', []):
+        cid = record['case_id'];members = set(record['source_parts']);original = set(rows[cid]['source_parts'])
+        if cid in overrides['part_decisions'] or cid in full_ids or not members or not members < original:
+            raise ValueError('partial correspondence must leave a case open and preserve human decisions')
+        if set(record['remaining_source_parts']) != original - members:
+            raise ValueError('partial correspondence changed remaining membership')
+        if record.get('evidence_kind') == 'EXACT_CATALOG_INVENTORY_SUBSET':
+            proofs = record.get('inventory_proof', [])
+            if {p['set'] for p in proofs} != {p.split(':')[0] for p in members} or any(
+                    not p.get('official_quantity') or p['official_quantity'] != p['all_source_quantity'] for p in proofs):
+                raise ValueError('partial catalog correspondence requires exact full-set inventory budgets')
+        else:
+            covered = {p for aid in record['composite_allocation_ids'] for p in allocations[aid]['source_parts']}
+            if not members <= covered or any(allocations[aid]['scope_status'] != 'OWNED_BY_TARGET' for aid in record['composite_allocation_ids']):
+                raise ValueError('partial correspondence requires complete owned run allocations')
+        yield record
+
+
 def validated_instruction_progress(evidence, rows, overrides):
     """Add instruction-bound contributors without replacing earlier case proofs."""
+    validate_shared_integral_allocations(evidence)
+    from t084_grabber_pair_evidence import validate_allocations as validate_grabber_pairs
+    paired_ids = validate_grabber_pairs(evidence)
     allocations = {a['id']:a for a in materialized_allocations(evidence)}
     composite_members = {p for a in allocations.values() for p in a['source_parts']}
     previous = {p for field in ['part_resolutions','partial_part_correspondences','whole_part_correspondences']
@@ -774,7 +971,10 @@ def validated_instruction_progress(evidence, rows, overrides):
             aid = assignment.get('allocation_id')
             if aid:
                 a = allocations[aid]
-                if pid not in a['source_parts'] or a.get('scope_status') not in {'OWNED_BY_TARGET','OUTSIDE_CURRENT_TARGET'} or a['canonical_quantity'] != 1 or a['official_quantity'] != 1 or a['source_quantity'] != len(set(a['source_parts'])) or (a['canonical_part'],a['canonical_color_id']) != (assignment['canonical_part'],assignment['canonical_color_id']):
+                if a.get('scope_status')=='SHARED_INTEGRAL_ALLOCATION' and pid not in a['included_endpoint_source_parts']:
+                    raise ValueError('excluded diagnostic hose body cannot become target identity assignment')
+                expected_quantity = 2 if aid in paired_ids else 1
+                if pid not in a['source_parts'] or a.get('scope_status') not in {'OWNED_BY_TARGET','OUTSIDE_CURRENT_TARGET','SHARED_INTEGRAL_ALLOCATION'} or a['canonical_quantity'] != expected_quantity or a['official_quantity'] != expected_quantity or a['source_quantity'] != len(set(a['source_parts'])) or (a['canonical_part'],a['canonical_color_id']) != (assignment['canonical_part'],assignment['canonical_color_id']):
                     raise ValueError('instruction proxy must retain one exact inventory allocation')
             else:
                 proof = assignment['inventory_proof']
@@ -829,25 +1029,10 @@ def apply(enriched, data, overrides):
             if record.get('required_appearance_correction'):
                 source[pid]['required_appearance_correction'] = record['required_appearance_correction']
         applied.append("research:" + cid)
-    full_ids = {r['case_id'] for r in evidence['part_resolutions']}
-    allocations = {a['id']: a for a in materialized_allocations(evidence)}
-    for record in evidence.get('partial_part_correspondences', []):
+    allocations = {a['id']:a for a in materialized_allocations(evidence)}
+    for record in validated_partial_progress(evidence, part_rows, overrides):
         cid = record['case_id']
         members = set(record['source_parts'])
-        original = set(part_rows[cid]['source_parts'])
-        if cid in overrides['part_decisions'] or cid in full_ids or not members or not members < original:
-            raise ValueError('partial correspondence must leave a case open and preserve human decisions')
-        if set(record['remaining_source_parts']) != original - members:
-            raise ValueError('partial correspondence changed remaining membership')
-        if record.get('evidence_kind') == 'EXACT_CATALOG_INVENTORY_SUBSET':
-            proofs = record.get('inventory_proof', [])
-            if {p['set'] for p in proofs} != {p.split(':')[0] for p in members} or any(
-                    not p.get('official_quantity') or p['official_quantity'] != p['all_source_quantity'] for p in proofs):
-                raise ValueError('partial catalog correspondence requires exact full-set inventory budgets')
-        else:
-            covered = {p for aid in record['composite_allocation_ids'] for p in allocations[aid]['source_parts']}
-            if not members <= covered or any(allocations[aid]['scope_status'] != 'OWNED_BY_TARGET' for aid in record['composite_allocation_ids']):
-                raise ValueError('partial correspondence requires complete owned run allocations')
         for pid in members:
             source[pid].update({'canonical_identity': canonical_for(record, pid),
                                 'substitution_decision': record['choice'],

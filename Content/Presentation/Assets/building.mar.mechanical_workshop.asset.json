@@ -1,0 +1,471 @@
+{
+  "stableId": "building.mar.mechanical_workshop",
+  "variant": "ground",
+  "fileId": "building.mar.mechanical_workshop",
+  "decorations": 8,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Механічна майстерня",
+  "faction": "Martians",
+  "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+  "sourceClassification": "COMPOSITE-ADAPTATION",
+  "sourceSets": [
+    "7313",
+    "7314",
+    "7316"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7313",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4160158.pdf",
+          "pageCount": 36,
+          "sha256": "e5a0f3b97a57b747049314bd220a804419e5fa14bce75fa6eaa15fdbdd347b6b"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-14",
+          "evidence": "Low broad blue/gray wedge craft with a closed tapered canopy over Centauri, visible hoses, one long left dish cannon and one much shorter right emitter."
+        },
+        {
+          "pages": "15-23",
+          "evidence": "Separate slim twin-foot lower chassis with a central dock, paired outer fan pods and one thin orange-tipped side lance on each pod; the complete wedge craft docks above it."
+        },
+        {
+          "pages": "24-28",
+          "evidence": "Two independent low ground support/emitter devices are built and shown beside the complete Protector; they are not part of its body."
+        },
+        {
+          "pages": "29-33",
+          "evidence": "Page 29 shows the complete assembled walker. Pages 30-33 explicitly hand-separate and relocate the upper craft, fan pods and lower-body modules into a low flight configuration; those steps are mechanism evidence, not final walker-appearance authority."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p29 and completed-product photography",
+        "rear": "PARTIAL p29-33",
+        "leftRight": "VERIFIED p2-33",
+        "top": "VERIFIED p2-33",
+        "threeQuarter": "VERIFIED p1, p29 and completed-product photography",
+        "undersideInterior": "VERIFIED p2-28 staged modules",
+        "mechanism": "VERIFIED p30-33 hand-separated biped-to-craft reconfiguration; continuous connected motion and planted control action remain missing"
+      },
+      "findings": [
+        "The completed Protector is a modular tall biped whose entire upper body is a low broad removable wedge craft with a closed smoke canopy and visible Centauri, not an empty spherical robot torso.",
+        "Its upper weapons are not mirrored: viewer-left carries one long cannon ending in a large black dish with an orange center, while viewer-right carries one much shorter small emitter close to the wedge edge.",
+        "The lower crossbar carries two separate fan pods and two long thin orange-tipped side lances above slim legs and flat wedge feet; these parts are not duplicate top cannons or humanoid arms.",
+        "The alternate low craft is made by hand-separating and relocating major modules, so the source proves both silhouettes but not a continuous in-game planted transformation."
+      ],
+      "openGaps": [
+        "The canonical Martian palette, anti-heavy control action and credible continuous mobile-to-planted transition require an explicit adaptation contract; the source's blue/gray paint and hand-separated rebuild do not decide them."
+      ]
+    },
+    {
+      "setId": "7314",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4130809.pdf",
+          "pageCount": 36,
+          "sha256": "abf11efeeee9e07076b6592c1aa726e786491eb99efc1bd55330f35991540ea9"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-16",
+          "evidence": "Broad red/gray upper craft with open central cockpit, long asymmetric drill/lance and claw arms, wrist hoses and rear equipment."
+        },
+        {
+          "pages": "17-25",
+          "evidence": "Separate two-leg lower chassis with broad feet; upper craft docks above it to form the Recon-Mech."
+        },
+        {
+          "pages": "26-28",
+          "evidence": "Tall rear pressure tank attaches behind the cockpit and between the upper modules."
+        },
+        {
+          "pages": "29-33",
+          "evidence": "Final photography and explicit hand-separated flight conversion: lower body detaches, rotates and reconnects behind the upper craft."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p25-33",
+        "rear": "VERIFIED p25-33",
+        "leftRight": "VERIFIED p2-33",
+        "top": "VERIFIED p2-33",
+        "threeQuarter": "VERIFIED p1 and p25-33",
+        "undersideInterior": "VERIFIED p2-28 staged modules",
+        "mechanism": "VERIFIED p30-33 mech-to-flight reconfiguration and articulated arms; gait, detection and anti-air cycle remain missing"
+      },
+      "findings": [
+        "Recon-Mech is a tall biped carrying a broad aircraft-like upper body, not a narrow sensor tower with weaponry as a minor detail.",
+        "Its two arms are strongly asymmetric: one ends in a long drill/lance and the other in a large black claw, with visible hoses feeding both sides.",
+        "The tall rear pressure tank and detachable lower body remain recognizable when the legs are reattached behind the cockpit for the flight configuration."
+      ],
+      "openGaps": [
+        "The source proves modular flight conversion but not a continuous transform, walking gait, scanner grammar or anti-air tracking path; those canonical functions need a source-respecting production contract."
+      ]
+    },
+    {
+      "setId": "7316",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4130811.pdf",
+          "pageCount": 60,
+          "sha256": "52a46d869464d848dddd6012b6357b5ec7bed85003b7e87cb73b50412fb2c07d"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-16",
+          "evidence": "Forward tan/orange Excavation Searcher module with long drill, paired claws and separately built planted tool/leg assemblies."
+        },
+        {
+          "pages": "17-30",
+          "evidence": "Large irregular rear body, multiple spaced legs and tall articulated crane assemble, then dock to the forward module."
+        },
+        {
+          "pages": "31-33",
+          "evidence": "Independent low material sled/container builds and docks beneath the complete Searcher."
+        },
+        {
+          "pages": "34-57",
+          "evidence": "Separate dark excavation support rig with arches, hoses and human operator; useful opposition/industrial evidence, not direct Martian Searcher geometry."
+        },
+        {
+          "pages": "58-59",
+          "evidence": "Cross-set alternate humanoid rebuild; not a demonstrated primary Searcher transformation."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p1 and p27-33",
+        "rear": "PARTIAL p27-33",
+        "leftRight": "VERIFIED p2-33",
+        "top": "VERIFIED p2-33",
+        "threeQuarter": "VERIFIED p1 and p27-33",
+        "undersideInterior": "VERIFIED p2-33 staged modules and sled",
+        "mechanism": "PARTIAL p28-33 crane/claws/module docking; no primary gait, siege cycle or full material route"
+      },
+      "findings": [
+        "The Martian Excavation Searcher is a huge low many-legged machine assembled from visibly separate forward tool, rear processing/crane and underslung sled modules.",
+        "A long drill, paired orange claws and tall crane create three different working directions around the irregular body instead of one humanoid front.",
+        "The low sled demonstrates material handling beneath the chassis, while the separate dark rig and final humanoid rebuild must not be mistaken for the primary Martian silhouette."
+      ],
+      "openGaps": [
+        "The manual does not provide a walking gait, supported siege contact sequence, complete crane-to-processor route or game's manipulation attack; these require later semantic and motion contracts."
+      ]
+    }
+  ],
+  "designVersion": "dd729d71b975d1aeb3531c7035eb2953d5217cf2224dda1b572b24b5472f2879",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "cf9a92ba07891f7123ce175a7bdc62293fe07b9437ac25ecd9a41019fc7de701",
+  "sourceBlend": "ArtSource/M85/building.mar.mechanical_workshop/building.mar.mechanical_workshop.blend",
+  "parts": 329,
+  "moulds": [
+    "3003",
+    "3005",
+    "3031",
+    "3034",
+    "3035",
+    "3039",
+    "3040b",
+    "3062b",
+    "3068b",
+    "3070b",
+    "32062",
+    "3700",
+    "3702",
+    "3703",
+    "3713",
+    "3894",
+    "3937",
+    "3938",
+    "3941",
+    "3957a",
+    "3960",
+    "4032a",
+    "4070",
+    "4476",
+    "4589",
+    "4864b",
+    "4873",
+    "6019",
+    "6141"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 326990,
+      "drawSurfaces": 28,
+      "parts": 329,
+      "coincidentFacesRemoved": 19392,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 227604,
+      "drawSurfaces": 28,
+      "parts": 329,
+      "coincidentFacesRemoved": 4050,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 91073,
+      "drawSurfaces": 22,
+      "parts": 321,
+      "coincidentFacesRemoved": 2283,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 8
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -7.039999485015869,
+        -6.079999923706055,
+        -0.19200000166893005
+      ],
+      "max": [
+        7.325969219207764,
+        3.423999786376953,
+        5.343999862670898
+      ]
+    },
+    "Combat": {
+      "min": [
+        -7.039999485015869,
+        -6.079999923706055,
+        -0.19200000166893005
+      ],
+      "max": [
+        7.325969219207764,
+        3.423999786376953,
+        5.343999862670898
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -7.039999485015869,
+        -6.079999923706055,
+        -0.19200000166893005
+      ],
+      "max": [
+        7.325969219207764,
+        3.423999786376953,
+        5.354469299316406
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "1111111",
+    "1111111",
+    "1111111",
+    "1111111",
+    "1111111",
+    "1111111"
+  ],
+  "productionExit": {
+    "width": 5,
+    "depth": 5,
+    "largestFootprint": "Huge"
+  },
+  "root": "Asset_MechanicalWorkshop",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_WorkshopArmLeft": {
+      "position": [
+        -15,
+        2,
+        10
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_WorkshopArmLeftElbow": {
+      "position": [
+        -8.106345728914544,
+        2,
+        11.215537243668512
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 6,
+      "parent": "Pivot_WorkshopArmLeft"
+    },
+    "Pivot_WorkshopArmRight": {
+      "position": [
+        15,
+        -5,
+        12
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_WorkshopArmRightElbow": {
+      "position": [
+        21.893654271085456,
+        -5,
+        13.215537243668512
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 6,
+      "parent": "Pivot_WorkshopArmRight"
+    },
+    "Pivot_WorkshopCrane": {
+      "position": [
+        8,
+        -14,
+        16
+      ],
+      "axis": "Z",
+      "mode": "translate",
+      "amplitude": 0.8,
+      "period": 7,
+      "parent": "fixed"
+    }
+  },
+  "sockets": {
+    "Socket_Lamp": [
+      14,
+      3.75,
+      12.7
+    ],
+    "Socket_ModuleStage": [
+      -17,
+      -10,
+      4
+    ],
+    "Socket_Service": [
+      0,
+      -2,
+      1
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      18
+    ],
+    "Socket_ProductionExit": [
+      0.0,
+      18.75,
+      0
+    ],
+    "Socket_AudioOperations": [
+      -15,
+      2,
+      10
+    ]
+  },
+  "notes": [
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Simulation/ProductionSystem.cs",
+      "fields": "Production.Count/SpawnBlocked; ProductionQueueItem.TotalTicks/RemainingTicks/RapidFabricationUsed",
+      "use": "Object-specific assembly/release; no extra production time.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Одна рука робить невеликий self-check над rack; crane перевіряє порожній гак і стоїть. Асиметрія руху відрізняє workshop від human paired rails.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Одна рука робить невеликий self-check над rack; crane перевіряє порожній гак і стоїть. Асиметрія руху відрізняє workshop від human paired rails.",
+    "working": "Коротка ліва рука тримає mounting block, довга права підносить tank/tool; crane опускає leg assembly на jig. Кожний pin має parent/load path, flexible hose проходить з slack позаду elbow. Decorative chassis не ходить до authoritative production completion.",
+    "disabled": "Пауза на current assembly phase, arms не стають перешкодою через presentation collision. Blocked spawn — окремий held-machine cue.",
+    "damaged": "Відколюється pressure rack, destruction unequal arms осідають до своїх опор; no extra produced unit.",
+    "destroyed": "Відколюється pressure rack, destruction unequal arms осідають до своїх опор; no extra produced unit."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.mar.mechanical_workshop",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_martians_mechanical_workshop.png",
+      "sha256": "f51f84f15fd35bee5b526ff376494689c1b5e844c2dad3c18187ae2ba4d7c9b6",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C60",
+      "name": "Mechanical Workshop",
+      "faction": "Martians",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Всі шість canonical Martian ground vehicles; не Worker або Aero Skiff producer.",
+  "constraints": "Позначити service-позицію без обіцянки factory repair gameplay. Найбільша stance/exit-fit перевірка T086.",
+  "mechanismDescription": "Коротка ліва рука тримає mounting block, довга права підносить tank/tool; crane опускає leg assembly на jig. Кожний pin має parent/load path, flexible hose проходить з slack позаду elbow. Decorative chassis не ходить до authoritative production completion.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {},
+  "assetVersion": "ee18c2ee949eb497f812e1595f577351a7038d6013f265db1c9fc20888ad3b3e",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.mar.mechanical_workshop/building.mar.mechanical_workshop.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "ee18c2ee949eb497f812e1595f577351a7038d6013f265db1c9fc20888ad3b3e",
+    "limitations": []
+  }
+}

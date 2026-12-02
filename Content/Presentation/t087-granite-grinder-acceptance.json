@@ -1,0 +1,36 @@
+{
+  "schema": "t087-director-acceptance.v1",
+  "status": "T087 PRESENTATION ACCEPTED",
+  "key": "4940:unit.rock_raiders.granite_grinder",
+  "presentationVersion": "11856dacfb13fc9af29746a77329fd8563649fcca02ea929c1342e441ded84a3",
+  "presentationBuild": "a1c2dbc2-df67-49e9-b142-3ebb4fd8e833",
+  "sourceSha256": {
+    "GodotClient/Scripts/Presentation/T087ProductionView.cs": "fc881af5829e5004fe7c7bf5208aeed27ddaf596cf3531e9d995476d06edab4e",
+    "GodotClient/Scripts/Presentation/UnitViewManager.cs": "497e7587ec44a6f91da94680ecb85df8992584306ae9ebcbffd6509a846055e5",
+    "GodotClient/Scripts/Client/T087BatchReview.cs": "cf4a79c6042e2d682ef8e4ef725460ef0393de1925fa2a30971d75344e12f395",
+    "GodotClient/Scripts/Client/T087BatchChecks.cs": "1d3fddd1cceb7f39b8068f4917b3bbfbeb3cf9a136cd7db8cfe9692ecd2e8192",
+    "GodotClient/Scripts/Client/RtsCompositionRoot.cs": "a2a21236c996e8e68cde6c20adb302e0f24f93f6a38b336f62ef77f022856419",
+    "GodotClient/Scripts/Presentation/PresentationAnimationDriver.cs": "9f381745fd6b9aa20f354d09f590e17ef1411adee13d8dc2c7e29d3bc2621716",
+    "GodotClient/Assets/T084Batch/t087-bindings.json": "626840a0fa261c03890cf2406a3520b0d6ed555ecbc326bcaadb56f1e56c5003",
+    "GodotClient/Scripts/Presentation/T087MotionPrimitives.cs": "7b7b8daf803bd96dbcfe06e0c229a4bc0835f3212be50dfd8037f9866daa7482",
+    "GodotClient/Assets/T084Batch/t087-review-scope.json": "f4a8b0d8f7638485b52265f320962cd6b4abc32f2a74b66f492c582e9cb6ba4d"
+  },
+  "exportAssemblySha256": "47601fa4561caa777a16e78c6d7582292bbdd7197c44d83de1b7953659ad90e2",
+  "geometryAcceptance": "UNCHANGED",
+  "receipt": {
+    "scope": "T087:4940:unit.rock_raiders.granite_grinder",
+    "presentationRevision": "director-followup-v5",
+    "presentationBuild": "a1c2dbc2-df67-49e9-b142-3ebb4fd8e833",
+    "geometrySha256": "5d914a634d622e3bfd274bb7d923b18018de32fc50004f276d47c3194bf92ce0",
+    "bindingSha256": "626840A0FA261C03890CF2406A3520B0D6ED555ECBC326BCAADB56F1E56C5003",
+    "decision": "ACCEPT",
+    "comment": "",
+    "utc": "2026-10-12T13:04:16.7481200Z",
+    "zoom": 24,
+    "lampPreview": 0,
+    "toolPreview": false,
+    "geometryAcceptance": "UNCHANGED"
+  },
+  "journalSha256": "49019af403850295831a09c86995064317e9d25cc70504442e72b826cf6d7555",
+  "additionalChatAuthority": "4940 — добре, а 7302 не бачив в огляді"
+}

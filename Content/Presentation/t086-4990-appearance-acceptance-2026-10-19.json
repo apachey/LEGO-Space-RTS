@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "stableId": "building.rock_raiders.hq",
+  "status": "DIRECTOR_ACCEPTED_APPEARANCE_ONLY",
+  "sourceSelection": "CLOSED_RETAIL_4990",
+  "assetVersion": "d23e3c78cf0cb2466d49de2235b460a90401627f5df45d193e4fb6effd216846",
+  "glbSha256": "c447d022ef36d1bfbfd58a6ab7a86cfe997bcb5975cfab7ebbd00c588d5107ba",
+  "reviewRuntimeSha256": "ddcf9baaf49105c56c639c0ae973f89ab7062eca9344ce3103d8609f226bb5f2",
+  "provenance": {
+    "type": "EXISTING_HUMAN_GODOT_RECEIPTS_AND_EXPLICIT_DIRECTOR_CHAT",
+    "journal": "Artifacts/T086-4990-Reconstruction-2026-10-18/director-4990-reconstruction.jsonl",
+    "journalSha256": "64ef4c439853a58fa8c7b608bf93b7bf0b1f750358c4d20bcc5650947d524385",
+    "receiptCount": 3,
+    "receiptUtc": [
+      "2026-10-18T23:43:02",
+      "2026-10-18T23:43:43",
+      "2026-10-18T23:43:46"
+    ],
+    "latestReceipt": {
+      "acceptedScaleUnitVisible": true,
+      "animationAccepted": false,
+      "aspect": "APPEARANCE_ONLY",
+      "assetVersion": "d23e3c78cf0cb2466d49de2235b460a90401627f5df45d193e4fb6effd216846",
+      "comment": "",
+      "decision": "ACCEPT_APPEARANCE_ONLY",
+      "footprintOverlay": true,
+      "fullT086Accepted": false,
+      "glbSha256": "c447d022ef36d1bfbfd58a6ab7a86cfe997bcb5975cfab7ebbd00c588d5107ba",
+      "lod": "Close",
+      "manufacturabilityCertified": false,
+      "normalGameIntegration": false,
+      "origin": "HUMAN_GODOT_4990_RECONSTRUCTION",
+      "outlineM7": true,
+      "pitch": 24.465487074852,
+      "referenceIndex": 0,
+      "reviewRuntimeSha256": "ddcf9baaf49105c56c639c0ae973f89ab7062eca9344ce3103d8609f226bb5f2",
+      "rightsAccepted": false,
+      "sourceFidelityStatus": "RECONSTRUCTION_IN_PROGRESS_NOT_FULL_FIDELITY",
+      "sourceKey": "retail4990-reconstructed",
+      "stableId": "building.rock_raiders.hq",
+      "utc": "2026-10-18T23:43:46",
+      "viewKey": "24",
+      "yaw": 128.957522898912
+    },
+    "directorChatQuote": "затвердив",
+    "chatRecordedDate": "2026-10-19",
+    "chatSource": "User instruction in current T075 continuation conversation; no exact message timestamp supplied"
+  },
+  "appearanceFrozen": true,
+  "fullT086Accepted": false,
+  "manufacturabilityCertified": false,
+  "rightsAccepted": false,
+  "normalGameIntegration": false,
+  "technicalBacklog": {
+    "baseplateDecoration": "OPEN_EXACT_30271pr0004_30271px3_UNAVAILABLE",
+    "crewDecorations": "OPEN_THREE_TORSOS_FOUR_FACES",
+    "laser71613": "OPEN_UPSTREAM_30346_30348_NEEDS_WORK",
+    "chainPhysicalThreading": "OPEN_SELECTED_DATUMS_ONLY_VERIFIED",
+    "craneOverhangWorld": "3.616",
+    "sourceDerivativeRights": "PERMISSION_REQUIRED"
+  }
+}

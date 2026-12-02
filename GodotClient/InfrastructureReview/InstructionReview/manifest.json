@@ -1,0 +1,706 @@
+[
+  {
+    "stableId": "building.ast.mb01_eagle_command_base",
+    "variant": "ground",
+    "fileId": "building.ast.mb01_eagle_command_base",
+    "decorations": 0,
+    "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+    "nameUa": "Командна база MB-01 Eagle",
+    "faction": "Astronauts",
+    "constructionApproach": "ADAPTED_LEGO_CONSTRUCTION",
+    "sourceClassification": "OFFICIAL-ADAPTED",
+    "sourceSets": [
+      "7690"
+    ],
+    "sourceEvidence": [
+      {
+        "setId": "7690",
+        "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+        "instructionPdfs": [
+          {
+            "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523177.pdf",
+            "pageCount": 76,
+            "sha256": "42fe89e0b0996a36104423ba2b62964456f09933285ce8c1d692aaa441d6e700"
+          },
+          {
+            "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523179.pdf",
+            "pageCount": 76,
+            "sha256": "f9ae107d1a5b5258c0b9390734fc5ed02a20e58c969cb527423e6090becedcd3"
+          }
+        ],
+        "constructionRanges": [
+          {
+            "pages": "book 1, 3-15",
+            "evidence": "Alien scout craft; supporting opposition evidence."
+          },
+          {
+            "pages": "book 1, 16-49",
+            "evidence": "Compact astronaut drilling/transfer station, pressure tank, hoses and material routes."
+          },
+          {
+            "pages": "book 1, 50-75; book 2, 2-31",
+            "evidence": "Tall open A-frame service gantry, crane/transfer boom and elevated mission modules."
+          },
+          {
+            "pages": "book 2, 32-68",
+            "evidence": "Long white/orange shuttle assembled and suspended within the gantry."
+          },
+          {
+            "pages": "book 2, 69-72",
+            "evidence": "Final base-wide views and explicit crane/transfer interaction."
+          }
+        ],
+        "viewCoverage": {
+          "front": "VERIFIED book 2 p23-72",
+          "rear": "VERIFIED book 2 p26-72",
+          "leftRight": "VERIFIED both books",
+          "top": "VERIFIED book 2 p17-72",
+          "threeQuarter": "VERIFIED covers and book 2 p29-72",
+          "undersideInterior": "VERIFIED staged open gantry and shuttle construction",
+          "mechanism": "VERIFIED book 1 p47-49 and book 2 p23-31 transfer hoses/crane; PARTIAL shuttle service cycle"
+        },
+        "findings": [
+          "MB-01 is an open mission complex dominated by a tall white A-frame gantry rather than an enclosed headquarters block.",
+          "A separate drilling/transfer station, pressure tank and routed hoses make resources and service physically legible.",
+          "The long shuttle hangs inside the gantry with visible overhead and side access, establishing a reusable Command Base, refit and flight-service grammar."
+        ],
+        "openGaps": [
+          "The source combines command, extraction and shuttle service in one playset; the game's Command Base, Refit Hub and Sentinel adaptations still need explicit boundaries between shared modules."
+        ]
+      }
+    ],
+    "designVersion": "a79d6fbff97119d52b527b72bc90de0aae36a299c50d403328328559b45d12eb",
+    "candidateStatus": "CONNECTION_REPAIR_AWAITING_VISUAL_QA",
+    "directorAccepted": false,
+    "globalIntegrationAuthorized": false,
+    "glbSha256": "4475b9d2d2a9843277e6ba8ff696d22bb7ab360838cf2846950ce7af26b17f15",
+    "sourceBlend": "/Users/pavlosidash/Developer/Lego-Space-RTS/Artifacts/T086-Eagle-Connection-Audit-2026-10-13/Versions/cf0a1ada511fe81c104461f8b7caf57f3c053f509cfadbd9edfcf76306f2ff64/building.ast.mb01_eagle_command_base.blend",
+    "parts": 466,
+    "moulds": [
+      "23221k01",
+      "23222",
+      "2357",
+      "2412b",
+      "2420",
+      "2431",
+      "2431pc0",
+      "2432",
+      "2445",
+      "2454b",
+      "2460",
+      "2465",
+      "2466",
+      "2540",
+      "2635",
+      "2639",
+      "2730",
+      "2780",
+      "3003",
+      "3004",
+      "3006",
+      "3007",
+      "3010",
+      "30151a",
+      "30153",
+      "3022",
+      "30236",
+      "3023b",
+      "3030",
+      "3031",
+      "3032",
+      "3034",
+      "3035",
+      "3036",
+      "30374",
+      "30377",
+      "3040b",
+      "30584a",
+      "30585b",
+      "30587",
+      "30588",
+      "30589",
+      "3062b",
+      "3063b",
+      "3068b",
+      "32018",
+      "32034",
+      "32039",
+      "32054",
+      "32123a",
+      "32250",
+      "32316",
+      "32324",
+      "3245b",
+      "32526",
+      "3673",
+      "3679",
+      "3680",
+      "3701",
+      "3703",
+      "3707",
+      "3708",
+      "3709b",
+      "3710",
+      "3738",
+      "3795",
+      "3894",
+      "3937",
+      "3941",
+      "4032a",
+      "4081b",
+      "4085c",
+      "41539",
+      "4162",
+      "41862",
+      "4282",
+      "4285b",
+      "43093",
+      "44237",
+      "4460b",
+      "44676a",
+      "44822",
+      "4519",
+      "45590",
+      "4589",
+      "4740",
+      "4871",
+      "50450",
+      "52501",
+      "58947",
+      "6019",
+      "6087",
+      "6112",
+      "6134",
+      "6141",
+      "6143",
+      "6538b",
+      "6541",
+      "6636",
+      "90258"
+    ],
+    "lods": {
+      "Close": {
+        "triangles": 385703,
+        "drawSurfaces": 17,
+        "parts": 466,
+        "coincidentFacesRemoved": 14,
+        "collapsedReductionSliversRemoved": 0,
+        "duplicateIndexedFacesRemovedBeforeExport": 0
+      },
+      "Combat": {
+        "triangles": 262075,
+        "drawSurfaces": 17,
+        "parts": 466,
+        "coincidentFacesRemoved": 14,
+        "collapsedReductionSliversRemoved": 48,
+        "duplicateIndexedFacesRemovedBeforeExport": 0
+      },
+      "Strategic": {
+        "triangles": 126235,
+        "drawSurfaces": 17,
+        "parts": 466,
+        "coincidentFacesRemoved": 2,
+        "collapsedReductionSliversRemoved": 19,
+        "duplicateIndexedFacesRemovedBeforeExport": 6
+      }
+    },
+    "boundsBlender": {
+      "Close": {
+        "min": [
+          -7.8933916091918945,
+          -7.504000186920166,
+          0.0
+        ],
+        "max": [
+          7.892001628875732,
+          7.199999809265137,
+          10.938883781433105
+        ]
+      },
+      "Combat": {
+        "min": [
+          -7.8933916091918945,
+          -7.504000186920166,
+          0.0
+        ],
+        "max": [
+          7.892001628875732,
+          7.199999809265137,
+          10.938883781433105
+        ]
+      },
+      "Strategic": {
+        "min": [
+          -7.9000773429870605,
+          -7.504000186920166,
+          0.0
+        ],
+        "max": [
+          7.891387939453125,
+          7.199999809265137,
+          10.938883781433105
+        ]
+      }
+    },
+    "studWorldUnits": 0.32,
+    "footprintMask": [
+      "11111111",
+      "11111111",
+      "11111111",
+      "11111111",
+      "11111111",
+      "11111111",
+      "11111111",
+      "11111111"
+    ],
+    "productionExit": {
+      "width": 3,
+      "depth": 3,
+      "largestFootprint": "Small"
+    },
+    "root": "Asset_Mb01EagleCommandBase",
+    "coordinateContract": {
+      "sourceUp": "+Z",
+      "sourceForward": "+Y",
+      "godotUp": "+Y",
+      "godotForward": "-Z",
+      "rootOrigin": "authoritative-footprint-centre",
+      "rootScale": [
+        1,
+        1,
+        1
+      ],
+      "cellWorldUnits": 2
+    },
+    "mechanisms": {
+      "Pivot_CommandArray": {
+        "position": [
+          -8.64999,
+          1.00001,
+          25.6
+        ],
+        "axis": "Z",
+        "mode": "static",
+        "amplitude": 0,
+        "period": 0,
+        "parent": "fixed",
+        "driver": "Static stud-mounted dish; no instructed movable radar mount established for this added assembly."
+      }
+    },
+    "sockets": {
+      "Socket_Selection": [
+        0,
+        0,
+        0
+      ],
+      "Socket_Health": [
+        0,
+        0,
+        28
+      ],
+      "Socket_ResourceReceive": [
+        -19,
+        22.5,
+        2.4
+      ],
+      "Socket_ProductionExit": [
+        0,
+        25,
+        0
+      ],
+      "Socket_Command": [
+        -4,
+        3,
+        22
+      ],
+      "Socket_Lamp": [
+        -12,
+        14,
+        2.0
+      ],
+      "Socket_AudioOperations": [
+        15,
+        3,
+        12
+      ]
+    },
+    "notes": [
+      "Official7690-derived structural witness, independently reconstructed from genuine pinned moulds. ADAPTED, not certified exact official fidelity. Hose/pump layout and ground worker lane adapted; source proxies not imported.",
+      "Director-reported connection repair; original successful candidate preserved byte-for-byte.",
+      "7690 book1 pp47-49 pump; book2 pp23-30 hose/joiner connections. Native 30585b circular bores replace omitted joiner proxies. Adapted placement, not certified exact official reconstruction.",
+      "The extra scanner dish is seated on its vertical stud; no fabricated tilt hinge. No new pump animation or gameplay authority."
+    ],
+    "eventBindings": [
+      {
+        "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+        "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+        "fields": [
+          "ContentType",
+          "Owner",
+          "Position",
+          "Orientation",
+          "BuildingWidth",
+          "BuildingHeight",
+          "IsConstructionSite",
+          "ConstructionProgressBasisPoints",
+          "IsEnergyConsumer",
+          "IsPowered",
+          "HasHealth",
+          "CurrentHitPointsRaw",
+          "MaximumHitPointsRaw",
+          "LastDamageTick",
+          "IsDestroyed",
+          "DestructionProgressBasisPoints",
+          "NonBlockingDebrisTicks",
+          "PersistentDebris"
+        ],
+        "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+      },
+      {
+        "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+        "source": "SimCore/Runtime/Simulation/ProductionSystem.cs",
+        "fields": "Production.Count/SpawnBlocked; ProductionQueueItem.TotalTicks/RemainingTicks/RapidFabricationUsed",
+        "use": "Object-specific assembly/release; no extra production time.",
+        "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+      },
+      {
+        "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+        "source": "SimCore/Runtime/Ecs/Components.cs",
+        "fields": "ResourceReceiver.AcceptedType/PendingHauledAmount; ResourceBank.Type/ProcessedAmount; ResourceCarrier.Type/Amount",
+        "use": "Delivery/process cue only when legal receiver event/state exists; content role alone does not prove runtime receiver registration.",
+        "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+      }
+    ],
+    "states": {
+      "idle": "Короткий рух антени з довгими паузами, насос перевіряє клапан без вигаданої доставки. Один окремий статусний сигнал показує command readiness.",
+      "active": "Готовність / власна операційність показана окремим службовим сигналом. Короткий рух антени з довгими паузами, насос перевіряє клапан без вигаданої доставки. Один окремий статусний сигнал показує command readiness.",
+      "working": "Передавальна стріла працює на власній поперечній осі над приймальним майданчиком. Насос і hose мають реальні attachment points; CommandArray сканує повільно й окремо. Ground Mono Jet виходить із низької смуги, не злітає із декоративного pad.",
+      "disabled": "Командна база не повністю гасне через brownout: припиняються лише авторитетно неопераційні auxiliaries.",
+      "damaged": "Відокремлюються бокові модулі; destruction руйнує A-frame зверху до опор. Уламки зберігають біло-помаранчеве людське читання.",
+      "destroyed": "Відокремлюються бокові модулі; destruction руйнує A-frame зверху до опор. Уламки зберігають біло-помаранчеве людське читання."
+    },
+    "visualReferences": [
+      {
+        "stableId": "building.ast.mb01_eagle_command_base",
+        "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_astronauts_mb01_eagle_command_base_rev3.png",
+        "sha256": "a0abd375208ab8e54d4a0e4047b50294209f8480e8c1e82fdfb962f39e035ab8",
+        "status": "DIRECTOR_ACCEPTED_CORRECTION_CANDIDATE",
+        "origin": "FullV2/generation_manifest.json:revisionCandidates",
+        "code": "C30",
+        "name": "MB-01 Eagle Command Base",
+        "faction": "Astronauts",
+        "priorityPending": false,
+        "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+      }
+    ],
+    "purpose": "Спільний людський штаб, розширення, випуск Expedition Crew і наземного Mono Jet за поточним roster.",
+    "constraints": "Mono Jet = ground monowheel; історичний air-текст не авторитет. Не віддавати весь A-frame Service Hub.",
+    "mechanismDescription": "Передавальна стріла працює на власній поперечній осі над приймальним майданчиком. Насос і hose мають реальні attachment points; CommandArray сканує повільно й окремо. Ground Mono Jet виходить із низької смуги, не злітає із декоративного pad.",
+    "generatorSha256": "ef993224a956061b78adc343d2c79e2ebe8456b46bfa44db4c30340a5240b9b3",
+    "assembliesSha256": "e25a5df5ebb9cd80868ce084d219db256c41db8cf14e58fe9266699c96ef7e8f",
+    "geometrySource": "Pinned LDraw2026-08 moulds with retained per-file licences;58947 uses separately hash-locked installed LEGO Digital Designer CCAL2.0 shape. No accepted or blocked unit assemblies imported.",
+    "socketParents": {},
+    "subassemblies": [
+      {
+        "name": "7690_AFrameAndCommandDeck",
+        "purpose": "Recognizable official white two-level A-frame, orange operator enclosure, black cross rails and technical transfer stand."
+      },
+      {
+        "name": "PneumaticTransferPump",
+        "purpose": "Large black bellows seated in white pump casing; orange corrugated feed terminates in the transfer stand."
+      },
+      {
+        "name": "CommandScanner",
+        "purpose": "Small dish on top-deck bearing; bounded operational scan."
+      }
+    ],
+    "connections": [
+      {
+        "assembly": "7690_AFrameAndCommandDeck",
+        "connection": "Source complete MPD parent matrices; individual genuine moulds. Unrelated vehicles, figures, loose equipment and source hose proxies excluded."
+      },
+      {
+        "assembly": "PneumaticTransferPump",
+        "connection": "Canonical30584a base and30587/30588/30589/23222 concentric placement, source factory axes; no bellows scaling animation."
+      },
+      {
+        "assembly": "CommandScanner",
+        "connection": "Round plate/axle retained; entire building and bellows remain fixed."
+      },
+      {
+        "assembly": "Instruction30585UpperJoiner",
+        "connection": "Native circular bore; bottom seated on existing 3032 platform; upper tiles retained where their studs fit. Pump uses left front mouth; discharge uses rear mouth."
+      },
+      {
+        "assembly": "Instruction30585GroundJoiner",
+        "connection": "Native 3.6-stud-height joiner on 4x4 plate, source documented module. Upper hose enters rear mouth, front mouth remains available at resource interaction point."
+      }
+    ],
+    "mechanicalScenario": {
+      "kind": "static-instruction-repair",
+      "idle": "Static instructed construction; stud-mounted dish has no instructed tilt hinge or scan drive.",
+      "work": "No invented machinery motion; optional operations lights only.",
+      "disabled": "Fixed mechanical geometry; optional separate status lamps."
+    },
+    "exemplarVersion": "eagle-connection-repair-v2",
+    "experimentalPredecessorPreserved": true,
+    "connectionRepair": {
+      "predecessorGlbSha256": "78cb9054131dd043f4c3e22c6803b17d9221af36e2a3be7b399a4935c1d5404b",
+      "removedProxyHousingParts": [
+        "7690_verified_part_50",
+        "7690_verified_part_52",
+        "7690_verified_part_53",
+        "7690_verified_part_54",
+        "7690_verified_part_55",
+        "7690_verified_part_56",
+        "7690_verified_part_57",
+        "7690_verified_part_58",
+        "7690_verified_part_59",
+        "7690_verified_part_60",
+        "7690_verified_part_61",
+        "7690_verified_part_62",
+        "7690_verified_part_63",
+        "7690_verified_part_64",
+        "7690_verified_part_65",
+        "7690_verified_part_66",
+        "7690_verified_part_67",
+        "7690_verified_part_146",
+        "7690_verified_part_147",
+        "7690_verified_part_148",
+        "7690_verified_part_149",
+        "7690_verified_part_150",
+        "7690_verified_part_151",
+        "7690_verified_part_152",
+        "7690_verified_part_153",
+        "7690_verified_part_154",
+        "7690_verified_part_156",
+        "7690_verified_part_157",
+        "7690_verified_part_158",
+        "7690_verified_part_159",
+        "7690_verified_part_160",
+        "7690_verified_part_161",
+        "7690_verified_part_162",
+        "7690_verified_part_163",
+        "7690_verified_part_164",
+        "7690_verified_part_165",
+        "7690_verified_part_166",
+        "7690_verified_part_167",
+        "7690_verified_part_168",
+        "7690_verified_part_169",
+        "7690_verified_part_170",
+        "7690_verified_part_199",
+        "7690_verified_part_200",
+        "7690_verified_part_201",
+        "7690_verified_part_202",
+        "7690_verified_part_203",
+        "7690_verified_part_204",
+        "7690_verified_part_205",
+        "7690_verified_part_228",
+        "7690_verified_part_229",
+        "7690_verified_part_230",
+        "7690_verified_part_231",
+        "7690_verified_part_232",
+        "7690_verified_part_233",
+        "7690_verified_part_234",
+        "7690_verified_part_238",
+        "7690_verified_part_239",
+        "7690_verified_part_240",
+        "7690_verified_part_241",
+        "7690_verified_part_242",
+        "7690_verified_part_243",
+        "7690_verified_part_244"
+      ],
+      "removedUnconnectedTerminalMould": "58947",
+      "pumpRigidTransform": {
+        "rotationZ": 180,
+        "newBaseDatum": [
+          -18,
+          -8.5,
+          6
+        ]
+      },
+      "routesStuds": {
+        "FrameToGroundTerminal_-19": [
+          [
+            -21.65001335145,
+            9,
+            16
+          ],
+          [
+            -21.65001335145,
+            12,
+            16
+          ],
+          [
+            -21,
+            14,
+            15.2
+          ],
+          [
+            -19,
+            16,
+            12.5
+          ],
+          [
+            -19,
+            17,
+            8.5
+          ],
+          [
+            -19,
+            17,
+            5
+          ],
+          [
+            -19,
+            17.7,
+            3.2
+          ],
+          [
+            -19,
+            18.5,
+            2.4
+          ],
+          [
+            -19,
+            19.5,
+            2.4
+          ]
+        ],
+        "FrameToGroundTerminal_9": [
+          [
+            8.34999809265,
+            9,
+            16
+          ],
+          [
+            8.34999809265,
+            12,
+            16
+          ],
+          [
+            10.5,
+            14,
+            15.2
+          ],
+          [
+            14,
+            16,
+            12.5
+          ],
+          [
+            16,
+            17,
+            8.5
+          ],
+          [
+            16,
+            17,
+            5
+          ],
+          [
+            16,
+            17.7,
+            3.2
+          ],
+          [
+            16,
+            18.5,
+            2.4
+          ],
+          [
+            16,
+            19.5,
+            2.4
+          ]
+        ],
+        "PumpFeedAdaptedRoute": [
+          [
+            -18,
+            -7.8,
+            4.4
+          ],
+          [
+            -18,
+            -5,
+            4.4
+          ],
+          [
+            -22,
+            -3,
+            5
+          ],
+          [
+            -21.65001335145,
+            1,
+            12
+          ],
+          [
+            -21.65001335145,
+            3.5,
+            16
+          ],
+          [
+            -21.65001335145,
+            6,
+            16
+          ]
+        ]
+      },
+      "source": "7690",
+      "sourcePages": [
+        "book1:47-49",
+        "book2:23-30"
+      ],
+      "scanner": "Correct vertical stud seating; horizontal dish, no undocumented hinge",
+      "floorCorrection": "Tiles top datum .8 on plate top .4; lamp top datum2.0 on brick top1.6; two2x2 native lamp foundation plates"
+    },
+    "reference": "res://References/building.ast.mb01_eagle_command_base.png",
+    "officialReference": "res://References/official-7690-instruction-details.png",
+    "officialReferenceRotateClockwise": false,
+    "officialReferenceSet": "7690",
+    "officialReferenceLabel": "Офіційна інструкція LEGO7690, сторінки49/73: transfer-станція й А-подібна опора. Адаптація, точна копія не підтверджена.",
+    "primarySource": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523177.pdf",
+    "reviewRuntimeSha256": "d16f16a0e44bc7143c0c1445c94d019a3480d5e9d0435359768a17cbfdf88d12",
+    "renderFilesSha256": {
+      "review.gd": "d16f16a0e44bc7143c0c1445c94d019a3480d5e9d0435359768a17cbfdf88d12",
+      "project.godot": "c78131b38da9b5254c33f3ea3c9a4f3a4078cee217094c492901be5b9a92ffc9",
+      "M7Post.gdshader": "5fcbf993af2985299ef6d08ab4050c11645f695b06d0d52b6bc014902c50ac79",
+      "References/building.ali.resonance_core.png": "b65151800ab401c959ca203ce11ce686cd0912ddbf8c92e0a77144fa2539ea63",
+      "References/official-7690-instruction-details.png": "f89f0be9bc13d0e622de4c05b2a2c64c7cacb2eddd4e0545051e1d2b4bd8cf6a",
+      "References/official-7690-instruction-details.png.import": "a47388d653ea7237250de1e8d557457b1e3bde77e626546886d3cc24c9e066df",
+      "References/official-4990.png": "425aeed19aa055ba20d1af395ea3459aa8dd00e0937b89c866145eb79fc9f007",
+      "References/official-7690.png": "4ecf02041a32a38aee66671b6a0abd3a53e21c708b89178e185d20b67ab01ee8",
+      "References/official-7691.jpg": "a017f84176368ccca35a8ae8893364a14b9072804ef182a2652f8e116a51b66b",
+      "References/official-7691.jpg.import": "d845e70af037adaf6d436cfc6b401c92ddb59c5bdb834ed69b476142a989e45e",
+      "References/official-7690.png.import": "81c032ef0e8b453d2d73c13d8056528d55b9caffce4bdc79b21d6a4412dd2975",
+      "References/building.rock_raiders.ore_processing_plant.png.import": "27d613483c5c13cb270f4387a63d3a36f80acf9e98c3ff68fa71fb694d73cd05",
+      "References/building.rock_raiders.ore_processing_plant.png": "f1e7857909bb9b689c70e5038b4e69eb9a0c93584543c7eaf1bb38107a142aa8",
+      "References/building.ast.mb01_eagle_command_base.png": "a0abd375208ab8e54d4a0e4047b50294209f8480e8c1e82fdfb962f39e035ab8",
+      "References/official-4990.png.import": "4bb192c51cf4100ceb9bd11b8cdb13af0dcd4fd8b0f5371b652fbc920918755e",
+      "References/building.ali.resonance_core.png.import": "bc0078253ae7d1d7058d966d75d28390aff226c1537ffbcae063da67184c3ffd",
+      "References/building.ast.mb01_eagle_command_base.png.import": "fe337f412bb8ce053b205620f6ba0a7a36ee3039c1fc97a1f68bd5f07387a72b"
+    },
+    "instructionSourceUrl": "https://www.lego.com/en-us/service/building-instructions/7690",
+    "instructionPdfUrls": [
+      "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523177.pdf",
+      "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4523179.pdf"
+    ],
+    "glb": "res://Models/building.ast.mb01_eagle_command_base.connection-v2.glb",
+    "ready": true,
+    "reviewStatus": "COMPLETE_CONNECTION_REPAIR_CANDIDATE_NOT_DIRECTOR_ACCEPTED",
+    "qualityNote": "Виправлення повідомлених перетинів. Попередню успішну Base збережено окремо; ця версія потребує власного візуального рішення.",
+    "preservedAssetVersion": "c927d21059a2822b4f8638e8ef65a641e1d191616f5842a770bbec68a4e31896",
+    "predecessorGlbSha256": "78cb9054131dd043f4c3e22c6803b17d9221af36e2a3be7b399a4935c1d5404b",
+    "alternate": null,
+    "reviewFilesSha256": {
+      "baseline_review.gd": "d16f16a0e44bc7143c0c1445c94d019a3480d5e9d0435359768a17cbfdf88d12",
+      "review.gd": "4df5b3ce5617a791d8220504b484beaa6a1574ed1758e17ae9b8ada04d3dc0e7",
+      "project.godot": "c78131b38da9b5254c33f3ea3c9a4f3a4078cee217094c492901be5b9a92ffc9",
+      "M7Post.gdshader": "5fcbf993af2985299ef6d08ab4050c11645f695b06d0d52b6bc014902c50ac79",
+      "review.tscn": "1d21b178356de57d07fbc03d5d9952937f21071ebeb930d34b89fc7bc6717d07"
+    },
+    "version": "cf0a1ada511fe81c104461f8b7caf57f3c053f509cfadbd9edfcf76306f2ff64",
+    "reviewVersion": "d37507fdc8f27fa93c80e324b742e8560ce1615e9d8dc679d360cab5424d04e3"
+  }
+]

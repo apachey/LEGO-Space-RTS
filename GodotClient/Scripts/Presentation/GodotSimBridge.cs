@@ -19,6 +19,13 @@ public partial class GodotSimBridge : Node
     public double LastPathfindingMs { get; private set; }
     public ulong GameplayContentHash { get; private set; }
     public bool SimulationPaused { get; set; }
+    // Optional local scenario hooks run at simulation boundaries, never render cadence.
+    public event Action<SimulationWorld>? BeforeSimulationTick;
+    public event Action<SimulationWorld>? AfterSimulationTick;
+    public event Action<CommandEnvelope>? CommandQueued;
+    public bool ValidatePlayerCommands { get; set; }
+    public event Action<CommandEnvelope, NetworkCommandRejection>? CommandRejected;
+    public byte PresentationViewerPlayer { get; set; }
 
     public void Configure(SimulationWorld world, ulong gameplayContentHash)
     {
@@ -33,23 +40,40 @@ public partial class GodotSimBridge : Node
         if (_runner is null || SimulationPaused) return;
         _accumulator += delta;
         int steps = 0;
-        while (_accumulator >= TickSeconds && steps < MaxCatchUpTicks)
+        while (_accumulator >= TickSeconds && steps < MaxCatchUpTicks && !SimulationPaused)
         {
-            Previous = Current;
-            TickProfile profile = _runner.StepOneTickProfiled();
-            LastSimulationMs = profile.TotalTimestampTicks * 1000.0 / Stopwatch.Frequency;
-            LastPathfindingMs = profile.NavigationTimestampTicks * 1000.0 / Stopwatch.Frequency;
-            Current = PresentationSnapshot.Capture(_runner.World, 0);
+            AdvanceOneTick();
             _accumulator -= TickSeconds;
             steps++;
         }
         // Authoritative time is never discarded. Excess remainder stays queued for later frames.
     }
 
-    public void Enqueue(CommandEnvelope command) => World.Commands.Enqueue(command);
+    public void AdvanceOneTick()
+    {
+        if (_runner is null) return;
+        BeforeSimulationTick?.Invoke(World);
+        Previous = Current;
+        TickProfile profile = _runner.StepOneTickProfiled();
+        LastSimulationMs = profile.TotalTimestampTicks * 1000.0 / Stopwatch.Frequency;
+        LastPathfindingMs = profile.NavigationTimestampTicks * 1000.0 / Stopwatch.Frequency;
+        AfterSimulationTick?.Invoke(World);
+        Current = PresentationSnapshot.Capture(World, PresentationViewerPlayer);
+    }
+    public void Enqueue(CommandEnvelope command)
+    {
+        if (ValidatePlayerCommands)
+        {
+            NetworkCommandRejection rejection = ServerCommandValidator.Validate(World, command.PlayerSlot, command);
+            if (rejection != NetworkCommandRejection.None)
+            { CommandRejected?.Invoke(command, rejection); return; }
+        }
+        World.Commands.Enqueue(command);
+        CommandQueued?.Invoke(command);
+    }
     public void RefreshPresentationNow()
     {
-        PresentationSnapshot snapshot = PresentationSnapshot.Capture(World, 0);
+        PresentationSnapshot snapshot = PresentationSnapshot.Capture(World, PresentationViewerPlayer);
         Previous = Current = snapshot;
         _accumulator = 0.0;
     }

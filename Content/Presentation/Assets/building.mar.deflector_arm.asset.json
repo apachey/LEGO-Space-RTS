@@ -1,0 +1,385 @@
+{
+  "stableId": "building.mar.deflector_arm",
+  "variant": "ground",
+  "fileId": "building.mar.deflector_arm",
+  "decorations": 0,
+  "decorationProvenance": "Project-authored surface-only consoles and photovoltaic grids; not official authenticated prints",
+  "nameUa": "Відхиляльна рука",
+  "faction": "Martians",
+  "constructionApproach": "ORIGINAL_LEGO_CONSTRUCTION",
+  "sourceClassification": "NEW GAME CONTENT",
+  "sourceSets": [
+    "7313",
+    "7316"
+  ],
+  "sourceEvidence": [
+    {
+      "setId": "7313",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4160158.pdf",
+          "pageCount": 36,
+          "sha256": "e5a0f3b97a57b747049314bd220a804419e5fa14bce75fa6eaa15fdbdd347b6b"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-14",
+          "evidence": "Low broad blue/gray wedge craft with a closed tapered canopy over Centauri, visible hoses, one long left dish cannon and one much shorter right emitter."
+        },
+        {
+          "pages": "15-23",
+          "evidence": "Separate slim twin-foot lower chassis with a central dock, paired outer fan pods and one thin orange-tipped side lance on each pod; the complete wedge craft docks above it."
+        },
+        {
+          "pages": "24-28",
+          "evidence": "Two independent low ground support/emitter devices are built and shown beside the complete Protector; they are not part of its body."
+        },
+        {
+          "pages": "29-33",
+          "evidence": "Page 29 shows the complete assembled walker. Pages 30-33 explicitly hand-separate and relocate the upper craft, fan pods and lower-body modules into a low flight configuration; those steps are mechanism evidence, not final walker-appearance authority."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p29 and completed-product photography",
+        "rear": "PARTIAL p29-33",
+        "leftRight": "VERIFIED p2-33",
+        "top": "VERIFIED p2-33",
+        "threeQuarter": "VERIFIED p1, p29 and completed-product photography",
+        "undersideInterior": "VERIFIED p2-28 staged modules",
+        "mechanism": "VERIFIED p30-33 hand-separated biped-to-craft reconfiguration; continuous connected motion and planted control action remain missing"
+      },
+      "findings": [
+        "The completed Protector is a modular tall biped whose entire upper body is a low broad removable wedge craft with a closed smoke canopy and visible Centauri, not an empty spherical robot torso.",
+        "Its upper weapons are not mirrored: viewer-left carries one long cannon ending in a large black dish with an orange center, while viewer-right carries one much shorter small emitter close to the wedge edge.",
+        "The lower crossbar carries two separate fan pods and two long thin orange-tipped side lances above slim legs and flat wedge feet; these parts are not duplicate top cannons or humanoid arms.",
+        "The alternate low craft is made by hand-separating and relocating major modules, so the source proves both silhouettes but not a continuous in-game planted transformation."
+      ],
+      "openGaps": [
+        "The canonical Martian palette, anti-heavy control action and credible continuous mobile-to-planted transition require an explicit adaptation contract; the source's blue/gray paint and hand-separated rebuild do not decide them."
+      ]
+    },
+    {
+      "setId": "7316",
+      "evidenceState": "OFFICIAL_PDF_VISUALLY_AUDITED",
+      "instructionPdfs": [
+        {
+          "url": "https://www.lego.com/cdn/product-assets/product.bi.core.pdf/4130811.pdf",
+          "pageCount": 60,
+          "sha256": "52a46d869464d848dddd6012b6357b5ec7bed85003b7e87cb73b50412fb2c07d"
+        }
+      ],
+      "constructionRanges": [
+        {
+          "pages": "2-16",
+          "evidence": "Forward tan/orange Excavation Searcher module with long drill, paired claws and separately built planted tool/leg assemblies."
+        },
+        {
+          "pages": "17-30",
+          "evidence": "Large irregular rear body, multiple spaced legs and tall articulated crane assemble, then dock to the forward module."
+        },
+        {
+          "pages": "31-33",
+          "evidence": "Independent low material sled/container builds and docks beneath the complete Searcher."
+        },
+        {
+          "pages": "34-57",
+          "evidence": "Separate dark excavation support rig with arches, hoses and human operator; useful opposition/industrial evidence, not direct Martian Searcher geometry."
+        },
+        {
+          "pages": "58-59",
+          "evidence": "Cross-set alternate humanoid rebuild; not a demonstrated primary Searcher transformation."
+        }
+      ],
+      "viewCoverage": {
+        "front": "VERIFIED p1 and p27-33",
+        "rear": "PARTIAL p27-33",
+        "leftRight": "VERIFIED p2-33",
+        "top": "VERIFIED p2-33",
+        "threeQuarter": "VERIFIED p1 and p27-33",
+        "undersideInterior": "VERIFIED p2-33 staged modules and sled",
+        "mechanism": "PARTIAL p28-33 crane/claws/module docking; no primary gait, siege cycle or full material route"
+      },
+      "findings": [
+        "The Martian Excavation Searcher is a huge low many-legged machine assembled from visibly separate forward tool, rear processing/crane and underslung sled modules.",
+        "A long drill, paired orange claws and tall crane create three different working directions around the irregular body instead of one humanoid front.",
+        "The low sled demonstrates material handling beneath the chassis, while the separate dark rig and final humanoid rebuild must not be mistaken for the primary Martian silhouette."
+      ],
+      "openGaps": [
+        "The manual does not provide a walking gait, supported siege contact sequence, complete crane-to-processor route or game's manipulation attack; these require later semantic and motion contracts."
+      ]
+    }
+  ],
+  "designVersion": "78e0d461ef7d23dd432a072a1e650b2d294ab0fea0c6cd318d7d0823fb5a0e9c",
+  "candidateStatus": "BUILT_AWAITING_RENDER_QA",
+  "directorAccepted": false,
+  "globalIntegrationAuthorized": false,
+  "glbSha256": "13cf28e87163a48c9e43f3e09a7da664e0013b4e61f1403386592a67f734185e",
+  "sourceBlend": "ArtSource/M85/building.mar.deflector_arm/building.mar.deflector_arm.blend",
+  "parts": 80,
+  "moulds": [
+    "2412b",
+    "3001",
+    "3003",
+    "3020",
+    "3031",
+    "3039",
+    "3062b",
+    "32062",
+    "3298",
+    "3700",
+    "3702",
+    "3713",
+    "3894",
+    "3937",
+    "3938",
+    "3941",
+    "3960",
+    "4032a",
+    "4589"
+  ],
+  "lods": {
+    "Close": {
+      "triangles": 66954,
+      "drawSurfaces": 17,
+      "parts": 80,
+      "coincidentFacesRemoved": 146,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Combat": {
+      "triangles": 45583,
+      "drawSurfaces": 17,
+      "parts": 80,
+      "coincidentFacesRemoved": 37,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 0
+    },
+    "Strategic": {
+      "triangles": 19501,
+      "drawSurfaces": 16,
+      "parts": 78,
+      "coincidentFacesRemoved": 12,
+      "collapsedReductionSliversRemoved": 0,
+      "duplicateIndexedFacesRemovedBeforeExport": 1
+    }
+  },
+  "boundsBlender": {
+    "Close": {
+      "min": [
+        -2.559999942779541,
+        -2.7200000286102295,
+        0.0
+      ],
+      "max": [
+        2.559999942779541,
+        2.559999942779541,
+        2.546238899230957
+      ]
+    },
+    "Combat": {
+      "min": [
+        -2.559999942779541,
+        -2.7200000286102295,
+        0.0
+      ],
+      "max": [
+        2.559999942779541,
+        2.559999942779541,
+        2.5460541248321533
+      ]
+    },
+    "Strategic": {
+      "min": [
+        -2.559999942779541,
+        -2.7302401065826416,
+        0.0
+      ],
+      "max": [
+        2.559999942779541,
+        2.559999942779541,
+        2.547497034072876
+      ]
+    }
+  },
+  "studWorldUnits": 0.32,
+  "footprintMask": [
+    "111",
+    "111",
+    "111"
+  ],
+  "productionExit": null,
+  "root": "Asset_DeflectorArm",
+  "coordinateContract": {
+    "sourceUp": "+Z",
+    "sourceForward": "+Y",
+    "godotUp": "+Y",
+    "godotForward": "-Z",
+    "rootOrigin": "authoritative-footprint-centre",
+    "rootScale": [
+      1,
+      1,
+      1
+    ],
+    "cellWorldUnits": 2
+  },
+  "mechanisms": {
+    "Pivot_DeflectorShoulder": {
+      "position": [
+        -2,
+        -2,
+        6
+      ],
+      "axis": "Z",
+      "mode": "oscillate",
+      "amplitude": 18,
+      "period": 6,
+      "parent": "fixed"
+    },
+    "Pivot_DeflectorShoulderElbow": {
+      "position": [
+        4.893654271085456,
+        -2,
+        7.215537243668512
+      ],
+      "axis": "Y",
+      "mode": "oscillate",
+      "amplitude": 15,
+      "period": 6,
+      "parent": "Pivot_DeflectorShoulder"
+    },
+    "Pivot_DeflectorPaddle": {
+      "position": [
+        5,
+        -2,
+        2
+      ],
+      "axis": "X",
+      "mode": "oscillate",
+      "amplitude": 8,
+      "period": 6,
+      "parent": "Pivot_DeflectorShoulderElbow"
+    }
+  },
+  "sockets": {
+    "Socket_DeflectContact": [
+      5,
+      0,
+      2
+    ],
+    "Socket_Stability": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Energy": [
+      -5,
+      -5,
+      1
+    ],
+    "Socket_Selection": [
+      0,
+      0,
+      0
+    ],
+    "Socket_Health": [
+      0,
+      0,
+      9.215537243668512
+    ],
+    "Socket_AudioMechanism": [
+      -2,
+      -2,
+      6
+    ],
+    "Socket_Lamp": [
+      0,
+      -4.5,
+      2
+    ]
+  },
+  "notes": [
+    "Editable stud-grid reconstruction; all hard pieces retain canonical mould dimensions. Final physical clutch tolerances are unverified; no exact official build claim."
+  ],
+  "eventBindings": [
+    {
+      "authority": "AVAILABLE_PRESENTATION_SNAPSHOT",
+      "source": "SimCore/Runtime/Presentation/PresentationSnapshot.cs",
+      "fields": [
+        "ContentType",
+        "Owner",
+        "Position",
+        "Orientation",
+        "BuildingWidth",
+        "BuildingHeight",
+        "IsConstructionSite",
+        "ConstructionProgressBasisPoints",
+        "IsEnergyConsumer",
+        "IsPowered",
+        "HasHealth",
+        "CurrentHitPointsRaw",
+        "MaximumHitPointsRaw",
+        "LastDamageTick",
+        "IsDestroyed",
+        "DestructionProgressBasisPoints",
+        "NonBlockingDebrisTicks",
+        "PersistentDebris"
+      ],
+      "use": "Construction, legal identity/placement, power, damage and destruction. Buildings branch currently does not expose production/weapon/configuration/Tube/research payload."
+    },
+    {
+      "authority": "EXISTING_SIMCORE_STATE_NOT_YET_IN_BUILDING_SNAPSHOT",
+      "source": "SimCore/Runtime/Ecs/Components.cs",
+      "fields": "WeaponState.FireSequence/LastFiredTarget/WeaponProfile; Stability where applicable",
+      "use": "Existing state types are not proof of building weapon registration. Infrastructure fire/target/eligibility binding needs later audit; idle fallback now.",
+      "limitation": "Needs separately reviewed legal presentation readout/binding. No SimCore change in T085; no direct unrestricted-world read."
+    }
+  ],
+  "states": {
+    "idle": "Малий self-check elbow у folded guard pose; paddle не sweep-ить доріжку без атаки. Stable base підкреслює готовність.",
+    "active": "Готовність / власна операційність показана окремим службовим сигналом. Малий self-check elbow у folded guard pose; paddle не sweep-ить доріжку без атаки. Stable base підкреслює готовність.",
+    "working": "Shoulder повертає arm до target bearing, elbow розпрямляє double-link, paddle pivot зберігає face майже вертикальною. Один authoritatively resolved push дає короткий follow-through і recovery, без візуального захоплення масивної машини. Foot pads не ковзають.",
+    "disabled": "Power/authoritative instability зупиняє strike; arm повертається до guard лише декоративно. Не прибирати сам barrier footprint.",
+    "damaged": "Пошкоджена outer paddle tile; destruction shoulder роз’єднується, arm складається поруч зі своєю base.",
+    "destroyed": "Пошкоджена outer paddle tile; destruction shoulder роз’єднується, arm складається поруч зі своєю base."
+  },
+  "visualReferences": [
+    {
+      "stableId": "building.mar.deflector_arm",
+      "file": "Docs/Development/M85SuperScout/Silhouettes/FullV2/Renders/building_martians_deflector_arm.png",
+      "sha256": "977c4fd095c31662a73d8c690973c4da5ef7472c597a9b2235a9a4ff11d2066c",
+      "status": "HISTORICAL_BASE_CONTEXT_ONLY",
+      "origin": "FullV2/generation_manifest.json:assets",
+      "code": "C64",
+      "name": "Deflector Arm",
+      "faction": "Martians",
+      "priorityPending": false,
+      "role": "T082 reference/comparative appearance; not T085 accepted target or production geometry"
+    }
+  ],
+  "purpose": "Anti-ground positional control: штовхає/відхиляє тільки eligible light attackers за чинним gameplay.",
+  "constraints": "Paddle sweep не визначає knockback/eligibility. Current infrastructure combat/displacement binding ще потребує перевірки реалізації.",
+  "mechanismDescription": "Shoulder повертає arm до target bearing, elbow розпрямляє double-link, paddle pivot зберігає face майже вертикальною. Один authoritatively resolved push дає короткий follow-through і recovery, без візуального захоплення масивної машини. Foot pads не ковзають.",
+  "generatorSha256": "fd64412595ef9b7921e589570de73be1e675975e15e588a7551636fe5f7e3933",
+  "assembliesSha256": "d8b56d4de4482ccabeeaafa726a2f57addce5e5b8c5e3b55917120c913f75387",
+  "geometrySource": "Pinned official LDraw2026-08 CC BY4.0 moulds. Project-authored assemblies/decoration. No blocked or accepted unit assemblies imported.",
+  "socketParents": {
+    "Socket_DeflectContact": "Pivot_DeflectorPaddle"
+  },
+  "assetVersion": "52421644b144975c4eebb84ac1d12970e0f897ace0ced6d3ef55623bc09d468b",
+  "alternateConfiguration": null,
+  "runtimeGlb": "GodotClient/Assets/M85/building.mar.deflector_arm/building.mar.deflector_arm.glb",
+  "productionStatus": "COMPLETE_VISUAL_CANDIDATE_PENDING_DIRECTOR",
+  "directorVisualAccepted": false,
+  "reviewProject": "GodotClient/InfrastructureReview",
+  "globalProductionAuthorized": false,
+  "internalValidation": {
+    "geometry": "PASS",
+    "godot": "PASS",
+    "deterministic": "PASS",
+    "visualQA": "COMPLETE_VISUAL_CANDIDATE",
+    "version": "52421644b144975c4eebb84ac1d12970e0f897ace0ced6d3ef55623bc09d468b",
+    "limitations": []
+  }
+}
