@@ -1,11 +1,24 @@
 #!/usr/bin/env bash
 
 set -euo pipefail
-if [[ "${LEGO_RTS_ALLOW_MAIN_PUSH:-0}" == "1" ]]; then exit 0; fi
-while read -r local_ref local_sha remote_ref remote_sha; do
-  if [[ "${remote_ref}" == "refs/heads/main" ]]; then
-    printf 'BLOCKED: direct pushes to main are protected by the repository hook.\n' >&2
-    printf 'Use a task branch and Pull Request. A deliberate human override must set LEGO_RTS_ALLOW_MAIN_PUSH=1.\n' >&2
-    exit 1
-  fi
-done
+
+# Git passes the refs being pushed on stdin; keep a copy so Git LFS can read them too.
+PUSH_REFS="$(cat)"
+
+if [[ "${LEGO_RTS_ALLOW_MAIN_PUSH:-0}" != "1" ]]; then
+  while read -r local_ref local_sha remote_ref remote_sha; do
+    if [[ "${remote_ref:-}" == "refs/heads/main" ]]; then
+      printf 'BLOCKED: direct pushes to main are protected by the repository hook.\n' >&2
+      printf 'Use a task branch and Pull Request. A deliberate human override must set LEGO_RTS_ALLOW_MAIN_PUSH=1.\n' >&2
+      exit 1
+    fi
+  done <<< "${PUSH_REFS}"
+fi
+
+# Upload Git LFS objects (.blend/.glb) referenced by the pushed commits.
+command -v git-lfs >/dev/null 2>&1 || {
+  printf 'BLOCKED: this repository stores .blend/.glb files in Git LFS, but git-lfs is not installed.\n' >&2
+  printf 'Install it (brew install git-lfs) and run: git lfs install --local --skip-repo\n' >&2
+  exit 2
+}
+printf '%s\n' "${PUSH_REFS}" | git lfs pre-push "$@"
